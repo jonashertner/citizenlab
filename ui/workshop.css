@@ -1,0 +1,413 @@
+.work-invite {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 17px clamp(15px, 2vw, 27px);
+  border: 1px solid #c7c9bc;
+  background: #eeeee5;
+}
+.work-invite h3 {
+  font: 400 clamp(21px, 2vw, 28px) / 1.1 var(--serif);
+  letter-spacing: -0.035em;
+  margin: 5px 0 0;
+}
+.work-invite .outline {
+  flex-shrink: 0;
+}
+.work-invite .smallcap,
+.thought-invite {
+  color: var(--blue);
+}
+.thought-invite {
+  border: 0;
+  background: none;
+  border-bottom: 1px solid var(--line);
+  padding: 11px 0;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  font: 600 14px/1.4 var(--sans);
+}
+.thought-invite:hover {
+  color: var(--red);
+  border-color: var(--red);
+}
+#workshop,
+#thought {
+  padding: 0;
+  width: min(710px, calc(100% - 32px));
+  max-height: min(90dvh, 900px);
+  overflow: hidden;
+}
+#workshop[open],
+#thought[open] {
+  display: flex;
+  flex-direction: column;
+}
+#workshop .dialog-head,
+#thought .dialog-head {
+  margin: 0;
+  align-items: center;
+  flex-shrink: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 17px clamp(16px, 3vw, 30px) 15px;
+}
+#workshop .dialog-head h2,
+#thought .dialog-head h2 {
+  font: 400 clamp(29px, 3.6vw, 38px) / 1.05 var(--serif);
+  letter-spacing: -0.043em;
+  margin-top: 4px;
+}
+.work-scroll {
+  padding: 21px clamp(16px, 3vw, 30px) 23px;
+  overscroll-behavior: contain;
+  overflow: auto;
+  min-height: 0;
+  scroll-padding-block: 12px;
+}
+.work-scroll > h3 {
+  font: 400 clamp(24px, 2.2vw, 30px) / 1.12 var(--serif);
+  letter-spacing: -0.035em;
+  margin: 0 0 7px;
+}
+.work-scroll > p,
+.thought-pair p {
+  font: 400 15px/1.48 var(--sans);
+  margin: 0 0 12px;
+  color: #3b433d;
+}
+.work-scroll .work-proposal {
+  font-weight: 600;
+  color: var(--blue);
+  margin: 10px 0 15px;
+}
+.work-switch {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--line);
+  margin: 0 0 18px;
+}
+.work-switch button {
+  font: 600 14px var(--sans);
+  min-height: 44px;
+  margin: 0 15px -1px 0;
+  padding: 0 1px;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  border-bottom: 3px solid transparent;
+}
+.work-switch button[aria-pressed="true"] {
+  color: var(--ink);
+  border-bottom-color: var(--red);
+}
+.work-scroll h4,
+.work-scroll label[for],
+.work-scroll legend {
+  font: 650 16px/1.35 var(--sans);
+  margin: 0 0 5px;
+}
+.work-scroll .work-hint,
+.work-help p,
+.work-export span {
+  font: 400 14px/1.45 var(--sans);
+  color: #515b52;
+  margin: 3px 0 10px;
+}
+.work-seeds {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 5px;
+  margin: 8px 0;
+}
+.work-seeds button {
+  border: 1px solid #b5bdaf;
+  background: transparent;
+  font: 550 13px/1.25 var(--sans);
+  padding: 7px 9px;
+  min-height: 36px;
+  border-radius: 2px;
+}
+.work-seeds button[aria-pressed="true"] {
+  color: white;
+  background: var(--blue);
+  border-color: var(--blue);
+}
+#work-code {
+  width: 100%;
+  resize: vertical;
+  min-height: 62px;
+  background: #f0efe5;
+  padding: 11px 13px;
+  border: 1px solid #a5ac9d;
+  font:
+    500 15px/1.48 ui-monospace,
+    SFMono-Regular,
+    Consolas,
+    monospace;
+  letter-spacing: 0;
+  border-radius: 2px;
+}
+#work-code[aria-invalid="true"] {
+  border-color: var(--red);
+}
+#work-error:not(:empty) {
+  color: var(--red);
+  margin: 4px 0;
+  font-size: 14px;
+}
+.work-help {
+  border: 0;
+  margin: 2px 0 12px;
+}
+.work-help summary {
+  font-size: 13px;
+  padding: 7px 0;
+}
+.work-help p {
+  margin: 5px 0;
+}
+.work-preview {
+  border: 1px solid var(--line);
+  padding: 15px;
+  margin: 0 0 14px;
+}
+.work-inputs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr));
+  gap: 10px;
+  margin: 9px 0;
+}
+.work-inputs label {
+  font: 550 13px/1.35 var(--sans);
+}
+.work-inputs input {
+  display: block;
+  margin-top: 5px !important;
+  margin-bottom: 0 !important;
+  width: 100%;
+}
+.live-result {
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding-top: 10px;
+  color: var(--blue);
+  font-size: 14px;
+}
+.live-result strong {
+  font-size: 21px;
+  letter-spacing: -0.035em;
+}
+.work-export {
+  display: flex;
+  align-items: center;
+  gap: 10px 15px;
+  flex-wrap: wrap;
+  padding-top: 16px;
+  margin-top: 17px;
+  border-top: 1px solid var(--line);
+}
+.work-export span {
+  margin: 0;
+  font-size: 12px;
+}
+#trials fieldset {
+  min-width: 0;
+  border: 1px solid var(--line);
+  margin: 10px 0;
+  padding: 9px 12px;
+}
+#trials legend {
+  font-size: 14px;
+  padding: 0 4px;
+}
+.trial-facts {
+  font: 13px/1.35 var(--sans);
+  margin: 0 0 6px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.trial-options,
+.judgment {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.trial-options label,
+.judgment label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  min-height: 36px;
+  padding: 3px 9px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  cursor: pointer;
+}
+.trial-options input,
+.judgment input {
+  width: 16px !important;
+  height: 16px;
+  margin: 0 !important;
+  padding: 0 !important;
+  accent-color: var(--red);
+}
+.trial-options label:has(:checked),
+.judgment label:has(:checked) {
+  border-color: var(--blue);
+  background: #e7eaf0;
+}
+.trial-verdict:not(:empty) {
+  display: block;
+  color: var(--blue);
+  font-size: 14px;
+  margin-top: 7px;
+}
+#trial-status:not(:empty),
+#work-reflection {
+  margin: 9px 0 0;
+  font-size: 15px;
+}
+#work-reflection {
+  border-left: 3px solid var(--red);
+  padding: 6px 0 6px 10px;
+}
+.thought-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  margin: 9px 0 13px;
+}
+.thought-pair article {
+  background: #f1efe5;
+  padding: 13px 15px;
+}
+.thought-pair p {
+  margin: 5px 0 0;
+}
+.thought-pair .smallcap {
+  color: var(--blue);
+}
+#thought-form textarea {
+  width: 100%;
+  resize: vertical;
+  margin: 4px 0 14px;
+  min-height: 63px;
+}
+#thought-form fieldset {
+  min-width: 0;
+  margin: 0 0 14px;
+  border: 0;
+  padding: 0;
+}
+.thought-link {
+  font: 12px/1.4 var(--sans);
+  color: var(--muted);
+  display: block;
+  margin-top: 15px;
+}
+@media screen and (max-width: 700px) {
+  .work-invite {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+  .work-invite h3 {
+    font-size: 23px;
+  }
+  #workshop,
+  #thought {
+    width: calc(100% - 18px);
+    max-height: 94dvh;
+  }
+  .work-scroll {
+    padding: 15px;
+  }
+  .work-invite .outline {
+    min-height: 44px;
+  }
+}
+@media screen and (max-width: 470px) {
+  .thought-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .thought-pair article {
+    padding: 10px 12px;
+  }
+  .work-export {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .work-invite {
+    gap: 12px;
+  }
+  .work-scroll label[for],
+  .work-scroll legend {
+    font-size: 15px;
+  }
+}
+.thought-pair.single {
+  grid-template-columns: minmax(0, 1fr);
+}
+#thought-note {
+  color: var(--blue);
+  font-size: 14px;
+  margin: 6px 0 0;
+}
+#thought-jump {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+}
+#thought-question {
+  font: 400 clamp(21px, 2.5vw, 26px) / 1.2 var(--serif);
+  letter-spacing: -0.028em;
+  margin: 0 0 17px;
+}
+@media print {
+  .print-sheet.with-thought .lines.twice {
+    height: 10mm;
+  }
+  .print-sheet.with-thought .lines {
+    height: 10mm;
+  }
+  .print-sheet.with-thought #p-counter,
+  .print-sheet.with-thought #p-verdict {
+    font-size: 9.2pt;
+  }
+}
+@media screen and (max-width: 350px) {
+  dialog {
+    max-width: calc(100vw - 16px);
+  }
+  .dialog-head {
+    gap: 8px;
+  }
+  .dialog-head > :first-child {
+    min-width: 0;
+  }
+  .dialog-head h2 {
+    font-size: 26px;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+  #workshop .dialog-head h2,
+  #thought .dialog-head h2 {
+    font-size: 26px;
+  }
+}
+footer a {
+  font-size: 12px;
+  color: var(--muted);
+}

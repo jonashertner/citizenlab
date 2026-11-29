@@ -1,0 +1,106 @@
+:root {
+  font-family: DM, Helvetica, Arial, sans-serif;
+  color: #20241f;
+  background: #faf8f1;
+  font-synthesis: none;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 24px clamp(16px, 5vw, 64px);
+}
+main {
+  max-width: 650px;
+  margin: 0 auto;
+}
+header {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  border-bottom: 2px solid #20241f;
+  padding-bottom: 13px;
+  margin: 0 0 26px;
+}
+small {
+  color: #a83325;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  font-size: 12px;
+  font-weight: 700;
+}
+h1 {
+  font:
+    400 clamp(35px, 6vw, 60px) / 1.03 Hedvig,
+    Georgia,
+    serif;
+  letter-spacing: -0.05em;
+  margin: 12px 0 16px;
+  text-wrap: balance;
+}
+p {
+  line-height: 1.55;
+  margin: 9px 0;
+}
+.proposal {
+  font-weight: 650;
+  color: #20365a;
+}
+.inputs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr));
+  gap: 14px;
+  margin: 24px 0 13px;
+}
+label {
+  font-size: 15px;
+  font-weight: 600;
+}
+input {
+  display: block;
+  width: 100%;
+  font: inherit;
+  color: inherit;
+  background: #fffdf7;
+  border: 1px solid #777d73;
+  border-radius: 2px;
+  padding: 10px;
+  margin: 5px 0;
+}
+input:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #305b9b;
+  outline-offset: 3px;
+}
+.result {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  justify-content: space-between;
+  border-block: 1px solid #b8beb2;
+  padding: 14px 0;
+  font-weight: 600;
+}
+.result output {
+  font-size: 24px;
+  color: #20365a;
+}
+summary {
+  cursor: pointer;
+  padding: 16px 0;
+  font-weight: 600;
+}
+pre {
+  background: #eeeee4;
+  padding: 14px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.reflect {
+  color: #454e43;
+  font-size: 15px;
+  max-width: 54ch;
+}

@@ -1,0 +1,279 @@
+let voiceRun = 0,
+  connection = null,
+  media = null,
+  voiceAbort = null,
+  sessionTimer = null;
+let recognition = null,
+  dictationGeneration = 0;
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+function stopDictation() {
+  ++dictationGeneration;
+  if (recognition) {
+    recognition.onresult = null;
+    recognition.abort();
+    recognition = null;
+  }
+}
+if (
+  SR &&
+  "processLocally" in SR.prototype &&
+  typeof SR.available === "function"
+) {
+  SR.available({ langs: ["de-CH"], processLocally: true })
+    .then((status) => {
+      $("dictate").hidden = status !== "available";
+    })
+    .catch(() => {});
+}
+$("dictate").onclick = () => {
+  stopDictation();
+  const generation = dictationGeneration;
+  const r = new SR();
+  recognition = r;
+  r.processLocally = true;
+  r.lang = "de-CH";
+  r.continuous = false;
+  r.onresult = (e) => {
+    if (generation !== dictationGeneration) return;
+    $("argument").value = e.results[0][0].transcript.slice(0, 360);
+    $("argument").dispatchEvent(new Event("input"));
+    text("local-status", "Diktat übernommen. Du kannst den Satz bearbeiten.");
+  };
+  r.onerror = () => {
+    if (generation === dictationGeneration)
+      text("local-status", "Das lokale Diktat ist gerade nicht verfügbar.");
+  };
+  r.onend = () => {
+    if (recognition === r) {
+      recognition = null;
+      if ($("local-status").textContent === "Lokales Mikrofon hört zu …")
+        text("local-status", "Diktat beendet.");
+    }
+  };
+  try {
+    r.start();
+    text("local-status", "Lokales Mikrofon hört zu …");
+  } catch {
+    text("local-status", "Das lokale Diktat konnte nicht starten.");
+  }
+};
+function stopVoice(message = "") {
+  ++voiceRun;
+  clearTimeout(sessionTimer);
+  sessionTimer = null;
+  voiceAbort?.abort();
+  voiceAbort = null;
+  if (connection) {
+    connection.onconnectionstatechange = null;
+    connection.ontrack = null;
+    connection.close();
+    connection = null;
+  }
+  if (media) {
+    media.getTracks().forEach((t) => t.stop());
+    media = null;
+  }
+  $("audio").srcObject = null;
+  $("api-key").value = "";
+  $("voice-start").disabled = false;
+  $("voice-stop").hidden = true;
+  $("api-key").disabled = false;
+  $("adult").disabled = false;
+  text("voice-state", message);
+}
+$("voice-open").onclick = () => {
+  stopDictation();
+  stopVoice();
+  $("adult").checked = false;
+  const enabled = (localOrigin && online) || publicEdition;
+  $("voice-offline").hidden = enabled;
+  $("voice-form").hidden = !enabled;
+  $("api-key").required = !serverKey;
+  text(
+    "key-hint",
+    publicEdition
+      ? "Der GERECHT?-Sprachdienst auf Cloudflare leitet deinen Schlüssel einmalig an OpenAI weiter und speichert ihn nicht."
+      : serverKey
+        ? "Leer lassen, um den auf diesem Rechner eingerichteten Schlüssel zu verwenden. Ein eingegebener Schlüssel gilt nur für dieses Gespräch."
+        : "Der lokale Server tauscht den Schlüssel einmalig gegen eine kurzlebige Berechtigung. Das Labor speichert ihn nicht.",
+  );
+  $("voice").showModal();
+  if (enabled) $("api-key").focus();
+};
+$("voice-top").onclick = () => $("voice-open").click();
+$("voice").addEventListener("cancel", () => stopVoice());
+$("voice").addEventListener("close", () => {
+  stopVoice();
+  $("adult").checked = false;
+});
+$("voice-stop").onclick = () =>
+  stopVoice("Gespräch beendet. Das Mikrofon ist aus.");
+function providerMessage(status) {
+  if (status === 401 || status === 403)
+    return "OpenAI hat den Schlüssel oder den Zugriff abgelehnt. Prüfe deinen Schlüssel und seine Realtime-Berechtigung.";
+  if (status === 429)
+    return "Der Sprachdienst ist belegt oder dein OpenAI-Limit ist erreicht. Versuche es später erneut.";
+  if (status === 503) return "Gib einen gültigen OpenAI-API-Schlüssel ein.";
+  return "Der Sprachdienst ist gerade nicht erreichbar. Du kannst im Textfeld weiterarbeiten.";
+}
+$("voice-form").onsubmit = async (e) => {
+  e.preventDefault();
+  if (
+    !(publicEdition || (localOrigin && online)) ||
+    !$("adult").checked ||
+    $("voice-start").disabled
+  )
+    return;
+  if (!navigator.mediaDevices?.getUserMedia || !window.RTCPeerConnection) {
+    stopVoice("Dieser Browser bietet hier keinen Mikrofonzugriff über WebRTC.");
+    return;
+  }
+  const run = ++voiceRun;
+  const controller = new AbortController();
+  voiceAbort = controller;
+  $("voice-start").disabled = true;
+  $("voice-stop").hidden = false;
+  $("adult").disabled = true;
+  $("api-key").disabled = true;
+  text("voice-state", "Bitte erlaube den Mikrofonzugriff.");
+  let permanent = "";
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    if (run !== voiceRun) {
+      stream.getTracks().forEach((t) => t.stop());
+      return;
+    }
+    media = stream;
+    permanent = $("api-key").value.trim();
+    $("api-key").value = "";
+    const headers = { "X-Gerecht-Voice": "1" };
+    if (permanent) headers.Authorization = `Bearer ${permanent}`;
+    permanent = "";
+    text("voice-state", "Verbindung wird aufgebaut …");
+    sessionTimer = setTimeout(() => {
+      if (run === voiceRun)
+        stopVoice(
+          "Der Verbindungsaufbau dauerte zu lange. Das Mikrofon ist aus.",
+        );
+    }, 25000);
+    const tokenRequest = fetch(
+      `${publicEdition ? publicVoiceURL : "/api/realtime/session"}?dossier=${pick.dossier}`,
+      {
+        method: "POST",
+        headers,
+        cache: "no-store",
+        credentials: "omit",
+        redirect: "error",
+        signal: controller.signal,
+      },
+    );
+    delete headers.Authorization;
+    const tokenResponse = await tokenRequest;
+    if (!tokenResponse.ok)
+      throw new Error(providerMessage(tokenResponse.status));
+    const data = await tokenResponse.json();
+    if (typeof data.value !== "string" || !data.value)
+      throw new Error("OpenAI hat keine Sprachberechtigung zurückgegeben.");
+    if (run !== voiceRun) return;
+    const pc = new RTCPeerConnection();
+    connection = pc;
+    pc.ontrack = ({ streams }) => {
+      if (run === voiceRun && streams[0]) {
+        $("audio").srcObject = streams[0];
+        $("audio")
+          .play()
+          .catch(() => {});
+      }
+    };
+    pc.onconnectionstatechange = () => {
+      if (run !== voiceRun) return;
+      if (pc.connectionState === "connected") {
+        clearTimeout(sessionTimer);
+        text(
+          "voice-state",
+          "Mikrofon aktiv. Begründe deine Regel in einem Satz.",
+        );
+        sessionTimer = setTimeout(() => {
+          if (run === voiceRun)
+            stopVoice(
+              "Die fünf Gesprächsminuten sind vorbei. Das Mikrofon ist aus.",
+            );
+        }, 300000);
+      } else if (
+        ["failed", "disconnected", "closed"].includes(pc.connectionState)
+      )
+        stopVoice("Verbindung beendet. Das Mikrofon ist aus.");
+    };
+    for (const track of stream.getAudioTracks()) pc.addTrack(track, stream);
+    pc.createDataChannel("oai-events");
+    const offer = await pc.createOffer();
+    await pc.setLocalDescription(offer);
+    const answer = await fetch("https://api.openai.com/v1/realtime/calls", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${data.value}`,
+        "Content-Type": "application/sdp",
+      },
+      body: offer.sdp,
+      signal: controller.signal,
+      credentials: "omit",
+      redirect: "error",
+    });
+    if (!answer.ok) throw new Error(providerMessage(answer.status));
+    const sdp = await answer.text();
+    if (run === voiceRun)
+      await pc.setRemoteDescription({ type: "answer", sdp });
+  } catch (err) {
+    if (run !== voiceRun) return;
+    const msg =
+      err.name === "NotAllowedError"
+        ? "Mikrofonzugriff abgelehnt. Du kannst im Textfeld weiterarbeiten."
+        : err.name === "NotFoundError"
+          ? "Kein Mikrofon gefunden."
+          : err.message.startsWith("OpenAI") ||
+              err.message.startsWith("Der Sprachdienst") ||
+              err.message.startsWith("Gib einen")
+            ? err.message
+            : "Die Sprachverbindung ist fehlgeschlagen. Prüfe Internetzugang und Mikrofon.";
+    stopVoice(msg);
+  } finally {
+    permanent = "";
+  }
+};
+window.addEventListener("pagehide", () => {
+  stopVoice();
+  stopDictation();
+});
+async function init() {
+  buildLibrary();
+  change(false);
+  if (!localOrigin) return;
+  try {
+    const r = await fetch("/api/municipalities", { cache: "no-store" });
+    if (!r.ok) return;
+    const rows = await r.json();
+    if (
+      !Array.isArray(rows) ||
+      !rows.length ||
+      !rows.every(
+        (row) =>
+          Array.isArray(row) && row.length === 8 && Number.isInteger(row[0]),
+      )
+    )
+      return;
+    entries = rows;
+    directory = new Map(rows.map((row) => [row[0], row]));
+    const linked = Number(url.searchParams.get("bfs"));
+    if (linked && directory.has(linked) && linked !== pick.bfs) {
+      pick.bfs = linked;
+      change(false);
+    } else if (!directory.has(pick.bfs)) {
+      pick.bfs = entries[0][0];
+      change();
+    }
+    if ($("profile").open) fillPlaces();
+  } catch {
+    /* The bundled register remains available. */
+  }
+}
+init();

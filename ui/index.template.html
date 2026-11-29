@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="utf-8" />
+    <!--__POLICY__-->
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="referrer" content="no-referrer" />
+    <title>GERECHT? | Schweizer Demokratielabor</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='6' fill='%23cb3928'/%3E%3Cpath d='M8 10h25l-6 7H8zm0 13h25l-6 7H8z' fill='%23fff8e9'/%3E%3C/svg%3E"
+    />
+    <style>
+      /*__STYLE__*/
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Zum Fall springen</a>
+    <header class="mast">
+      <div class="wrap mast-in">
+        <a class="brand" href="#main" aria-label="Gerecht? Zum aktuellen Fall"
+          ><span class="mark" aria-hidden="true"><i></i><i></i></span
+          ><b>GERECHT<span>?</span></b></a
+        ><span class="brand-desc">Schweizer<br />Demokratielabor</span>
+        <nav aria-label="Hauptnavigation" class="topnav">
+          <a href="#main">Falllabor</a><a href="#quellen">Quellen</a
+          ><a href="#werkstatt">Werkstatt</a
+          ><button type="button" id="voice-top" aria-haspopup="dialog">
+            Sprachcoach
+          </button>
+        </nav>
+        <button
+          type="button"
+          class="paper-btn"
+          id="print-top"
+          aria-label="Arbeitsblatt drucken"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7zM16 11h1" /></svg
+          ><span>Arbeitsblatt</span>
+        </button>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <nav class="casebar" aria-label="Fall wählen">
+        <div class="catalog-nav">
+          <button
+            type="button"
+            class="library-open"
+            id="library-open"
+            aria-haspopup="dialog"
+            aria-controls="library"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path
+                d="M3.5 4.5h4v15h-4zm6.5 0h4v15h-4zm6.5 1 3.5-1 3.1 14.7-3.5.8z"
+              /></svg
+            >Alle 10 Fälle
+          </button>
+          <div class="case-stepper" aria-label="Fälle durchblättern">
+            <button type="button" id="prev-case" aria-label="Vorheriger Fall">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path d="m12.5 4.5-5.5 5.5 5.5 5.5" />
+              </svg></button
+            ><span id="current-case" aria-live="polite"></span
+            ><button type="button" id="next-case" aria-label="Nächster Fall">
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path d="m7.5 4.5 5.5 5.5-5.5 5.5" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <button
+          class="context"
+          id="profile-open"
+          type="button"
+          aria-haspopup="dialog"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21s7-7.2 7-12a7 7 0 1 0-14 0c0 4.8 7 12 7 12z" />
+            <circle cx="12" cy="9" r="2.2" /></svg
+          ><span id="identity">Basel · 11 Jahre</span
+          ><span class="chevron" aria-hidden="true"></span>
+        </button>
+      </nav>
+      <section class="cover" aria-labelledby="title">
+        <div class="intro">
+          <div class="kicker">
+            <span class="redline"></span><span id="folio">Dossier 01 / 10</span
+            ><span class="dot">·</span><span id="category">Zusammenleben</span>
+          </div>
+          <h1 id="title">Wem gehört der Abend?</h1>
+          <p id="story"></p>
+          <a class="action" href="#regel"
+            >Meine Regel setzen
+            <span class="arrow down" aria-hidden="true"></span
+          ></a>
+        </div>
+        <figure>
+          <div id="scene" class="scene" role="img">
+            <div class="plate"></div>
+          </div>
+          <figcaption>
+            <span id="figure-id">ABB. 01</span><span id="caption"></span>
+          </figcaption>
+        </figure>
+      </section>
+      <section id="regel" class="chapter">
+        <div class="chapter-head">
+          <span class="num">01</span>
+          <div>
+            <h2>Deine Regel</h2>
+            <p>Entscheide zuerst, bevor du weisst, welche Rolle du bekommst.</p>
+          </div>
+        </div>
+        <div class="rule-box">
+          <div id="numeric-rule">
+            <div class="slider-head">
+              <label for="slider" id="slider-label"></label
+              ><output id="reading" for="slider"></output>
+            </div>
+            <input type="range" id="slider" min="17" max="22" value="20" />
+            <div class="scale-ticks" id="scale-ticks" aria-hidden="true"></div>
+            <div class="endpoints">
+              <span id="min"></span><span id="max"></span>
+            </div>
+          </div>
+          <fieldset id="choice-rule" hidden>
+            <legend id="choice-label"></legend>
+            <div class="option-grid" id="choice-options"></div>
+          </fieldset>
+          <p id="model-result" class="model" hidden></p>
+        </div>
+      </section>
+      <section id="wechsel" class="chapter">
+        <div class="chapter-head">
+          <span class="num">02</span>
+          <div>
+            <h2>Rollentausch</h2>
+            <p>Wie fühlt sich deine Regel auf der anderen Seite an?</p>
+          </div>
+        </div>
+        <div class="perspectives">
+          <div class="role-box">
+            <div id="role-text" aria-live="polite">
+              <h3 id="role-name">Zieh eine Rolle.</h3>
+              <p id="role-body">
+                Du lernst eine Person kennen, die mit deiner Regel leben würde.
+              </p>
+            </div>
+            <button type="button" class="outline" id="role-button">
+              Rolle ziehen
+            </button>
+          </div>
+          <button
+            class="thought-invite"
+            type="button"
+            id="thought-open"
+            aria-haspopup="dialog"
+          >
+            <span>Gedankenexperiment öffnen</span
+            ><span class="arrow" aria-hidden="true"></span>
+          </button>
+          <p id="thought-note" hidden></p>
+          <a id="thought-jump" class="text-btn" href="#regel" hidden
+            >Meinen Vorschlag ändern</a
+          >
+        </div>
+      </section>
+      <section id="coach" class="chapter">
+        <div class="chapter-head">
+          <span class="num">03</span>
+          <div>
+            <h2>Dein Argument</h2>
+            <p>
+              Schreib einen Satz. Du bekommst eine Gegenfrage für die
+              Diskussion.
+            </p>
+          </div>
+        </div>
+        <div class="argument">
+          <form id="argument-form">
+            <label for="argument">Wie begründest du deine Regel?</label
+            ><textarea
+              id="argument"
+              rows="3"
+              maxlength="360"
+              placeholder="Ich finde diese Regel gerecht, weil …"
+              required
+            ></textarea>
+            <div class="form-actions">
+              <button class="action" type="submit">
+                Gegenfrage erhalten
+                <span class="arrow" aria-hidden="true"></span></button
+              ><button type="button" class="text-btn" id="dictate" hidden>
+                Lokal diktieren
+              </button>
+            </div>
+          </form>
+          <div id="reply" class="reply" hidden aria-live="polite">
+            <span class="smallcap">Deine Gegenfrage</span>
+            <p id="question"></p>
+            <button type="button" id="read-aloud" class="text-btn" hidden>
+              Frage vorlesen
+            </button>
+          </div>
+          <div class="voice-line">
+            <button type="button" id="voice-open" aria-haspopup="dialog">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="9" y="3" width="6" height="12" rx="3" />
+                <path d="M5 11a7 7 0 0 0 14 0M12 18v3m-3 0h6" /></svg
+              >Live mit OpenAI sprechen</button
+            ><span>Mit eigenem API-Schlüssel</span>
+          </div>
+          <p id="local-status" role="status"></p>
+        </div>
+      </section>
+      <section id="quellen" class="evidence">
+        <div class="evidence-head">
+          <span class="num">04</span>
+          <div>
+            <h2>Was sagt die Schweiz?</h2>
+            <p>
+              Vergleiche deinen Vorschlag mit einem echten Entscheid und prüfe
+              die Gründe.
+            </p>
+          </div>
+        </div>
+        <div class="source-grid">
+          <article>
+            <div class="smallcap" id="public-label">Frage an die Klasse</div>
+            <h3 id="public-title"></h3>
+            <p id="public-text"></p>
+            <div id="vote-chart"></div>
+          </article>
+          <article>
+            <div class="smallcap" id="politics-label">Im Parlament</div>
+            <h3 id="debate-title"></h3>
+            <p id="politics"></p>
+            <div id="politics-source" class="sourcelink"></div>
+            <details class="arguments">
+              <summary>Zwei Argumente fürs Planspiel</summary>
+              <p id="side-a"></p>
+              <p id="side-b"></p>
+            </details>
+          </article>
+          <article>
+            <div class="smallcap" id="law-type">Rechtsprechung</div>
+            <h3 id="docket"></h3>
+            <p id="law-text"></p>
+          </article>
+        </div>
+        <details id="sources">
+          <summary>Quellen und Lesespur</summary>
+          <div class="sources-inner">
+            <ul id="source-list"></ul>
+            <div class="lit">
+              <span class="smallcap">Lesespur</span>
+              <p><strong id="lit-work"></strong></p>
+              <p id="lit-question"></p>
+            </div>
+          </div>
+        </details>
+      </section>
+      <section id="werkstatt" class="chapter">
+        <div class="chapter-head">
+          <span class="num">05</span>
+          <div>
+            <h2>Deine Regel als App</h2>
+            <p>
+              Programmiere zu zweit eine Regel. Prüft an drei Beispielen, was
+              euer Code für andere entscheidet.
+            </p>
+          </div>
+        </div>
+        <div class="work-invite">
+          <div>
+            <span class="smallcap">Regelwerkstatt</span>
+            <h3 id="work-invite-question"></h3>
+          </div>
+          <button
+            class="outline"
+            type="button"
+            id="work-open"
+            aria-haspopup="dialog"
+          >
+            Mini-App bauen <span class="arrow" aria-hidden="true"></span>
+          </button>
+        </div>
+      </section>
+      <section class="finish">
+        <div>
+          <h2>Bleibst du bei deiner Regel?</h2>
+          <p id="comparison">
+            Besprecht die Gegenfrage zu dritt und haltet euren gemeinsamen
+            Entscheid fest.
+          </p>
+        </div>
+        <div class="finish-actions">
+          <a class="outline" href="#regel">Regel überdenken</a
+          ><button class="action" id="print-bottom" type="button">
+            Arbeitsblatt drucken
+          </button>
+        </div>
+      </section>
+      <footer>
+        <b>GERECHT?</b><span>Schweizer Demokratielabor</span
+        ><span id="mode">Offline-Ausgabe</span
+        ><a
+          href="https://github.com/jonashertner/citizenlab"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Quellcode und Lizenzen</a
+        >
+      </footer>
+    </main>
+    <dialog id="thought" aria-labelledby="thought-title">
+      <div class="dialog-head">
+        <div>
+          <span class="smallcap" id="thought-case"></span>
+          <h2 id="thought-title">Hält deine Regel stand?</h2>
+        </div>
+        <button
+          type="button"
+          data-close="thought"
+          class="close"
+          aria-label="Gedankenexperiment schliessen"
+        >
+          ×
+        </button>
+      </div>
+      <div class="work-scroll">
+        <p id="thought-shared"></p>
+        <p class="work-proposal" id="thought-proposal"></p>
+        <div class="thought-pair" id="thought-pair">
+          <article>
+            <span class="smallcap">Situation A</span>
+            <p id="thought-a"></p>
+          </article>
+          <article id="variation" hidden>
+            <span class="smallcap">Situation B</span>
+            <p id="thought-b"></p>
+          </article>
+        </div>
+        <form id="thought-form">
+          <label for="principle"
+            >Welcher Grund leitet dich in Situation A?</label
+          ><textarea id="principle" maxlength="150" rows="2" required></textarea
+          ><button type="button" class="action" id="reveal">
+            Variante aufdecken <span class="arrow" aria-hidden="true"></span>
+          </button>
+          <div id="reconsider" hidden>
+            <h3 id="thought-question"></h3>
+            <label for="counter"
+              >Was ist der stärkste Einwand gegen deinen Grund?</label
+            ><textarea
+              id="counter"
+              maxlength="150"
+              rows="2"
+              placeholder="Jemand mit einer anderen Sicht könnte sagen, dass …"
+            ></textarea>
+            <fieldset>
+              <legend>Was folgt für dein Urteil?</legend>
+              <div class="judgment">
+                <label
+                  ><input type="radio" name="judgment" value="keep" />Ich bleibe
+                  dabei</label
+                ><label
+                  ><input type="radio" name="judgment" value="revise" />Ich
+                  ändere meine Regel</label
+                ><label
+                  ><input type="radio" name="judgment" value="open" />Mir fehlt
+                  eine Tatsache</label
+                >
+              </div>
+            </fieldset>
+            <label for="reason" id="reason-label"
+              >Was gibt für dich den Ausschlag?</label
+            ><textarea id="reason" maxlength="150" rows="2"></textarea
+            ><button type="submit" class="action">
+              Im Arbeitsblatt festhalten
+            </button>
+          </div>
+        </form>
+        <a
+          class="thought-link"
+          href="https://sandel.scholars.harvard.edu/justice"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Zur Unterrichtsidee · Michael Sandels Kurs «Justice»</a
+        >
+      </div>
+    </dialog>
+    <dialog id="workshop" aria-labelledby="work-title">
+      <div class="dialog-head">
+        <div>
+          <span class="smallcap" id="work-case"></span>
+          <h2 id="work-title">Regelwerkstatt</h2>
+        </div>
+        <button
+          type="button"
+          data-close="workshop"
+          class="close"
+          aria-label="Regelwerkstatt schliessen"
+        >
+          ×
+        </button>
+      </div>
+      <div class="work-scroll">
+        <h3 id="work-question"></h3>
+        <p id="work-context"></p>
+        <p class="work-proposal" id="work-proposal"></p>
+        <div class="work-switch" role="group" aria-label="Ansicht wählen">
+          <button id="edit-view" type="button" aria-pressed="true">
+            Programmieren</button
+          ><button id="test-view" type="button" aria-pressed="false">
+            Gegenprobe
+          </button>
+        </div>
+        <section id="work-edit">
+          <label for="work-code">Dein JavaScript-Ausdruck</label>
+          <p class="work-hint" id="work-guide">
+            Wähle einen Startpunkt oder ändere den Code selbst.
+          </p>
+          <div id="work-seeds" class="work-seeds"></div>
+          <textarea
+            id="work-code"
+            rows="2"
+            maxlength="220"
+            spellcheck="false"
+            autocomplete="off"
+            autocapitalize="none"
+            aria-describedby="work-guide work-error"
+          ></textarea>
+          <p id="work-error" role="status"></p>
+          <details class="work-help">
+            <summary>Was bedeuten die Zeichen?</summary>
+            <p>
+              <code>&lt;</code> kleiner, <code>&lt;=</code> kleiner oder gleich,
+              <code>&gt;=</code> grösser oder gleich, <code>===</code> gleich.
+              Mit <code>&amp;&amp;</code> müssen beide Bedingungen stimmen. Bei
+              <code>||</code> genügt eine. Rechnen kannst du mit <code>+</code>,
+              <code>-</code> und <code>*</code>.
+            </p>
+            <div id="work-variables"></div>
+          </details>
+          <div class="work-preview">
+            <h4>App ausprobieren</h4>
+            <div id="work-inputs" class="work-inputs"></div>
+            <div class="live-result" aria-live="polite">
+              <span>Antwort deiner App</span><strong id="work-answer"></strong>
+            </div>
+          </div>
+          <button id="start-trials" class="action" type="button">
+            Zur Gegenprobe <span class="arrow" aria-hidden="true"></span>
+          </button>
+        </section>
+        <section id="work-tests" hidden>
+          <h4>Was wird deine App antworten?</h4>
+          <p class="work-hint">
+            Sage für jede Situation Ja oder Nein voraus. Vergleiche danach deine
+            Vermutung mit der Antwort des Codes.
+          </p>
+          <div id="trials"></div>
+          <button class="action" id="run-trials" type="button">
+            Vorhersagen prüfen
+          </button>
+          <p id="trial-status" role="status"></p>
+          <p id="work-reflection" hidden></p>
+        </section>
+        <div class="work-export">
+          <button class="outline" id="export-app" type="button">
+            Mini-App herunterladen</button
+          ><span>Eigene HTML-Datei für den Offline-Betrieb</span>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="library" aria-labelledby="library-title">
+      <div class="dialog-head">
+        <h2 id="library-title">Fallbibliothek</h2>
+        <button
+          type="button"
+          class="close"
+          data-close="library"
+          aria-label="Fallbibliothek schliessen"
+          autofocus
+        >
+          ×
+        </button>
+      </div>
+      <div
+        id="case-list"
+        class="case-list"
+        role="group"
+        aria-label="Zehn Fälle"
+      ></div>
+    </dialog>
+    <dialog id="profile" aria-labelledby="profile-title">
+      <form id="profile-form">
+        <div class="dialog-head">
+          <h2 id="profile-title">Dein Lernprofil</h2>
+          <button
+            type="button"
+            data-close="profile"
+            class="close"
+            aria-label="Profil schliessen"
+          >
+            ×
+          </button>
+        </div>
+        <label for="place">Gemeinde</label
+        ><input
+          id="place"
+          type="search"
+          list="places"
+          autocomplete="off"
+          required
+          placeholder="Gemeinde oder BFS-Nummer"
+        /><datalist id="places"></datalist
+        ><label for="age">Alter im Planspiel</label
+        ><select id="age"></select>
+        <div class="age-note" aria-live="polite">
+          <strong id="age-name"></strong>
+          <p id="age-text"></p>
+          <a id="age-link" target="_blank" rel="noopener noreferrer"></a>
+        </div>
+        <button type="submit" class="action">Profil übernehmen</button>
+      </form>
+    </dialog>
+    <dialog id="voice" aria-labelledby="voice-title">
+      <div class="dialog-head">
+        <h2 id="voice-title">Live-Sprachcoach</h2>
+        <button
+          type="button"
+          data-close="voice"
+          class="close"
+          aria-label="Sprachcoach schliessen"
+        >
+          ×
+        </button>
+      </div>
+      <div id="voice-offline" hidden>
+        <p>
+          Entpacke die Mac-Ausgabe und öffne
+          <strong>GERECHT starten.command</strong>. Im Browserfenster des
+          lokalen Labors kannst du deinen Schlüssel eingeben.
+        </p>
+      </div>
+      <form id="voice-form">
+        <p>
+          Für das Unterrichtsgespräch mit einer erwachsenen Stimme. OpenAI
+          verarbeitet dein Mikrofon-Audio und rechnet die Nutzung über den
+          verwendeten Schlüssel ab.
+        </p>
+        <label for="api-key">Dein OpenAI-API-Schlüssel</label
+        ><input
+          id="api-key"
+          name="voice-key"
+          type="password"
+          autocomplete="off"
+          spellcheck="false"
+          autocapitalize="none"
+          placeholder="sk-…"
+        />
+        <p class="hint" id="key-hint">
+          Der lokale Server tauscht den Schlüssel einmalig gegen eine kurzlebige
+          Berechtigung. Das Labor speichert ihn nicht.
+        </p>
+        <label class="check"
+          ><input type="checkbox" id="adult" required /><span
+            >Ich bin volljährig und verwende meine eigene Stimme.</span
+          ></label
+        ><button class="action" type="submit" id="voice-start">
+          Gespräch starten
+        </button>
+      </form>
+      <p id="voice-state" role="status" aria-live="polite"></p>
+      <button class="outline" id="voice-stop" type="button" hidden>
+        Gespräch beenden</button
+      ><audio id="audio" autoplay></audio>
+    </dialog>
+    <section class="print-sheet">
+      <div class="print-mast">
+        <b>GERECHT?</b><span>Arbeitsblatt · 45 Minuten</span>
+      </div>
+      <p class="pmeta" id="p-meta"></p>
+      <h1 id="p-title"></h1>
+      <p id="p-story"></p>
+      <section>
+        <h2>1. Mein erster Entscheid <small>10 Minuten</small></h2>
+        <p id="p-prompt"></p>
+        <p id="p-rule"></p>
+        <p id="p-argument"></p>
+        <div class="lines"></div>
+      </section>
+      <section>
+        <h2>2. Wir beraten zu dritt <small>15 Minuten</small></h2>
+        <p id="p-role"></p>
+        <p id="p-question"></p>
+        <p id="p-counter" hidden></p>
+        <div class="lines twice"></div>
+      </section>
+      <section>
+        <h2>3. Unser Entscheid nach der Lektüre <small>20 Minuten</small></h2>
+        <p id="p-law"></p>
+        <p id="p-source" class="pmeta"></p>
+        <p id="p-verdict">
+          Auf welche Tatsache stützt ihr eure Regel? Welche Einwendung bleibt?
+        </p>
+        <div class="lines twice"></div>
+      </section>
+      <div class="print-foot">Namen der Gruppe <span></span></div>
+    </section>
+    <script type="text/plain" id="student-styles">
+      /*__STUDENT__*/
+    </script>
+    <script id="curriculum" type="application/json">
+      __DATA__
+    </script>
+    <script>
+      /*__APP__*/
+    </script>
+  </body>
+</html>
