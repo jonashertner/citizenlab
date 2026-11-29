@@ -1,0 +1,252 @@
+# Quellen für den Unterricht
+
+Die Originalquellen belegen die rechtlichen und politischen Vergleiche. Zu jedem Fall führen zwei Rechercheaufträge zu Daten, Urteilen oder öffentlichen Registern. Das Material lässt sich im Klassenzimmer auch ohne Internet bearbeiten. Für die verlinkten Quellen braucht es eine Verbindung.
+
+## Die drei Sammlungen
+
+- **[Awesome Open Government Data Switzerland](https://rnckp.github.io/awesome-ogd-switzerland/)** Statistiken, Karten und Datenportale aus der Schweiz. Verzeichnis auf Englisch. [Verzeichnisstand dieser Ausgabe](https://github.com/rnckp/awesome-ogd-switzerland/blob/496e25a4d98ff7b7a470cae0e8ee5db1e46cd13c/README.md)
+- **[Awesome Open Legal Data Switzerland](https://github.com/rnckp/awesome-open-legal-switzerland)** Gesetze, Urteile, Ratsprotokolle und Werkzeuge zur Recherche. Verzeichnis auf Englisch. [Verzeichnisstand dieser Ausgabe](https://github.com/rnckp/awesome-open-legal-switzerland/blob/b552699b75c2fa6bc8ab3d9fcd2223c7de58d00f/README.md)
+- **[Awesome AI Switzerland](https://github.com/rnckp/awesome-ai-switzerland)** Schweizer Sprachmodelle, ihre Trainingsdaten und Prüfverfahren. Verzeichnis auf Englisch. [Verzeichnisstand dieser Ausgabe](https://github.com/rnckp/awesome-ai-switzerland/blob/b3f48e372457b85873b095e1344025c084235d7c/README.md)
+
+## Pausenplatz
+
+Wem gehört der Abend?
+
+### Originalquellen
+
+- [Bundesgericht · 1C_278/2010, E. 4.4.8 und 4.5](https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F31-01-2011-1C_278-2010&lang=de&type=show_document)
+- [Regierungsrat Basel-Stadt · Antwort 20.5237.02, S. 2](https://grosserrat.bs.ch/dokumente/100392/000000392384.pdf)
+- [Fedlex · Art. 11 USG](https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/de#art_11)
+
+### Weitere Lektüre
+
+- [OpenCaseLaw · Volltext](https://mcp.opencaselaw.ch/entscheid/bger_1C_278_2010)
+- [Open Legal Commentary · KI-Kommentar zu Art. 36 BV](https://openlegalcommentary.ch/de/bv/art-36/)
+
+### Selbst weiterforschen
+
+- **[Wo gibt es in Basel Platz zum Spielen?](https://data.bs.ch/explore/assets/100462/)** Suche zwei Spielplätze auf der Karte. Woran erkennst du, ob Kinder am Abend dort spielen dürfen? Welche Information fehlt dir? [Datenportal Basel-Stadt](https://data.bs.ch/explore/) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Einstieg bis 12 Jahre · Suche zwei Spielplätze auf der Karte. Welcher wäre für dich leichter zu Fuss erreichbar?
+- **[Wie beurteilen Gerichte den Lärm?](https://opencaselaw.ch/search/?q=Pausenplatz+L%C3%A4rm)** Wähle einen zweiten Entscheid. Vergleiche die Tageszeit und die Nachbarschaft mit unserem Pausenplatz. Welche Unterschiede könnten das Urteil ändern? [OpenCaseLaw](https://opencaselaw.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Einstieg bis 12 Jahre · Suche mit einer erwachsenen Person das Wort «Lärm». Wer hat den Lärm gehört?
+
+## Stimmalter
+
+Wann zählt deine Stimme?
+
+### Originalquellen
+
+- [Fedlex · Art. 136 BV](https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_136)
+- [Kanton Glarus · Art. 56 KV GL](https://gesetze.gl.ch/app/de/texts_of_law/I%20A%2F1%2F1)
+- [Parlament · Geschichte des Stimmrechts](https://www.parlament.ch/de/%C3%BCber-das-parlament/Seiten/Wer-durfte-w%C3%A4hlen.aspx)
+- [Bundesversammlung · Bundesbeschluss vom 5. Oktober 1990 (PDF)](https://swissvotes.ch/vote/369.00/abstimmungstext-de.pdf)
+- [BFS · Abstimmungsergebnisse nach Gemeinde und Kanton (XLSX)](https://swissvotes.ch/vote/369.00/staatsebenen-de.xlsx)
+- [BFS · Amtliches Gemeindeverzeichnis](https://www.agvchapp.bfs.admin.ch/de/home)
+
+### Weitere Lektüre
+
+- [Swissvotes · Vorlage 369, Ergebnisse](https://swissvotes.ch/vote/369)
+- [Open Legal Commentary · KI-Kommentar zu Art. 136 BV](https://openlegalcommentary.ch/de/bv/art-136/)
+
+### Selbst weiterforschen
+
+- **[Wer war 1991 für die Senkung?](https://swissvotes.ch/vote/369.00)** Öffne die Parolen zur Vorlage 369. Vergleiche die Haltung einer Partei mit dem Ergebnis eines Kantons. Was erfährst du über einzelne Stimmende? [Swissvotes](https://swissvotes.ch/page/dataset) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Einstieg bis 12 Jahre · Suche das Datum der Abstimmung. Wie alt musste man vorher sein und wie alt danach?
+- **[Gab es deine Gemeinde damals schon?](https://www.agvchapp.bfs.admin.ch/de/home)** Vergleiche deine Gemeinde am 3. März 1991 mit heute. Was würde eine Fusion für den Vergleich der Stimmen bedeuten? Gemeindeverzeichnis des BFS · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Einstieg bis 12 Jahre · Suche deine Gemeinde. Wie hiess sie 1991? Lass dir beim Vergleichen der beiden Jahre helfen.
+
+## Geldstrafe
+
+Wie hoch soll die Geldstrafe sein?
+
+### Originalquellen
+
+- [Fedlex · Art. 34 StGB](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_34)
+- [Rechtskommission des Ständerats · Mitteilung vom 4. April 2014](https://www.parlament.ch/press-releases/Pages/2014/mm-rk-s-2014-04-04.aspx?lang=1031)
+- [Fedlex · Art. 106 StGB](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_106)
+- [Bundesgericht · BGE 134 IV 60, E. 5.3 und 6.1](https://search.bger.ch/ext/eurospider/live/de/php/clir/http/index.php?highlight_docid=BGE-134-IV-60&lang=de&type=show_document)
+- [Fedlex · Art. 144 Abs. 1 StGB, Sachbeschädigung](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_144)
+
+### Weitere Lektüre
+
+- [OpenCaseLaw · Volltext](https://mcp.opencaselaw.ch/entscheid/bge_134%20IV%2060)
+- [Open Legal Commentary · KI-Kommentar zu Art. 34 StGB](https://openlegalcommentary.ch/de/stgb/art-34/)
+
+### Selbst weiterforschen
+
+- **[Wie hoch sind Tagessätze und Bussen?](https://statistik.admin.ch/de/asset/36532543)** Wähle in der BFS-Tabelle ein Jahr. Welche Beträge gehören zu einem einzelnen Tagessatz einer Geldstrafe, welche zu einer Busse? Erkläre den Unterschied. [Datenportal des BFS](https://data.bfs.admin.ch/) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Einstieg bis 12 Jahre · Finde mit Hilfe die Überschrift der Tabelle. Zeige einen Tagessatz und einen Bussenbetrag. Was ist der Unterschied?
+- **[Was bleibt zum Leben übrig?](https://opencaselaw.ch/search/?q=Tagessatz+Existenzminimum)** Finde ein Urteil zu Tagessätzen. Markiere eine Ausgabe der verurteilten Person, die das Gericht bei seiner Rechnung berücksichtigt. [OpenCaseLaw](https://opencaselaw.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Einstieg bis 12 Jahre · Wählt zusammen ein Urteil. Welche Ausgabe muss die Person jeden Monat bezahlen?
+
+## Protest
+
+Wer bekommt den Platz?
+
+### Originalquellen
+
+- [Bundesgericht · BGE 132 I 256, E. 3](https://search.bger.ch/ext/eurospider/live/de/php/clir/http/index.php?highlight_docid=BGE-132-I-256&lang=de&type=show_document)
+- [Bundesrat · Antwort 20.3948, Ziff. 1](https://www.parlament.ch/centers/documents/de/NR_5107_Annex_D.pdf#page=554)
+- [Fedlex · Art. 22 BV](https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_22)
+- [Fedlex · Art. 36 BV](https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_36)
+
+### Weitere Lektüre
+
+- [OpenCaseLaw · Volltext](https://mcp.opencaselaw.ch/entscheid/bge_132%20I%20256)
+- [Open Legal Commentary · KI-Kommentar zu Art. 22 BV](https://openlegalcommentary.ch/de/bv/art-22/)
+
+### Selbst weiterforschen
+
+- **[Welche Regeln gelten auf Basels Plätzen?](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/724.110)** Lies die Definition von «Veranstaltung» in der Verordnung. Wie behandelt sie politische Anlässe? Welche Frage müsstest du danach der Gemeinde stellen? [Gesetzessammlung Basel-Stadt](https://www.gesetzessammlung.bs.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Einstieg bis 12 Jahre · Suche im Text mit jemandem das Wort «Veranstaltung». Gilt die Erklärung auch für eine politische Kundgebung?
+- **[Darf man während einer Session auf dem Bundesplatz demonstrieren?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20143333)** Lies den Vorstoss von 2014 und die Antwort. Wer wollte die Kundgebungen zulassen? Wer sorgte sich um den Parlamentsbetrieb? Suche einen späteren Vorstoss zum gleichen Platz. [Suche des Schweizer Parlaments](https://www.parlament.ch/de/suche) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Einstieg bis 12 Jahre · Schaut gemeinsam auf den Titel des Vorstosses von 2014. Um welchen Platz geht es? Wer möchte ihn nutzen?
+
+## Teamfoto
+
+Wer sieht das Teamfoto?
+
+### Originalquellen
+
+- [Fedlex · Art. 28 ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_28)
+- [Fedlex · Art. 19c ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_19c)
+- [EDÖB · Datenschutz in Vereinen](https://www.edoeb.admin.ch/de/datenschutz-in-vereinen)
+- [EDÖB · Umgang mit Fotos](https://www.edoeb.admin.ch/de/umgang-mit-fotos)
+
+### Selbst weiterforschen
+
+- **[Wer kann selbst über ein Foto entscheiden?](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_16)** Lies, was das Gesetz unter Urteilsfähigkeit versteht. Was müsste eine Spielerin über den Empfängerkreis ihres Fotos wissen, bevor sie entscheidet? [Fedlex](https://www.fedlex.admin.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Einstieg bis 12 Jahre · Lies Art. 16 mit jemandem. Was müsste ein Kind über das Foto wissen, um selbst Ja oder Nein zu sagen?
+- **[Was macht eine Person erkennbar?](https://opencaselaw.ch/search/?q=Recht+am+eigenen+Bild)** Suche einen Entscheid zum Recht am eigenen Bild. Vergleiche den Zweck der Veröffentlichung mit dem Foto eures Teams. [OpenCaseLaw](https://opencaselaw.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Einstieg bis 12 Jahre · Sucht «Recht am eigenen Bild». Wer wollte ein Bild zeigen, und wer war darauf zu sehen?
+
+## Haltestelle
+
+Wo beginnt der Zugang?
+
+### Originalquellen
+
+- [Fedlex · Art. 22 BehiG](https://www.fedlex.admin.ch/eli/cc/2003/667/de#art_22)
+- [Fedlex · Art. 12 BehiG](https://www.fedlex.admin.ch/eli/cc/2003/667/de#art_12)
+- [Bundesrat · Bericht zum Postulat Reynard](https://www.bav.admin.ch/dam/de/sd-web/OYgvsteVrm7F/br-bericht-postulat-reynard.pdf)
+
+### Selbst weiterforschen
+
+- **[Welche Angaben helfen beim Einsteigen?](https://opentransportdata.swiss/de/cookbook/accessibility-cookbook/)** Schau dir die Merkmale zur Barrierefreiheit an. Welche zwei Angaben brauchst du für eine Reise im Rollstuhl? Welche Information kann bei Bushaltestellen fehlen? [Open-Data-Plattform Mobilität Schweiz](https://opentransportdata.swiss/de/) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Einstieg bis 12 Jahre · Welche Angabe hilft dir zu wissen, ob du mit einem Rollstuhl einsteigen kannst?
+- **[Wer betreibt die Linie?](https://www.bav.admin.ch/de/verzeichnis-der-transportunternehmen)** Suche ein Verkehrsunternehmen aus deiner Region. Nenne eine Konzession oder eine Linie aus dem Register. Welche Frage zum Einstieg bleibt offen? Unternehmensverzeichnis des BAV · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Einstieg bis 12 Jahre · Suche den Namen eines Bus- oder Bahnunternehmens aus deinem Ort.
+
+## Ferienjob
+
+Wie lang ist ein Arbeitstag?
+
+### Originalquellen
+
+- [Fedlex · Art. 8 ArGV 5](https://www.fedlex.admin.ch/eli/cc/2007/692/de#art_8)
+- [Fedlex · Art. 11 ArGV 5](https://www.fedlex.admin.ch/eli/cc/2007/692/de#art_11)
+- [SECO · FAQ Jugendarbeitsschutz](https://www.seco.admin.ch/de/faq-jugendarbeitsschutz)
+
+### Selbst weiterforschen
+
+- **[Wie lange darf die Schicht dauern?](https://www.seco.admin.ch/de/wegleitung-argv-5)** Lies die Wegleitung zu Art. 11. Plane einen Ferientag für eine schulpflichtige Person von 14 Jahren mit Beginn, Pause und Ende. Zeige die Stelle, auf die du dich stützt. [Wegleitungen des SECO](https://www.seco.admin.ch/de/wegleitungen) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Einstieg bis 12 Jahre · Öffne mit jemandem die Wegleitung zu Art. 11. Wann kann Noas Arbeit beginnen und wann muss sie enden?
+- **[Für wen gilt ein Arbeitsvertrag der Branche?](https://www.seco.admin.ch/de/gesamtarbeitsvertraege)** Wähle einen allgemeinverbindlichen Gesamtarbeitsvertrag. Lies seinen Geltungsbereich. Woran würdest du erkennen, ob er eine Ferienaushilfe erfasst? Gesamtarbeitsverträge beim SECO · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Einstieg bis 12 Jahre · Wähle mit jemandem einen Vertrag für einen Beruf. Für wen gilt er?
+
+## Einbürgerung
+
+Wer erfährt die Gründe?
+
+### Originalquellen
+
+- [Bundesgericht · BGE 129 I 232, E. 3.7](https://search.bger.ch/ext/eurospider/live/de/php/clir/http/index.php?highlight_docid=BGE-129-I-232&lang=de&type=show_document)
+- [Fedlex · Art. 16 BüG](https://www.fedlex.admin.ch/eli/cc/2016/404/de#art_16)
+- [Fedlex · Art. 17 BüG](https://www.fedlex.admin.ch/eli/cc/2016/404/de#art_17)
+- [Bundeskanzlei · Unterlagen 2008](https://www.bk.admin.ch/de/volksabstimmung-vom-1-juni-2008)
+
+### Selbst weiterforschen
+
+- **[Was zählt die Einbürgerungsstatistik?](https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-0103030100_101/px-x-0103030100_101/px-x-0103030100_101.px/)** Wähle einen Kanton und zwei Jahre. Vergleiche die ordentlichen Einbürgerungen. Kann die Tabelle erklären, weshalb ein einzelnes Gesuch abgelehnt wurde? [BFS STAT-TAB](https://www.pxweb.bfs.admin.ch/pxweb/de/) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Einstieg bis 12 Jahre · Wählt in der Tabelle euren Kanton und ein Jahr. Was könnt ihr zählen? Was erfahrt ihr über eine einzelne Person?
+- **[Wie wird eine Ablehnung begründet?](https://www.sem.admin.ch/de/v-buergerrecht)** Öffne im Handbuch das Kapitel zur ordentlichen Einbürgerung. Suche «Ablehnung» und vergleiche das Verfahren mit dem Bundesgerichtsurteil. [Weisungen des SEM](https://www.sem.admin.ch/de/weisungen-und-kreisschreiben) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Einstieg bis 12 Jahre · Sucht im Handbuch gemeinsam nach «Ablehnung». Wem muss die Behörde ihre Gründe erklären?
+
+## Restwasser
+
+Was bleibt im Bach?
+
+### Originalquellen
+
+- [Fedlex · Art. 31 GSchG](https://www.fedlex.admin.ch/eli/cc/1992/1860_1860_1860/de#art_31)
+- [Fedlex · Art. 33 GSchG](https://www.fedlex.admin.ch/eli/cc/1992/1860_1860_1860/de#art_33)
+- [BAFU · Dossier Restwasser](https://www.bafu.admin.ch/de/dossier-restwasser)
+- [Bundesrat · Erwahrung der Abstimmung vom 17. Mai 1992 (PDF)](https://swissvotes.ch/vote/377.00/erwahrung-de.pdf)
+- [Bundeskanzlei · Abstimmung vom 17. Mai 1992, beide Vorlagen](https://www.bk.admin.ch/de/volksabstimmung-vom-17-mai-1992)
+
+### Selbst weiterforschen
+
+- **[Wie viel Wasser fliesst heute durch Basel?](https://www.hydrodaten.admin.ch/de/seen-und-fluesse/stationen-und-daten/2289)** Lies an der Station Rheinhalle den Abfluss mit Uhrzeit und Einheit ab. Rechne in Liter pro Sekunde um. Was müsstest du über den Bach im Fall zusätzlich wissen? [Hydrodaten des BAFU](https://www.hydrodaten.admin.ch/de/aktuelle-lage) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Einstieg bis 12 Jahre · Suche an der Station den Abfluss. Wie viel Wasser fliesst pro Sekunde vorbei? Schreibe die Einheit dazu.
+- **[Worüber wurde 1992 abgestimmt?](https://swissvotes.ch/vote/377.00)** Vergleiche den Abstimmungstext mit einem Argument aus dem Abstimmungsbüchlein. Welche Aussage zum Restwasser kannst du im Gesetz tatsächlich wiederfinden? [Swissvotes](https://swissvotes.ch/page/dataset) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Einstieg bis 12 Jahre · Suche im Abstimmungsbüchlein von 1992 ein Argument für das Gesetz. Was wollte es schützen?
+
+## Quartierbudget
+
+Wofür reicht unser Geld?
+
+### Originalquellen
+
+- [Fedlex · Art. 50 BV](https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_50)
+- [Stadt Lausanne · Budget participatif 2026/27 (französisch)](https://participer.lausanne.ch/processes/budget-participatif-2026?locale=fr)
+- [Stadt Lausanne · Ablauf und Teilnahme (französisch)](https://participer.lausanne.ch/processes/budget-participatif-2026/f/681/?locale=fr)
+
+### Selbst weiterforschen
+
+- **[Wie unterscheiden sich die Quartiere?](https://www.lausanne.ch/dam/jcr%3A77dbce1e-9ba0-4c3c-aef1-ef00a5422c85/aper%C3%A7u-demographique-des-quartiers-lausannois-donnees-2022.pdf)** Vergleiche im französischen Quartierporträt die Altersverteilung zweier Quartiere. Was müsstest du die Menschen dort fragen, bevor du das Geld verteilst? [Statistik der Stadt Lausanne (französisch)](https://www.lausanne.ch/officiel/statistique.html) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Einstieg bis 12 Jahre · Betrachtet zwei Quartiere im französischen Bericht. Wo wohnen mehr Kinder? Welche Frage würdet ihr ihnen stellen?
+- **[Wofür geben Gemeinden Geld aus?](https://www.efv.admin.ch/de/finanzstatistik-daten)** Wähle in der Finanzstatistik die Gemeinden und ein Rechnungsjahr. Welche Ausgaben zählen dort dazu? Welche davon stehen beim Lausanner Quartierbudget überhaupt zur Wahl? [Eidgenössische Finanzverwaltung](https://www.efv.admin.ch/de/finanzstatistik-daten) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Einstieg bis 12 Jahre · Sucht zusammen eine Ausgabe von Gemeinden. Wofür braucht eine Gemeinde dieses Geld?
+
+## Wasserqualität
+
+Was verrät die trübe Probe?
+
+### Originalquellen
+
+- [Fedlex · Art. 47 GSchV, Vorgehen bei verunreinigten Gewässern](https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/de#art_47)
+- [BAFU · Nationale Beobachtung Oberflächengewässerqualität](https://www.bafu.admin.ch/de/nawa)
+- [BAFU · Messstationen für Trübung](https://www.hydrodaten.admin.ch/de/seen-und-fluesse/messstationen-truebung)
+- [Fedlex · Anhang 2 GSchV, Anforderungen an die Wasserqualität](https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/de#annex_2)
+
+### Selbst weiterforschen
+
+- **[Wo misst der Bund die Trübung?](https://www.hydrodaten.admin.ch/de/seen-und-fluesse/messstationen-truebung)** Wähle auf der Karte eine Station. Lies, wie das BAFU Trübungswerte und Schwebstoffproben vergleicht. Warum misst die Fachstelle beides? [Hydrodaten des BAFU](https://www.hydrodaten.admin.ch/de/aktuelle-lage) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Einstieg bis 12 Jahre · Finde eine Messstation auf der Karte. Wie heisst ihr Fluss? Was wird dort gemessen?
+- **[Was liegt oberhalb der Messstelle?](https://map.geo.admin.ch/#/map?lang=de&center=2766756,1250605&z=7)** Die Karte öffnet bei Diepoldsau. Folge dem Rhein flussaufwärts. Wo würdest du eine Vergleichsmessung machen? Begründe den Ort. [Geoportal des Bundes](https://www.geo.admin.ch/de/home.html) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Einstieg bis 12 Jahre · Suche den Rhein auf der Karte. Zeige zwei Stellen, an denen du die Trübung vergleichen würdest.
+
+## Lehrstellenfilter
+
+Wer liest die Bewerbung?
+
+### Originalquellen
+
+- [Fedlex · Art. 21 DSG, automatisierte Einzelentscheidung](https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_21)
+- [Bundesamt für Justiz · FAQ zum Datenschutzrecht, Ziff. 6.2.1 und 6.2.2 (PDF)](https://www.bj.admin.ch/dam/de/sd-web/c5C2op-xg4WY/faq-dsr.pdf#page=32)
+- [EDÖB · Datenbearbeitung durch den Arbeitgeber](https://www.edoeb.admin.ch/de/datenbearbeitung-durch-den-arbeitgeber)
+- [Fedlex · Art. 25 DSG, Auskunft über die eigenen Personendaten](https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_25)
+
+### Selbst weiterforschen
+
+- **[Was darf die betroffene Person verlangen?](https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_21)** Lies Abs. 1 und 2. Welche Voraussetzungen lösen die Rechte aus? Vergleiche die beiden Situationen aus dem Gedankenexperiment mit dem Gesetz. [Fedlex](https://www.fedlex.admin.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Einstieg bis 12 Jahre · Lies Abs. 2 mit jemandem. Wer kann verlangen, dass ein Mensch den Entscheid prüft?
+- **[Wie prüft man eine Software mit Beispielen?](https://github.com/JoelNiklaus/SwissLegalEvals)** Schau dir eine Prüfaufgabe von SwissLegalEvals an. Entwirf nach dem gleichen Muster zwei fiktive Testfälle für deine App. Welcher Fehler würde trotz beider Tests verborgen bleiben? SwissLegalEvals (englisch) · [KI in der Schweiz](https://github.com/rnckp/awesome-ai-switzerland)
+  - Einstieg bis 12 Jahre · Denke dir zwei erfundene Dossiers aus. In einem bittet jemand um Prüfung, im anderen nicht. Wie soll deine App antworten? Vergleiche mit einem Test des Projekts.
+
+## Sprachmodelle in der Regelwerkstatt
+
+- **[Woraus lernt Apertus?](https://github.com/swiss-ai/apertus-data-transparency)** Öffne im Datenarchiv die Liste einer Version. Wähle eine Quelle und prüfe Herkunft und Sprache. Wessen Sicht könnte in einem Text über euren Fall fehlen? Swiss AI Initiative (englisch) · [KI in der Schweiz](https://github.com/rnckp/awesome-ai-switzerland)
+  - Einstieg bis 12 Jahre · Öffnet die englische Liste gemeinsam. Von wem stammt ein Eintrag? Was würdet ihr über die Texte gerne wissen?
+- **[Woran erkennt man eine gute Antwort?](https://github.com/JoelNiklaus/SwissLegalEvals)** Schau dir bei SwissLegalEvals eine Aufgabe und ihre Bewertung an. Entwirf für deine eigene Regel einen Test, den sie bestehen könnte, obwohl ihr Ergebnis jemandem unfair erscheint. SwissLegalEvals (englisch) · [KI in der Schweiz](https://github.com/rnckp/awesome-ai-switzerland)
+  - Einstieg bis 12 Jahre · Denkt euch einen Test für eure App aus. Kann sie ihn bestehen, obwohl ihr Entscheid für jemanden unfair ist? Schaut danach gemeinsam an, wie das Projekt Tests beschreibt.

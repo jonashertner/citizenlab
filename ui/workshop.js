@@ -20,12 +20,21 @@ function exampleInput(values) {
     ...active.dossier.workshop.fields.map((f, i) => [f.name, values[i]]),
   ]);
 }
-function testView(tests) {
-  $("work-edit").hidden = tests;
-  $("work-tests").hidden = !tests;
-  $("edit-view").setAttribute("aria-pressed", String(!tests));
-  $("test-view").setAttribute("aria-pressed", String(tests));
-  if (tests) $("trials").querySelector("input")?.focus({ preventScroll: true });
+function workshopView(view) {
+  for (const [id, section] of [
+    ["edit", "work-edit"],
+    ["test", "work-tests"],
+    ["own", "work-own"],
+  ]) {
+    $(section).hidden = id !== view;
+    $(id + "-view").setAttribute("aria-pressed", String(id === view));
+  }
+  if (view === "test")
+    $("trials").querySelector("input")?.focus({ preventScroll: true });
+  if (view === "own") {
+    showOwnTest();
+    $("work-own").querySelector("h4").focus({ preventScroll: true });
+  }
 }
 function resetPredictions() {
   guesses = [null, null, null];
@@ -40,18 +49,13 @@ function previewAnswer() {
     text("work-answer", "Code prüfen");
     return;
   }
-  const inputs = [...$("work-inputs").querySelectorAll("input")];
-  const invalid = inputs.some((el) => el.value === "" || !el.validity.valid);
+  const values = readValues("work-inputs");
+  const message = invalidValues(active.dossier.workshop, values);
   text(
     "work-answer",
-    invalid
-      ? "Eingaben prüfen"
-      : yesNo(
-          ruleTree.calculate(
-            exampleInput(inputs.map((el) => el.valueAsNumber)),
-          ),
-        ),
+    message || yesNo(ruleTree.calculate(exampleInput(values))),
   );
+  $("export-app").disabled = Boolean(message);
 }
 function compileDraft() {
   const code = $("work-code").value;
@@ -63,7 +67,13 @@ function compileDraft() {
     text("work-error", err.message);
   }
   $("work-code").setAttribute("aria-invalid", String(!ruleTree));
-  for (const id of ["start-trials", "test-view", "export-app", "run-trials"])
+  for (const id of [
+    "start-trials",
+    "test-view",
+    "own-view",
+    "export-app",
+    "run-trials",
+  ])
     $(id).disabled = !ruleTree;
   for (const button of $("work-seeds").children)
     button.setAttribute("aria-pressed", String(button.dataset.code === code));
@@ -78,7 +88,7 @@ function editProgram(code) {
 }
 function buildTrials(w) {
   exampleValues = w.trials.map((t) =>
-    t.values.map((v) =>
+    (t.at_proposal?.[note().value] || t.values).map((v) =>
       typeof v === "number"
         ? v
         : readRule(v, new Set(["vorschlag"]), "number").calculate({
@@ -127,11 +137,15 @@ $("work-open").onclick = () => {
   text("work-case", d.short);
   text("work-question", w.question);
   text("work-context", w.context);
+  const proposalInCode = w.seeds.some((seed) =>
+    /\bvorschlag\b/.test(seed.code),
+  );
   text(
     "work-proposal",
-    "Dein Vorschlag · " +
-      unit(n.value) +
-      (d.format === "options" ? " (Wert " + n.value + " im Code)" : ""),
+    proposalCaption(n) +
+      (proposalInCode && d.format === "options"
+        ? " (Wert " + n.value + " im Code)"
+        : ""),
   );
   text(
     "work-guide",
@@ -150,7 +164,9 @@ $("work-open").onclick = () => {
     }),
   );
   const parameters = [
-    ["vorschlag", "Dein Entscheid als Zahl (" + n.value + ")."],
+    ...(proposalInCode
+      ? [["vorschlag", "Dein Vorschlag als Zahl (" + n.value + ")."]]
+      : []),
     ...w.fields.map((f) => [f.name, f.label]),
   ];
   $("work-variables").replaceChildren(
@@ -160,34 +176,39 @@ $("work-open").onclick = () => {
       return line;
     }),
   );
-  $("work-inputs").replaceChildren(
-    ...w.fields.map((f) => {
-      const label = makeElement("label", f.label),
-        input = makeElement("input");
-      input.type = "number";
-      input.min = f.min;
-      input.max = f.max;
-      input.step = 1;
-      input.value = f.value;
-      input.required = true;
-      input.oninput = previewAnswer;
-      input.name = f.name;
-      label.append(input);
-      return label;
-    }),
+  mountInputs(
+    "work-inputs",
+    w,
+    w.fields.map((f) => f.value),
+    previewAnswer,
   );
+  mountInputs(
+    "own-inputs",
+    w,
+    n.ownTest?.values || w.fields.map((f) => f.value),
+    clearOwnFeedback,
+  );
+  for (const option of $("own-form").elements.expected)
+    option.checked = n.ownTest?.expected === (option.value === "ja");
+  text("find-status", "");
+  text("export-status", "");
   buildTrials(w);
   resetPredictions();
   compileDraft();
-  testView(false);
+  workshopView("edit");
   $("work-reflection").textContent = w.reflection;
   $("workshop").showModal();
   $("workshop").querySelector(".work-scroll").scrollTop = 0;
 };
 $("work-code").oninput = () => editProgram($("work-code").value);
-$("edit-view").onclick = () => testView(false);
+$("edit-view").onclick = () => workshopView("edit");
+$("own-view").onclick = () => workshopView("own");
+$("revise-rule").onclick = () => {
+  workshopView("edit");
+  $("work-code").focus();
+};
 $("test-view").onclick = $("start-trials").onclick = () => {
-  if (ruleTree) testView(true);
+  if (ruleTree) workshopView("test");
 };
 $("run-trials").onclick = () => {
   const missing = guesses.indexOf(null);
@@ -206,8 +227,8 @@ $("run-trials").onclick = () => {
       yesNo(actual) +
       ". " +
       (same
-        ? "Das hast du erwartet."
-        : "Du hattest " + yesNo(guesses[i]) + " erwartet.");
+        ? "Das hattest du vorausgesagt."
+        : "Du hattest " + yesNo(guesses[i]) + " vorausgesagt.");
   }
   text(
     "trial-status",
@@ -218,16 +239,194 @@ $("run-trials").onclick = () => {
           (agreements === 2
             ? " Situation antwortet"
             : " Situationen antwortet") +
-          " die App anders als erwartet.",
+          " die App anders als vorausgesagt.",
   );
   $("work-reflection").hidden = false;
 };
+function readValues(id) {
+  return [...$(id).querySelectorAll("input")].map(
+    (input) => input.valueAsNumber,
+  );
+}
+function invalidValues(workshop, values) {
+  if (
+    !Array.isArray(values) ||
+    values.length !== workshop.fields.length ||
+    workshop.fields.some(
+      (f, i) =>
+        !Number.isInteger(values[i]) || values[i] < f.min || values[i] > f.max,
+    )
+  )
+    return "Eingaben prüfen";
+  const inputCheck = workshop.input_check;
+  if (inputCheck) {
+    const names = workshop.fields.map((f) => f.name);
+    if (
+      values[names.indexOf(inputCheck.left)] >
+      values[names.indexOf(inputCheck.right)]
+    )
+      return inputCheck.message;
+  }
+  return "";
+}
+function restoreOwnTest(workshop, stored) {
+  if (
+    !stored ||
+    typeof stored.expected !== "boolean" ||
+    invalidValues(workshop, stored.values)
+  )
+    return null;
+  return { values: [...stored.values], expected: stored.expected };
+}
+function mountInputs(id, workshop, values, oninput) {
+  $(id).replaceChildren(
+    ...workshop.fields.map((field, i) => {
+      const label = makeElement("label", field.label),
+        input = makeElement("input");
+      Object.assign(input, {
+        type: "number",
+        min: field.min,
+        max: field.max,
+        step: 1,
+        value: values[i],
+        required: true,
+        name: field.name,
+        oninput,
+      });
+      label.append(input);
+      return label;
+    }),
+  );
+}
+function alternativeRule() {
+  const templates = active.dossier.workshop.seeds;
+  const first = readRule(templates[0].code, workNames());
+  if (first.js === ruleTree.js)
+    return {
+      label: templates[1].label,
+      rule: readRule(templates[1].code, workNames()),
+    };
+  return { label: templates[0].label, rule: first };
+}
+function clearOwnFeedback() {
+  $("save-test").disabled = !$("own-form").elements.expected.value;
+  text("own-result", "");
+  text("find-status", "");
+}
+function showOwnTest() {
+  const trial = note().ownTest;
+  const inputs = readValues("own-inputs");
+  const chosen = $("own-form").elements.expected.value;
+  clearOwnFeedback();
+  if (
+    !trial ||
+    !ruleTree ||
+    chosen !== (trial.expected ? "ja" : "nein") ||
+    !inputs.every((v, i) => v === trial.values[i])
+  )
+    return;
+  const fields = exampleInput(trial.values),
+    alternative = alternativeRule();
+  const actual = ruleTree.calculate(fields);
+  const dl = makeElement("dl", undefined, "rule-comparison");
+  for (const [name, result] of [
+    ["Gerecht fände ich", trial.expected],
+    ["Antwort meiner App", actual],
+    ["Vorlage «" + alternative.label + "»", alternative.rule.calculate(fields)],
+  ]) {
+    const pair = makeElement("div");
+    pair.append(makeElement("dt", name), makeElement("dd", yesNo(result)));
+    dl.append(pair);
+  }
+  $("own-result").append(
+    dl,
+    makeElement(
+      "p",
+      actual === trial.expected
+        ? "Dein Code trifft hier deinen Entscheid. Für wen könnte dieselbe Regel anders wirken?"
+        : "Dein Code entscheidet hier anders als du. Willst du die Bedingung ändern oder deinen Entscheid überdenken?",
+    ),
+  );
+}
+$("own-form").onchange = () => clearOwnFeedback();
+$("own-form").onsubmit = (event) => {
+  event.preventDefault();
+  const values = readValues("own-inputs");
+  const error = invalidValues(active.dossier.workshop, values);
+  if (error) {
+    text("own-result", error);
+    return;
+  }
+  note().ownTest = {
+    values,
+    expected: $("own-form").elements.expected.value === "ja",
+  };
+  save();
+  showOwnTest();
+};
+$("find-difference").onclick = () => {
+  const w = active.dossier.workshop,
+    alt = alternativeRule(),
+    proposal = note().value;
+  // Try the three classroom examples first, then legal combinations of nearby
+  // values, bounds and defaults. A finite search cannot prove two rules equal.
+  const candidates = w.fields.map((f, i) => {
+    const centers = [
+      f.value,
+      proposal,
+      ...exampleValues.map((v) => v[i]),
+      f.min,
+      f.max,
+    ];
+    return [...new Set(centers.flatMap((v) => [v, v - 1, v + 1]))].filter(
+      (v) => v >= f.min && v <= f.max,
+    );
+  });
+  const different = (values) =>
+    !invalidValues(w, values) &&
+    ruleTree.calculate(exampleInput(values)) !==
+      alt.rule.calculate(exampleInput(values));
+  function findValues(prefix) {
+    if (prefix.length === candidates.length)
+      return different(prefix) ? prefix : null;
+    for (const value of candidates[prefix.length]) {
+      const found = findValues([...prefix, value]);
+      if (found) return found;
+    }
+    return null;
+  }
+  const match = exampleValues.find(different) || findValues([]);
+  if (!match) {
+    text(
+      "find-status",
+      "Unter den geprüften Beispielen ergab sich kein Unterschied. Probiere eigene Werte oder ändere den Code.",
+    );
+    return;
+  }
+  const inputs = $("own-inputs").querySelectorAll("input");
+  inputs.forEach((input, i) => {
+    input.value = match[i];
+  });
+  for (const radio of $("own-form").elements.expected) radio.checked = false;
+  clearOwnFeedback();
+  text(
+    "find-status",
+    "Dein Code und die Vorlage «" +
+      alt.label +
+      "» entscheiden bei diesen Werten verschieden. Welche Antwort findest du gerecht?",
+  );
+};
 /* A complete local HTML document containing the pupil's readable JavaScript
    function. Only parsed literals, approved field names and operators form code. */
-function studentApp(d, tree, values) {
+async function studentApp(d, tree, values) {
   const w = d.workshop,
     doc = document.implementation.createHTMLDocument(w.question);
-  doc.documentElement.lang = "de-CH";
+  // Keep the export detached while composing it. Its own CSP applies when opened.
+  const root = doc.documentElement,
+    head = doc.head,
+    body = doc.body;
+  root.remove();
+  root.lang = "de-CH";
   const meta = (name, value) => {
     const m = doc.createElement("meta");
     m.setAttribute(
@@ -235,26 +434,27 @@ function studentApp(d, tree, values) {
       name === "charset" ? value : name,
     );
     if (name !== "charset") m.content = value;
-    doc.head.append(m);
+    head.append(m);
   };
   meta("charset", "utf-8");
   meta("viewport", "width=device-width,initial-scale=1");
   const policy = doc.createElement("meta");
   policy.httpEquiv = "Content-Security-Policy";
-  policy.content =
-    "default-src 'none'; style-src 'unsafe-inline'; font-src data:; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'";
-  doc.head.prepend(policy);
+  meta("referrer", "no-referrer");
+  head.prepend(policy);
+  const icon = document.querySelector('link[rel="icon"]').cloneNode(true);
+  head.append(icon);
   const rawStyle = document.querySelector("style").textContent;
   const style = doc.createElement("style"),
     fonts = rawStyle.match(/@font-face\s*\{[^}]+\}/g) || [];
   style.textContent = fonts.join("\n");
   style.textContent +=
     "\n" + document.getElementById("student-styles").textContent;
-  doc.head.append(style);
+  head.append(style);
   const license = doc.createElement("script");
   license.type = "text/plain";
   license.textContent = $("font-licenses").textContent;
-  doc.head.append(license);
+  head.append(license);
   const main = makeElement("main"),
     header = makeElement("header", "GERECHT?"),
     intro = makeElement("small", d.short + " · Meine Regel-App"),
@@ -264,7 +464,12 @@ function studentApp(d, tree, values) {
     intro,
     h,
     makeElement("p", w.context),
-    makeElement("p", "Mein Vorschlag · " + unit(note().value), "proposal"),
+    makeElement(
+      "p",
+      (note().touched ? "Mein Vorschlag · " : "Startwert · ") +
+        unit(note().value),
+      "proposal",
+    ),
   );
   const fields = makeElement("div", undefined, "inputs");
   w.fields.forEach((f, i) => {
@@ -304,31 +509,123 @@ function studentApp(d, tree, values) {
     source,
     makeElement("p", w.reflection, "reflect"),
   );
-  doc.body.append(main);
+  const ownTest = note().ownTest;
+  if (ownTest) {
+    const section = makeElement("section", undefined, "saved-test");
+    const heading = makeElement("h2", "Mein Prüffall");
+    const facts = w.fields.map((f, i) => f.label + " · " + ownTest.values[i]);
+    const sample = makeElement("p", facts.join(" / "));
+    const play = makeElement("button", "Werte in die App übernehmen");
+    play.id = "load-test";
+    play.type = "button";
+    const outcome = makeElement("p");
+    outcome.id = "test-result";
+    outcome.setAttribute("role", "status");
+    section.append(
+      heading,
+      sample,
+      makeElement("p", "Gerecht fände ich · " + yesNo(ownTest.expected)),
+      play,
+      outcome,
+    );
+    main.append(section);
+  }
+  body.append(main);
   const run = doc.createElement("script");
-  run.textContent =
-    declaration +
-    "\nconst inputs=Array.from(document.querySelectorAll('input'));\nfunction anzeigen() {\n  const gueltig=inputs.every(f=>f.value!=='' && f.validity.valid);\n  document.getElementById('answer').textContent=gueltig ? (regel(...inputs.map(f=>f.valueAsNumber)) ? 'Ja' : 'Nein') : 'Eingaben prüfen';\n}\nfor (const feld of inputs) feld.addEventListener('input', anzeigen);\nanzeigen();\n";
-  doc.body.append(run);
-  return "<!doctype html>\n" + doc.documentElement.outerHTML;
+  const check = w.input_check;
+  const checkLines = check
+    ? [
+        "  if (werte[" +
+          args.indexOf(check.left) +
+          "] > werte[" +
+          args.indexOf(check.right) +
+          "]) {",
+        "    antwort.textContent = " + JSON.stringify(check.message) + ";",
+        "    return;",
+        "  }",
+      ]
+    : [];
+  run.textContent = [
+    declaration,
+    "const eingaben = [...document.querySelectorAll('input')];",
+    "const antwort = document.getElementById('answer');",
+    "const prueffall = " + JSON.stringify(ownTest) + ";",
+    "const vergleich = document.getElementById('test-result');",
+    "function anzeigen() {",
+    "  if (vergleich) vergleich.textContent = '';",
+
+    "  if (eingaben.some(f => f.value === '' || !f.validity.valid)) {",
+    "    antwort.textContent = 'Eingaben prüfen';",
+    "    return;",
+    "  }",
+    "  const werte = eingaben.map(f => f.valueAsNumber);",
+    ...checkLines,
+    "  const ergebnis = regel(...werte);",
+    "  antwort.textContent = ergebnis ? 'Ja' : 'Nein';",
+    "  if (prueffall && werte.every((v, i) => v === prueffall.values[i]))",
+    "    vergleich.textContent = ergebnis === prueffall.expected ? 'Der Code trifft meinen Entscheid.' : 'Der Code weicht von meinem Entscheid ab.';",
+
+    "}",
+    "for (const feld of eingaben) feld.addEventListener('input', anzeigen);",
+    "if (prueffall) document.getElementById('load-test').addEventListener('click', () => {",
+    "  eingaben.forEach((feld, i) => { feld.value = prueffall.values[i]; });",
+    "  anzeigen();",
+    "});",
+    "anzeigen();",
+  ].join("\n");
+  body.append(run);
+  const digest = async (source) => {
+    const hash = await crypto.subtle.digest(
+      "SHA-256",
+      new TextEncoder().encode(source),
+    );
+    return (
+      "'sha256-" + btoa(String.fromCharCode(...new Uint8Array(hash))) + "'"
+    );
+  };
+  const [scriptHash, styleHash] = await Promise.all([
+    digest(run.textContent),
+    digest(style.textContent),
+  ]);
+  policy.content =
+    "default-src 'none'; script-src " +
+    scriptHash +
+    "; style-src " +
+    styleHash +
+    "; script-src-attr 'none'; style-src-attr 'none'; connect-src 'none'; img-src data:; font-src data:; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'none'; form-action 'none'";
+  return "<!doctype html>\n" + root.outerHTML;
 }
-$("export-app").onclick = () => {
+$("export-app").onclick = async () => {
   if (!ruleTree) return;
-  const d = active.dossier;
-  const values = [...$("work-inputs").querySelectorAll("input")].map((f, i) =>
-    f.value !== "" && f.validity.valid
-      ? f.valueAsNumber
-      : d.workshop.fields[i].value,
-  );
-  const blob = new Blob([studentApp(d, ruleTree, values)], {
-    type: "text/html;charset=utf-8",
-  });
-  const path = URL.createObjectURL(blob),
-    a = makeElement("a");
-  a.href = path;
-  a.download = "Meine-Regel-" + d.slug + ".html";
-  document.body.append(a);
-  a.click();
-  a.remove();
-  setTimeout(() => URL.revokeObjectURL(path), 10000);
+  const d = active.dossier,
+    values = readValues("work-inputs");
+  if (invalidValues(d.workshop, values)) return;
+  if (!globalThis.crypto?.subtle) {
+    text(
+      "export-status",
+      "Öffne das Labor auf citizenlab.ch oder als lokale Datei in einem aktuellen Browser, um deine App sicher zu speichern.",
+    );
+    return;
+  }
+  try {
+    const html = await studentApp(d, ruleTree, values);
+    const blob = new Blob([html], { type: "text/html;charset=utf-8" });
+    const path = URL.createObjectURL(blob),
+      a = makeElement("a");
+    a.href = path;
+    a.download = "Meine-Regel-" + (d.export_slug || d.slug) + ".html";
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(path), 10000);
+    text(
+      "export-status",
+      "Die Datei ist bereit. Öffne sie im Browser, um die Regel auszuprobieren.",
+    );
+  } catch {
+    text(
+      "export-status",
+      "Die Datei konnte nicht erstellt werden. Probiere es erneut.",
+    );
+  }
 };

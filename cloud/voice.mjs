@@ -1,10 +1,6 @@
 import curriculum from "../data/labor.json" with { type: "json" };
 
-const origins = new Set([
-  "https://citizenlab.ch",
-  "https://www.citizenlab.ch",
-  "https://jonashertner.github.io",
-]);
+const origins = new Set(["https://citizenlab.ch", "https://www.citizenlab.ch"]);
 const titles = curriculum.dossiers.map((d) => d.title);
 const provider = "https://api.openai.com/v1/realtime/client_secrets";
 
@@ -14,11 +10,15 @@ export async function handle(request, send = fetch) {
   const headers = new Headers({
     "Cache-Control": "no-store",
     Vary: "Origin",
+    "Strict-Transport-Security": "max-age=31536000",
+    "Content-Security-Policy": "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy": "no-referrer",
     "X-Content-Type-Options": "nosniff",
   });
   function json(body, status = 200) {
     return Response.json(body, { status, headers });
   }
+  if (url.protocol !== "https:") return json({ error: "https_required" }, 400);
   if (url.pathname === "/health" && request.method === "GET")
     return json({ service: "citizenlab-voice", cases: titles.length });
   if (url.pathname !== "/api/realtime/session")
@@ -65,7 +65,7 @@ export async function handle(request, send = fetch) {
           instructions:
             "Du führst mit einer erwachsenen Person ein kurzes Schweizer Unterrichtsgespräch zum erfundenen Fall «" +
             titles[Number(selected)] +
-            "». Stelle nach jedem Beitrag genau eine offene, faire Gegenfrage auf Deutsch. Frage nach einer konkreten Folge für eine andere Person. Verzichte auf politische Überzeugungsversuche, persönliche Daten, Noten und erfundene Urteile.",
+            "». Stelle nach jedem Beitrag genau eine offene, faire Gegenfrage auf Schweizer Hochdeutsch. Frage nach einer konkreten Folge für eine andere Person. Frage nie nach persönlichen Daten. Verzichte auf politische Überzeugungsversuche und Noten. Erfinde keine Gesetze, Urteile oder Messwerte.",
         },
       }),
     });

@@ -85,7 +85,10 @@ $("voice-open").onclick = () => {
   stopDictation();
   stopVoice();
   $("adult").checked = false;
-  const enabled = (localOrigin && online) || publicEdition;
+  const enabled =
+    self === top &&
+    window.isSecureContext &&
+    ((localOrigin && online) || publicEdition);
   $("voice-offline").hidden = enabled;
   $("voice-form").hidden = !enabled;
   $("api-key").required = !serverKey;
@@ -108,17 +111,21 @@ $("voice").addEventListener("close", () => {
 });
 $("voice-stop").onclick = () =>
   stopVoice("Gespräch beendet. Das Mikrofon ist aus.");
+class VoiceServiceError extends Error {}
 function providerMessage(status) {
   if (status === 401 || status === 403)
-    return "OpenAI hat den Schlüssel oder den Zugriff abgelehnt. Prüfe deinen Schlüssel und seine Realtime-Berechtigung.";
+    return "Der Schlüssel oder der Zugriff wurde abgelehnt. Prüfe deinen Schlüssel und seine Realtime-Berechtigung.";
   if (status === 429)
     return "Der Sprachdienst ist belegt oder dein OpenAI-Limit ist erreicht. Versuche es später erneut.";
-  if (status === 503) return "Gib einen gültigen OpenAI-API-Schlüssel ein.";
+  if (status === 503)
+    return "Der Sprachdienst ist gerade nicht bereit. Prüfe, ob ein Schlüssel eingegeben wurde, oder versuche es später erneut.";
   return "Der Sprachdienst ist gerade nicht erreichbar. Du kannst im Textfeld weiterarbeiten.";
 }
 $("voice-form").onsubmit = async (e) => {
   e.preventDefault();
   if (
+    self !== top ||
+    !window.isSecureContext ||
     !(publicEdition || (localOrigin && online)) ||
     !$("adult").checked ||
     $("voice-start").disabled
@@ -170,10 +177,12 @@ $("voice-form").onsubmit = async (e) => {
     delete headers.Authorization;
     const tokenResponse = await tokenRequest;
     if (!tokenResponse.ok)
-      throw new Error(providerMessage(tokenResponse.status));
+      throw new VoiceServiceError(providerMessage(tokenResponse.status));
     const data = await tokenResponse.json();
     if (typeof data.value !== "string" || !data.value)
-      throw new Error("OpenAI hat keine Sprachberechtigung zurückgegeben.");
+      throw new VoiceServiceError(
+        "OpenAI hat keine Sprachberechtigung zurückgegeben.",
+      );
     if (run !== voiceRun) return;
     const pc = new RTCPeerConnection();
     connection = pc;
@@ -191,7 +200,7 @@ $("voice-form").onsubmit = async (e) => {
         clearTimeout(sessionTimer);
         text(
           "voice-state",
-          "Mikrofon aktiv. Begründe deine Regel in einem Satz.",
+          "Mikrofon aktiv. Nenne deine Regel und begründe sie in einem Satz.",
         );
         sessionTimer = setTimeout(() => {
           if (run === voiceRun)
@@ -219,7 +228,7 @@ $("voice-form").onsubmit = async (e) => {
       credentials: "omit",
       redirect: "error",
     });
-    if (!answer.ok) throw new Error(providerMessage(answer.status));
+    if (!answer.ok) throw new VoiceServiceError(providerMessage(answer.status));
     const sdp = await answer.text();
     if (run === voiceRun)
       await pc.setRemoteDescription({ type: "answer", sdp });
@@ -230,9 +239,7 @@ $("voice-form").onsubmit = async (e) => {
         ? "Mikrofonzugriff abgelehnt. Du kannst im Textfeld weiterarbeiten."
         : err.name === "NotFoundError"
           ? "Kein Mikrofon gefunden."
-          : err.message.startsWith("OpenAI") ||
-              err.message.startsWith("Der Sprachdienst") ||
-              err.message.startsWith("Gib einen")
+          : err instanceof VoiceServiceError
             ? err.message
             : "Die Sprachverbindung ist fehlgeschlagen. Prüfe Internetzugang und Mikrofon.";
     stopVoice(msg);
@@ -246,7 +253,9 @@ window.addEventListener("pagehide", () => {
 });
 async function init() {
   buildLibrary();
-  change(false);
+  buildResearchLibrary();
+  setupNavigation();
+  change();
   if (!localOrigin) return;
   try {
     const r = await fetch("/api/municipalities", { cache: "no-store" });

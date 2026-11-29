@@ -62,7 +62,7 @@ def core(temp):
             assert request(port, url)[0] == 200
             partial.sendall(b'\r\n'); partial.shutdown(socket.SHUT_WR)
             assert partial.recv(100).startswith(b'HTTP/1.1 200')
-        cases = [(a,d) for a in range(8,19) for d in range(10)]
+        cases = [(a,d) for a in range(8,19) for d in range(12)]
         def check(case):
             age,dossier=case
             status,j=request(port,'/api/state?'+urlencode({'age':age,'bfs':2701,'dossier':dossier}))
@@ -73,13 +73,13 @@ def core(temp):
         assert request(port,'/api/state?bfs=291&dossier=1')[1]['municipality']['muni_yes'] is None
         assert request(port,'/api/state?bfs=7999')[0]==404
         assert request(port,'/api/state?age=bad')[0]==400
-        assert request(port,'/api/state?dossier=10')[0]==400
+        assert request(port,'/api/state?dossier=12')[0]==400
     independent=temp/'repeat.mmap'
     subprocess.run([ROOT/'build/gerecht-compile',independent],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
     assert independent.read_bytes()==IMAGE.read_bytes()
     damaged=bytearray(independent.read_bytes());damaged[-1]^=1;independent.write_bytes(damaged)
     assert subprocess.run([binary,independent,'0'],capture_output=True,timeout=2).returncode!=0
-    print('Passed native UI, Basel API, 110 age/case combinations, municipality register, concurrent reads and image integrity.')
+    print('Passed native UI, Basel API, 132 age/case combinations, municipality register, concurrent reads and image integrity.')
 
 
 class Provider(BaseHTTPRequestHandler):

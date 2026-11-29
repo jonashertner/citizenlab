@@ -3,11 +3,11 @@
 #include <stddef.h>
 #include <stdint.h>
 
-#define GERECHT_MAGIC UINT64_C(0x4745524348543035)
+#define GERECHT_MAGIC UINT64_C(0x4745524348543037)
 #define MAX_MUNIS 2500
 #define MAX_BFS_ID 7000
 #define MAX_AGES 10
-#define MAX_DOSSIERS 10
+#define MAX_DOSSIERS 12
 #define TIERS 4
 #define CH_YES 981425u
 #define CH_VALID 1349072u

@@ -1,6 +1,8 @@
 # Daten und Quellen
 
-Stand dieser Ausgabe ist der 29. November 2026. `labor.json` enthält zehn für den Unterricht entworfene Fälle sowie die direkten Links und Fundstellen für die rechtlichen und politischen Vergleiche. Alle Zusammenfassungen und Rollenfragen sind redaktionell formuliert. Die Lesespuren enthalten eigene Fragen zu den genannten Werken.
+Stand dieser Ausgabe ist der 29. November 2026. `labor.json` enthält zwölf für den Unterricht entworfene Fälle sowie die direkten Links und Fundstellen für die rechtlichen und politischen Vergleiche. Alle Zusammenfassungen und Rollenfragen sind redaktionell formuliert. Die Lesespuren enthalten eigene Fragen zu den genannten Werken.
+
+Der Rechercheführer nennt zu jedem Unterrichtsfall die Originaldokumente, zwei weiterführende Aufgaben und die Herkunft der verwendeten Portale. Er verlinkt auch die drei Sammlungen von rnckp mit ihrem geprüften Verzeichnisstand. Für die Regelwerkstatt führt er zu den Trainingsdaten von Apertus und zu SwissLegalEvals. [Quellen für den Unterricht](RECHERCHE.md)
 
 ## Gemeinden und Abstimmung
 
@@ -8,7 +10,7 @@ Die 2 110 Gemeinden entsprechen dem BFS-Register am Stichtag. Die Sprachangabe
 
 Vorlage 369 vom 3. März 1991 betraf die Senkung des eidgenössischen Stimm- und Wahlrechtsalters von 20 auf 18 Jahre. Für alle drei geografischen Ebenen verwendet diese Ausgabe dieselbe Ergebnistabelle des BFS bei Swissvotes. Schweizweit sind darin 981 425 Ja-Stimmen bei 1 349 072 gültigen Stimmen ausgewiesen. Die Anzeige berechnet den Ja-Anteil auf eine Dezimalstelle. Die ausgewiesene Genauigkeit ist wichtig, weil die Erwahrung und die statistische Aufbereitung geringfügig unterschiedliche Zählstände enthalten. [Vorlage, Ergebnistabelle und Erwahrung bei Swissvotes](https://swissvotes.ch/vote/369).
 
-Für den Gemeindevergleich müssen die BFS-Nummer und der historische Identifikator in den beiden Gemeinde-Snapshots übereinstimmen. Zudem muss der Name in der Ergebnistabelle mit dem heutigen Register übereinstimmen und eine positive Zahl gültiger Stimmen vorliegen. Diese konservative Zuordnung ergibt 843 Gemeindewerte. Veränderungen des Gemeindegebiets oder des Namens können deshalb zu einer leeren Anzeige führen. Die Kantonszeile bezeichnet immer das Ergebnis des genannten Kantons von 1991. Die anderen neun Dossiers führen keine geografische Vergleichsgrafik zu dieser Abstimmung. Die Quellen im jeweiligen Fall bezeichnen dessen eigenes Thema.
+Für den Gemeindevergleich müssen die BFS-Nummer und der historische Identifikator in den beiden Gemeinde-Snapshots übereinstimmen. Zudem muss der Name in der Ergebnistabelle mit dem heutigen Register übereinstimmen und eine positive Zahl gültiger Stimmen vorliegen. Diese konservative Zuordnung ergibt 843 Gemeindewerte. Veränderungen des Gemeindegebiets oder des Namens können deshalb zu einer leeren Anzeige führen. Die Kantonszeile bezeichnet immer das Ergebnis des genannten Kantons von 1991. Die anderen elf Dossiers führen keine geografische Vergleichsgrafik zu dieser Abstimmung. Die Quellen im jeweiligen Fall bezeichnen dessen eigenes Thema.
 
 ## Reproduzieren
 
@@ -19,13 +21,13 @@ Speichere diese vier Quellen unter den angegebenen Dateinamen in einem Verzeichn
 | `municipalities.csv` | [BFS, Gemeindestand 29. November 2026](https://www.agvchapp.bfs.admin.ch/api/communes/snapshot?date=29-11-2026) | `e0748c06c754dbde20f04425a7f58c2a718e77982ea10fb8f969ac9d21a83b7d` |
 | `bfs-levels.csv` | [BFS, Raumgliederungen und Sprachgebiete](https://www.agvchapp.bfs.admin.ch/api/communes/levels?date=29-11-2026&labelLanguages=de) | `3eb17ba1810e052dcce41fce55d11af7567cbaf78903492c507fe32d9c7bb1d0` |
 | `muni-1991.csv` | [BFS, Gemeindestand am Abstimmungstag](https://www.agvchapp.bfs.admin.ch/api/communes/snapshot?date=03-03-1991) | `fe60157934049513b581d892237139079e947bf03b0da3552df99d9c35f81445` |
-| `stimmrechtsalter-1991.xlsx` | [Swissvotes/BFS, Vorlage 369, Blätter «Kantone» und «Gemeinden»](https://swissvotes.ch/vote/369.00/staatsebenen-de.xlsx) | `0ec347d0d4feb803ff37ce892e054d1e28051d0018d0676e344a01c82c9ba` |
+| `stimmrechtsalter-1991.xlsx` | [Swissvotes/BFS, Vorlage 369, Blätter «Kantone» und «Gemeinden»](https://swissvotes.ch/vote/369.00/staatsebenen-de.xlsx) | `0ec347d0d4feb803ff37f37ce892e054d1e28051d0018d0676e344a01c82c9ba` |
 
 `swissdd_sample.csv` ist die unveränderte Beispieldatei des Ausgangsprojekts. Ihre nicht belegten Prozentangaben fliessen nicht in das Labor ein.
 
 ## Schriften und Bildtafel
 
-Hedvig Letters Serif und DM Sans sind lokal eingebettete Schriften unter der SIL Open Font License. Die Lizenztexte stehen in `ui/fonts` und in der eigenständigen HTML-Datei. Alle zehn Szenen in `ui/scenes.webp` und `ui/more-scenes.webp` wurden für diese Ausgabe mit ImageGen illustriert. Hintergründe und Personen gehören zum jeweiligen Planspiel.
+Hedvig Letters Serif und DM Sans sind lokal eingebettete Schriften unter der SIL Open Font License. Die Lizenztexte stehen in `ui/fonts` und in der eigenständigen HTML-Datei. Alle zwölf Szenen in `ui/scenes.webp`, `ui/more-scenes.webp`, `ui/wasserqualitaet.webp` und `ui/lehrstellenfilter.webp` wurden für diese Ausgabe mit ImageGen illustriert. Hintergründe und Personen gehören zum jeweiligen Planspiel.
 
 Schriftquellen sind das [Projekt Hedvig Letters von Kanon Foundry](https://github.com/KanonFoundry/HedvigLetters) und das [Projekt DM Sans](https://github.com/googlefonts/dm-fonts).
 

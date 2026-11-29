@@ -104,3 +104,29 @@ pre {
   font-size: 15px;
   max-width: 54ch;
 }
+
+.saved-test {
+  margin-top: 22px;
+  padding-top: 6px;
+  border-top: 1px solid #b8beb2;
+}
+.saved-test h2 {
+  font:
+    400 28px/1.2 Hedvig,
+    Georgia,
+    serif;
+  margin: 12px 0;
+}
+.saved-test button {
+  font: inherit;
+  color: #fff;
+  background: #20365a;
+  border: 0;
+  border-radius: 2px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+.saved-test button:focus-visible {
+  outline: 3px solid #305b9b;
+  outline-offset: 3px;
+}

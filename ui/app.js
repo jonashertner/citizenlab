@@ -16,7 +16,9 @@ let directory = new Map(entries.map((r) => [r[0], r]));
 const url = new URL(location.href);
 function initial(name, fallback, valid) {
   const supplied = url.searchParams.get(name);
-  const n = supplied === null ? saved[name] : Number(supplied);
+  const fileState =
+    location.protocol === "file:" ? history.state?.gerecht?.[name] : undefined;
+  const n = fileState ?? (supplied === null ? saved[name] : Number(supplied));
   return Number.isInteger(n) && valid(n) ? n : fallback;
 }
 const pick = {
@@ -33,10 +35,14 @@ const notes = corpus.dossiers.map((d, i) => {
     (n - d.slider_min) % (d.step || 1) === 0;
   return {
     value: inRange(s.value) ? s.value : d.slider_default,
-    first: inRange(s.first) ? s.first : null,
+    first:
+      inRange(s.first) && (s.touched || s.value !== d.slider_default)
+        ? s.first
+        : null,
     role: [0, 1].includes(s.role) ? s.role : null,
     argument: typeof s.argument === "string" ? s.argument.slice(0, 360) : "",
     thought: restoreThought(s.thought),
+    ownTest: restoreOwnTest(d.workshop, s.ownTest),
     submitted: s.submitted === true,
     touched:
       s.touched === true || (inRange(s.value) && s.value !== d.slider_default),
@@ -53,9 +59,7 @@ const localOrigin =
   ["127.0.0.1", "localhost"].includes(location.hostname);
 const publicEdition =
   location.protocol === "https:" &&
-  ["citizenlab.ch", "www.citizenlab.ch", "jonashertner.github.io"].includes(
-    location.hostname,
-  );
+  ["citizenlab.ch", "www.citizenlab.ch"].includes(location.host);
 const publicVoiceURL =
   "https://citizenlab-voice.jonashertner.workers.dev/api/realtime/session";
 const note = () => notes[pick.dossier];
@@ -92,9 +96,22 @@ function fallback() {
     },
   };
 }
-const francs = new Intl.NumberFormat("de-CH");
+const numberFormat = new Intl.NumberFormat("de-CH");
+const francs = {
+  format: (value) => numberFormat.format(value).replace(/[’']/g, " "),
+};
+function proposalCaption(n = note()) {
+  return (
+    (n.touched ? "Dein Vorschlag · " : "Startwert zum Ausprobieren · ") +
+    unit(n.value)
+  );
+}
 function unit(value, d = active.dossier) {
   switch (d.format) {
+    case "days":
+      return value === 1 ? "1 Messtag" : `${value} Messtage`;
+    case "files":
+      return `${value} von 10`;
     case "clock":
       return `${value}.00 Uhr`;
     case "hours":
@@ -122,7 +139,63 @@ function link(s) {
   a.rel = "noopener noreferrer";
   return a;
 }
+function sourceLinks(sources) {
+  return sources.map((source) => {
+    const item = makeElement("li");
+    item.append(link(source));
+    return item;
+  });
+}
+function researchLink(route) {
+  return link({
+    label: route.label,
+    url: route.url || corpus.portals[route.portal].url,
+  });
+}
+function researchItems(routes) {
+  return routes.map((route) => {
+    const portal = corpus.portals[route.portal];
+    const collection = corpus.collections[portal.catalog];
+    const item = makeElement("li");
+    const heading = makeElement("h4");
+    heading.append(researchLink(route));
+    const credit = makeElement("div", undefined, "research-credit");
+    credit.append(
+      route.url ? link(portal) : portal.label,
+      " · ",
+      link({ label: collection.short, url: collection.url }),
+    );
+    item.append(
+      heading,
+      makeElement("p", pick.age <= 12 ? route.first_step : route.task),
+      credit,
+    );
+    return item;
+  });
+}
+function buildResearchLibrary() {
+  $("collection-list").replaceChildren(
+    ...Object.values(corpus.collections).map((collection) => {
+      const item = makeElement("li");
+      item.append(link(collection), makeElement("p", collection.about));
+      return item;
+    }),
+  );
+}
 function artwork(element, index) {
+  element.classList.toggle("single-art", index >= 10);
+  if (index >= 10) {
+    element.style.setProperty(
+      "--sheet",
+      index === 10 ? "var(--art-water)" : "var(--art-work)",
+    );
+    element.style.setProperty("--columns", "100%");
+    element.style.setProperty("--rows", "100%");
+    element.style.setProperty("--x", "50%");
+    element.style.setProperty("--y", "50%");
+    return;
+  }
+  element.style.setProperty("--rows", "200%");
   const first = index < 4,
     columns = first ? 2 : 3,
     position = first ? index : index - 4;
@@ -137,11 +210,14 @@ function artwork(element, index) {
   );
   element.style.setProperty("--y", position < columns ? "0%" : "100%");
 }
-function selectCase(index) {
-  if (index < 0 || index >= corpus.dossiers.length || index === pick.dossier)
-    return;
-  pick.dossier = index;
-  change();
+function selectCase(index, focusTitle = false) {
+  if (index < 0 || index >= corpus.dossiers.length) return;
+  if (index !== pick.dossier) {
+    pick.dossier = index;
+    change("push");
+  }
+  if (focusTitle) $("title").focus({ preventScroll: true });
+  window.scrollTo({ top: 0, behavior: "instant" });
 }
 function buildLibrary() {
   const cards = corpus.dossiers.map((d, i) => {
@@ -162,7 +238,7 @@ function buildLibrary() {
     button.append(thumbnail, copy);
     button.onclick = () => {
       $("library").close();
-      selectCase(i);
+      selectCase(i, true);
     };
     return button;
   });
@@ -217,7 +293,7 @@ function renderVote(m) {
     if (p === null || p === undefined) {
       const hint = document.createElement("p");
       hint.className = "vnote";
-      hint.textContent = `${name} · Historischer Vergleichswert fehlt.`;
+      hint.textContent = `${name} · Historischer Vergleichswert fehlt. Die Gemeinde lässt sich für 1991 nicht eindeutig zuordnen.`;
       chart.append(hint);
       continue;
     }
@@ -237,6 +313,8 @@ function renderVote(m) {
 function setProposal(value) {
   note().touched = true;
   note().value = value;
+  if (note().role !== null || note().submitted || note().thought.revealed)
+    note().first ??= value;
   renderRule();
   renderReply();
   sheet();
@@ -266,13 +344,14 @@ function renderChoices(d, value) {
     );
   }
   for (const radio of group.querySelectorAll("input"))
-    radio.checked = Number(radio.value) === value;
+    radio.checked = note().touched && Number(radio.value) === value;
 }
 function renderRule() {
   const n = note(),
     d = active.dossier,
     slider = $("slider");
   const choice = d.format === "options";
+  $("use-default").hidden = choice || n.touched;
   $("numeric-rule").hidden = choice;
   $("choice-rule").hidden = !choice;
   if (choice) renderChoices(d, n.value);
@@ -300,11 +379,11 @@ function renderRule() {
   }
   let result = "";
   if (d.format === "percent")
-    result = `Bei 2 000 Franken Monatslohn sind das ${20 * n.value} Franken, bei 8 000 Franken ${80 * n.value} Franken.`;
+    result = `Bei 2 000 Franken Monatslohn sind das ${francs.format(20 * n.value)} Franken, bei 8 000 Franken ${francs.format(80 * n.value)} Franken.`;
   if (d.format === "budget")
     result = `Für die Werkstatt bleiben ${francs.format((20 - n.value) * 1000)} Franken.`;
   if (d.format === "water")
-    result = `Bei einem Zufluss von 500 l/s können ${500 - n.value} l/s zur Turbine fliessen.`;
+    result = `Im Modell bleiben mindestens 130 l/s im Bach. Von den heutigen 500 l/s fliessen bei deiner Einstellung ${500 - n.value} l/s zur Turbine.`;
   if (d.format === "workhours")
     result = `An fünf Arbeitstagen sind das ${n.value * 5} Stunden.`;
   $("model-result").hidden = !result;
@@ -324,12 +403,14 @@ function renderRole() {
     "role-body",
     r
       ? `${r.body} ${r.question}`
-      : "Du lernst eine Person kennen, die mit deiner Regel leben würde.",
+      : "Du lernst eine erfundene Person kennen, die mit deiner Regel leben würde.",
   );
   text("role-button", r ? "Rolle wechseln" : "Rolle ziehen");
 }
 const argumentClues = corpus.dossiers.map((d) =>
-  d.keywords.map((pattern) => new RegExp(pattern, "iu")),
+  d.keywords.map(
+    (pattern) => new RegExp("(?:^|[^\\p{L}])(?:" + pattern + ")", "iu"),
+  ),
 );
 function question() {
   const n = note(),
@@ -338,9 +419,10 @@ function question() {
   if (clues[0].test(n.argument)) return d.prompts[0];
   if (clues[1].test(n.argument)) return d.prompts[1];
   if (n.role !== null) return d.roles[1 - n.role].question;
-  return d.prompts[
-    n.value === d.slider_min ? 0 : n.value === d.slider_max ? 1 : 2
-  ];
+  const edge = d.edge_questions || d.prompts;
+  if (n.touched && n.value === d.slider_min) return edge[0];
+  if (n.touched && n.value === d.slider_max) return edge[1];
+  return d.prompts[2];
 }
 function renderReply() {
   const shown = note().submitted && note().argument.trim();
@@ -354,7 +436,7 @@ function sheet() {
     n = note();
   text(
     "p-meta",
-    `Dossier ${String(pick.dossier + 1).padStart(2, "0")} · ${m.name} (${m.canton}) · ${a.age} Jahre`,
+    `Dossier ${String(pick.dossier + 1).padStart(2, "0")} · ${m.name} (${m.canton}) · ${a.age} Jahre · Planspiel`,
   );
   text("p-title", d.title);
   text("p-story", d.story);
@@ -382,15 +464,18 @@ function sheet() {
     "p-role",
     role
       ? `Meine Rolle: ${role.name}. ${role.body}`
-      : `Vergleicht die Sichtweisen «${d.roles[0].name}» und «${d.roles[1].name}».`,
+      : d.roles.map((r) => `${r.name} · ${r.body}`).join("  /  "),
   );
   text("p-question", n.submitted ? question() : d.prompts[2]);
   printThought(n.thought);
-  text("p-law", d.feynman);
-  const lawSource =
-    d.sources.find((s) => s.label.includes(d.docket.split(",")[0])) ||
-    d.sources[0];
-  $("p-source").replaceChildren(link({ label: d.docket, url: lawSource.url }));
+  text("p-law", pick.age <= 12 ? d.law_simple : d.feynman);
+  const lawSource = d.sources[d.law_refs[0]];
+  const firstRoute = d.research[0];
+  $("p-source").replaceChildren(
+    link(lawSource),
+    ` · Recherche bei ${corpus.portals[firstRoute.portal].label} · `,
+    researchLink(firstRoute),
+  );
 }
 function render() {
   const { dossier: d, municipality: m } = active,
@@ -401,6 +486,7 @@ function render() {
   text("identity", `${m.name} · ${pick.age} Jahre`);
   text("folio", `Dossier ${id} / ${corpus.dossiers.length}`);
   text("current-case", d.short);
+  renderNavigation(d, id);
   $("prev-case").disabled = pick.dossier === 0;
   $("next-case").disabled = pick.dossier === corpus.dossiers.length - 1;
   text("category", d.category);
@@ -408,9 +494,9 @@ function render() {
   const [firstLine, secondLine] = d.display_title;
   const line1 = document.createElement("span"),
     line2 = document.createElement("span");
-  line1.textContent = firstLine + " ";
+  line1.textContent = firstLine;
   line2.textContent = secondLine;
-  $("title").replaceChildren(line1, line2);
+  $("title").replaceChildren(line1, " ", line2);
   $("title").setAttribute("aria-label", d.title);
   text("story", d.story);
   artwork($("scene"), pick.dossier);
@@ -425,6 +511,11 @@ function render() {
   text("public-title", d.public_title);
   text("public-text", d.public_text);
   renderVote(m);
+  const publicSource = d.sources[d.public_ref];
+  $("public-source").hidden = !publicSource;
+  $("public-source").replaceChildren(
+    ...(publicSource ? [link(publicSource)] : []),
+  );
   text("public-label", d.public_label);
   text("politics-label", d.politics_label);
   text("debate-title", d.politics.title);
@@ -433,24 +524,21 @@ function render() {
   text("side-a", d.parl_pro);
   text("side-b", d.parl_con);
   text("docket", d.docket);
-  text("law-text", d.feynman);
+  text("law-text", pick.age <= 12 ? d.law_simple : d.feynman);
+  text("law-detail", d.feynman);
+  $("law-detail").hidden = pick.age > 12;
+  $("ai-research-list").replaceChildren(...researchItems(corpus.ai_research));
   text("law-type", d.law_type);
-  const items = d.sources.map((s) => {
-    const li = document.createElement("li");
-    li.append(link(s));
-    return li;
-  });
-  if (pick.dossier === 1) {
-    const li = document.createElement("li");
-    li.append(
-      link({
-        label: "BFS · Amtliches Gemeindeverzeichnis",
-        url: "https://www.agvchapp.bfs.admin.ch/de",
-      }),
-    );
-    items.push(li);
-  }
-  $("source-list").replaceChildren(...items);
+  $("law-source").replaceChildren(
+    ...d.law_refs.map((index) => link(d.sources[index])),
+  );
+  $("source-list").replaceChildren(
+    ...sourceLinks(d.sources.filter((s) => !s.kind)),
+  );
+  const context = d.sources.filter((s) => s.kind === "context");
+  $("source-context").hidden = !context.length;
+  $("context-list").replaceChildren(...sourceLinks(context));
+  $("research-list").replaceChildren(...researchItems(d.research));
   text("lit-work", `${d.lit.author}, ${d.lit.work}`);
   text("lit-question", d.lit.question);
   text(
@@ -474,11 +562,7 @@ async function change(rewrite = true) {
   active = fallback();
   render();
   save();
-  if (rewrite && location.protocol !== "file:") {
-    const u = new URL(location.href);
-    for (const [k, v] of Object.entries(pick)) u.searchParams.set(k, v);
-    history.replaceState(null, "", u);
-  }
+  if (rewrite) writeLocation(rewrite === "push");
   if (!localOrigin) return;
   try {
     const r = await fetch(`/api/state?${new URLSearchParams(pick)}`, {
@@ -490,7 +574,9 @@ async function change(rewrite = true) {
     if (
       data.engine !== "gerecht-c11-mmap" ||
       data.municipality.bfs_id !== pick.bfs ||
-      !data.dossier.roles
+      !data.dossier.roles ||
+      !data.dossier.law_refs ||
+      !data.dossier.research
     )
       throw Error();
     if (current !== revision) return;
@@ -546,7 +632,7 @@ $("profile-form").onsubmit = (e) => {
   const r = resolvePlace($("place").value);
   if (!r) {
     $("place").setCustomValidity(
-      "Wähle die Gemeinde mit ihrem Kantonskürzel aus der Liste.",
+      "Wähle die Gemeinde mit ihrem Kantonskürzel oder gib ihre BFS-Nummer ein.",
     );
     $("place").reportValidity();
     return;
@@ -556,10 +642,11 @@ $("profile-form").onsubmit = (e) => {
   $("profile").close();
   change();
 };
+$("use-default").onclick = () => setProposal(note().value);
 $("slider").oninput = () => setProposal(Number($("slider").value));
 $("role-button").onclick = () => {
   const n = note();
-  n.first ??= n.value;
+  if (n.touched) n.first ??= n.value;
   n.role =
     n.role === null
       ? crypto.getRandomValues(new Uint8Array(1))[0] % 2
@@ -587,7 +674,7 @@ $("argument-form").onsubmit = (e) => {
     $("argument").reportValidity();
     return;
   }
-  n.first ??= n.value;
+  if (n.touched) n.first ??= n.value;
   n.submitted = true;
   renderRule();
   renderReply();

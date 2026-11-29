@@ -23,13 +23,29 @@ def run(browser, tmp):
     page.on('request', lambda req: remote.append(req.url) if req.url.startswith('http') else None)
     page.goto((ROOT/'public/index.html').as_uri())
     page.evaluate('document.fonts.ready')
-    cases = json.loads((ROOT/'data/labor.json').read_text())['dossiers']
+    book = json.loads((ROOT/'data/labor.json').read_text())
+    cases = book['dossiers']
+    catalogs = [c['url'] for c in book['collections'].values()]
+    assert page.locator('#collection-list a').evaluate_all('(links) => links.map(a => a.href)') == catalogs
     for index, case in enumerate(cases):
         choose(page, index)
+        original = case['sources'][case['law_refs'][0]]['url']
+        assert page.locator('#law-source a').first.get_attribute('href') == original
+        primary_urls = [s['url'] for s in case['sources'] if 'kind' not in s]
+        assert page.locator('#source-list a').evaluate_all('(links) => links.map(a => a.href)') == primary_urls
+        page.locator('#further summary').click()
+        for row, task in zip(page.locator('#research-list > li').all(), case['research']):
+            portal = book['portals'][task['portal']]
+            assert row.locator('h4 a').get_attribute('href') == task.get('url', portal['url'])
+            assert row.locator('p').inner_text() == task['first_step']
+            assert row.locator('.research-credit a').last.get_attribute('href') == book['collections'][portal['catalog']]['url']
+        assert page.locator('#research-list > li').count() == len(case['research']) == 2
+        page.locator('#further summary').click()
         page.locator('#role-button').click()
         argument = ('Unsere Regel berücksichtigt auch die Menschen im Quartier. ' * 8)[:360]
         page.locator('#argument').fill(argument)
         page.locator('#argument-form button[type=submit]').click()
+        group_prompt = page.locator('#p-verdict').text_content()
         page.locator('#thought-open').click()
         assert page.locator('#variation').is_hidden()
         page.locator('#reveal').click()
@@ -42,6 +58,7 @@ def run(browser, tmp):
         reason = ('Ich möchte zuerst wissen, wie die Betroffenen die Lage beschreiben. ' * 3)[:150]
         page.locator('#reason').fill(reason)
         page.locator('#thought-form button[type=submit]').click()
+        assert page.locator('#p-verdict').text_content() == group_prompt
         assert 'Mir fehlt eine Tatsache' in page.locator('#thought-note').inner_text()
         pdf = tmp/f'reflection-{index}.pdf'
         page.pdf(path=pdf, print_background=True, prefer_css_page_size=True)
@@ -49,7 +66,14 @@ def run(browser, tmp):
         assert len(pages) == 1, (case['slug'], 'A4 pages',len(pages))
         output = pages[0].extract_text()
         assert 'Ein berechtigter Einwand' in output and 'Namen der Gruppe' in output
+        uris = {a.get_object().get('/A', {}).get('/URI') for a in pages[0].get('/Annots', [])}
+        task = case['research'][0]
+        assert {original, task.get('url', book['portals'][task['portal']]['url'])} <= uris
         page.locator('#work-open').click()
+        page.locator('#ai-sources summary').click()
+        assert page.locator('#ai-research-list h4 a').count() == 2
+        assert page.locator('#ai-research-list .research-credit a').first.get_attribute('href') == book['collections']['ai']['url']
+        page.locator('#ai-sources summary').click()
         editor = page.locator('#work-code')
         assert editor.input_value() == case['workshop']['seeds'][0]['code']
         editor.fill('unbekannt > 3')
@@ -115,4 +139,4 @@ if __name__ == '__main__':
             run(browser, Path(directory))
         finally:
             browser.close()
-    print('Passed 10 thought experiments, 30 predictions, 10 offline apps, saved drafts and 10 full A4 worksheets.')
+    print('Passed 12 thought experiments, 36 predictions, 12 offline apps, saved drafts and 12 full A4 worksheets.')

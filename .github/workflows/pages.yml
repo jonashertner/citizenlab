@@ -16,7 +16,13 @@ jobs:
       - name: Check the standalone edition
         run: |
           python3 tools/bundle.py browser
-          git diff --exit-code -- public/index.html
+          python3 tools/bundle.py guide
+          git diff --exit-code -- public/index.html data/RECHERCHE.md
+      - name: Build and exercise the Linux epoll server
+        run: |
+          make -j2 all
+          make test
+          node --test tests/worker.mjs
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: public

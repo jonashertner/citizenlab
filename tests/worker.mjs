@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { handle } from "../cloud/voice.mjs";
-const root = "https://worker.example/api/realtime/session?dossier=9";
+const root = "https://worker.example/api/realtime/session?dossier=11";
 const base = {
   Origin: "https://citizenlab.ch",
   "X-Gerecht-Voice": "1",
@@ -15,7 +15,7 @@ test("public exchange uses the participant's key and returns only the temporary 
     assert.equal(init.headers.Authorization, base.Authorization);
     assert.match(
       JSON.parse(init.body).session.instructions,
-      /Wofür reicht unser Geld/,
+      /Wer liest die Bewerbung/,
     );
     return Response.json({ value: "short-lived", unused: "omit" });
   });
@@ -43,4 +43,22 @@ test("preflight, missing key, origin, upstream refusal and oversized response", 
     (await handle(req(), async () => new Response("a".repeat(33000)))).status,
     502,
   );
+});
+
+test("voice requires HTTPS and the published classroom origin", async () => {
+  assert.equal(
+    (
+      await handle(
+        new Request(root.replace("https:", "http:"), {
+          method: "POST",
+          headers: base,
+        }),
+      )
+    ).status,
+    400,
+  );
+  assert.equal((await handle(req({ ...base, Origin: "null" }))).status, 403);
+  const healthy = await handle(new Request("https://worker.example/health"));
+  assert.equal((await healthy.json()).cases, 12);
+  assert.match(healthy.headers.get("Strict-Transport-Security"), /max-age=/);
 });

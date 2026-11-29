@@ -46,14 +46,8 @@ function printThought(t) {
   text(
     "p-counter",
     t.complete
-      ? "Mein Grundsatz: " + t.principle + "  Einwand: " + t.counter
+      ? `Mein Grundsatz · ${t.principle} / Mein stärkster Einwand · ${t.counter} / ${judgmentLabels[t.choice]}. ${t.reason}`
       : "",
-  );
-  text(
-    "p-verdict",
-    t.complete
-      ? judgmentLabels[t.choice] + ". " + t.reason
-      : "Auf welche Tatsache stützt ihr eure Regel? Welche Einwendung bleibt?",
   );
 }
 function thoughtStage() {
@@ -78,7 +72,7 @@ $("thought-open").onclick = () => {
   const d = active.dossier,
     t = note().thought;
   text("thought-case", d.short + " · Gedankenexperiment");
-  text("thought-proposal", "Dein Vorschlag · " + unit(note().value));
+  text("thought-proposal", proposalCaption());
   for (const key of ["shared", "a", "b", "question"])
     text("thought-" + key, d.thought[key]);
   for (const key of ["principle", "counter", "reason"]) {
@@ -97,6 +91,7 @@ $("reveal").onclick = () => {
     value ? "" : "Halte zuerst kurz deinen Grund fest.",
   );
   if (!$("principle").reportValidity()) return;
+  if (note().touched) note().first ??= note().value;
   note().thought.revealed = true;
   thoughtStage();
   showThoughtNote();

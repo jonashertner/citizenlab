@@ -88,7 +88,7 @@ static void respond(client_t *c, int status, const char *type, const void *body,
     int n = snprintf(c->header, sizeof(c->header),
                      "HTTP/1.1 %d %s\r\nContent-Type: %s\r\nContent-Length: %zu\r\nCache-Control: "
                      "no-store\r\nReferrer-Policy: no-referrer\r\nX-Content-Type-Options: "
-                     "nosniff\r\nX-Frame-Options: DENY\r\n%sConnection: close\r\n\r\n",
+                     "nosniff\r\nX-Frame-Options: DENY\r\nPermissions-Policy: camera=(), geolocation=(), microphone=(self)\r\n%sConnection: close\r\n\r\n",
                      status, reason(status), type, len, extra);
     if (n < 0 || n >= (int)sizeof(c->header) || reactor_writable(queue_fd, c->fd, c->tag) < 0) {
         release(c);

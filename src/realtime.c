@@ -68,10 +68,10 @@ static void exchange(voice_job *j) {
                  "{\"expires_after\":{\"anchor\":\"created_at\",\"seconds\":60},\"session\":{"
                  "\"type\":\"realtime\",\"model\":\"gpt-realtime\",\"audio\":{\"output\":{"
                  "\"voice\":\"marin\"}},\"instructions\":\"Du führst mit einer erwachsenen Person "
-                 "ein kurzes Schweizer Unterrichtsgespräch zum erfundenen Fall %s. Stelle nach "
-                 "jedem Beitrag genau eine offene, faire Gegenfrage auf Deutsch. Frage nach einer "
-                 "konkreten Folge für eine andere Person. Verzichte auf politische "
-                 "Überzeugungsversuche, persönliche Daten, Noten und erfundene Urteile.\"}}",
+                 "ein kurzes Schweizer Unterrichtsgespräch zum erfundenen Fall «%s». Stelle nach "
+                 "jedem Beitrag genau eine offene, faire Gegenfrage auf Schweizer Hochdeutsch. Frage nach einer "
+                 "konkreten Folge für eine andere Person. Frage nie nach persönlichen Daten. Verzichte auf politische "
+                 "Überzeugungsversuche und Noten. Erfinde keine Gesetze, Urteile oder Messwerte.\"}}",
                  title);
         curl_easy_setopt(curl, CURLOPT_URL, GERECHT_TOKEN_URL);
         curl_easy_setopt(curl, CURLOPT_HTTPHEADER, with_auth);

@@ -1,6 +1,6 @@
 # GERECHT?
 
-Ein Schweizer Demokratielabor für eine Lektion von 45 Minuten. Schülerinnen und Schüler entscheiden über einen von zehn Fällen, übernehmen eine Rolle und halten fest, ob ein Gegenargument ihre Regel verändert. Der eigene Entscheid und die Quellen stehen am Schluss auf einem A4-Blatt.
+Ein Schweizer Demokratielabor für eine Lektion von 45 Minuten. Schülerinnen und Schüler entscheiden über einen von zwölf Fällen, übernehmen eine Rolle und halten fest, ob ein Gegenargument ihre Regel verändert. Der eigene Entscheid und die Quellen stehen am Schluss auf einem A4-Blatt.
 
 [Webausgabe auf citizenlab.ch](https://citizenlab.ch) · [Projekt und Downloads](https://github.com/jonashertner/citizenlab/releases)
 
@@ -8,15 +8,15 @@ Ein Schweizer Demokratielabor für eine Lektion von 45 Minuten. Schülerinnen un
 
 Entpacke das ZIP und doppelklicke auf **GERECHT starten.command**. Das mitgelieferte Programm für Apple Silicon und Intel startet auf einer freien lokalen Adresse und öffnet den Browser. Solange das Terminalfenster offen ist, läuft das Labor. Mit Ctrl+C beendest du es.
 
-Du kannst auch `public/index.html` direkt öffnen. Fallauswahl, Lernprofil, Rollentausch, schriftlicher Coach und Arbeitsblatt funktionieren vollständig offline. Für ein Live-Gespräch brauchst du eine Internetverbindung und ein Mikrofon. Der Sprachcoach läuft in der öffentlichen Webausgabe oder über den lokalen Server.
+Du kannst auch `public/index.html` direkt öffnen. Fallauswahl, Lernprofil, Rollentausch, schriftlicher Coach und Arbeitsblatt funktionieren vollständig offline. Externe Quellenlinks brauchen eine Internetverbindung. Für ein Live-Gespräch brauchst du eine Internetverbindung und ein Mikrofon. Der Sprachcoach läuft in der öffentlichen Webausgabe oder über den lokalen Server.
 
-## Die zehn Fälle
+## Die zwölf Fälle
 
 | Fall | Frage |
 | --- | --- |
 | Pausenplatz | Wem gehört der Abend? |
 | Stimmalter | Wann zählt deine Stimme? |
-| Geldstrafe | Was wiegen hundert Franken? |
+| Geldstrafe | Wie hoch soll die Geldstrafe sein? |
 | Protest | Wer bekommt den Platz? |
 | Teamfoto | Wer sieht das Teamfoto? |
 | Haltestelle | Wo beginnt der Zugang? |
@@ -24,8 +24,12 @@ Du kannst auch `public/index.html` direkt öffnen. Fallauswahl, Lernprofil, Roll
 | Einbürgerung | Wer erfährt die Gründe? |
 | Restwasser | Was bleibt im Bach? |
 | Quartierbudget | Wofür reicht unser Geld? |
+| Wasserqualität | Was verrät die trübe Probe? |
+| Lehrstellenfilter | Wer liest die Bewerbung? |
 
-Öffne **Alle 10 Fälle**, um eine Frage zu wählen. Mit den Pfeilen neben dem Fallnamen blätterst du durch die Sammlung.
+Öffne **Alle 12 Fälle**, um eine Frage zu wählen. Mit den Pfeilen neben dem Fallnamen blätterst du durch die Sammlung.
+
+Unter **Was sagt die Schweiz?** führen die Quellenangaben direkt zum Gesetz, Urteil, politischen Entscheid oder Abstimmungsergebnis. **Selbst weiterforschen** bietet zwei Aufgaben zum gewählten Fall und Links zu den drei Schweizer Quellensammlungen. Die Regelwerkstatt enthält ausserdem zwei Aufgaben über Trainingsdaten und die Prüfung von Sprachmodellen. [Rechercheaufträge und Originalquellen für alle zwölf Fälle](data/RECHERCHE.md)
 
 ## Dein OpenAI-Schlüssel
 
@@ -33,27 +37,38 @@ Du kannst auch `public/index.html` direkt öffnen. Fallauswahl, Lernprofil, Roll
 2. Gib deinen eigenen OpenAI-API-Schlüssel in das verdeckte Feld ein. Bestätige, dass du als erwachsene Person mit deiner eigenen Stimme sprichst.
 3. Wähle **Gespräch starten** und erlaube den Mikrofonzugriff. Mit **Gespräch beenden** oder beim Schliessen des Dialogs endet die Verbindung.
 
-In der Webausgabe übermittelt der Browser den Schlüssel über HTTPS an den GERECHT?-Sprachdienst auf Cloudflare. In der Mac-Ausgabe übernimmt diesen Schritt der Server auf deinem Rechner. Beide tauschen den Schlüssel bei OpenAI gegen eine kurzlebige Realtime-Berechtigung ein. Nur mit dieser Berechtigung baut der Browser die WebRTC-Verbindung zu OpenAI auf. Die Anwendung schreibt den Schlüssel weder in Dateien noch in Browser-Speicher, URLs oder Protokolle. Die Stimme wird an OpenAI übertragen. Die Kosten laufen über das verwendete API-Projekt. Im Unterricht kann eine Lehrperson das Gespräch selbst vorführen. Der schriftliche Coach arbeitet für alle Altersstufen lokal.
+In der Webausgabe übermittelt der Browser den Schlüssel über HTTPS an den GERECHT?-Sprachdienst auf Cloudflare. In der Mac-Ausgabe übernimmt diesen Schritt der Server auf deinem Rechner. Beide tauschen den Schlüssel bei OpenAI gegen eine kurzlebige Realtime-Berechtigung ein. Nur mit dieser Berechtigung baut der Browser die WebRTC-Verbindung zu OpenAI auf. Die Anwendung schreibt den Schlüssel weder in Dateien noch in Browser-Speicher, URLs oder Protokolle. Ein Gespräch dauert höchstens fünf Minuten. Die Stimme wird an OpenAI übertragen. Die Kosten laufen über das verwendete API-Projekt. Im Unterricht kann eine Lehrperson das Gespräch selbst vorführen. Der schriftliche Coach arbeitet für alle Altersstufen lokal.
 
 Falls beim Serverstart `OPENAI_API_KEY` gesetzt ist, kannst du das Feld leer lassen. Ein eingegebener Schlüssel hat für dieses Gespräch Vorrang. Technische Grundlage sind [OpenAI Realtime](https://developers.openai.com/api/docs/guides/realtime) und die [Hinweise für Anwendungen mit Minderjährigen](https://developers.openai.com/api/docs/guides/safety-checks/under-18-api-guidance).
 
 ## Eine Lektion durchführen
 
-- **10 Minuten einzeln.** Wähle Alter und Gemeinde. Lies den Fall und lege deine erste Regel fest. Beim ersten Rollenzug oder Einreichen der Begründung merkt sich das Labor diesen Wert.
+- **10 Minuten einzeln.** Wähle Alter und Gemeinde. Lies den Fall und lege deine erste Regel fest. Verschiebe den Regler oder bestätige den Startwert. Bei Fällen mit mehreren Antworten wählst du selbst eine aus.
 - **15 Minuten zu dritt.** Zieht die Rollen, begründet eure Regeln und besprecht die Gegenfrage. Regler und Auswahlfelder lassen sich jederzeit ändern.
-- **20 Minuten in der Klasse.** Vergleicht die Argumente mit der historischen Abstimmung, einem parlamentarischen Geschäft oder dem Gerichtsentscheid im jeweiligen Dossier. Druckt das Arbeitsblatt mit eurer Begründung und dem aktuellen Vorschlag aus.
+- **20 Minuten in der Klasse.** Vergleicht die Argumente mit einer Originalquelle zum Fall. Das kann ein Gesetz, ein Urteil, eine Abstimmung oder die Erläuterung einer Behörde sein. Druckt das Arbeitsblatt mit eurer Begründung und dem aktuellen Vorschlag aus.
+
+Für 8- bis 12-Jährige eignet sich die kurze Rechtsfassung im Fall. Wählt einen Rechercheauftrag und lest die Quelle gemeinsam. Ältere Klassen können die längere Fassung, beide Recherchewege und die Daten selbst vergleichen. Gedankenexperiment und Regelwerkstatt eignen sich auch für eine zweite Lektion. Lasst die Kinder aus den erfundenen Rollen sprechen. Niemand muss eigene Erfahrungen oder Familienverhältnisse offenlegen.
+
+Im Menü erreichst du jeden Abschnitt direkt. Am Ende eines Falls gelangst du zum nächsten oder zur Fallbibliothek. Im Klassensatz auf Papier könnt ihr Teil 3 zunächst nach hinten falten und nach der eigenen Entscheidung aufschlagen.
 
 Notizen bleiben im Sitzungsspeicher dieses Browser-Tabs. Jeder Fall behält seine eigenen Einträge. Der Browser kann Tabs bei einer Sitzungswiederherstellung wiederherstellen. Das Labor führt keine gemeinsame Klassendatenbank. Lokales Diktat und Vorlesen erscheinen nur mit verfügbarer deutscher Gerätesprache. Für externe Quellenlinks ist Internetzugang nötig.
 
-Die zehn leeren Vorlagen für das Lernprofil Basel, 11 Jahre, gibt es gemeinsam als [A4-Klassensatz](public/arbeitsblaetter.pdf).
+Die zwölf leeren Vorlagen für das Lernprofil Basel, 11 Jahre, gibt es gemeinsam als [A4-Klassensatz](public/arbeitsblaetter.pdf).
 
 ## Im Gedankenexperiment urteilen
 
-Unter **Rollentausch** öffnet ihr das Gedankenexperiment. Haltet in Situation A einen Grundsatz fest. Deckt Situation B auf, formuliert den stärksten Einwand und erklärt, ob ihr eure Regel beibehaltet, ändert oder eine Tatsache klären müsst. Das Arbeitsblatt übernimmt eure Überlegungen. Die zehn Fallpaare sind für dieses Labor verfasst. Die Unterrichtsmethode greift den Wechsel zwischen konkretem Urteil und begründendem Prinzip auf, den Michael Sandel in *Justice* beschreibt. [Harvard-Kurs](https://sandel.scholars.harvard.edu/justice), [Kapitel 1, S. 27–29](https://courses.edx.org/c4x/HarvardX/ER22x/asset/Chapter_1_-_Doing_the_Right_Thing__21-30_.pdf).
+Unter **Rollentausch** öffnet ihr das Gedankenexperiment. Haltet in Situation A einen Grundsatz fest. Deckt Situation B auf, formuliert den stärksten Einwand und erklärt, ob ihr eure Regel beibehaltet, ändert oder eine Tatsache klären müsst. Das Arbeitsblatt übernimmt eure Überlegungen. Die zwölf Fallpaare sind für dieses Labor verfasst. Die Unterrichtsmethode greift den Wechsel zwischen konkretem Urteil und begründendem Prinzip auf, den Michael Sandel in *Justice* beschreibt. [Harvard-Kurs](https://sandel.scholars.harvard.edu/justice), [Kapitel 1, S. 27–29](https://courses.edx.org/c4x/HarvardX/ER22x/asset/Chapter_1_-_Doing_the_Right_Thing__21-30_.pdf).
 
 ## Eine eigene Regel-App bauen
 
-In der **Regelwerkstatt** werden die Entscheidungen zu kleinen JavaScript-Programmen. Wählt einen Startpunkt, verändert eine Bedingung und probiert Eingaben aus. Sagt in der **Gegenprobe** drei Antworten voraus und diskutiert die Folgen. Über **Mini-App herunterladen** erhaltet ihr euer Programm als eigenständige HTML-Datei. Sie enthält euren Code und erfundene Beispiele. Alle Rechenschritte, die schriftliche Diskussion und der Export funktionieren offline.
+1. Öffnet die **Regelwerkstatt**. Wählt eine der zwei Vorlagen. Ändert ein Zeichen oder eine Bedingung und probiert erfundene Zahlen aus.
+2. Sagt unter **Gegenprobe** für drei Situationen voraus, wie der Code entscheidet. Vergleicht eure Vorhersagen mit den Ergebnissen.
+3. Öffnet **Eigener Prüffall**. Gebt eigene Zahlen ein oder sucht ein Beispiel, bei dem zwei Regeln verschieden entscheiden. Legt zuerst fest, welche Antwort ihr gerecht findet. Speichert den Prüffall und vergleicht euren Entscheid mit beiden Regeln.
+4. Ändert den Code. Öffnet denselben Prüffall erneut. Wessen Situation hat sich durch eure Änderung verbessert? Welche wichtigen Tatsachen fehlen der App?
+5. Mit **Mini-App herunterladen** könnt ihr eure Regel an eine andere Gruppe zum Ausprobieren geben. Die Datei enthält den lesbaren JavaScript-Code, die Beispielzahlen und auf Wunsch euren gespeicherten Prüffall. Die Empfänger können andere Zahlen einsetzen oder den Prüffall wiederholen.
+
+Die Website verwendet HTTPS. Eine heruntergeladene HTML-Datei öffnet sich direkt auf dem Gerät. Die Mini-App arbeitet vollständig offline. Ihre Browser-Richtlinie sperrt Netzwerkverbindungen und erlaubt nur das beim Export erzeugte Programm und Stylesheet mit passender SHA-256-Prüfsumme. Texte aus dem Unterricht, der Lernort und API-Schlüssel gelangen nicht in die Mini-App.
+
 
 ## Aus dem Quellcode bauen
 
@@ -71,7 +86,7 @@ Die Standardadresse ist `http://127.0.0.1:8080/`. Ein anderer Port ist mit `make
 curl 'http://127.0.0.1:8080/api/state?bfs=2701&age=11&dossier=0'
 ```
 
-`GET /api/municipalities` liefert das Register. `GET /api/state` gibt den gewählten Fall, den altersgerechten Text und die Gemeindedaten aus. In den neun anderen Dossiers bleiben die Felder für diese Abstimmungszahlen leer. Nur das Stimmalter-Dossier zeigt Ergebnisse der genau bezeichneten eidgenössischen Abstimmung von 1991. Zum Abgleich der Daten siehe [Quellen und Zuordnung](data/SOURCES.md).
+`GET /api/municipalities` liefert das Register. `GET /api/state` gibt den gewählten Fall, den altersgerechten Text und die Gemeindedaten aus. In den elf anderen Dossiers bleiben die Felder für diese Abstimmungszahlen leer. Nur das Stimmalter-Dossier zeigt Ergebnisse der genau bezeichneten eidgenössischen Abstimmung von 1991. Zum Abgleich der Daten siehe [Quellen und Zuordnung](data/SOURCES.md).
 
 Der Server verwendet `kqueue` auf macOS und `epoll` auf Linux. Er verarbeitet Teilanfragen und Teilausgaben, prüft das mmap-Abbild beim Start und liest Gemeinden über einen direkten BFS-Index. Drei begrenzte libcurl-Arbeiter bearbeiten Sprachanfragen ausserhalb der Ereignisschleife. `make test` prüft auch die Schlüsselübergabe gegen einen lokalen Testdienst mit fiktiven Schlüsseln.
 
@@ -82,6 +97,6 @@ Alte mmap-Abbilder lassen sich aus den Quelldaten mit `make all` neu bauen. Der 
 
 GitHub Pages veröffentlicht den Inhalt von `public/`. Der schriftliche Unterrichtsteil ist vollständig in der HTML-Datei enthalten. Der optionale Cloudflare Worker unter `cloud/` tauscht den von einer erwachsenen Person eingegebenen Schlüssel gegen eine kurzlebige Sprachberechtigung. Er hat keinen eigenen OpenAI-Schlüssel und keine Datenbank. `node --test tests/worker.mjs` überprüft den Austausch mit einem lokalen Testdoppel. Der Worker lässt sich mit `npx wrangler deploy --config cloud/wrangler.jsonc` veröffentlichen.
 
-Für die optionale Prüfung im Browser werden Playwright für Python, dessen Chromium und pypdf benötigt. `python3 tests/classroom.py` prüft alle zehn Gedankenexperimente, die drei Vorhersagen pro Fall, die exportierten Apps und die vollständigen A4-Blätter.
+Für die optionale Prüfung im Browser werden Playwright für Python, dessen Chromium und pypdf benötigt. `python3 tests/classroom.py` prüft alle zwölf Gedankenexperimente, die drei Vorhersagen pro Fall, die exportierten Apps und die vollständigen A4-Blätter. `python3 tests/learner_flows.py` prüft die Tastaturnavigation, eigene Prüffälle und die Sicherheitsrichtlinien der Downloads.
 
 Der Programmcode steht unter der [MIT-Lizenz](LICENSE). Die für GERECHT? verfassten Unterrichtstexte, Arbeitsblätter und Illustrationen dürfen unter [CC BY 4.0](LICENSES/CC-BY-4.0.txt) verwendet und bearbeitet werden. Als Quellenangabe eignet sich **GERECHT? Schweizer Demokratielabor, Jonas Hertner und Mitwirkende, citizenlab.ch**. Bearbeitungen bitte kennzeichnen. Die mitgelieferten Schriften behalten die SIL Open Font License. Für die Daten und verlinkten Werke gelten ihre jeweiligen Bedingungen. [Herkunft, Bearbeitungen und Quellen](data/SOURCES.md).

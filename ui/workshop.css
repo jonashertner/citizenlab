@@ -411,3 +411,66 @@ footer a {
   font-size: 12px;
   color: var(--muted);
 }
+
+.work-switch {
+  flex-wrap: wrap;
+}
+#work-own fieldset {
+  margin: 14px 0;
+  padding: 0;
+  min-width: 0;
+  border: none;
+}
+#work-own legend {
+  margin-bottom: 6px;
+}
+#work-own .work-inputs,
+#revise-rule {
+  margin-top: 14px;
+}
+#find-status:empty,
+#export-status:empty,
+#own-result:empty {
+  display: none;
+}
+#own-result p,
+#export-status {
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+.rule-comparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 135px), 1fr));
+  margin: 15px 0 0;
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+.rule-comparison > div {
+  background: #f1f0e8;
+  padding: 10px 12px;
+}
+.rule-comparison dt {
+  font-size: 13px;
+}
+.rule-comparison dd {
+  margin: 3px 0 0;
+  font: 400 25px/1.15 var(--serif);
+  color: var(--blue);
+}
+
+@media screen and (max-width: 560px) {
+  .rule-comparison {
+    grid-template-columns: 1fr;
+  }
+  .rule-comparison > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .rule-comparison dd {
+    font-size: 22px;
+    margin: 0;
+  }
+}

@@ -52,7 +52,7 @@ function readRule(source, names, expected = "boolean") {
       throw Error(
         "Unbekannter Name «" +
           token +
-          "». Die Eingaben stehen unter der Zeichenhilfe.",
+          "». Die erlaubten Namen findest du unter «Was bedeuten die Zeichen?». ",
       );
     throw Error("Hier fehlt eine Zahl, eine Eingabe oder eine Klammer.");
   }
@@ -83,7 +83,11 @@ function readRule(source, names, expected = "boolean") {
   const tree = expression(1);
   if (pos !== tokens.length)
     throw Error(
-      "Prüfe das Zeichen «" + tokens[pos] + "». Für Gleichheit schreibe ===.",
+      tokens[pos] === "="
+        ? "Für Gleichheit schreibe ===."
+        : "Prüfe die Eingabe «" +
+            tokens[pos] +
+            "». Die erlaubten Zeichen stehen unter «Was bedeuten die Zeichen?».",
     );
   if (tree.type !== expected)
     throw Error(
