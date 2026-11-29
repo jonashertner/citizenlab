@@ -28,6 +28,53 @@ const pick = {
   age: initial("age", 11, (n) => n >= 8 && n <= 18),
   dossier: initial("dossier", 0, (n) => n >= 0 && n < corpus.dossiers.length),
 };
+// The four bands match the reading versions of the case. Only the prompts
+// change when pupils try a different age. Their answers stay in their own words.
+function readingTier(age) {
+  return age <= 9 ? 0 : age <= 12 ? 1 : age <= 15 ? 2 : 3;
+}
+const learnerPrompts = {
+  argument: [
+    uiText("Schreib, was du fair findest und warum. Danach bekommst du eine Frage zum Weiterdenken."),
+    uiText("Schreib einen Satz, der deine Regel erklärt. Wem hilft sie? Danach bekommst du eine Frage für das Gespräch."),
+    uiText("Begründe deine Regel an einem Beispiel aus dem Fall. Die nächste Frage prüft, ob dein Grund auch aus einer anderen Sicht zählt."),
+    uiText("Nenne das Prinzip hinter deiner Regel und zeige an einem Detail des Falls, wie du es anwendest. Prüfe deinen Grund an der nächsten Frage."),
+  ],
+  evidence: [
+    uiText("Lies mit jemandem den kurzen Text zum Recht. Was sagt er zu eurem Fall? Zeigt auf die Stelle, die euch hilft."),
+    uiText("Lest die kurze Erklärung zum Recht. Nennt eine Stelle, die für eure Regel wichtig ist. Passt eure Regel dazu?"),
+    uiText("Was gilt rechtlich, und worüber wird politisch gestritten? Sucht in den verlinkten Quellen je eine Stelle, die eure Antwort stützt."),
+    uiText("Wer hat was entschieden, und für wen gilt es? Prüft an der Originalquelle, welche Schlüsse sich auf euren Fall übertragen lassen."),
+  ],
+  principle: [
+    uiText("Was soll in A passieren? Warum findest du das gerecht?"),
+    uiText("Wie entscheidest du in A? Gib einen Grund für deine Wahl."),
+    uiText("Welche Regel würdest du in A anwenden? Welcher Grund spricht dafür?"),
+    uiText("Wie entscheidest du in A? Nenne den Grundsatz, den du auch in vergleichbaren Fällen anwenden würdest."),
+  ],
+  objection: [
+    uiText("Was würde jemand sagen, der anders denkt als du? Nenne den besten Grund dieser Person."),
+    uiText("Welchen guten Grund könnte jemand gegen deine erste Entscheidung nennen?"),
+    uiText("Wer könnte in B widersprechen? Formuliere den stärksten Grund dieser Person."),
+    uiText("Welcher Einwand wäre aus Sicht einer betroffenen Person am stärksten? Prüfe, ob die Änderung in B ihm mehr Gewicht gibt."),
+  ],
+  program: [
+    uiText("Wähle eine der beiden Startregeln. Ändere unter «App ausprobieren» eine Zahl. Was antwortet die App? Probiere die andere Startregel mit denselben Zahlen."),
+    uiText("Wähle eine Startregel. Probiere unter «App ausprobieren» in einem Feld mehrere Zahlen aus. Lass die anderen Zahlen stehen. Wann ändert sich die Antwort? Ändere dann die Regel und teste sie erneut."),
+    uiText("Teste eine Startregel und merke dir die Antwort. Ändere im Code eine Zahl oder ein Vergleichszeichen. Teste mit denselben Eingaben noch einmal. Was hat sich geändert?"),
+    uiText("Teste beide Regeln mit mehreren Beispielen. Nimm auch einen Grenzwert. Gib pro Beispiel dieselben Zahlen in beide Regeln ein. Findest du einen Unterschied? Welche Antwort findest du gerecht? Teste die Beispiele nach jeder Änderung am Code erneut."),
+  ],
+  groupDecision: [
+    uiText("Welche Regel wählt ihr? Schreibt einen Grund auf. Zeigt im Text die Stelle, die euch geholfen hat."),
+    uiText("Notiert eure Regel. Welche Stelle in der Quelle hilft euch? Haltet fest, wenn jemand in der Gruppe anders entscheiden würde."),
+    uiText("Notiert euren Entscheid. Welche Vorgabe findet ihr in der Quelle? Wo müsst ihr selbst abwägen? Nennt einen Einwand."),
+    uiText("Haltet euren Entscheid fest. Was folgt aus der Quelle, was aus eurem eigenen Urteil? Welcher Einwand bleibt nach der Abwägung bestehen?"),
+  ],
+};
+function learnerPrompt(task) {
+  return learnerPrompts[task][readingTier(pick.age)];
+}
+
 const notes = corpus.dossiers.map((d, i) => {
   const s = saved.notes?.[i] || {};
   const inRange = (n) =>
@@ -83,7 +130,7 @@ function fallback() {
     d = corpus.dossiers[pick.dossier],
     a = ageInfo(pick.age);
   const vote = pick.dossier === 1,
-    tier = pick.age <= 9 ? 0 : pick.age <= 12 ? 1 : pick.age <= 15 ? 2 : 3;
+    tier = readingTier(pick.age);
   return {
     age_status: { ...a, age: pick.age },
     dossier: { ...d, story: d.stories[tier] },
@@ -321,7 +368,7 @@ function renderVote(m) {
     if (p === null || p === undefined) {
       const hint = document.createElement("p");
       hint.className = "vnote";
-      hint.textContent = uiText(`${name} · Historischer Vergleichswert fehlt. Die Gemeinde lässt sich für 1991 nicht eindeutig zuordnen.`);
+      hint.textContent = uiText(`${name} · Für die Abstimmung von 1991 fehlt ein eindeutiger Vergleichswert für diese Gemeinde.`);
       chart.append(hint);
       continue;
     }
@@ -379,6 +426,10 @@ function renderRule() {
     d = active.dossier,
     slider = $("slider");
   const choice = d.format === "options";
+  text("rule-guide", n.touched
+    ? uiText("Dein Vorschlag ist gewählt. Überlege, was er für die Personen im Fall bedeutet.")
+    : choice ? uiText("Wähle eine der Möglichkeiten. Danach ziehst du eine Rolle.")
+    : uiText("Stelle den Regler auf deinen Vorschlag. Passt der Startwert bereits, kannst du ihn mit der Taste darunter wählen."));
   $("use-default").hidden = choice || n.touched;
   $("numeric-rule").hidden = choice;
   $("choice-rule").hidden = !choice;
@@ -411,17 +462,22 @@ function renderRule() {
   if (d.format === "budget")
     result = uiText(`Für die Werkstatt bleiben ${francs.format((20 - n.value) * 1000)} Franken.`);
   if (d.format === "water")
-    result = uiText(`Im Modell bleiben mindestens 130 l/s im Bach. Von den heutigen 500 l/s fliessen bei deiner Einstellung ${500 - n.value} l/s zur Turbine.`);
+    result = uiText(`Heute fliessen 500 Liter pro Sekunde. Mit deiner Regel bleiben ${n.value} l/s im Bach. Die übrigen ${500 - n.value} l/s fliessen zur Turbine. Im Modell müssen mindestens 130 l/s im Bach bleiben.`);
   if (d.format === "workhours")
     result = uiText(`An fünf Arbeitstagen sind das ${n.value * 5} Stunden.`);
   $("model-result").hidden = !result;
   text("model-result", result);
-  text(
-    "comparison",
-    n.first === null
-      ? uiText("Besprecht die Gegenfrage zu dritt und haltet euren gemeinsamen Entscheid fest.")
-      : uiText(`Dein erster Vorschlag war ${unit(n.first)}. Jetzt wählst du ${unit(n.value)}. Welcher Grund überzeugt eure Gruppe?`),
-  );
+  let reflection;
+  if (!n.touched) {
+    reflection = uiText("Besprecht, welche Regel ihr wählen würdet. Schreibt eure Gründe in Teil 3 des Arbeitsblatts. Ihr könnt auch festhalten, wo ihr uneinig seid.");
+  } else if (n.first === null) {
+    reflection = uiText(`Du hast ${unit(n.value)} gewählt. Bleibst du dabei? Haltet eure Gründe in Teil 3 des Arbeitsblatts fest.`);
+  } else if (n.first === n.value) {
+    reflection = uiText(`Dein Vorschlag lautet weiterhin ${unit(n.value)}. Was spricht dafür oder dagegen? Haltet eure Gründe in Teil 3 des Arbeitsblatts fest.`);
+  } else {
+    reflection = uiText(`Zuerst hast du ${unit(n.first)} gewählt, jetzt ${unit(n.value)}. Was hat dich umgestimmt? Haltet eure Gründe in Teil 3 des Arbeitsblatts fest.`);
+  }
+  text("comparison", reflection);
 }
 function renderRole() {
   const idx = note().role,
@@ -467,6 +523,7 @@ function sheet() {
     uiText(`Dossier ${String(pick.dossier + 1).padStart(2, "0")} · ${m.name} (${m.canton}) · ${a.age} Jahre · Planspiel`),
   );
   text("p-title", d.title);
+  text("p-verdict", learnerPrompt("groupDecision"));
   text("p-story", d.story);
   const limits =
     d.format === "options"
@@ -501,9 +558,22 @@ function sheet() {
   const firstRoute = d.research[0];
   $("p-source").replaceChildren(
     link(lawSource),
-    uiText(` · Recherche bei ${corpus.portals[firstRoute.portal].label} · `),
+    uiText(` · Weiterforschen · ${corpus.portals[firstRoute.portal].label} · `),
     researchLink(firstRoute),
   );
+}
+const worksheetPacks = [
+  { low: 8, high: 9, sample: 8, suffix: "-8-9" },
+  { low: 10, high: 12, sample: 11, suffix: "" },
+  { low: 13, high: 15, sample: 14, suffix: "-13-15" },
+  { low: 16, high: 18, sample: 17, suffix: "-16-18" },
+];
+function showWorksheetPack() {
+  const pack = worksheetPacks[readingTier(pick.age)];
+  const languageSuffix = editionLanguage === "de" ? "" : "-" + editionLanguage;
+  $("worksheet-pack").href = `https://citizenlab.ch/arbeitsblaetter${languageSuffix}${pack.suffix}.pdf`;
+  text("pack-label", uiText(`12 Arbeitsblätter · ${pack.low}–${pack.high} Jahre (PDF)`));
+  text("pack-profile", uiText(`Beispielprofil · Basel, ${pack.sample} Jahre`));
 }
 function render() {
   const { dossier: d, municipality: m } = active,
@@ -519,6 +589,10 @@ function render() {
   $("next-case").disabled = pick.dossier === corpus.dossiers.length - 1;
   text("category", d.category);
   text("work-invite-question", d.workshop.question);
+  showWorksheetPack();
+  showVoiceTools();
+  text("argument-guide", learnerPrompt("argument"));
+  text("source-guide", learnerPrompt("evidence"));
   const [firstLine, secondLine] = d.display_title;
   const line1 = document.createElement("span"),
     line2 = document.createElement("span");
@@ -551,8 +625,14 @@ function render() {
   $("politics-source").replaceChildren(link(d.politics.source));
   text("side-a", d.parl_pro);
   text("side-b", d.parl_con);
-  text("docket", d.docket);
-  text("law-text", pick.age <= 12 ? d.law_simple : d.feynman);
+  const startWithLaw = pick.age <= 12;
+  const lawCard = $("law-card"), cards = lawCard.parentElement;
+  if (startWithLaw && cards.firstElementChild !== lawCard) cards.prepend(lawCard);
+  if (!startWithLaw && cards.lastElementChild !== lawCard) cards.append(lawCard);
+  text("docket", startWithLaw ? uiText("Das Recht, kurz erklärt") : d.docket);
+  text("law-text", startWithLaw ? d.law_simple : d.feynman);
+  $("law-citation").hidden = !startWithLaw;
+  text("law-citation", d.docket);
   text("law-detail", d.feynman);
   $("law-detail").hidden = pick.age > 12;
   $("ai-research-list").replaceChildren(...researchItems(corpus.ai_research));
@@ -660,7 +740,7 @@ $("profile-form").onsubmit = (e) => {
   const r = resolvePlace($("place").value);
   if (!r) {
     $("place").setCustomValidity(
-      uiText("Wähle die Gemeinde mit ihrem Kantonskürzel oder gib ihre BFS-Nummer ein."),
+      uiText("Wähle eine Gemeinde aus der Liste. Ihr Kantonskürzel steht in Klammern. Du kannst auch ihre Gemeindenummer (BFS) eingeben."),
     );
     $("place").reportValidity();
     return;

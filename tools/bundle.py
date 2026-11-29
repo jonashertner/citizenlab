@@ -54,7 +54,61 @@ def native_editions(content):
             shared = {k:v for k,v in d.items() if k!='stories'}
             rows.append('{' + ','.join(c_string(compact(dict(shared,story=t)),14000) for t in d['stories']) + '}')
         out.append('{{' + ','.join(ages) + '},{' + ','.join(titles) + '},{' + ',\n'.join(rows) + '}},')
-    (BUILD/'editions.h').write_text('\n'.join(out + ['};','']), encoding='utf-8')
+    out.append('};')
+    # The native and public services use the same reviewable case and debate instructions.
+    method, cards = debate_cards(books)
+    out.append('static const char *const debate_payload[][MAX_DOSSIERS] = {')
+    for cases in cards.values():
+        row = []
+        for case in cases:
+            body = {'expires_after': {'anchor': 'created_at', 'seconds': 60}, 'session': {
+                'type': 'realtime', 'model': 'gpt-realtime', 'audio': {'output': {'voice': 'marin'}},
+                'instructions': method + '\n' + case}}
+            row.append(c_string(compact(body), 12000))
+        out.append('{' + ',\n'.join(row) + '},')
+    out.append('};')
+    (BUILD/'editions.h').write_text('\n'.join(out + ['']), encoding='utf-8')
+
+
+def debate_cards(books):
+    method = (DATA/'debate-coach.txt').read_text().strip()
+    languages = {'de':'Schweizer Hochdeutsch', 'fr':'Französisch', 'it':'Italienisch',
+                 'rm':'Rumantsch Grischun', 'en':'Englisch'}
+    labels = {
+        'de': ('Gedankenexperiment', 'Rechtlicher Vergleich', 'Originalquelle'),
+        'fr': ('Expérience de pensée', 'Repère juridique', 'Source originale'),
+        'it': ('Esperimento mentale', 'Confronto con il diritto', 'Fonte originale'),
+        'rm': ('Experiment da patratg', 'Cumparegliaziun cun il dretg', 'Funtauna originala'),
+        'en': ('Thought experiment', 'Legal comparison', 'Original source'),
+    }
+    cards = {}
+    for lang, book in books.items():
+        cases = []
+        experiment_label, law_label, source_label = labels[lang]
+        for d in book['dossiers']:
+            experiment = d['thought']
+            source = d['sources'][d['law_refs'][0]]
+            if d.get('options'):
+                choices = ' / '.join(d['options'])
+            elif d['format'] == 'budget':
+                choices = f"CHF {1000 * d['slider_min']}–{1000 * d['slider_max']} (1 = CHF 1000)"
+            else:
+                choices = f"{d['slider_min']}–{d['slider_max']}{d['unit']}"
+            cases.append('\n'.join([
+                f"Sprich auf {languages[lang]}. Fall «{d['title']}».",
+                d['stories'][3], d['slider_label'] + " (" + choices + ")",
+                f"{experiment_label}: {experiment['shared']} A: {experiment['a']} B: {experiment['b']}",
+                f"{law_label}: {d['feynman']}",
+                f"{source_label}: {source['label']} ({source['url']})"
+            ]))
+        cards[lang] = cases
+    return method, cards
+
+
+def debate_export(content):
+    method, cases = debate_cards(editions(content))
+    (ROOT/'cloud/debate.json').write_text(json.dumps({'method':method, 'cases':cases},
+                                                    ensure_ascii=False, indent=2)+'\n')
 
 
 def voice_titles(content):
@@ -80,7 +134,9 @@ def research_guide(content, lang, labels):
         via = link(portal['label'], portal['url']) if 'url' in entry else portal['label']
         return f"- **{target}** {entry['task']} {via} · {link(catalog['short'], catalog['url'])}\n  - {labels[4]} · {entry['first_step']}"
 
-    lines = [f'# {labels[0]}', '', labels[1], '', f'## {labels[2]}', '']
+    lines = [f'# {labels[0]}', '', labels[1], '', f'## {labels[9]}', '',
+             *[f'- {tip}' for tip in labels[10:14]], '', f'### {labels[14]}', '', labels[15], '', labels[16], '',
+             f'## {labels[2]}', '']
     for catalog in collections.values():
         snapshot = f"https://github.com/rnckp/{catalog['repo']}/blob/{catalog['revision']}/README.md"
         lines.append(f"- **{link(catalog['label'], catalog['url'])}** {catalog['about']} {link(labels[3], snapshot)}")
@@ -136,4 +192,4 @@ def browser(content):
 
 if __name__=='__main__':
     content=json.loads((DATA/'labor.json').read_text())
-    {'native':native,'editions':native_editions,'titles':voice_titles,'browser':browser,'guide':guides}[sys.argv[1]](content)
+    {'native':native,'editions':native_editions,'titles':voice_titles,'debate':debate_export,'browser':browser,'guide':guides}[sys.argv[1]](content)

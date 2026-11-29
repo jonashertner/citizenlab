@@ -9,7 +9,7 @@ LOCALES := $(wildcard ui/locales/*.json) data/fedlex-languages.json data/source-
 UI := $(LOCALES) ui/bootstrap.js ui/brands.json ui/index.template.html ui/style.css ui/app.js ui/navigation.js ui/voice.js ui/rule-language.js ui/workshop.js ui/thought.js ui/workshop.css ui/student.css ui/scenes.webp ui/more-scenes.webp ui/wasserqualitaet.webp ui/lehrstellenfilter.webp ui/fonts/hedvig-letters-serif.woff2 ui/fonts/dm-sans.woff2 $(wildcard ui/fonts/*-OFL.txt)
 SERVER := src/server.c src/reactor.c src/realtime.c
 .PHONY: all clean run test test-server macos-release
-all: build/gerecht build/gerecht.mmap data/RECHERCHE.md cloud/titles.json
+all: build/gerecht build/gerecht.mmap data/RECHERCHE.md cloud/titles.json cloud/debate.json
 build:
 	mkdir -p $@
 build/content.h: data/labor.json tools/bundle.py | build
@@ -18,8 +18,10 @@ public/index.html: $(UI) data/labor.json data/municipalities.csv tools/bundle.py
 	python3 tools/bundle.py browser
 data/RECHERCHE.md: $(LOCALES) ui/guide-labels.json data/labor.json tools/bundle.py
 	python3 tools/bundle.py guide
-build/editions.h: $(LOCALES) data/labor.json tools/bundle.py | build
+build/editions.h: $(LOCALES) data/debate-coach.txt data/labor.json tools/bundle.py | build
 	python3 tools/bundle.py editions
+cloud/debate.json: $(LOCALES) data/debate-coach.txt data/labor.json tools/bundle.py
+	python3 tools/bundle.py debate
 cloud/titles.json: $(LOCALES) data/labor.json tools/bundle.py
 	python3 tools/bundle.py titles
 build/ui_bundle.h: public/index.html | build

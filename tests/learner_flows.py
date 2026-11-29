@@ -6,7 +6,7 @@ import os
 from pathlib import Path
 import tempfile
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 from smoke import server
 
@@ -57,7 +57,8 @@ def navigation(browser, base):
         page.locator('#nav-open').click()
         assert page.locator('.chapter-menu [aria-current]').get_attribute('href') == '#' + chapter
         page.keyboard.press('Escape')
-        page.wait_for_function("!document.querySelector('#navigation').open && document.activeElement.id === 'nav-open'")
+        expect(page.locator('#navigation')).not_to_be_visible()
+        expect(page.locator('#nav-open')).to_be_focused()
     for width, columns in [(1440,3), (1024,3), (768,2), (560,2), (540,1), (320,1)]:
         page.set_viewport_size({'width':width, 'height':844})
         page.locator('#end-library').click()
@@ -72,6 +73,10 @@ def navigation(browser, base):
     assert 'Sachbeschädigung' in page.locator('#argument').input_value()
     page.go_forward()
     assert page.locator('#current-case').inner_text() == 'Protest'
+    assert not page.locator('#voice-top').is_visible()
+    page.locator('#profile-open').click()
+    page.locator('#age').select_option('16')
+    page.locator('#profile-form button[type="submit"]').click()
     for tool, dialog in [('library-open','library'), ('profile-open','profile'), ('voice-top','voice')]:
         page.locator('#nav-open').click()
         page.locator(f'[data-nav-tool="{tool}"]').click()
@@ -125,7 +130,8 @@ def student_programs(browser, tmp):
         assert not errors, (case['short'], errors)
         page.locator('#own-view').click()
         page.locator('#find-difference').click()
-        assert 'entscheiden bei diesen Werten verschieden' in page.locator('#find-status').inner_text(), case['short']
+        status = page.locator('#find-status').inner_text()
+        assert 'verschiedene Antworten' in status and any(seed['label'] in status for seed in case['workshop']['seeds']), case['short']
         values = page.locator('#own-inputs input').evaluate_all('els => els.map(e => e.valueAsNumber)')
         page.locator('#own-form').get_by_role('radio', name='Ja').check()
         page.locator('#save-test').click()

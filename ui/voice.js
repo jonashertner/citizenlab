@@ -57,6 +57,14 @@ $("dictate").onclick = () => {
     text("local-status", uiText("Das lokale Diktat konnte nicht starten."));
   }
 };
+function voiceEligible() {
+  return Number.isInteger(pick.age) && pick.age >= 16 && pick.age <= 18;
+}
+function showVoiceTools() {
+  for (const control of document.querySelectorAll("[data-live-debate]"))
+    control.hidden = !voiceEligible();
+  if (!voiceEligible() && $("voice").open) $("voice").close();
+}
 function stopVoice(message = "") {
   ++voiceRun;
   clearTimeout(sessionTimer);
@@ -78,13 +86,14 @@ function stopVoice(message = "") {
   $("voice-start").disabled = false;
   $("voice-stop").hidden = true;
   $("api-key").disabled = false;
-  $("adult").disabled = false;
+  $("voice-consent").disabled = false;
   text("voice-state", message);
 }
 $("voice-open").onclick = () => {
+  if (!voiceEligible()) return;
   stopDictation();
   stopVoice();
-  $("adult").checked = false;
+  $("voice-consent").checked = false;
   const enabled =
     self === top &&
     window.isSecureContext &&
@@ -95,9 +104,12 @@ $("voice-open").onclick = () => {
     const address = new URL(link.href);
     address.searchParams.set("lang", editionLanguage);
     address.searchParams.set("dossier", String(pick.dossier));
+    address.searchParams.set("age", String(pick.age));
     address.hash = "coach";
     link.href = address.href;
   }
+  $("debate-how").open = enabled && matchMedia("(min-width: 720px) and (min-height: 820px)").matches;
+  text("debate-case", uiText(`${active.dossier.short} · 16–18 Jahre · bis zu 5 Minuten`));
   $("voice-form").hidden = !enabled;
   $("api-key").required = !serverKey;
   text(
@@ -109,16 +121,16 @@ $("voice-open").onclick = () => {
         : uiText("Der lokale Server tauscht den Schlüssel einmalig gegen eine kurzlebige Berechtigung. Das Labor speichert ihn nicht."),
   );
   $("voice").showModal();
-  if (enabled) $("api-key").focus();
+  $("voice").scrollTop = 0;
 };
 $("voice-top").onclick = () => $("voice-open").click();
 $("voice").addEventListener("cancel", () => stopVoice());
 $("voice").addEventListener("close", () => {
   stopVoice();
-  $("adult").checked = false;
+  $("voice-consent").checked = false;
 });
 $("voice-stop").onclick = () =>
-  stopVoice(uiText("Gespräch beendet. Das Mikrofon ist aus."));
+  stopVoice(uiText("Gespräch beendet. Das Mikrofon ist aus. Welchen Einwand möchtest du festhalten?"));
 class VoiceServiceError extends Error {}
 function providerMessage(status) {
   if (status === 401 || status === 403)
@@ -132,10 +144,11 @@ function providerMessage(status) {
 $("voice-form").onsubmit = async (e) => {
   e.preventDefault();
   if (
+    !voiceEligible() ||
     self !== top ||
     !window.isSecureContext ||
     !(publicEdition || (localOrigin && online)) ||
-    !$("adult").checked ||
+    !$("voice-consent").checked ||
     $("voice-start").disabled
   )
     return;
@@ -148,8 +161,10 @@ $("voice-form").onsubmit = async (e) => {
   voiceAbort = controller;
   $("voice-start").disabled = true;
   $("voice-stop").hidden = false;
-  $("adult").disabled = true;
+  $("voice-consent").disabled = true;
   $("api-key").disabled = true;
+  stopDictation();
+  $("voice-stop").focus();
   text("voice-state", uiText("Bitte erlaube den Mikrofonzugriff."));
   let permanent = "";
   try {
@@ -172,7 +187,7 @@ $("voice-form").onsubmit = async (e) => {
         );
     }, 25000);
     const tokenRequest = fetch(
-      `${publicEdition ? publicVoiceURL : "/api/realtime/session"}?dossier=${pick.dossier}&lang=${editionLanguage}`,
+      `${publicEdition ? publicVoiceURL : "/api/realtime/session"}?dossier=${pick.dossier}&lang=${editionLanguage}&age=${pick.age}`,
       {
         method: "POST",
         headers,
@@ -189,7 +204,7 @@ $("voice-form").onsubmit = async (e) => {
     const data = await tokenResponse.json();
     if (typeof data.value !== "string" || !data.value)
       throw new VoiceServiceError(
-        uiText("OpenAI hat keine Sprachberechtigung zurückgegeben."),
+        uiText("Die Verbindung zu OpenAI ist fehlgeschlagen. Starte das Gespräch noch einmal."),
       );
     if (run !== voiceRun) return;
     const pc = new RTCPeerConnection();
@@ -208,7 +223,7 @@ $("voice-form").onsubmit = async (e) => {
         clearTimeout(sessionTimer);
         text(
           "voice-state",
-          uiText("Mikrofon aktiv. Nenne deine Regel und begründe sie in einem Satz."),
+          uiText("Mikrofon aktiv. Du beginnst. Welche Regel schlägst du vor, und warum?"),
         );
         sessionTimer = setTimeout(() => {
           if (run === voiceRun)

@@ -1,4 +1,4 @@
-"""Print and verify the five offline classroom packs. Requires Playwright and pypdf."""
+"""Print and verify the offline classroom packs for each language and reading level. Requires Playwright and pypdf."""
 import argparse
 from datetime import date
 from io import BytesIO
@@ -20,16 +20,20 @@ TITLES = {
 }
 
 
+# Each printed classroom pack uses one representative Basel learner.
+LEVELS = {'8-9': 8, '10-12': 11, '13-15': 14, '16-18': 17}
+
+
 def compact(text):
     return ''.join(normalize('NFKC', text).replace('\u00ad', '').split())
 
 
-def check_page(page, title, masthead, footer, sources):
+def check_page(page, title, story, law, masthead, footer, sources):
     width, height = map(float, (page.mediabox.width, page.mediabox.height))
     if abs(width - 595.28) > 1 or abs(height - 841.89) > 1:
         raise ValueError(f'{title}: expecting portrait A4, got {width} × {height} pt')
     printed = compact(page.extract_text())
-    for required in (masthead, title, footer):
+    for required in (masthead, title, story, law, footer):
         if compact(required) not in printed:
             raise ValueError(f'{title}: missing printed text {required!r}')
     links = {str(ref.get_object()['/A']['/URI']) for ref in page.get('/Annots', [])
@@ -38,19 +42,21 @@ def check_page(page, title, masthead, footer, sources):
         raise ValueError(f'{title}: printed links differ from its source and research task ({links})')
 
 
-def build_pack(browser, lang):
+def build_pack(browser, lang, level):
+    age = LEVELS[level]
+    tier = list(LEVELS).index(level)
     pdf = PdfWriter()
     pdf.metadata = None
     checks = []
     with browser.new_context(offline=True, reduced_motion='reduce', viewport={'width': 1280, 'height': 900}) as context:
         page = context.new_page()
-        page.goto((PUBLIC / 'index.html').as_uri() + f'?lang={lang}')
+        page.goto((PUBLIC / 'index.html').as_uri() + f'?lang={lang}&age={age}&bfs=2701')
         page.locator('#p-story').wait_for(state='attached')
         page.evaluate('document.fonts.ready')
         if page.locator('#edition-language').input_value() != lang:
             raise ValueError(f'Unable to open the {lang} edition')
-        if page.evaluate('[pick.bfs, pick.age]') != [2701, 11]:
-            raise ValueError('Blank packs use the Basel, age 11 classroom profile')
+        if page.evaluate('[pick.bfs, pick.age]') != [2701, age]:
+            raise ValueError(f'Blank {level} packs use the Basel, age {age} profile')
         pdf.root_object[NameObject('/Lang')] = TextStringObject(page.locator('html').get_attribute('lang'))
         book = page.evaluate('({dossiers: editionCorpus.dossiers, portals: editionCorpus.portals})')
         expected_brand = BRANDS[lang]
@@ -67,7 +73,7 @@ def build_pack(browser, lang):
             title = case['title']
             if page.locator('#p-title').text_content() != title or '____' not in page.locator('#p-rule').text_content():
                 raise ValueError(f'{lang}: missing blank worksheet for {title}')
-            if page.locator('#p-story').text_content() != case['stories'][1]:
+            if page.locator('#p-story').text_content() != case['stories'][tier]:
                 raise ValueError(f'{lang}: the printed story uses the wrong age tier for {title}')
             route = case['research'][0]
             sources = {case['sources'][case['law_refs'][0]]['url'], route.get('url', book['portals'][route['portal']]['url'])}
@@ -76,7 +82,7 @@ def build_pack(browser, lang):
                 raise ValueError(f'{lang}: {title} spans {len(raw.pages)} pages')
             pdf.add_page(raw.pages[0])
             pdf.add_outline_item(title=case['short'], page_number=index)
-            checks.append((title, masthead, footer, sources))
+            checks.append((title, case['stories'][tier], case['law_simple'] if age <= 12 else case['feynman'], masthead, footer, sources))
     pdf.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
     result = BytesIO()
     pdf.write(result)
@@ -94,24 +100,34 @@ def build_pack(browser, lang):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--lang', nargs='+', choices=TITLES, default=list(TITLES))
+    parser.add_argument('--level', nargs='+', choices=LEVELS, default=list(LEVELS))
     parser.add_argument('--copy-to', type=Path, help='also make dated copies in this directory')
     parser.add_argument('--date', type=date.fromisoformat, default=date.today())
     args = parser.parse_args()
-    names = {lang: 'arbeitsblaetter.pdf' if lang == 'de' else f'arbeitsblaetter-{lang}.pdf' for lang in args.lang}
+    packs = []
+    for lang in args.lang:
+        base = 'arbeitsblaetter' if lang == 'de' else f'arbeitsblaetter-{lang}'
+        brand = BRANDS[lang].rstrip('?').rstrip()
+        for level in args.level:
+            # Existing classroom links continue to open the age 10–12 edition.
+            suffix = '' if level == '10-12' else '-' + level
+            name = f'{base}{suffix}.pdf'
+            dated = f'{brand}-{TITLES[lang]}{suffix}-{args.date}.pdf'
+            packs.append((lang, level, name, dated))
+
     with sync_playwright() as playwright, TemporaryDirectory(dir=PUBLIC) as staging:
         browser = playwright.chromium.launch(executable_path=os.environ.get('GERECHT_CHROMIUM') or None)
-        for lang, name in names.items():
-            (Path(staging) / name).write_bytes(build_pack(browser, lang))
-            print(f'{lang}: 12 A4 worksheets and bookmarks verified', flush=True)
+        for lang, level, name, dated in packs:
+            (Path(staging) / name).write_bytes(build_pack(browser, lang, level))
+            print(f'{lang} {level}: 12 A4 worksheets and bookmarks verified', flush=True)
         browser.close()
         if args.copy_to:
             args.copy_to.mkdir(parents=True, exist_ok=True)
-        for lang, name in names.items():
+        for _, _, name, dated in packs:
             path = PUBLIC / name
             (Path(staging) / name).replace(path)
             if args.copy_to:
-                brand = BRANDS[lang].removesuffix('?').rstrip()
-                (args.copy_to / f'{brand}-{TITLES[lang]}-{args.date}.pdf').write_bytes(path.read_bytes())
+                (args.copy_to / dated).write_bytes(path.read_bytes())
 
 
 if __name__ == '__main__':

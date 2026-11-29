@@ -1,24 +1,26 @@
 # GERECHT? · JUSTE ? · GIUSTO? · GIST? · FAIR?
 
-Ein Schweizer Demokratielabor für eine Lektion von 45 Minuten. Schülerinnen und Schüler entscheiden über einen von zwölf Fällen, übernehmen eine Rolle und halten fest, ob ein Gegenargument ihre Regel verändert. Der eigene Entscheid und die Quellen stehen am Schluss auf einem A4-Blatt.
+Ein Schweizer Demokratielabor für Schülerinnen und Schüler von 8 bis 18 Jahren. Eine Lektion dauert 45 Minuten. Die Lernenden entscheiden über einen von zwölf Fällen, übernehmen eine Rolle und halten fest, ob ein Gegenargument ihre Regel verändert. Der eigene Entscheid und die Quellen stehen am Schluss auf einem A4-Blatt.
 
 [Webausgabe auf citizenlab.ch](https://citizenlab.ch) · [Projekt und Downloads](https://github.com/jonashertner/citizenlab/releases)
 
-## Auf dem Mac öffnen
+## Im Browser oder auf dem Mac öffnen
 
-Entpacke das ZIP und doppelklicke auf **GERECHT starten.command**. Das mitgelieferte Programm für Apple Silicon und Intel startet auf einer freien lokalen Adresse und öffnet den Browser. Solange das Terminalfenster offen ist, läuft das Labor. Mit Ctrl+C beendest du es.
+Öffne die Webausgabe im Browser auf einem Computer, Tablet oder Smartphone. Für eine Lektion ohne Internet lade vorher die HTML-Datei oder den passenden PDF-Klassensatz herunter.
 
-Du kannst auch `public/index.html` direkt öffnen. Fallauswahl, Lernprofil, Rollentausch, schriftlicher Coach und Arbeitsblatt funktionieren vollständig offline. Externe Quellenlinks brauchen eine Internetverbindung. Für ein Live-Gespräch brauchst du eine Internetverbindung und ein Mikrofon. Der Sprachcoach läuft in der öffentlichen Webausgabe oder über den lokalen Server.
+Für die Mac-Ausgabe: Entpacke das ZIP und doppelklicke auf **GERECHT starten.command**. Das mitgelieferte Programm für Apple Silicon und Intel startet auf einer freien lokalen Adresse und öffnet den Browser. Solange das Terminalfenster offen ist, läuft das Labor. Mit Ctrl+C beendest du es.
+
+Du kannst auch `public/index.html` direkt öffnen. Fallauswahl, Lernprofil, Rollentausch, schriftlicher Coach und Arbeitsblatt funktionieren vollständig offline. Externe Quellenlinks brauchen eine Internetverbindung. Für ein Live-Gespräch brauchst du eine Internetverbindung und ein Mikrofon. Das sokratische Streitgespräch ist im Lernprofil 16–18 verfügbar, online oder über den lokalen Server.
 
 ## Sprachen und Unterrichtsmaterial
 
-| Sprache | Labor | Zwölf A4-Arbeitsblätter | Quellen und Recherche |
+| Sprache | Labor | Arbeitsblätter nach Alter | Quellen und Recherche |
 | --- | --- | --- | --- |
-| Deutsch | [GERECHT?](https://citizenlab.ch/?lang=de) | [Klassensatz](public/arbeitsblaetter.pdf) | [Quellen](data/RECHERCHE.md) |
-| Français | [JUSTE ?](https://citizenlab.ch/?lang=fr) | [Fiches de travail](public/arbeitsblaetter-fr.pdf) | [Sources](data/RECHERCHE-fr.md) |
-| Italiano | [GIUSTO?](https://citizenlab.ch/?lang=it) | [Schede di lavoro](public/arbeitsblaetter-it.pdf) | [Fonti](data/RECHERCHE-it.md) |
-| Rumantsch Grischun | [GIST?](https://citizenlab.ch/?lang=rm) | [Fegls da lavur](public/arbeitsblaetter-rm.pdf) | [Funtaunas](data/RECHERCHE-rm.md) |
-| English | [FAIR?](https://citizenlab.ch/?lang=en) | [Worksheets](public/arbeitsblaetter-en.pdf) | [Sources](data/RECHERCHE-en.md) |
+| Deutsch | [GERECHT?](https://citizenlab.ch/?lang=de) | [8–9](public/arbeitsblaetter-8-9.pdf) · [10–12](public/arbeitsblaetter.pdf) · [13–15](public/arbeitsblaetter-13-15.pdf) · [16–18](public/arbeitsblaetter-16-18.pdf) | [Quellen](data/RECHERCHE.md) |
+| Français | [JUSTE ?](https://citizenlab.ch/?lang=fr) | [8–9](public/arbeitsblaetter-fr-8-9.pdf) · [10–12](public/arbeitsblaetter-fr.pdf) · [13–15](public/arbeitsblaetter-fr-13-15.pdf) · [16–18](public/arbeitsblaetter-fr-16-18.pdf) | [Sources](data/RECHERCHE-fr.md) |
+| Italiano | [GIUSTO?](https://citizenlab.ch/?lang=it) | [8–9](public/arbeitsblaetter-it-8-9.pdf) · [10–12](public/arbeitsblaetter-it.pdf) · [13–15](public/arbeitsblaetter-it-13-15.pdf) · [16–18](public/arbeitsblaetter-it-16-18.pdf) | [Fonti](data/RECHERCHE-it.md) |
+| Rumantsch Grischun | [GIST?](https://citizenlab.ch/?lang=rm) | [8–9](public/arbeitsblaetter-rm-8-9.pdf) · [10–12](public/arbeitsblaetter-rm.pdf) · [13–15](public/arbeitsblaetter-rm-13-15.pdf) · [16–18](public/arbeitsblaetter-rm-16-18.pdf) | [Funtaunas](data/RECHERCHE-rm.md) |
+| English | [FAIR?](https://citizenlab.ch/?lang=en) | [8–9](public/arbeitsblaetter-en-8-9.pdf) · [10–12](public/arbeitsblaetter-en.pdf) · [13–15](public/arbeitsblaetter-en-13-15.pdf) · [16–18](public/arbeitsblaetter-en-16-18.pdf) | [Sources](data/RECHERCHE-en.md) |
 
 Beim ersten Besuch öffnet sich das Labor nach Möglichkeit in der Browsersprache. Wähle eine andere Sprache oben beim Lernprofil oder im Menü. Der Fall, dein Entwurf und deine Notizen bleiben beim Wechsel im selben Tab erhalten. Alle fünf Ausgaben sind in derselben Offline-Datei enthalten. Für die Regeln im Programmcode gelten in allen Sprachen dieselben Variablennamen. Die Werkstatt erklärt sie in der gewählten Sprache.
 
@@ -45,15 +47,14 @@ Fedlex-Links öffnen die für den zitierten Erlass verfügbare Sprachfassung. Au
 
 Unter **Was sagt die Schweiz?** führen die Quellenangaben direkt zum Gesetz, Urteil, politischen Entscheid oder Abstimmungsergebnis. **Selbst weiterforschen** bietet zwei Aufgaben zum gewählten Fall und Links zu den drei Schweizer Quellensammlungen. Die Regelwerkstatt enthält ausserdem zwei Aufgaben über Trainingsdaten und die Prüfung von Sprachmodellen. [Rechercheaufträge und Originalquellen für alle zwölf Fälle](data/RECHERCHE.md)
 
-## Dein OpenAI-Schlüssel
+## Sokratisches Streitgespräch für die Altersstufe 16–18
 
-1. Öffne in der Webausgabe oder im lokalen Labor **Sprachcoach**.
-2. Gib deinen eigenen OpenAI-API-Schlüssel in das verdeckte Feld ein. Bestätige, dass du als erwachsene Person mit deiner eigenen Stimme sprichst.
-3. Wähle **Gespräch starten** und erlaube den Mikrofonzugriff. Mit **Gespräch beenden** oder beim Schliessen des Dialogs endet die Verbindung.
+1. Wähle ein Lernprofil von 16 bis 18 Jahren und öffne im Fall **Mit der KI diskutieren**. Du kannst zuerst das Beispiel lesen, ohne das Mikrofon freizugeben.
+2. Gib den Schlüssel eines OpenAI-API-Projekts ein, das du verwenden darfst. In der Klasse kann die Lehrperson den Schlüssel am Gerät eingeben. Wer unter 18 ist, braucht für das Sprachgespräch das Einverständnis einer erziehungsberechtigten Person. Wenn auf dem lokalen Server `OPENAI_API_KEY` eingerichtet ist, darf das Feld leer bleiben.
+3. Lies die Bestätigung zum Alter, zur Nutzung des API-Projekts und gegebenenfalls zum Einverständnis. Setze das Häkchen. Wähle **Gespräch starten**, erlaube den Mikrofonzugriff und nenne deinen Vorschlag mit einem Grund. Die KI kennt den ausgewählten Fall und das Gedankenexperiment. Sie fragt nach, vertritt einen begründeten Einwand und lässt dich entscheiden, ob du deine Regel anpassen möchtest. Prüfe Tatsachenbehauptungen an den verlinkten Quellen.
+4. **Gespräch beenden** und das Schliessen des Dialogs schalten das Mikrofon aus. Auch ein Profilwechsel oder ein Verbindungsabbruch schaltet das Mikrofon aus. Nach fünf Minuten endet das Gespräch automatisch. Halte den wichtigsten Einwand selbst auf dem Arbeitsblatt fest.
 
-In der Webausgabe übermittelt der Browser den Schlüssel über HTTPS an den GERECHT?-Sprachdienst auf Cloudflare. In der Mac-Ausgabe übernimmt diesen Schritt der Server auf deinem Rechner. Beide tauschen den Schlüssel bei OpenAI gegen eine kurzlebige Realtime-Berechtigung ein. Nur mit dieser Berechtigung baut der Browser die WebRTC-Verbindung zu OpenAI auf. Die Anwendung schreibt den Schlüssel weder in Dateien noch in Browser-Speicher, URLs oder Protokolle. Ein Gespräch dauert höchstens fünf Minuten. Die Stimme wird an OpenAI übertragen. Die Kosten laufen über das verwendete API-Projekt. Im Unterricht kann eine Lehrperson das Gespräch selbst vorführen. Der schriftliche Coach arbeitet für alle Altersstufen lokal.
-
-Falls beim Serverstart `OPENAI_API_KEY` gesetzt ist, kannst du das Feld leer lassen. Ein eingegebener Schlüssel hat für dieses Gespräch Vorrang. Technische Grundlage sind [OpenAI Realtime](https://developers.openai.com/api/docs/guides/realtime) und die [Hinweise für Anwendungen mit Minderjährigen](https://developers.openai.com/api/docs/guides/safety-checks/under-18-api-guidance).
+OpenAI verarbeitet den Ton und rechnet die Nutzung über das verwendete API-Projekt ab. Für die kurzlebige Sprachberechtigung leitet der Citizenlab-Dienst auf Cloudflare den Schlüssel bei jedem Gesprächsstart einmal über HTTPS an OpenAI weiter. Im lokalen Labor übernimmt das der Server auf deinem Rechner. Der Browser verbindet sich mit der kurzlebigen Berechtigung direkt mit OpenAI. Citizenlab speichert weder Schlüssel noch Tonaufnahmen oder Gesprächsprotokolle. Die schriftlichen Notizen verlassen das Gerät nicht. Ein eingegebener Schlüssel hat Vorrang vor dem lokal eingerichteten Schlüssel. Die schriftliche Gegenfrage funktioniert in jeder Altersstufe ohne API-Zugang. [OpenAI Realtime](https://developers.openai.com/api/docs/guides/realtime) · [Hinweise für Anwendungen mit Minderjährigen](https://developers.openai.com/api/docs/guides/safety-checks/under-18-api-guidance).
 
 ## Eine Lektion durchführen
 
@@ -67,9 +68,9 @@ Im Menü erreichst du jeden Abschnitt direkt. Am Ende eines Falls gelangst du zu
 
 Notizen bleiben im Sitzungsspeicher dieses Browser-Tabs. Jeder Fall behält seine eigenen Einträge. Der Browser kann Tabs bei einer Sitzungswiederherstellung wiederherstellen. Das Labor führt keine gemeinsame Klassendatenbank. Lokales Diktat und Vorlesen erscheinen nur mit verfügbarer Unterstützung für die gewählte Sprache auf dem Gerät. Für externe Quellenlinks ist Internetzugang nötig.
 
-Die zwölf leeren Vorlagen für das Lernprofil Basel, 11 Jahre, gibt es gemeinsam als [A4-Klassensatz](public/arbeitsblaetter.pdf).
+Über das Menü öffnest du den Klassensatz zur gewählten Sprache und Altersstufe. Jeder Satz enthält zwölf A4-Blätter. Die vorgedruckten Beispiele verwenden Basel und das Alter 8, 11, 14 oder 17. Über die Druckfunktion im Fall erhältst du ein Blatt mit deinem eigenen Profil und deinen Einträgen.
 
-Die fünf PDF-Klassensätze lassen sich mit `python3 tools/worksheets.py` aus der gebauten HTML-Datei neu erzeugen. Dazu werden Playwright mit Chromium und pypdf benötigt.
+Die zwanzig PDF-Klassensätze lassen sich mit `python3 tools/worksheets.py` aus der gebauten HTML-Datei neu erzeugen. Dazu werden Playwright mit Chromium und pypdf benötigt.
 
 ## Im Gedankenexperiment urteilen
 
@@ -111,7 +112,7 @@ Alte mmap-Abbilder lassen sich aus den Quelldaten mit `make all` neu bauen. Der 
 
 ## Öffentlicher Betrieb und Lizenzen
 
-GitHub Pages veröffentlicht den Inhalt von `public/`. Der schriftliche Unterrichtsteil ist vollständig in der HTML-Datei enthalten. Der optionale Cloudflare Worker unter `cloud/` tauscht den von einer erwachsenen Person eingegebenen Schlüssel gegen eine kurzlebige Sprachberechtigung. Er hat keinen eigenen OpenAI-Schlüssel und keine Datenbank. `node --test tests/worker.mjs` überprüft den Austausch mit einem lokalen Testdoppel. Der Worker lässt sich mit `npx wrangler deploy --config cloud/wrangler.jsonc` veröffentlichen.
+GitHub Pages veröffentlicht den Inhalt von `public/`. Der schriftliche Unterrichtsteil ist vollständig in der HTML-Datei enthalten. Der optionale Cloudflare Worker unter `cloud/` tauscht den Schlüssel des autorisierten API-Projekts für das Lernprofil 16–18 gegen eine kurzlebige Sprachberechtigung. Er hat keinen eigenen OpenAI-Schlüssel und keine Datenbank. `node --test tests/worker.mjs` überprüft den Austausch mit einem lokalen Testdoppel. Der Worker lässt sich mit `npx wrangler deploy --config cloud/wrangler.jsonc` veröffentlichen. Der Browsertest `python3 tests/debate.py` prüft alle Sprachen, die Altersgrenze, den Mikrofonstart und das Abschalten mit simuliertem Ton.
 
 Für die optionale Prüfung im Browser werden Playwright für Python, dessen Chromium und pypdf benötigt. `python3 tests/classroom.py` prüft alle zwölf Gedankenexperimente, die drei Vorhersagen pro Fall, die exportierten Apps und die vollständigen A4-Blätter. `python3 tests/learner_flows.py` prüft die Tastaturnavigation, eigene Prüffälle und die Sicherheitsrichtlinien der Downloads. `python3 tests/languages.py` prüft Browser-Sprachauswahl, Sprachwechsel, Notizen und Quellen in der Offline-Datei und auf dem lokalen Server.
 

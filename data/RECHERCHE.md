@@ -1,6 +1,19 @@
 # Quellen für den Unterricht
 
-Die Originalquellen belegen die rechtlichen und politischen Vergleiche. Zu jedem Fall führen zwei Rechercheaufträge zu Daten, Urteilen oder öffentlichen Registern. Das Material lässt sich im Klassenzimmer auch ohne Internet bearbeiten. Für die verlinkten Quellen braucht es eine Verbindung.
+Jeder Fall enthält Originalquellen und zwei Aufgaben zu Daten, Urteilen oder öffentlichen Registern. Bis 12 Jahre erscheint bei jeder Aufgabe ein kurzer erster Schritt. Ab 13 Jahren erscheint der Auftrag zum Vergleichen und Prüfen. Die Lektion funktioniert offline. Die Quellen und das freiwillige Streitgespräch mit KI brauchen Internet.
+
+## Aufträge für die Klasse
+
+- 8–9 Jahre: Lest die Geschichte laut. Jedes Kind zeigt auf eine Möglichkeit und sagt in eigenen Worten, wem sie helfen würde.
+- 10–12 Jahre: Arbeitet zu zweit. Erklärt einander eure Wahl. Lest gemeinsam einen Satz aus der Quelle und stellt euch gegenseitig eine Rückfrage.
+- 13–15 Jahre: Vergleicht eine Angabe aus dem Fall mit der Quelle. Formuliert eure Regel. Würde sie auch für die Person in der anderen Rolle funktionieren?
+- 16–18 Jahre: Legt das Prinzip hinter eurer Regel offen. Prüft den stärksten Einwand. Welche Tatsache würde euer Urteil ändern?
+
+### Das freiwillige Streitgespräch mit KI
+
+In der Altersstufe 16–18 kann eine Person den eigenen Vorschlag laut vertreten. Die KI kennt den Fall und stellt jeweils eine Frage. Danach hält die Person fest, welcher Einwand sie zum Nachdenken gebracht hat.
+
+Zum Start braucht es einen Schlüssel für ein autorisiertes OpenAI-API-Projekt und die Freigabe des Mikrofons. Wer spricht, bestätigt das Mindestalter von 16 Jahren und die Erlaubnis, das Projekt zu nutzen. Unter 18 braucht es das Einverständnis einer erziehungsberechtigten Person. OpenAI verarbeitet den Ton und stellt die Kosten dem Projekt in Rechnung. Das Gespräch lässt sich jederzeit beenden und endet nach fünf Minuten automatisch.
 
 ## Die drei Sammlungen
 
@@ -26,9 +39,9 @@ Wem gehört der Abend?
 ### Selbst weiterforschen
 
 - **[Wo gibt es in Basel Platz zum Spielen?](https://data.bs.ch/explore/assets/100462/)** Suche zwei Spielplätze auf der Karte. Woran erkennst du, ob Kinder am Abend dort spielen dürfen? Welche Information fehlt dir? [Datenportal Basel-Stadt](https://data.bs.ch/explore/) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Einstieg bis 12 Jahre · Suche zwei Spielplätze auf der Karte. Welcher wäre für dich leichter zu Fuss erreichbar?
-- **[Wie beurteilen Gerichte den Lärm?](https://opencaselaw.ch/search/?q=Pausenplatz+L%C3%A4rm)** Wähle einen zweiten Entscheid. Vergleiche die Tageszeit und die Nachbarschaft mit unserem Pausenplatz. Welche Unterschiede könnten das Urteil ändern? [OpenCaseLaw](https://opencaselaw.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Einstieg bis 12 Jahre · Suche mit einer erwachsenen Person das Wort «Lärm». Wer hat den Lärm gehört?
+  - Einstieg bis 12 Jahre · Wähle eine Strasse in Basel und zwei Spielplätze auf der Karte. Zu welchem Platz wäre der Fussweg von dieser Strasse kürzer?
+- **[Wie beurteilen Gerichte den Lärm?](https://opencaselaw.ch/search/?q=Pausenplatz+L%C3%A4rm)** Wähle aus der Liste einen anderen Entscheid als den zum Schulhaus Moosmatt. Vergleiche die Nutzung, die Tageszeit und die Lage der Wohnungen. Was könnte die Beurteilung verändern? [OpenCaseLaw](https://opencaselaw.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Einstieg bis 12 Jahre · Öffnet zusammen ein Urteil aus der Liste. Sucht im Text nach «Lärm». Wer hört ihn?
 
 ## Stimmalter
 
@@ -50,10 +63,10 @@ Wann zählt deine Stimme?
 
 ### Selbst weiterforschen
 
-- **[Wer war 1991 für die Senkung?](https://swissvotes.ch/vote/369.00)** Öffne die Parolen zur Vorlage 369. Vergleiche die Haltung einer Partei mit dem Ergebnis eines Kantons. Was erfährst du über einzelne Stimmende? [Swissvotes](https://swissvotes.ch/page/dataset) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+- **[Wer war 1991 für die Senkung?](https://swissvotes.ch/vote/369.00)** Suche bei Vorlage 369 die Empfehlung einer Partei und das Ergebnis eines Kantons. Kannst du daran erkennen, wie die einzelnen Parteimitglieder gestimmt haben? [Swissvotes](https://swissvotes.ch/page/dataset) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Einstieg bis 12 Jahre · Suche das Datum der Abstimmung. Wie alt musste man vorher sein und wie alt danach?
 - **[Gab es deine Gemeinde damals schon?](https://www.agvchapp.bfs.admin.ch/de/home)** Vergleiche deine Gemeinde am 3. März 1991 mit heute. Was würde eine Fusion für den Vergleich der Stimmen bedeuten? Gemeindeverzeichnis des BFS · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Einstieg bis 12 Jahre · Suche deine Gemeinde. Wie hiess sie 1991? Lass dir beim Vergleichen der beiden Jahre helfen.
+  - Einstieg bis 12 Jahre · Suche deine Gemeinde im Verzeichnis. Gab es sie 1991 unter demselben Namen? Wenn ihr keinen Treffer findet, schaut gemeinsam bei den Änderungen nach.
 
 ## Geldstrafe
 
@@ -75,9 +88,9 @@ Wie hoch soll die Geldstrafe sein?
 ### Selbst weiterforschen
 
 - **[Wie hoch sind Tagessätze und Bussen?](https://statistik.admin.ch/de/asset/36532543)** Wähle in der BFS-Tabelle ein Jahr. Welche Beträge gehören zu einem einzelnen Tagessatz einer Geldstrafe, welche zu einer Busse? Erkläre den Unterschied. [Datenportal des BFS](https://data.bfs.admin.ch/) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Einstieg bis 12 Jahre · Finde mit Hilfe die Überschrift der Tabelle. Zeige einen Tagessatz und einen Bussenbetrag. Was ist der Unterschied?
+  - Einstieg bis 12 Jahre · Schaut zusammen in die Tabelle. Findet ihr einen Betrag für einen einzelnen Tagessatz und einen für eine ganze Busse? Worauf bezieht sich jede Zahl?
 - **[Was bleibt zum Leben übrig?](https://opencaselaw.ch/search/?q=Tagessatz+Existenzminimum)** Finde ein Urteil zu Tagessätzen. Markiere eine Ausgabe der verurteilten Person, die das Gericht bei seiner Rechnung berücksichtigt. [OpenCaseLaw](https://opencaselaw.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Einstieg bis 12 Jahre · Wählt zusammen ein Urteil. Welche Ausgabe muss die Person jeden Monat bezahlen?
+  - Einstieg bis 12 Jahre · Öffnet gemeinsam ein Urteil über eine Geldstrafe. Welche Angabe zum Geld der verurteilten Person hat das Gericht für den Tagessatz verwendet?
 
 ## Protest
 
@@ -152,7 +165,7 @@ Wie lang ist ein Arbeitstag?
 - **[Wie lange darf die Schicht dauern?](https://www.seco.admin.ch/de/wegleitung-argv-5)** Lies die Wegleitung zu Art. 11. Plane einen Ferientag für eine schulpflichtige Person von 14 Jahren mit Beginn, Pause und Ende. Zeige die Stelle, auf die du dich stützt. [Wegleitungen des SECO](https://www.seco.admin.ch/de/wegleitungen) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Einstieg bis 12 Jahre · Öffne mit jemandem die Wegleitung zu Art. 11. Wann kann Noas Arbeit beginnen und wann muss sie enden?
 - **[Für wen gilt ein Arbeitsvertrag der Branche?](https://www.seco.admin.ch/de/gesamtarbeitsvertraege)** Wähle einen allgemeinverbindlichen Gesamtarbeitsvertrag. Lies seinen Geltungsbereich. Woran würdest du erkennen, ob er eine Ferienaushilfe erfasst? Gesamtarbeitsverträge beim SECO · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Einstieg bis 12 Jahre · Wähle mit jemandem einen Vertrag für einen Beruf. Für wen gilt er?
+  - Einstieg bis 12 Jahre · Wählt mit einer erwachsenen Person einen Gesamtarbeitsvertrag. Solche Verträge legen Arbeitsbedingungen für bestimmte Betriebe und Beschäftigte fest. Welchen Beruf findet ihr im Titel?
 
 ## Einbürgerung
 
@@ -168,7 +181,7 @@ Wer erfährt die Gründe?
 ### Selbst weiterforschen
 
 - **[Was zählt die Einbürgerungsstatistik?](https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-0103030100_101/px-x-0103030100_101/px-x-0103030100_101.px/)** Wähle einen Kanton und zwei Jahre. Vergleiche die ordentlichen Einbürgerungen. Kann die Tabelle erklären, weshalb ein einzelnes Gesuch abgelehnt wurde? [BFS STAT-TAB](https://www.pxweb.bfs.admin.ch/pxweb/de/) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Einstieg bis 12 Jahre · Wählt in der Tabelle euren Kanton und ein Jahr. Was könnt ihr zählen? Was erfahrt ihr über eine einzelne Person?
+  - Einstieg bis 12 Jahre · Wähle mit jemandem einen Kanton und ein Jahr. Wie viele Menschen wurden ordentlich eingebürgert? Verrät die Zahl, warum ein bestimmtes Gesuch abgelehnt wurde?
 - **[Wie wird eine Ablehnung begründet?](https://www.sem.admin.ch/de/v-buergerrecht)** Öffne im Handbuch das Kapitel zur ordentlichen Einbürgerung. Suche «Ablehnung» und vergleiche das Verfahren mit dem Bundesgerichtsurteil. [Weisungen des SEM](https://www.sem.admin.ch/de/weisungen-und-kreisschreiben) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Einstieg bis 12 Jahre · Sucht im Handbuch gemeinsam nach «Ablehnung». Wem muss die Behörde ihre Gründe erklären?
 
@@ -187,7 +200,7 @@ Was bleibt im Bach?
 ### Selbst weiterforschen
 
 - **[Wie viel Wasser fliesst heute durch Basel?](https://www.hydrodaten.admin.ch/de/seen-und-fluesse/stationen-und-daten/2289)** Lies an der Station Rheinhalle den Abfluss mit Uhrzeit und Einheit ab. Rechne in Liter pro Sekunde um. Was müsstest du über den Bach im Fall zusätzlich wissen? [Hydrodaten des BAFU](https://www.hydrodaten.admin.ch/de/aktuelle-lage) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Einstieg bis 12 Jahre · Suche an der Station den Abfluss. Wie viel Wasser fliesst pro Sekunde vorbei? Schreibe die Einheit dazu.
+  - Einstieg bis 12 Jahre · Sucht an der Station die Zahl zum Abfluss. Schreibt die Uhrzeit und die Einheit ab. Steht dort l/s für Liter pro Sekunde oder m³/s für Kubikmeter pro Sekunde?
 - **[Worüber wurde 1992 abgestimmt?](https://swissvotes.ch/vote/377.00)** Vergleiche den Abstimmungstext mit einem Argument aus dem Abstimmungsbüchlein. Welche Aussage zum Restwasser kannst du im Gesetz tatsächlich wiederfinden? [Swissvotes](https://swissvotes.ch/page/dataset) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Einstieg bis 12 Jahre · Suche im Abstimmungsbüchlein von 1992 ein Argument für das Gesetz. Was wollte es schützen?
 
@@ -205,7 +218,7 @@ Wofür reicht unser Geld?
 
 - **[Wie unterscheiden sich die Quartiere?](https://www.lausanne.ch/dam/jcr%3A77dbce1e-9ba0-4c3c-aef1-ef00a5422c85/aper%C3%A7u-demographique-des-quartiers-lausannois-donnees-2022.pdf)** Vergleiche im französischen Quartierporträt die Altersverteilung zweier Quartiere. Was müsstest du die Menschen dort fragen, bevor du das Geld verteilst? [Statistik der Stadt Lausanne (französisch)](https://www.lausanne.ch/officiel/statistique.html) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Einstieg bis 12 Jahre · Betrachtet zwei Quartiere im französischen Bericht. Wo wohnen mehr Kinder? Welche Frage würdet ihr ihnen stellen?
-- **[Wofür geben Gemeinden Geld aus?](https://www.efv.admin.ch/de/finanzstatistik-daten)** Wähle in der Finanzstatistik die Gemeinden und ein Rechnungsjahr. Welche Ausgaben zählen dort dazu? Welche davon stehen beim Lausanner Quartierbudget überhaupt zur Wahl? [Eidgenössische Finanzverwaltung](https://www.efv.admin.ch/de/finanzstatistik-daten) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+- **[Wofür geben Gemeinden Geld aus?](https://www.efv.admin.ch/de/finanzstatistik-daten)** Wähle in der Finanzstatistik die Gemeinden und ein Rechnungsjahr. Suche einen Ausgabenbereich. Welche deiner Projektideen würde dazu passen? Was bezahlt die Gemeinde dort ohnehin? [Eidgenössische Finanzverwaltung](https://www.efv.admin.ch/de/finanzstatistik-daten) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Einstieg bis 12 Jahre · Sucht zusammen eine Ausgabe von Gemeinden. Wofür braucht eine Gemeinde dieses Geld?
 
 ## Wasserqualität
@@ -224,7 +237,7 @@ Was verrät die trübe Probe?
 - **[Wo misst der Bund die Trübung?](https://www.hydrodaten.admin.ch/de/seen-und-fluesse/messstationen-truebung)** Wähle auf der Karte eine Station. Lies, wie das BAFU Trübungswerte und Schwebstoffproben vergleicht. Warum misst die Fachstelle beides? [Hydrodaten des BAFU](https://www.hydrodaten.admin.ch/de/aktuelle-lage) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Einstieg bis 12 Jahre · Finde eine Messstation auf der Karte. Wie heisst ihr Fluss? Was wird dort gemessen?
 - **[Was liegt oberhalb der Messstelle?](https://map.geo.admin.ch/#/map?lang=de&center=2766756,1250605&z=7)** Die Karte öffnet bei Diepoldsau. Folge dem Rhein flussaufwärts. Wo würdest du eine Vergleichsmessung machen? Begründe den Ort. [Geoportal des Bundes](https://www.geo.admin.ch/de/home.html) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Einstieg bis 12 Jahre · Suche den Rhein auf der Karte. Zeige zwei Stellen, an denen du die Trübung vergleichen würdest.
+  - Einstieg bis 12 Jahre · Suche mit jemandem Diepoldsau am Rhein. Zeige zwei Stellen, an denen du das Wasser vergleichen möchtest.
 
 ## Lehrstellenfilter
 
@@ -240,13 +253,13 @@ Wer liest die Bewerbung?
 ### Selbst weiterforschen
 
 - **[Was darf die betroffene Person verlangen?](https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_21)** Lies Abs. 1 und 2. Welche Voraussetzungen lösen die Rechte aus? Vergleiche die beiden Situationen aus dem Gedankenexperiment mit dem Gesetz. [Fedlex](https://www.fedlex.admin.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Einstieg bis 12 Jahre · Lies Abs. 2 mit jemandem. Wer kann verlangen, dass ein Mensch den Entscheid prüft?
+  - Einstieg bis 12 Jahre · Lies den zweiten Absatz mit jemandem. Was kann eine Person tun, wenn sie meint, das Programm habe etwas Wichtiges übersehen?
 - **[Wie prüft man eine Software mit Beispielen?](https://github.com/JoelNiklaus/SwissLegalEvals)** Schau dir eine Prüfaufgabe von SwissLegalEvals an. Entwirf nach dem gleichen Muster zwei fiktive Testfälle für deine App. Welcher Fehler würde trotz beider Tests verborgen bleiben? SwissLegalEvals (englisch) · [KI in der Schweiz](https://github.com/rnckp/awesome-ai-switzerland)
-  - Einstieg bis 12 Jahre · Denke dir zwei erfundene Dossiers aus. In einem bittet jemand um Prüfung, im anderen nicht. Wie soll deine App antworten? Vergleiche mit einem Test des Projekts.
+  - Einstieg bis 12 Jahre · Wählt drei Prüfungen und für beide Testfälle die Losnummer 8. Nur im zweiten Fall bittet die Person um eine Prüfung. Was soll die App jeweils antworten? Probiert es aus.
 
 ## Sprachmodelle in der Regelwerkstatt
 
 - **[Woraus lernt Apertus?](https://github.com/swiss-ai/apertus-data-transparency)** Öffne auf GitHub die Tabelle «Apertus dataset repository.tsv». Wähle eine Zeile mit «text» in der Spalte «modalities». Folge dem Link unter «url». Wer stellt diese Texte bereit? Welche Sprachen findest du? Wessen Sicht könnte in einem Text über euren Fall fehlen? Swiss AI Initiative (englisch) · [KI in der Schweiz](https://github.com/rnckp/awesome-ai-switzerland)
-  - Einstieg bis 12 Jahre · Öffnet die englische Liste gemeinsam. Von wem stammt ein Eintrag? Was würdet ihr über die Texte gerne wissen?
+  - Einstieg bis 12 Jahre · Apertus ist ein Sprachmodell aus der Schweiz. Öffne die englische Tabelle mit jemandem, der dir beim Lesen hilft. Wähle einen Eintrag. Wer hat die Texte bereitgestellt?
 - **[Woran erkennt man eine gute Antwort?](https://github.com/JoelNiklaus/SwissLegalEvals)** Schau dir bei SwissLegalEvals eine Aufgabe und ihre Bewertung an. Entwirf für deine eigene Regel einen Test, den sie bestehen könnte, obwohl ihr Ergebnis jemandem unfair erscheint. SwissLegalEvals (englisch) · [KI in der Schweiz](https://github.com/rnckp/awesome-ai-switzerland)
-  - Einstieg bis 12 Jahre · Denkt euch einen Test für eure App aus. Kann sie ihn bestehen, obwohl ihr Entscheid für jemanden unfair ist? Schaut danach gemeinsam an, wie das Projekt Tests beschreibt.
+  - Einstieg bis 12 Jahre · Denkt euch ein Beispiel für eure Regel aus. Welche Antwort erwartet ihr? Probiert es aus. Könnte die App genau diese Antwort geben und trotzdem jemanden unfair behandeln?

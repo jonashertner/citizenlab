@@ -600,6 +600,10 @@ dialog select {
 .source-grid h3 {
   margin: 8px 0;
 }
+.source-grid #law-citation {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
 .vrow {
   margin: 8px 0;
   font-size: 12px;
@@ -821,6 +825,19 @@ dialog form > p,
   margin-top: 5px;
   accent-color: var(--red);
 }
+#voice { width: min(42rem, calc(100% - 1.5rem)); }
+#voice-offline:not([hidden]) { border-inline-start: 3px solid var(--blue); padding-inline-start: .8rem; }
+#debate-case { margin-block: .7rem .3rem; color: var(--blue); }
+#debate-how summary { cursor: pointer; font-weight: 650; }
+#voice .debate-steps {
+  padding-inline-start: 1.5rem;
+  margin-block: 1rem 1.4rem;
+}
+#voice .debate-steps li { margin-block: .45rem; padding-inline-start: .25rem; }
+#voice .debate-steps li::marker { color: var(--blue); font-weight: 700; }
+#voice-form h3 { font: 650 1rem/1.35 var(--sans); margin-bottom: .35rem; }
+#voice-form h3 + p { margin-top: 0; }
+#voice-stop { margin-bottom: 1rem; }
 #voice-state:not(:empty) {
   padding-top: 16px;
   margin-bottom: 12px;
@@ -1024,7 +1041,7 @@ dialog form > p,
 }
 @page {
   size: A4;
-  margin: 14mm 17mm;
+  margin: 12mm 15mm;
 }
 @media print {
   html,
@@ -1067,8 +1084,8 @@ dialog form > p,
   }
   .print-sheet section {
     border-top: 0.8pt solid #222;
-    padding-top: 3mm;
-    margin-top: 4mm;
+    padding-top: 2.4mm;
+    margin-top: 3mm;
     break-inside: avoid;
   }
   .print-sheet h2 {
@@ -1102,7 +1119,7 @@ dialog form > p,
     print-color-adjust: exact;
   }
   .print-foot {
-    margin-top: 6mm;
+    margin-top: 4mm;
     gap: 3mm;
     border: 0;
   }
@@ -2095,6 +2112,17 @@ figcaption,
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1px 13px;
     padding-top: 9px;
+  }
+  .nav-tools #worksheet-pack {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 2px;
+  }
+  #pack-profile {
+    font-size: 12px;
+    font-weight: 450;
+    color: var(--muted);
   }
   .nav-tools button,
   .nav-tools a {

@@ -1,7 +1,6 @@
-import titles from "./titles.json" with { type: "json" };
+import debate from "./debate.json" with { type: "json" };
 
 const origins = new Set(["https://citizenlab.ch", "https://www.citizenlab.ch"]);
-const languages = { de: "Schweizer Hochdeutsch", fr: "Französisch", it: "Italienisch", rm: "Rumantsch Grischun", en: "Englisch" };
 const provider = "https://api.openai.com/v1/realtime/client_secrets";
 
 export async function handle(request, send = fetch) {
@@ -20,7 +19,7 @@ export async function handle(request, send = fetch) {
   }
   if (url.protocol !== "https:") return json({ error: "https_required" }, 400);
   if (url.pathname === "/health" && request.method === "GET")
-    return json({ service: "citizenlab-voice", cases: titles.de.length, languages: Object.keys(titles) });
+    return json({ service: "citizenlab-voice", cases: debate.cases.de.length, languages: Object.keys(debate.cases), ageRange: [16, 18] });
   if (url.pathname !== "/api/realtime/session")
     return json({ error: "not_found" }, 404);
   if (!origins.has(origin)) return json({ error: "origin" }, 403);
@@ -37,15 +36,17 @@ export async function handle(request, send = fetch) {
   if (request.method !== "POST") return json({ error: "method" }, 405);
   if (request.headers.get("X-Gerecht-Voice") !== "1")
     return json({ error: "request" }, 400);
+  if (!["16", "17", "18"].includes(url.searchParams.get("age")))
+    return json({ error: "voice_age" }, 403);
   const selected = url.searchParams.get("dossier");
   if (
     !selected ||
     !/^\d{1,2}$/.test(selected) ||
-    Number(selected) >= titles.de.length
+    Number(selected) >= debate.cases.de.length
   )
     return json({ error: "dossier" }, 400);
   const lang = url.searchParams.get("lang") ?? "de";
-  if (!Object.hasOwn(languages, lang)) return json({ error: "language" }, 400);
+  if (!Object.hasOwn(debate.cases, lang)) return json({ error: "language" }, 400);
   const authorization = request.headers.get("Authorization") || "";
   if (!/^Bearer [A-Za-z0-9._-]{6,512}$/.test(authorization))
     return json({ error: "key_required" }, 401);
@@ -64,10 +65,7 @@ export async function handle(request, send = fetch) {
           type: "realtime",
           model: "gpt-realtime",
           audio: { output: { voice: "marin" } },
-          instructions:
-            "Du führst mit einer erwachsenen Person ein kurzes Schweizer Unterrichtsgespräch zum erfundenen Fall «" +
-            titles[lang][Number(selected)] +
-            "». Stelle nach jedem Beitrag genau eine offene, faire Gegenfrage auf " + languages[lang] + ". Frage nach einer konkreten Folge für eine andere Person. Frage nie nach persönlichen Daten. Verzichte auf politische Überzeugungsversuche und Noten. Erfinde keine Gesetze, Urteile oder Messwerte.",
+          instructions: debate.method + "\n" + debate.cases[lang][Number(selected)],
         },
       }),
     });

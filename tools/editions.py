@@ -25,7 +25,7 @@ SOURCE_NOTE = {
     'de': 'Ein Sprachkürzel zeigt, in welcher Sprache sich eine anderssprachige Quelle öffnet.',
     'fr': 'Un sigle indique la langue du document quand la source s’ouvre dans une autre langue.',
     'it': 'Se una fonte si apre in un’altra lingua, la sigla indica la lingua del documento.',
-    'rm': 'Sche la funtauna sa avra en in’autra lingua, stat la scursanida da la lingua sper il link.',
+    'rm': 'Ina scursanida sper il link inditgescha sche la funtauna s’avra en in’autra lingua. Per las leschas federalas fan las versiuns tudestga, franzosa e taliana fe.',
     'en': 'A language code beside a link tells you when a source opens in another language. English translations on Fedlex are for information. The German, French and Italian versions are authoritative.',
 }
 
@@ -136,8 +136,10 @@ def translated_interface(template, program):
     body = template.split('<body>',1)[1].split(delimiter,1)[0]
     links = []
     for lang, name in NAMES.items():
-        path = 'arbeitsblaetter.pdf' if lang == 'de' else f'arbeitsblaetter-{lang}.pdf'
-        links.append(f'<li lang="{lang}"><a href="https://citizenlab.ch/{path}">{BRANDS[lang]} · {name} · {WORKSHEETS[lang]} (PDF)</a></li>')
+        base = 'arbeitsblaetter' if lang == 'de' else f'arbeitsblaetter-{lang}'
+        tiers = [('8–9', '-8-9'), ('10–12', ''), ('13–15', '-13-15'), ('16–18', '-16-18')]
+        downloads = ' · '.join(f'<a href="https://citizenlab.ch/{base}{suffix}.pdf">{label}</a>' for label, suffix in tiers)
+        links.append(f'<li lang="{lang}">{BRANDS[lang]} · {name} · {WORKSHEETS[lang]} (PDF): {downloads}</li>')
     fallback = '<noscript><main class="wrap"><h1>Citizenlab</h1><ul>' + ''.join(links) + '</ul></main></noscript>'
     all_bodies = '\n' + fallback + '\n' + '\n'.join(templates) + '\n'
     return template.replace(body, all_bodies), program, messages

@@ -33,10 +33,10 @@ function showThoughtNote() {
   );
   $("thought-jump").hidden = !t.complete || t.choice !== "revise";
   $("thought-open").firstElementChild.textContent = t.complete
-    ? uiText("Gedankenexperiment ansehen")
+    ? (pick.age <= 12 ? uiText("Deinen Vergleich ansehen") : uiText("Gedankenexperiment ansehen"))
     : t.revealed
-      ? uiText("Gedankenexperiment fortsetzen")
-      : uiText("Gedankenexperiment öffnen");
+      ? (pick.age <= 12 ? uiText("Vergleich fortsetzen") : uiText("Gedankenexperiment fortsetzen"))
+      : pick.age <= 12 ? uiText("Zwei Situationen vergleichen") : uiText("Gedankenexperiment öffnen");
 }
 function printThought(t) {
   document
@@ -46,7 +46,7 @@ function printThought(t) {
   text(
     "p-counter",
     t.complete
-      ? uiText(`Mein Grundsatz · ${t.principle} / Mein stärkster Einwand · ${t.counter} / ${judgmentLabels[t.choice]}. ${t.reason}`)
+      ? uiText(`Mein Entscheid in A · ${t.principle} / Mein stärkster Einwand · ${t.counter} / ${judgmentLabels[t.choice]}. ${t.reason}`)
       : "",
   );
 }
@@ -62,17 +62,22 @@ function thoughtStage() {
   text(
     "reason-label",
     t.choice === "open"
-      ? uiText("Welche Tatsache fehlt dir und wie würdest du sie prüfen?")
-      : t.choice === "revise"
-        ? uiText("Welche Änderung folgt aus deinem Einwand?")
-        : uiText("Was gibt für dich den Ausschlag?"),
+      ? uiText("Was müsstest du noch wissen? Wie könntest du es herausfinden?")
+      : t.choice === "revise" ? uiText("Was änderst du an deiner Regel? Warum?")
+      : t.choice === "keep" ? uiText("Warum bleibst du bei deiner Regel?")
+      : uiText("Wähle deine Antwort und begründe sie."),
   );
 }
 $("thought-open").onclick = () => {
   const d = active.dossier,
     t = note().thought;
-  text("thought-case", d.short + uiText(" · Gedankenexperiment"));
+  const comparing = pick.age <= 12;
+  text("thought-case", comparing ? d.short : d.short + uiText(" · Gedankenexperiment"));
+  $("thought").querySelector("[data-close]").setAttribute("aria-label",
+    comparing ? uiText("Vergleich schliessen") : uiText("Gedankenexperiment schliessen"));
   text("thought-proposal", proposalCaption());
+  text("principle-label", learnerPrompt("principle"));
+  text("counter-label", learnerPrompt("objection"));
   for (const key of ["shared", "a", "b", "question"])
     text("thought-" + key, d.thought[key]);
   for (const key of ["principle", "counter", "reason"]) {

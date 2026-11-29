@@ -112,9 +112,12 @@ def voice(temp):
     try:
         binary=temp/'gerecht-test'
         subprocess.run(['make','test-server',f'FIXTURE_PORT={service.server_port}',f'TEST_SERVER={binary}'],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
-        path='/api/realtime/session?dossier=2'
+        base='/api/realtime/session?dossier=2'
+        path=base+'&age=16'
         with server(binary,OPENAI_API_KEY='fixture-server-only') as port:
             headers={'Origin':f'http://127.0.0.1:{port}','X-Gerecht-Voice':'1'}
+            for suffix in ['', '&age=8', '&age=15']:
+                assert request(port,base+suffix,'POST',headers)==(403,{'error':'voice_age'})
             assert request(port,path)[0]==405
             assert request(port,path,'POST',{'X-Gerecht-Voice':'1'})[0]==403
             assert request(port,path,'POST',headers)==(200,{'value':'fixture-ephemeral'})
@@ -122,6 +125,8 @@ def voice(temp):
             for lang,name in zip(('de','fr','it','rm','en'),('Schweizer Hochdeutsch','Französisch','Italienisch','Rumantsch Grischun','Englisch')):
                 assert request(port,path+'&lang='+lang,'POST',headers)[0]==200
                 assert name in Provider.instructions and titles[lang][2] in Provider.instructions
+                debate=json.loads((ROOT/'cloud/debate.json').read_text())
+                assert Provider.instructions==debate['method']+'\n'+debate['cases'][lang][2]
             with concurrent.futures.ThreadPoolExecutor() as pool:
                 waiting=pool.submit(request,port,path,'POST',{**headers,'Authorization':'Bearer fixture-client-only'})
                 assert Provider.entered.wait(3)

@@ -19,8 +19,8 @@ typedef struct {
     uint64_t owner;
     int status;
     size_t received;
-    const char *language;
-    char key[KEY_CAP], title[256], response[TOKEN_CAP];
+    const char *payload; /* Compiled classroom content with static lifetime. */
+    char key[KEY_CAP], response[TOKEN_CAP];
 } voice_job;
 static voice_job jobs[WORKERS];
 static int notice[2];
@@ -55,28 +55,9 @@ static void exchange(voice_job *j) {
     clear_bytes(auth, sizeof(auth));
     clear_bytes(j->key, sizeof(j->key));
     if (with_auth) {
-        /* Titles come from the compiled curriculum. Escape JSON metacharacters. */
-        char title[512];
-        size_t n = 0;
-        for (const char *c = j->title; *c; ++c) {
-            if (*c == '"' || *c == '\\')
-                title[n++] = '\\';
-            title[n++] = *c;
-        }
-        title[n] = '\0';
-        char payload[1536];
-        snprintf(payload, sizeof(payload),
-                 "{\"expires_after\":{\"anchor\":\"created_at\",\"seconds\":60},\"session\":{"
-                 "\"type\":\"realtime\",\"model\":\"gpt-realtime\",\"audio\":{\"output\":{"
-                 "\"voice\":\"marin\"}},\"instructions\":\"Du führst mit einer erwachsenen Person "
-                 "ein kurzes Schweizer Unterrichtsgespräch zum erfundenen Fall «%s». Stelle nach "
-                 "jedem Beitrag genau eine offene, faire Gegenfrage auf %s. Frage nach einer "
-                 "konkreten Folge für eine andere Person. Frage nie nach persönlichen Daten. Verzichte auf politische "
-                 "Überzeugungsversuche und Noten. Erfinde keine Gesetze, Urteile oder Messwerte.\"}}",
-                 title, j->language);
         curl_easy_setopt(curl, CURLOPT_URL, GERECHT_TOKEN_URL);
         curl_easy_setopt(curl, CURLOPT_HTTPHEADER, with_auth);
-        curl_easy_setopt(curl, CURLOPT_POSTFIELDS, payload);
+        curl_easy_setopt(curl, CURLOPT_POSTFIELDS, j->payload);
         curl_easy_setopt(curl, CURLOPT_WRITEFUNCTION, append_response);
         curl_easy_setopt(curl, CURLOPT_WRITEDATA, j);
         curl_easy_setopt(curl, CURLOPT_NOSIGNAL, 1L);
@@ -141,7 +122,7 @@ int voice_open(void) {
     }
     return notice[0];
 }
-int voice_submit(uint64_t owner, const char *key, const char *title, const char *language) {
+int voice_submit(uint64_t owner, const char *key, const char *payload) {
     int accepted = 0;
     pthread_mutex_lock(&mutex);
     for (size_t i = 0; i < WORKERS; ++i) {
@@ -149,10 +130,9 @@ int voice_submit(uint64_t owner, const char *key, const char *title, const char 
         if (j->phase != IDLE)
             continue;
         j->owner = owner;
-        j->language = language;
+        j->payload = payload;
         j->phase = QUEUED;
         snprintf(j->key, sizeof(j->key), "%s", key);
-        snprintf(j->title, sizeof(j->title), "%s", title);
         accepted = 1;
         pthread_cond_signal(&pending);
         break;

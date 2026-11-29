@@ -15,7 +15,7 @@ const ruleOperators = new Map([
 ]);
 function readRule(source, names, expected = "boolean") {
   if (source.length > 220)
-    throw Error(uiText("Kürze deinen Ausdruck auf 220 Zeichen."));
+    throw Error(uiText("Deine Regel darf höchstens 220 Zeichen haben. Kürze den Code."));
   const tokens =
     source.match(
       /!==|===|>=|<=|&&|\|\||[a-zA-Z_][a-zA-Z0-9_]*|\d+(?:\.\d+)?|[^\s]/g,
@@ -52,7 +52,7 @@ function readRule(source, names, expected = "boolean") {
       throw Error(
         uiText(`Unbekannter Name «${token}». Die erlaubten Namen findest du unter «Was bedeuten die Zeichen?».`),
       );
-    throw Error(uiText("Hier fehlt eine Zahl, eine Eingabe oder eine Klammer."));
+    throw Error(uiText("Hier fehlt eine Zahl, ein Name aus der Liste oder eine Klammer."));
   }
   function expression(level) {
     let left = primary();
@@ -79,8 +79,8 @@ function readRule(source, names, expected = "boolean") {
   if (pos !== tokens.length)
     throw Error(
       tokens[pos] === "="
-        ? uiText("Für Gleichheit schreibe ===.")
-        : uiText(`Prüfe die Eingabe «${tokens[pos]}». Die erlaubten Zeichen stehen unter «Was bedeuten die Zeichen?».`),
+        ? uiText("Mit === prüfst du, ob zwei Zahlen gleich sind.")
+        : uiText(`Prüfe die Stelle mit «${tokens[pos]}» im Code. Die erlaubten Zeichen findest du unter «Was bedeuten die Zeichen?».`),
     );
   if (tree.type !== expected)
     throw Error(

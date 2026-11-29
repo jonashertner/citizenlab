@@ -37,14 +37,14 @@
           ><a href="#quellen">Quellen</a><a href="#werkstatt">Werkstatt</a
           ><button
             type="button"
-            id="voice-top"
+            id="voice-top" data-live-debate hidden
             aria-haspopup="dialog"
-            aria-label="Sprachcoach"
+            aria-label="Sokratisches Streitgespräch öffnen"
           >
             <svg aria-hidden="true" viewBox="0 0 24 24">
               <rect x="9" y="3" width="6" height="12" rx="3" />
               <path d="M5 11a7 7 0 0 0 14 0M12 18v3m-3 0h6" /></svg
-            ><span>Sprachcoach</span>
+            ><span>Debatte</span>
           </button>
         </nav>
         <button
@@ -91,6 +91,7 @@
         <button
           class="context"
           id="profile-open"
+          title="Gemeinde und Alter im Planspiel wählen"
           type="button"
           aria-haspopup="dialog"
         >
@@ -112,7 +113,7 @@
           <h1 id="title" tabindex="-1">Wem gehört der Abend?</h1>
           <p id="story"></p>
           <p class="fiction-note">
-            Fall und Rollen sind für den Unterricht erfunden.
+            Die Geschichte und die Rollen sind erfunden. In den Quellen liest du, was in der Schweiz tatsächlich entschieden wurde.
           </p>
           <a class="action" href="#regel"
             >Meine Regel setzen
@@ -133,7 +134,7 @@
           <span class="num">01</span>
           <div>
             <h2>Deine Regel</h2>
-            <p>Entscheide zuerst, bevor du weisst, welche Rolle du bekommst.</p>
+            <p id="rule-guide"></p>
           </div>
         </div>
         <div class="rule-box">
@@ -153,7 +154,7 @@
             <div class="option-grid" id="choice-options"></div>
           </fieldset>
           <button type="button" class="confirm-value" id="use-default">
-            Startwert als meine Regel wählen
+            Diesen Wert als meine Regel wählen
           </button>
           <p id="model-result" class="model" hidden></p>
         </div>
@@ -163,7 +164,7 @@
           <span class="num">02</span>
           <div>
             <h2>Rollentausch</h2>
-            <p>Wie fühlt sich deine Regel auf der anderen Seite an?</p>
+            <p>Lies die Rolle. Was ändert deine Regel für diese Person?</p>
           </div>
         </div>
         <div class="perspectives">
@@ -198,10 +199,7 @@
           <span class="num">03</span>
           <div>
             <h2>Dein Argument</h2>
-            <p>
-              Schreib einen Satz. Du bekommst eine Gegenfrage für die
-              Diskussion.
-            </p>
+            <p id="argument-guide"></p>
           </div>
         </div>
         <div class="argument">
@@ -230,13 +228,13 @@
               Frage vorlesen
             </button>
           </div>
-          <div class="voice-line">
+          <div class="voice-line" data-live-debate hidden>
             <button type="button" id="voice-open" aria-haspopup="dialog">
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <rect x="9" y="3" width="6" height="12" rx="3" />
                 <path d="M5 11a7 7 0 0 0 14 0M12 18v3m-3 0h6" /></svg
-              >Sprachcoach für Erwachsene</button
-            ><span>Mit eigenem OpenAI-API-Schlüssel</span>
+              >Mit der KI diskutieren</button
+            ><span>16–18 Jahre · bis zu 5 Minuten. Vertritt deine Regel im Gespräch. Die KI fragt nach und bringt einen Einwand aus einer anderen Sicht.</span>
           </div>
           <p id="local-status" role="status"></p>
         </div>
@@ -245,11 +243,8 @@
         <div class="evidence-head">
           <span class="num">04</span>
           <div>
-            <h2>Was sagt die Schweiz?</h2>
-            <p>
-              Prüfe an Gesetzen, Urteilen oder politischen Entscheiden, wie dein
-              Vorschlag zur Praxis passt.
-            </p>
+            <h2>Was zeigen die Quellen?</h2>
+            <p id="source-guide"></p>
           </div>
         </div>
         <div class="source-grid">
@@ -271,10 +266,11 @@
               <p id="side-b"></p>
             </details>
           </article>
-          <article>
+          <article id="law-card">
             <div class="smallcap" id="law-type">Rechtsprechung</div>
             <h3 id="docket"></h3>
             <p id="law-text"></p>
+            <p id="law-citation" hidden></p>
             <div id="law-source" class="sourcelink"></div>
           </article>
         </div>
@@ -313,8 +309,7 @@
           <div>
             <h2>Deine Regel als App</h2>
             <p>
-              Programmiert zu zweit eine Regel. Findet eine Situation, in der
-              zwei Regeln verschiedene Antworten geben. Welche Antwort findet ihr gerecht?
+              Programmiert zu zweit eine Regel. Probiert eure Regel und eine Startregel mit denselben Zahlen aus. Geben sie verschiedene Antworten? Welche Antwort findet ihr gerecht?
             </p>
           </div>
         </div>
@@ -336,10 +331,7 @@
       <section id="abschluss" class="finish">
         <div>
           <h2>Bleibst du bei deiner Regel?</h2>
-          <p id="comparison">
-            Besprecht die Gegenfrage zu dritt und haltet euren gemeinsamen
-            Entscheid fest.
-          </p>
+          <p id="comparison"></p>
         </div>
         <div class="finish-actions">
           <a class="outline" href="#regel">Regel überdenken</a
@@ -402,12 +394,14 @@
             Fallbibliothek
           </button>
           <button type="button" data-nav-tool="profile-open">Lernprofil</button>
-          <button type="button" data-nav-tool="voice-top">Sprachcoach</button>
+          <button type="button" data-nav-tool="voice-top" data-live-debate hidden>Sokratisches Streitgespräch</button>
           <a
+            id="worksheet-pack"
             href="https://citizenlab.ch/arbeitsblaetter.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            >12 Arbeitsblätter (PDF)</a
+            ><span id="pack-label">12 Arbeitsblätter (PDF)</span
+            ><small id="pack-profile"></small></a
           >
         </div>
         <!--__MENU_LANGUAGE__-->
@@ -442,16 +436,14 @@
           </article>
         </div>
         <form id="thought-form">
-          <label for="principle"
-            >Welcher Grund leitet dich in Situation A?</label
+          <label for="principle" id="principle-label"></label
           ><textarea id="principle" maxlength="150" rows="2" required></textarea
           ><button type="button" class="action" id="reveal">
             Situation B aufdecken <span class="arrow" aria-hidden="true"></span>
           </button>
           <div id="reconsider" hidden>
             <h3 id="thought-question"></h3>
-            <label for="counter"
-              >Was ist der stärkste Einwand gegen deinen Grund?</label
+            <label for="counter" id="counter-label"></label
             ><textarea
               id="counter"
               maxlength="150"
@@ -459,7 +451,7 @@
               placeholder="Jemand mit einer anderen Sicht könnte sagen, dass …"
             ></textarea>
             <fieldset>
-              <legend>Was folgt für dein Urteil?</legend>
+              <legend>Wie entscheidest du jetzt?</legend>
               <div class="judgment">
                 <label
                   ><input type="radio" name="judgment" value="keep" />Ich bleibe
@@ -473,8 +465,7 @@
                 >
               </div>
             </fieldset>
-            <label for="reason" id="reason-label"
-              >Was gibt für dich den Ausschlag?</label
+            <label for="reason" id="reason-label"></label
             ><textarea id="reason" maxlength="150" rows="2"></textarea
             ><button type="submit" class="action">
               Im Arbeitsblatt festhalten
@@ -513,16 +504,14 @@
           <button id="edit-view" type="button" aria-pressed="true">
             Programmieren</button
           ><button id="test-view" type="button" aria-pressed="false">
-            Gegenprobe</button
+            Vorhersagen</button
           ><button id="own-view" type="button" aria-pressed="false">
             Eigener Prüffall
           </button>
         </div>
         <section id="work-edit">
-          <label for="work-code">Dein JavaScript-Ausdruck</label>
-          <p class="work-hint" id="work-guide">
-            Wähle einen Startpunkt oder ändere den Code selbst.
-          </p>
+          <label for="work-code">Deine Regel in JavaScript</label>
+          <p class="work-hint" id="work-guide"></p>
           <div id="work-seeds" class="work-seeds"></div>
           <textarea
             id="work-code"
@@ -536,6 +525,7 @@
           <p id="work-error" role="status"></p>
           <details class="work-help">
             <summary>Was bedeuten die Zeichen?</summary>
+            <p>Bei 3 &lt; 3 lautet die Antwort Nein. Bei 3 &lt;= 3 lautet sie Ja, weil hier auch gleiche Zahlen zählen.</p>
             <p>
               <code>&lt;</code> kleiner, <code>&lt;=</code> kleiner oder gleich,
               <code>&gt;</code> grösser, <code>&gt;=</code> grösser oder gleich,
@@ -544,6 +534,7 @@
               <code>||</code> genügt eine. Rechnen kannst du mit <code>+</code>,
               <code>-</code> und <code>*</code>.
             </p>
+            <p>Die Namen im Code bleiben in allen Sprachen gleich. Hier siehst du, was sie in diesem Fall bedeuten.</p>
             <div id="work-variables"></div>
           </details>
           <div class="work-preview">
@@ -554,14 +545,13 @@
             </div>
           </div>
           <button id="start-trials" class="action" type="button">
-            Zur Gegenprobe <span class="arrow" aria-hidden="true"></span>
+            Zu den Vorhersagen <span class="arrow" aria-hidden="true"></span>
           </button>
         </section>
         <section id="work-tests" hidden>
           <h4>Was wird deine App antworten?</h4>
           <p class="work-hint">
-            Sage für jede Situation Ja oder Nein voraus. Vergleiche danach deine
-            Vermutung mit der Antwort des Codes.
+            Lies die Frage deiner App. Was wird der Code in jeder der drei Situationen antworten? Wähle jeweils Ja oder Nein und prüfe dann deine Vorhersagen.
           </p>
           <div id="trials"></div>
           <button class="action" id="run-trials" type="button">
@@ -573,12 +563,10 @@
         <section id="work-own" hidden>
           <h4 tabindex="-1">Dein eigener Prüffall</h4>
           <p class="work-hint">
-            Gib erfundene Zahlen ein. Entscheide dann, welche Antwort du gerecht
-            fändest. Dein Prüffall bleibt erhalten, wenn du den Code oder deinen
-            Vorschlag änderst.
+            Gib erfundene Zahlen ein. Wähle die Antwort, die du gerecht fändest. Vergleiche sie mit den Antworten deines Codes und der Startregel. Dein gespeichertes Beispiel kannst du nach einer Änderung am Code wieder testen.
           </p>
           <button class="outline" id="find-difference" type="button">
-            Fall suchen, in dem die Regeln verschiedene Antworten geben
+            Beispiel suchen, bei dem mein Code und die Startregel verschiedene Antworten geben
           </button>
           <p id="find-status" class="work-hint" role="status"></p>
           <form id="own-form">
@@ -613,9 +601,7 @@
         <details id="ai-sources" class="further">
           <summary>Wie prüft man eine KI?</summary>
           <p class="research-intro">
-            Bei deiner App kannst du jede Regel im Code nachlesen. Bei einem
-            Sprachmodell lohnt sich ein Blick auf die Daten und die Tests. Wähle
-            einen der beiden Wege.
+            Deine App folgt der Regel, die du geschrieben hast. Ein KI-Sprachmodell lernt aus Beispielen. Schau dir an, mit welchen Texten es gelernt hat. Oder prüfe, wie seine Antworten getestet werden.
           </p>
           <ul id="ai-research-list" class="research-list"></ul>
         </details>
@@ -654,6 +640,7 @@
             ×
           </button>
         </div>
+        <p class="hint">Wähle eine Gemeinde und ein Alter für das Planspiel. Das Alter bestimmt, welche Texte und Aufgaben du siehst.</p>
         <label for="place">Gemeinde</label
         ><input
           id="place"
@@ -675,19 +662,19 @@
     </dialog>
     <dialog id="voice" aria-labelledby="voice-title">
       <div class="dialog-head">
-        <h2 id="voice-title">Live-Sprachcoach</h2>
+        <h2 id="voice-title">Sokratisches Streitgespräch</h2>
         <button
           type="button"
           data-close="voice"
           class="close"
-          aria-label="Sprachcoach schliessen"
+          aria-label="Streitgespräch schliessen"
         >
           ×
         </button>
       </div>
       <div id="voice-offline" hidden>
         <p>
-          Der Sprachcoach braucht Internet. Öffne die
+          Für das Streitgespräch brauchst du Internet. Öffne die
           <a
             href="https://citizenlab.ch/"
             target="_blank"
@@ -698,13 +685,18 @@
           Fall schriftlich bearbeiten.
         </p>
       </div>
+      <p id="debate-case" class="smallcap"></p>
+      <p class="hint" id="debate-intro">Du sprichst mit einer KI von OpenAI über den ausgewählten Fall. Erkläre deine Regel. Die KI stellt eine Gegenfrage. Deine schriftlichen Notizen bleiben auf deinem Gerät.</p>
+      <details id="debate-how"><summary>So läuft das Gespräch</summary>
+      <ol class="debate-steps"><li>Beginne mit deinem Vorschlag und einem Grund. Sprich zum Beispiel so: «Ich würde …, weil …».</li><li>Antworte auf die Gegenfrage. Hält dein Grund auch dann, wenn sich ein Detail ändert? Du kannst der KI widersprechen oder deine Regel ändern.</li><li>Beende das Gespräch jederzeit. Notiere danach den Einwand, der dich am meisten zum Nachdenken gebracht hat.</li></ol></details>
+      <p id="voice-state" role="status" aria-live="polite"></p>
+      <button class="outline" id="voice-stop" type="button" hidden>
+        Gespräch beenden</button
+      >
       <form id="voice-form">
-        <p>
-          Der Sprachcoach ist nur für Erwachsene. Sprich mit deiner eigenen
-          Stimme. Ein Gespräch dauert höchstens fünf Minuten. OpenAI verarbeitet
-          den Ton und rechnet die Nutzung über deinen API-Schlüssel ab.
-        </p>
-        <label for="api-key">Dein OpenAI-API-Schlüssel</label
+        <h3>Vor dem Start</h3>
+        <p id="voice-disclosure">Beim Start fragt dein Browser nach dem Mikrofon. OpenAI verarbeitet deine Stimme und verrechnet die Nutzung dem API-Projekt. Sprich nur über den erfundenen Fall. Nenne keine Namen von echten Personen. Prüfe Tatsachenbehauptungen der KI an den Originalquellen.</p>
+        <label for="api-key">OpenAI-API-Schlüssel des verwendeten Projekts</label
         ><input
           id="api-key"
           name="voice-key"
@@ -719,17 +711,14 @@
           Berechtigung. Das Labor speichert ihn nicht.
         </p>
         <label class="check"
-          ><input type="checkbox" id="adult" required /><span
-            >Ich bin volljährig und verwende meine eigene Stimme.</span
+          ><input type="checkbox" id="voice-consent" required /><span
+            >Ich bin mindestens 16 und darf dieses API-Projekt verwenden. Falls ich unter 18 bin, ist meine erziehungsberechtigte Person mit dem Sprachgespräch einverstanden.</span
           ></label
         ><button class="action" type="submit" id="voice-start">
           Gespräch starten
         </button>
       </form>
-      <p id="voice-state" role="status" aria-live="polite"></p>
-      <button class="outline" id="voice-stop" type="button" hidden>
-        Gespräch beenden</button
-      ><audio id="audio" autoplay></audio>
+      <audio id="audio" autoplay></audio>
     </dialog>
     <section class="print-sheet">
       <div class="print-mast">
@@ -756,13 +745,10 @@
         <h2>3. Unser Entscheid nach der Lektüre <small>20 Minuten</small></h2>
         <p id="p-law"></p>
         <p id="p-source" class="pmeta"></p>
-        <p id="p-verdict">
-          Welche Quelle stützt eure Regel? Was legt das Recht fest, und was
-          lässt es offen? Welcher Einwand bleibt?
-        </p>
+        <p id="p-verdict"></p>
         <div class="lines twice"></div>
       </section>
-      <div class="print-foot">Namen der Gruppe <span></span></div>
+      <div class="print-foot">Unsere Vornamen <span></span></div>
     </section>
     <script type="text/plain" id="student-styles">
       /*__STUDENT__*/

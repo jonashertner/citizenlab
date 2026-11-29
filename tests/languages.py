@@ -23,8 +23,12 @@ def run(browser, url, native):
     p.keyboard.press('Escape')
     for lang in ['fr','rm','en','it','de']:
         p.locator('#edition-language').select_option(lang)
-        p.wait_for_function('tag => document.documentElement.lang === tag', arg=TAGS[lang])
-        if native: p.wait_for_function('online')
+        p.locator(f'html[lang="{TAGS[lang]}"]').wait_for(state='attached')
+        if native:
+            local = 'Lokaler C11-Server'
+            if lang != 'de':
+                local = json.loads((ROOT/f'ui/locales/interface-{lang}.json').read_text())[local]
+            p.locator('#mode').filter(has_text=local).wait_for()
         assert p.locator('#edition-language').input_value() == lang
         brand = BRANDS[lang]
         assert brand in p.title() and p.locator('.brand b').text_content() == brand
@@ -44,15 +48,15 @@ def run(browser, url, native):
         assert legal.get_attribute('hreflang') == ('de' if lang=='rm' else lang), (lang, legal.evaluate('a=>a.outerHTML'))
         p.locator('#nav-open').click()
         pdf = p.locator('#navigation a[href$=".pdf"]').get_attribute('href')
-        assert pdf.endswith('arbeitsblaetter'+('' if lang=='de' else '-'+lang)+'.pdf')
+        assert pdf.endswith('arbeitsblaetter'+('' if lang=='de' else '-'+lang)+'-13-15.pdf')
         p.locator('.chapter-menu a[href="#quellen"]').click()
         assert p.url.endswith('#quellen')
     p.locator('#nav-open').click()
     p.locator('#menu-language').select_option('it')
-    p.wait_for_function("document.documentElement.lang==='it-CH'")
+    p.locator('html[lang="it-CH"]').wait_for(state='attached')
     assert p.url.endswith('#quellen') and p.locator('#argument').input_value() == original
     p.locator('#edition-language').select_option('de')
-    p.wait_for_function("document.documentElement.lang==='de-CH'")
+    p.locator('html[lang="de-CH"]').wait_for(state='attached')
     # An explicit link can override the stored preference without changing it.
     p.goto(url+'?lang=it&dossier=10')
     assert p.locator('#edition-language').input_value()=='it' and p.evaluate('pick.dossier')==10

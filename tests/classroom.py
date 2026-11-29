@@ -65,7 +65,7 @@ def run(browser, tmp):
         pages = PdfReader(pdf).pages
         assert len(pages) == 1, (case['slug'], 'A4 pages',len(pages))
         output = pages[0].extract_text()
-        assert 'Ein berechtigter Einwand' in output and 'Namen der Gruppe' in output
+        assert 'Ein berechtigter Einwand' in output and page.locator('.print-foot').text_content().strip() in output
         uris = {a.get_object().get('/A', {}).get('/URI') for a in pages[0].get('/Annots', [])}
         task = case['research'][0]
         assert {original, task.get('url', book['portals'][task['portal']]['url'])} <= uris
@@ -89,7 +89,7 @@ def run(browser, tmp):
         assert initial in ('Ja', 'Nein')
         page.locator('#start-trials').click()
         page.locator('#run-trials').click()
-        assert 'zuerst' in page.locator('#trial-status').inner_text()
+        assert 'Wähle für jede Situation Ja oder Nein.' in page.locator('#trial-status').inner_text()
         trials = page.locator('#trials fieldset')
         assert trials.count() == 3
         for trial in trials.all():
@@ -109,7 +109,8 @@ def run(browser, tmp):
         assert 'function regel(' in app.locator('pre').text_content()
         assert page.locator('#argument').input_value() not in file.read_text()
         app.locator('input').first.fill('')
-        assert app.locator('#answer').inner_text() == 'Eingaben prüfen'
+        field = case['workshop']['fields'][0]
+        assert app.locator('#answer').inner_text() == f"«{field['label']}» braucht eine ganze Zahl von {field['min']} bis {field['max']}."
         app.close()
         page.locator('#workshop [data-close]').click()
         page.reload()

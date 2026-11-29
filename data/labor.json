@@ -6,7 +6,7 @@
       "headline": "Mitreden zu Hause",
       "norm": "Art. 301 Abs. 2 ZGB",
       "olc_url": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_301",
-      "summary": "Bei wichtigen Fragen sollen deine Eltern auf deine Meinung Rücksicht nehmen, soweit das möglich ist. Sie lassen dir so viel Freiheit, wie es deiner Reife entspricht."
+      "summary": "Wenn es zu Hause um eine wichtige Frage für dich geht, hören deine Eltern dir zu. Sie berücksichtigen deine Meinung, soweit das möglich ist. Je mehr du selbst beurteilen kannst, desto mehr darfst du selbst entscheiden."
     },
     {
       "age": 10,
@@ -14,7 +14,7 @@
       "headline": "Jugendstrafrecht",
       "norm": "Art. 3 Abs. 1 JStG",
       "olc_url": "https://www.fedlex.admin.ch/eli/cc/2006/551/de#art_3",
-      "summary": "Wer zwischen dem 10. und dem 18. Geburtstag eine strafbare Tat begeht, fällt grundsätzlich unter das Jugendstrafrecht. Entscheidend ist das Alter bei der Tat."
+      "summary": "Wer bei einer Straftat mindestens 10 und noch keine 18 Jahre alt ist, fällt in der Regel unter das Jugendstrafrecht. Es zählt das Alter an dem Tag, an dem die Person die Tat begangen hat."
     },
     {
       "age": 11,
@@ -22,7 +22,7 @@
       "headline": "Kleine Einkäufe",
       "norm": "Art. 19 Abs. 2 ZGB",
       "olc_url": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_19",
-      "summary": "Verstehst du, was der Kauf für dich bedeutet? Dann darfst du kleine Dinge des täglichen Lebens in der Regel selbst kaufen, zum Beispiel ein Brötchen."
+      "summary": "Verstehst du, was der Kauf für dich bedeutet? Dann darfst du kleine Dinge des täglichen Lebens in der Regel selbst kaufen, zum Beispiel ein Weggli. Ob du das kannst, hängt vom Kauf ab. Es gibt dafür keinen festen Geburtstag."
     },
     {
       "age": 12,
@@ -30,7 +30,7 @@
       "headline": "Vor Gericht gehört werden",
       "norm": "Art. 298 Abs. 1 ZPO",
       "olc_url": "https://www.fedlex.admin.ch/eli/cc/2010/262/de#art_298",
-      "summary": "Wenn ein Gericht im Familienverfahren über Fragen entscheidet, die dich betreffen, wirst du grundsätzlich persönlich angehört. Das kann das Gericht selbst oder eine beauftragte Person tun, auch vor deinem zwölften Geburtstag."
+      "summary": "Entscheidet ein Gericht in einer Familiensache über etwas, das dich betrifft, darfst du in der Regel selbst sagen, was du denkst. Das Gespräch führt das Gericht oder eine Person, die es damit beauftragt. Dein Alter oder andere wichtige Gründe können dagegensprechen. Das gilt auch für jüngere Kinder."
     },
     {
       "age": 13,
@@ -38,7 +38,7 @@
       "headline": "Ein erster Ferienjob",
       "norm": "Art. 8 ArGV 5",
       "olc_url": "https://www.fedlex.admin.ch/eli/cc/2007/692/de#art_8",
-      "summary": "Ab 13 sind leichte Arbeiten unter bestimmten Bedingungen erlaubt. Gesundheit, Entwicklung und Schule dürfen darunter nicht leiden."
+      "summary": "Ab 13 sind leichte Arbeiten unter bestimmten Bedingungen erlaubt. Sie dürfen deine Sicherheit, Gesundheit, Entwicklung und den Schulbesuch nicht beeinträchtigen."
     },
     {
       "age": 14,
@@ -54,7 +54,7 @@
       "headline": "Bussen im Jugendstrafrecht",
       "norm": "Art. 24 Abs. 1 JStG",
       "olc_url": "https://www.fedlex.admin.ch/eli/cc/2006/551/de#art_24",
-      "summary": "Warst du zur Tatzeit mindestens 15, kommt im Jugendstrafrecht eine Busse infrage. Die zuständige Behörde berücksichtigt deine persönlichen Verhältnisse."
+      "summary": "Warst du bei der Tat mindestens 15 Jahre alt, kann im Jugendstrafrecht eine Busse infrage kommen. Die Behörde berücksichtigt dabei auch deine persönlichen Verhältnisse."
     },
     {
       "age": 16,
@@ -62,7 +62,7 @@
       "headline": "Die eigene Religion wählen",
       "norm": "Art. 303 Abs. 3 ZGB",
       "olc_url": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_303",
-      "summary": "Mit 16 entscheidest du selbst über dein religiöses Bekenntnis."
+      "summary": "Ab deinem 16. Geburtstag entscheidest du selbst, ob du einer Religion angehören möchtest und welcher."
     },
     {
       "age": 17,
@@ -70,7 +70,7 @@
       "headline": "Eine Petition einreichen",
       "norm": "Art. 33 BV",
       "olc_url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_33",
-      "summary": "Du kannst einer Behörde ein Anliegen als Petition vorlegen. Dafür brauchst du kein Stimmrecht. Auch jüngere Menschen haben dieses Recht."
+      "summary": "Mit einer Petition bittest du eine Behörde, sich mit einem Anliegen zu befassen. Auch jüngere Menschen dürfen das. Dafür braucht es kein Stimmrecht."
     },
     {
       "age": 18,
@@ -78,7 +78,7 @@
       "headline": "Volljährig werden",
       "norm": "Art. 14 ZGB",
       "olc_url": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_14",
-      "summary": "Mit dem 18. Geburtstag wirst du volljährig. Für das Stimmrecht bei eidgenössischen Abstimmungen gelten zusätzlich die Voraussetzungen von Art. 136 BV."
+      "summary": "Mit dem 18. Geburtstag wirst du volljährig. Wer auf Bundesebene abstimmen will, braucht auch das Schweizer Bürgerrecht und muss die weiteren Voraussetzungen von Art. 136 BV erfüllen."
     }
   ],
   "dossiers": [
@@ -89,17 +89,17 @@
       "title": "Wem gehört der Abend?",
       "caption": "Der letzte Korb auf dem Pausenplatz",
       "image_alt": "Ein Basketball fliegt vor beleuchteten Wohnungsfenstern auf einen Korb zu.",
-      "slider_label": "Bis wann darf der Ball aufs Feld?",
+      "slider_label": "Um wie viel Uhr soll der Platz schliessen?",
       "slider_min": 17,
       "slider_max": 22,
       "slider_default": 20,
       "unit": " Uhr",
       "format": "clock",
       "stories": [
-        "Du willst nach dem Essen noch Körbe werfen. Neben dem Platz versucht ein Kind einzuschlafen. Das Tor hat ein Schloss. Wann soll es zugehen?",
-        "Auf dem Pausenplatz läuft das letzte Spiel. Nebenan bringt ein Vater sein Kind ins Bett. Durch das offene Fenster hört man jeden Aufprall. Um wie viel Uhr soll die Gemeinde das Tor schliessen?",
-        "Der einzige frei zugängliche Basketballplatz im Quartier liegt unter Schlafzimmerfenstern. Die Schule möchte das Tor abends offen lassen. Eine Nachbarin verlangt feste Ruhezeiten. Welche Regel würdest du eine Woche lang erproben?",
-        "Ein Quartier verhandelt über die Abendnutzung seines Allwetterplatzes. Es fehlen Messungen in den angrenzenden Wohnungen. Welche vorläufige Regel würdest du beschliessen und welche Beobachtung könnte sie verändern?"
+        "Nach dem Abendessen möchtest du noch Basketball spielen. Im Haus daneben will ein Kind schlafen. Es hört den Ball durch das offene Fenster. Um wie viel Uhr soll das Tor zum Platz schliessen?",
+        "Auf dem Pausenplatz läuft das letzte Spiel. Nebenan bringt ein Vater sein Kind ins Bett. Durch das offene Fenster hört man jeden Aufprall. Wann soll die Gemeinde das Tor schliessen?",
+        "Der einzige öffentlich zugängliche Basketballplatz im Quartier liegt direkt neben Wohnungen. Die Schule möchte ihn abends offen lassen. Eine Nachbarin braucht Ruhe. Welche Schliesszeit würdest du eine Woche lang erproben?",
+        "Im Quartier ist umstritten, wie lange der Platz abends offen bleiben soll. Niemand hat bisher in den angrenzenden Wohnungen gemessen, wie laut es dort ist. Lege eine vorläufige Schliesszeit fest. Welche Beobachtung würde dich bewegen, sie zu ändern?"
       ],
       "roles": [
         {
@@ -123,7 +123,7 @@
       "docket": "BGer 1C_278/2010, E. 4.4.8 und 4.5",
       "feynman": "Beim Luzerner Schulhaus Moosmatt fehlte eine verlässliche Beurteilung des Balllärms in den nahen Wohnungen. Das Bundesgericht wies die Sache zur neuen Prüfung zurück. Eine allgemeine Schlusszeit legte es nicht fest.",
       "public_title": "Wen würde die Gemeinde anhören?",
-      "public_text": "Ein Abend auf dem Platz und ein Besuch in der Wohnung nebenan erzählen zwei verschiedene Geschichten. Welche Beobachtung würdest du in die Beratung mitbringen?",
+      "public_text": "Stellt euch vor, ihr hört das Spiel zuerst am Spielfeldrand und dann aus der Wohnung nebenan. Was würdet ihr jeweils hören? Was sollte die Gemeinde wissen, bevor sie eine Zeit festlegt?",
       "parl_title": "Spielzeit oder Ruhezeit?",
       "parl_pro": "Ein freier Platz am Abend lässt auch jene mitspielen, die tagsüber keine Zeit haben.",
       "parl_con": "Eine klare Schlusszeit gibt Familien neben dem Platz einen verlässlichen ruhigen Abend.",
@@ -154,7 +154,7 @@
       "lit": {
         "author": "Gottfried Keller",
         "work": "Romeo und Julia auf dem Dorfe",
-        "question": "Was passiert mit den Kindern, wenn Erwachsene auf ihrer Grenze beharren?"
+        "question": "In Kellers Geschichte streiten zwei Väter um ein Stück Land. Ihre Kinder möchten zusammen sein. Welche Folgen hat der Streit für Menschen, die selbst gar nicht mitentschieden haben?"
       },
       "ocl_url": "https://mcp.opencaselaw.ch/entscheid/bger_1C_278_2010",
       "olc_url": "https://openlegalcommentary.ch/de/bv/art-36/",
@@ -163,7 +163,7 @@
       "temporal_status": null,
       "politics": {
         "title": "Eine Anfrage in Basel",
-        "body": "2020 berichtete der Basler Regierungsrat dem Grossen Rat, dass die Tafeln auf öffentlichen Pausenplätzen das Spielen ausserhalb der Schulzeit bis 20 Uhr erlaubten.",
+        "body": "2020 erklärte die Regierung von Basel-Stadt dem Kantonsparlament, was auf den Tafeln an öffentlichen Pausenplätzen stand: Ausserhalb der Schulzeit durfte man dort bis 20 Uhr spielen. An Sonn- und Feiertagen war das Spielen untersagt.",
         "source": {
           "label": "Regierungsrat Basel-Stadt · Schriftliche Anfrage, Antwort 20.5237.02, S. 2",
           "url": "https://grosserrat.bs.ch/dokumente/100392/000000392384.pdf"
@@ -181,8 +181,8 @@
       "law_type": "Rechtsprechung",
       "public_label": "Frage an die Klasse",
       "workshop": {
-        "question": "Darf das Spiel noch beginnen?",
-        "context": "Deine App kennt die Startstunde und die von dir gewählte Schliesszeit. Sie weiss nichts über die Lautstärke.",
+        "question": "Erlaubt deine Zeitregel diesen Spielbeginn?",
+        "context": "Die App prüft nur die Schliesszeit. Teste beide Vorlagen zuerst genau zur Schliesszeit. Gib danach 3 Uhr morgens ein. Welche wichtige Zeit kennt die App noch nicht?",
         "fields": [
           {
             "name": "stunde",
@@ -222,10 +222,10 @@
             ]
           }
         ],
-        "reflection": "Wem hilft eine Regel, die nur die volle Stunde kennt? Welche Information über das Quartier fehlt der App?"
+        "reflection": "Vergleiche die Antworten genau zur Schliesszeit. Was prüft dein Code? Was müsste er zusätzlich wissen, damit das Spiel rechtzeitig endet?"
       },
       "thought": {
-        "shared": "Zur gewählten Schliesszeit spielen sechs Kinder auf dem Pausenplatz. Lautstärke, Mitspielende und Nachbarschaft bleiben gleich.",
+        "shared": "Sechs Kinder möchten abends auf dem Platz spielen. Der Ball ist in beiden Situationen gleich laut. Du prüfst, ob deine Schliesszeit passt.",
         "a": "Zehn Gehminuten entfernt ist ein zweiter öffentlicher Platz frei.",
         "b": "Der zweite Platz ist wegen Bauarbeiten geschlossen.",
         "question": "Welche Rolle spielt es für deine Schliesszeit, ob die Kinder ausweichen können?"
@@ -236,14 +236,14 @@
           "label": "Wo gibt es in Basel Platz zum Spielen?",
           "task": "Suche zwei Spielplätze auf der Karte. Woran erkennst du, ob Kinder am Abend dort spielen dürfen? Welche Information fehlt dir?",
           "url": "https://data.bs.ch/explore/assets/100462/",
-          "first_step": "Suche zwei Spielplätze auf der Karte. Welcher wäre für dich leichter zu Fuss erreichbar?"
+          "first_step": "Wähle eine Strasse in Basel und zwei Spielplätze auf der Karte. Zu welchem Platz wäre der Fussweg von dieser Strasse kürzer?"
         },
         {
           "portal": "caselaw",
           "label": "Wie beurteilen Gerichte den Lärm?",
-          "task": "Wähle einen zweiten Entscheid. Vergleiche die Tageszeit und die Nachbarschaft mit unserem Pausenplatz. Welche Unterschiede könnten das Urteil ändern?",
+          "task": "Wähle aus der Liste einen anderen Entscheid als den zum Schulhaus Moosmatt. Vergleiche die Nutzung, die Tageszeit und die Lage der Wohnungen. Was könnte die Beurteilung verändern?",
           "url": "https://opencaselaw.ch/search/?q=Pausenplatz+L%C3%A4rm",
-          "first_step": "Suche mit einer erwachsenen Person das Wort «Lärm». Wer hat den Lärm gehört?"
+          "first_step": "Öffnet zusammen ein Urteil aus der Liste. Sucht im Text nach «Lärm». Wer hört ihn?"
         }
       ],
       "law_refs": [
@@ -258,17 +258,17 @@
       "title": "Wann zählt deine Stimme?",
       "caption": "Eine Stimme wandert in die Urne",
       "image_alt": "Eine Hand hält einen gefalteten Stimmzettel über eine blaue Urne.",
-      "slider_label": "Ab welchem Alter soll man im Bund abstimmen dürfen?",
+      "slider_label": "Ab welchem Geburtstag soll man bei einer Abstimmung des Bundes mitstimmen dürfen?",
       "slider_min": 14,
       "slider_max": 20,
       "slider_default": 16,
       "unit": " Jahre",
       "format": "age",
       "stories": [
-        "Die Klasse bespricht eine Abstimmung. Die einen finden die heutige Altersgrenze gut, andere möchten sie ändern. Ab welchem Geburtstag sollte eine Stimme zählen?",
-        "Eine 16-Jährige möchte über eine Vorlage mitentscheiden, die sie noch lange betreffen wird. Ihr älterer Bruder findet, dass das Stimmrecht mit der Volljährigkeit beginnen soll. Welche Altersgrenze schlägst du für die Schweiz vor?",
-        "An einer Jugenddebatte trifft eine 16-jährige Lernende auf einen 18-jährigen Erstwähler. Sie möchten eine Regel vorschlagen, die für alle in der Schweiz gilt. Woran soll sich die Altersgrenze orientieren?",
-        "Du arbeitest an einem Vorschlag für das eidgenössische Stimmrecht. Du musst auch jenen deine Altersgrenze erklären, die am Tag der Abstimmung knapp darunter liegen. Wie begründest du sie?"
+        "Bei einer Abstimmung entscheiden Menschen mit Ja oder Nein. Diesmal geht es um eine Frage für die ganze Schweiz. Ab welchem Geburtstag sollen Schweizerinnen und Schweizer mitstimmen dürfen?",
+        "Eine 16-Jährige möchte bei einer Abstimmung für die ganze Schweiz mitentscheiden. Ihr älterer Bruder will das Stimmrecht ab 18. Welches Alter schlägst du vor?",
+        "Eine 16-jährige Lernende und ein 18-jähriger Erstwähler diskutieren über Abstimmungen des Bundes. Die Altersgrenze soll für beide gelten. Ab welchem Geburtstag sollte man mitstimmen dürfen? Begründe deine Wahl.",
+        "Zwei Schweizer Jugendliche haben sich gleich gründlich auf eine Abstimmung vorbereitet. Eine Person erreicht deine Altersgrenze genau am Abstimmungstag, die andere erst einen Tag später. Wie begründest du beiden gegenüber, wer mitstimmen darf?"
       ],
       "roles": [
         {
@@ -284,7 +284,7 @@
       ],
       "prompts": [
         "Wie könnte jemand direkt unter deiner Grenze heute schon mitreden?",
-        "Welche Erfahrung soll dein gewähltes Alter abbilden?",
+        "Was traust du jemandem ab diesem Geburtstag zu? Gilt das für alle gleich?",
         "Wie würdest du deine Grenze zwei Personen erklären, deren Geburtstage einen Tag auseinanderliegen?"
       ],
       "norm_primary": "Art. 136 BV",
@@ -292,7 +292,7 @@
       "docket": "Art. 136 Abs. 1 BV und Art. 56 Abs. 1 KV GL",
       "feynman": "Bei eidgenössischen Abstimmungen und Wahlen gilt für Schweizerinnen und Schweizer grundsätzlich das Mindestalter 18. In Glarus können dort wohnhafte Schweizerinnen und Schweizer grundsätzlich ab 16 kantonal und kommunal abstimmen.",
       "public_title": "Wie stimmte die Schweiz 1991?",
-      "public_text": "Am 3. März 1991 ging es um die Senkung von 20 auf 18 Jahre. Die Balken zeigen den Ja-Anteil der gültigen Stimmen bei dieser historischen Abstimmung.",
+      "public_text": "Am 3. März 1991 stimmte die Schweiz über das Stimmalter ab. Wer Ja sagte, wollte die Grenze von 20 auf 18 Jahre senken. Die Balken zeigen, wie viele von hundert gültigen Stimmen Ja-Stimmen waren.",
       "parl_title": "Wer legt die Grenze fest?",
       "parl_pro": "Wer lange mit den Folgen einer Entscheidung lebt, möchte früh mitbestimmen können.",
       "parl_con": "Eine gemeinsame Grenze für Volljährigkeit und Stimmrecht ist leicht zu verstehen.",
@@ -335,7 +335,7 @@
       "lit": {
         "author": "Max Frisch",
         "work": "Andorra",
-        "question": "Wer darf bestimmen, was man einem anderen Menschen zutraut?"
+        "question": "In Frischs Stück halten Menschen an ihrem Bild von Andri fest, auch wenn seine Erfahrungen dagegensprechen. Wie würdest du eine Person selbst zu Wort kommen lassen, bevor du über sie urteilst?"
       },
       "ocl_url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_136",
       "olc_url": "https://openlegalcommentary.ch/de/bv/art-136/",
@@ -407,15 +407,15 @@
       },
       "thought": {
         "shared": "Eine 16-jährige Schweizerin möchte bei einer Abstimmung des Bundes mitmachen. Entscheide, ob sie nach deiner Regel eine Stimme hätte.",
-        "a": "Die Vorlage würde für ein Jahr gelten.",
-        "b": "Dieselbe Vorlage würde für dreissig Jahre gelten.",
+        "a": "Wird die Abstimmungsvorlage angenommen, wirkt der Entscheid ein Jahr lang.",
+        "b": "Wird dieselbe Vorlage angenommen, wirkt der Entscheid dreissig Jahre lang.",
         "question": "Darf die Dauer der Folgen darüber entscheiden, wer eine Stimme hat?"
       },
       "research": [
         {
           "portal": "swissvotes",
           "label": "Wer war 1991 für die Senkung?",
-          "task": "Öffne die Parolen zur Vorlage 369. Vergleiche die Haltung einer Partei mit dem Ergebnis eines Kantons. Was erfährst du über einzelne Stimmende?",
+          "task": "Suche bei Vorlage 369 die Empfehlung einer Partei und das Ergebnis eines Kantons. Kannst du daran erkennen, wie die einzelnen Parteimitglieder gestimmt haben?",
           "url": "https://swissvotes.ch/vote/369.00",
           "first_step": "Suche das Datum der Abstimmung. Wie alt musste man vorher sein und wie alt danach?"
         },
@@ -423,7 +423,7 @@
           "portal": "gemeinden",
           "label": "Gab es deine Gemeinde damals schon?",
           "task": "Vergleiche deine Gemeinde am 3. März 1991 mit heute. Was würde eine Fusion für den Vergleich der Stimmen bedeuten?",
-          "first_step": "Suche deine Gemeinde. Wie hiess sie 1991? Lass dir beim Vergleichen der beiden Jahre helfen."
+          "first_step": "Suche deine Gemeinde im Verzeichnis. Gab es sie 1991 unter demselben Namen? Wenn ihr keinen Treffer findet, schaut gemeinsam bei den Änderungen nach."
         }
       ],
       "law_refs": [
@@ -431,7 +431,7 @@
         1
       ],
       "public_ref": 6,
-      "law_simple": "Bei Abstimmungen des Bundes dürfen Schweizerinnen und Schweizer grundsätzlich ab 18 mitstimmen. In Glarus liegt die Grenze für kantonale und kommunale Abstimmungen bei 16."
+      "law_simple": "Wenn die ganze Schweiz abstimmt, dürfen Schweizerinnen und Schweizer in der Regel ab 18 mitstimmen. Bei Abstimmungen des Kantons Glarus oder seiner Gemeinden dürfen dort wohnhafte Schweizerinnen und Schweizer in der Regel schon ab 16 mitstimmen."
     },
     {
       "slug": "bussen",
@@ -440,23 +440,23 @@
       "title": "Wie hoch soll die Geldstrafe sein?",
       "caption": "Eine Geldstrafe trifft zwei Einkommen unterschiedlich.",
       "image_alt": "Zwei Hände vergleichen unterschiedlich grosse Mengen Münzen.",
-      "slider_label": "Welcher Anteil eines Monatslohns soll im Planspiel die gesamte Geldstrafe ergeben?",
+      "slider_label": "Wie viele Franken von je 100 Franken Monatslohn sollen beide im Spiel als Geldstrafe zahlen? Bei 10 Prozent sind es 10 von je 100 Franken.",
       "slider_min": 0,
       "slider_max": 50,
       "slider_default": 10,
       "unit": " %",
       "format": "percent",
       "stories": [
-        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das ist eine Straftat. Das Gericht verurteilt beide zu einer Geldstrafe. Eine Person verdient viermal so viel wie die andere. Wie viel von je 100 Franken Monatslohn sollen beide im Planspiel zahlen?",
-        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das Gericht verurteilt beide wegen Sachbeschädigung zu einer Geldstrafe. Beide trifft die gleiche Schuld. Eine Person verdient 2 000 Franken im Monat, die andere 8 000. Welchen Anteil ihres Monatslohns sollen beide im Planspiel als Strafe zahlen?",
-        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das Gericht verurteilt beide wegen Sachbeschädigung zu einer Geldstrafe. Beide trifft die gleiche Schuld. Eine Person verdient 2 000 Franken im Monat, die andere 8 000. Welchen Anteil am Monatslohn findest du im Planspiel für die gesamte Strafe gerecht?",
-        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das Gericht verurteilt sie wegen Sachbeschädigung zu Geldstrafen. Weil beide die gleiche Schuld trifft, setzt es gleich viele Tagessätze fest. Ihre Monatslöhne betragen 2 000 und 8 000 Franken. Welchen Lohnanteil wählst du im Planspiel für die gesamte Strafe? Wo erfasst das Modell die Belastung nur ungenau?"
+        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Beide trifft die gleiche Schuld. Das Gericht verurteilt beide zu einer Geldstrafe. Sie zahlen an den Staat. Eine Person verdient viermal so viel wie die andere. Wie viel von je 100 Franken Monatslohn soll jede als Strafe zahlen?",
+        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Beide trifft die gleiche Schuld. Das Gericht verurteilt sie wegen Sachbeschädigung zu einer Geldstrafe. Eine Person verdient 2 000 Franken im Monat, die andere 8 000. Wie viele Franken von je 100 Franken Lohn sollen beide im Spiel als Strafe zahlen?",
+        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das Gericht verurteilt beide wegen Sachbeschädigung. Ihr Verschulden ist gleich, ihre Monatslöhne unterscheiden sich: 2 000 und 8 000 Franken. Lege im Modell für beide denselben Prozentsatz des Monatslohns als Geldstrafe fest. Trifft sie die Strafe damit gleich hart?",
+        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das Gericht verurteilt beide zu einer Geldstrafe. Bei gleichem Verschulden setzt es hier gleich viele Tagessätze fest. Die Monatslöhne betragen 2 000 und 8 000 Franken. Im vereinfachten Modell wählst du für die gesamte Strafe einen Lohnanteil. Welche Belastung erfasst dieser Anteil, welche übersieht er?"
       ],
       "roles": [
         {
           "name": "Mit knappem Budget",
           "body": "Von deinem Lohn bleiben nach Miete und Krankenkasse nur wenige Franken für ungeplante Ausgaben.",
-          "question": "Welche Rechnung würdest du auf den nächsten Monat verschieben?"
+          "question": "Was müsstest du diesen Monat aufschieben, um die Strafe zu zahlen?"
         },
         {
           "name": "Mit grösserem Budget",
@@ -465,17 +465,17 @@
         }
       ],
       "prompts": [
-        "Welche Ausgaben sollte ein Gericht kennen? Wie kann es dieselben Kriterien auf andere Menschen anwenden?",
+        "Welche Ausgaben müsste das Gericht kennen, um zu verstehen, was beiden nach der Strafe zum Leben bleibt?",
         "Was würde sich ändern, wenn eine Person zusätzlich für ein Kind sorgt?",
         "Welche Ausgaben würdest du kennen wollen, bevor du über den Betrag entscheidest?"
       ],
       "norm_primary": "Art. 34 StGB",
       "norm_second": "Art. 106 StGB",
       "docket": "BGE 134 IV 60, E. 5.3 und 6.1",
-      "feynman": "Bei der Geldstrafe bestimmt das Verschulden die Zahl der Tagessätze. Für deren Höhe zählen die persönlichen und wirtschaftlichen Verhältnisse. Die Busse ist eine andere Strafart. Der Lohnanteil im Labor ist ein Rechenmodell.",
+      "feynman": "Bei der Geldstrafe bestimmt das Verschulden die Zahl der Tagessätze. Für die Höhe eines einzelnen Tagessatzes zählen die persönlichen und wirtschaftlichen Verhältnisse. Die Busse ist eine andere Strafart. Der Lohnanteil im Labor ist ein Rechenmodell.",
       "public_title": "Was zählt für dich als gleich?",
       "public_text": "Vergleicht in der Klasse einen festen Betrag mit einem festen Anteil am Lohn. Beschreibt je eine erfundene Person, für die das einen spürbaren Unterschied macht.",
-      "parl_title": "Betrag oder Belastung?",
+      "parl_title": "Gleicher Anteil, gleiche Belastung?",
       "parl_pro": "Derselbe Anteil am Einkommen kann dafür sorgen, dass die Strafe für beide spürbar ist.",
       "parl_con": "Ein fester Anteil lässt offen, wie viel jemand nach den notwendigen Ausgaben zum Leben hat.",
       "sources": [
@@ -513,12 +513,12 @@
       "lit": {
         "author": "Friedrich Dürrenmatt",
         "work": "Der Besuch der alten Dame",
-        "question": "Wie verändert Geld das Urteil der Menschen in Güllen?"
+        "question": "In Dürrenmatts Stück bietet eine reiche Frau einer armen Stadt viel Geld für den Tod eines Mannes. Was kann Geld daran ändern, wie Menschen über Recht und Unrecht urteilen?"
       },
       "ocl_url": "https://mcp.opencaselaw.ch/entscheid/bge_134%20IV%2060",
       "olc_url": "https://openlegalcommentary.ch/de/stgb/art-34/",
       "court_value": null,
-      "erwaegung": "Bei der Geldstrafe bestimmt das Verschulden die Zahl der Tagessätze. Für deren Höhe zählen die persönlichen und wirtschaftlichen Verhältnisse. Die Busse ist eine andere Strafart. Der Lohnanteil im Labor ist ein Rechenmodell.",
+      "erwaegung": "Bei der Geldstrafe bestimmt das Verschulden die Zahl der Tagessätze. Für die Höhe eines einzelnen Tagessatzes zählen die persönlichen und wirtschaftlichen Verhältnisse. Die Busse ist eine andere Strafart. Der Lohnanteil im Labor ist ein Rechenmodell.",
       "temporal_status": null,
       "politics": {
         "title": "Wie tief darf ein Tagessatz sein?",
@@ -541,7 +541,7 @@
       "public_label": "Frage an die Klasse",
       "workshop": {
         "question": "Liegt die Geldstrafe im Planspiel innerhalb deiner Grenze?",
-        "context": "In dieser App ist dein Prozentsatz die Obergrenze für die gesamte Geldstrafe. Bei 10 Prozent von 2 000 Franken darf sie höchstens 200 Franken betragen. Ein Gericht rechnet mit Tagessätzen und berücksichtigt weitere Umstände.",
+        "context": "Die erste Vorlage prüft eine Höchstgrenze für die ganze Strafe. Bei 10 Prozent und 2 000 Franken Monatslohn liegt sie bei 200 Franken. Die zweite Vorlage setzt die Grenze für alle bei 300 Franken. Ein Gericht rechnet mit Tagessätzen.",
         "fields": [
           {
             "name": "betrag",
@@ -597,7 +597,7 @@
         "shared": "Dieselbe Person hat absichtlich ein fremdes Velo beschädigt. Ihre Schuld und ihr Monatslohn bleiben gleich. Du prüfst die Höhe der Geldstrafe.",
         "a": "Nach der Miete hat die betroffene Person nur für sich selbst zu sorgen.",
         "b": "Nach der Miete muss die betroffene Person auch für ein Kind sorgen.",
-        "question": "Was bedeutet gleiche Belastung, wenn das gleiche Einkommen für unterschiedlich viele Menschen reichen muss?"
+        "question": "Soll dieselbe Geldstrafe gelten, wenn vom gleichen Lohn auch ein Kind lebt? Warum?"
       },
       "research": [
         {
@@ -605,14 +605,14 @@
           "label": "Wie hoch sind Tagessätze und Bussen?",
           "task": "Wähle in der BFS-Tabelle ein Jahr. Welche Beträge gehören zu einem einzelnen Tagessatz einer Geldstrafe, welche zu einer Busse? Erkläre den Unterschied.",
           "url": "https://statistik.admin.ch/de/asset/36532543",
-          "first_step": "Finde mit Hilfe die Überschrift der Tabelle. Zeige einen Tagessatz und einen Bussenbetrag. Was ist der Unterschied?"
+          "first_step": "Schaut zusammen in die Tabelle. Findet ihr einen Betrag für einen einzelnen Tagessatz und einen für eine ganze Busse? Worauf bezieht sich jede Zahl?"
         },
         {
           "portal": "caselaw",
           "label": "Was bleibt zum Leben übrig?",
           "task": "Finde ein Urteil zu Tagessätzen. Markiere eine Ausgabe der verurteilten Person, die das Gericht bei seiner Rechnung berücksichtigt.",
           "url": "https://opencaselaw.ch/search/?q=Tagessatz+Existenzminimum",
-          "first_step": "Wählt zusammen ein Urteil. Welche Ausgabe muss die Person jeden Monat bezahlen?"
+          "first_step": "Öffnet gemeinsam ein Urteil über eine Geldstrafe. Welche Angabe zum Geld der verurteilten Person hat das Gericht für den Tagessatz verwendet?"
         }
       ],
       "law_refs": [
@@ -621,7 +621,7 @@
         3
       ],
       "export_slug": "geldstrafe",
-      "law_simple": "Die Geldstrafe besteht aus Tagessätzen. Die Schuld bestimmt, wie viele Tagessätze jemand zahlen muss. Wie hoch ein Tagessatz ist, hängt auch vom Einkommen ab. Im Planspiel rechnest du einfacher mit einem Anteil am Monatslohn.",
+      "law_simple": "Das Gericht legt fest, wie viele Tagessätze jemand für die Tat bekommt. Dafür zählt, wie schwer die Schuld ist. Dann bestimmt es den Wert eines Tagessatzes. Dabei zählt auch, wie viel Geld der Person zum Leben bleibt. Anzahl mal Wert ergibt die Geldstrafe.",
       "edge_questions": [
         "Was würde es bedeuten, wenn die Geldstrafe im Planspiel null Franken beträgt?",
         "Was bliebe der Person nach dieser Strafe für Miete und Lebensmittel?"
@@ -634,23 +634,23 @@
       "title": "Wer bekommt den Platz?",
       "caption": "Eine Kundgebung auf dem Marktplatz",
       "image_alt": "Jugendliche tragen rote und blaue Plakate zwischen den Häusern eines Marktplatzes.",
-      "slider_label": "Wie lange darf die Kundgebung auf dem Platz dauern?",
+      "slider_label": "Wie viele Stunden darf die Gruppe auf dem Marktplatz bleiben?",
       "slider_min": 0,
       "slider_max": 6,
       "slider_default": 2,
       "unit": " Std.",
       "format": "hours",
       "stories": [
-        "Eine Gruppe will auf dem Marktplatz mit Schildern auf ihr Anliegen aufmerksam machen. Andere Menschen verkaufen dort Gemüse. Wie lange soll die Gruppe auf dem Platz bleiben dürfen?",
-        "Jugendliche möchten auf dem Marktplatz für einen sicheren Schulweg demonstrieren. Am selben Vormittag bauen Händlerinnen ihre Stände auf. Wie viel Zeit gibst du der Kundgebung?",
-        "Eine Jugendgruppe plant am Markttag eine friedliche Kundgebung für sichere Schulwege. Die Marktleute befürchten, dass der Zugang zu den Ständen länger versperrt bleibt. Welche Regel würdest du bewilligen?",
-        "Die Gemeinde muss über eine friedliche Kundgebung am Markttag entscheiden. Die Gruppe möchte dort sichtbar sein, wo das Publikum ist. Die Marktleute brauchen zuverlässige Zugänge. Welche Dauer und welche Auflagen sind vertretbar?"
+        "Jugendliche wollen auf dem Marktplatz Schilder für einen sicheren Schulweg zeigen. Dort verkaufen andere Menschen Gemüse. Wie viele Stunden soll die Gruppe auf diesem Platz bleiben dürfen?",
+        "Jugendliche wollen auf dem Marktplatz für einen sicheren Schulweg demonstrieren. Am selben Vormittag bauen Händlerinnen ihre Stände auf. Wie lange darf die Gruppe nach deiner Regel auf dem Platz bleiben?",
+        "Eine Jugendgruppe plant am Markttag eine friedliche Kundgebung für sichere Schulwege. Die Marktleute wollen, dass man ihre Stände weiterhin erreicht. Welche Dauer schlägst du für die Kundgebung vor?",
+        "Die Gemeinde entscheidet über eine friedliche Kundgebung am Markttag. Die Gruppe will ihr Publikum erreichen. Die Marktleute brauchen freie Zugänge. Lege zuerst eine Dauer fest. Welche Bedingungen würdest du mit den Beteiligten besprechen?"
       ],
       "roles": [
         {
           "name": "Mit dem Plakat",
           "body": "Am Rand der Stadt wäre genug Platz. Dort würden aber kaum Menschen dein Anliegen wahrnehmen.",
-          "question": "Wo und wann kannst du dein Publikum tatsächlich erreichen?"
+          "question": "Wo und wann erreichst du mit deinem Schild die Menschen, für die es gedacht ist?"
         },
         {
           "name": "Am Marktstand",
@@ -661,12 +661,12 @@
       "prompts": [
         "Wo könnte die Gruppe bei deiner Regel ihr Publikum erreichen?",
         "Was müsste während der Kundgebung für andere zugänglich bleiben?",
-        "Welche Auflage würde den Konflikt auf dem Platz entschärfen?"
+        "Welche Abmachung würde der Gruppe und den Marktleuten helfen, den Platz zu teilen?"
       ],
       "norm_primary": "Art. 22 BV",
       "norm_second": "Art. 36 BV",
       "docket": "BGE 132 I 256, E. 3",
-      "feynman": "Für eine Kundgebung auf öffentlichem Grund müssen die Behörden die Interessen abwägen. Dabei zählt, ob die Botschaft ihr Publikum erreichen kann. Sie müssen auch Bedingungen und mögliche Alternativen prüfen.",
+      "feynman": "Friedliche Versammlungen sind geschützt. Für eine Kundgebung auf öffentlichem Grund muss die Behörde unter anderem prüfen, ob die Gruppe ihr Publikum erreicht, welche anderen Interessen berührt sind und ob eine Auflage als mildere Massnahme genügt. Eine bundesweit feste Stundenzahl gibt es dafür nicht.",
       "public_title": "Wer nutzt den Platz noch?",
       "public_text": "Zeichnet die Wege einer Person im Rollstuhl, einer Händlerin und eines Demonstranten auf demselben Platz. An welcher Stelle braucht es eine Abmachung?",
       "parl_title": "Sichtbarkeit oder freie Wege?",
@@ -703,12 +703,12 @@
       "lit": {
         "author": "Heinrich von Kleist",
         "work": "Michael Kohlhaas",
-        "question": "Welche Verantwortung trägt jemand, der öffentlich gegen ein Unrecht auftritt?"
+        "question": "In Kleists Erzählung meint ein Mann, er müsse sich selbst Recht verschaffen. Dabei verletzt er andere Menschen. Wo würdest du die Grenze zwischen berechtigtem Protest und neuem Unrecht ziehen?"
       },
       "ocl_url": "https://mcp.opencaselaw.ch/entscheid/bge_132%20I%20256",
       "olc_url": "https://openlegalcommentary.ch/de/bv/art-22/",
       "court_value": null,
-      "erwaegung": "Für eine Kundgebung auf öffentlichem Grund müssen die Behörden die Interessen abwägen. Dabei zählt, ob die Botschaft ihr Publikum erreichen kann. Sie müssen auch Bedingungen und mögliche Alternativen prüfen.",
+      "erwaegung": "Friedliche Versammlungen sind geschützt. Für eine Kundgebung auf öffentlichem Grund muss die Behörde unter anderem prüfen, ob die Gruppe ihr Publikum erreicht, welche anderen Interessen berührt sind und ob eine Auflage als mildere Massnahme genügt. Eine bundesweit feste Stundenzahl gibt es dafür nicht.",
       "temporal_status": null,
       "politics": {
         "title": "Wer entscheidet über den Platz?",
@@ -730,8 +730,8 @@
       "law_type": "Rechtsprechung",
       "public_label": "Frage an die Klasse",
       "workshop": {
-        "question": "Liegt die Kundgebung im Zeitfenster?",
-        "context": "Deine Regel legt die längste Dauer fest. Null Stunden bedeutet, dass keine Kundgebung stattfindet. Die App prüft nur die Dauer.",
+        "question": "Liegt die gewünschte Dauer innerhalb deiner Grenze?",
+        "context": "Deine Zahl ist die längste erlaubte Dauer auf diesem Marktplatz. Bei null Stunden bekommt die Gruppe hier keine Zeit. Die App kennt weder den Ort der Marktstände noch die Wege dazwischen.",
         "fields": [
           {
             "name": "dauer",
@@ -776,7 +776,7 @@
             }
           }
         ],
-        "reflection": "Was sagt dein Code, wenn die Kundgebung genau so lange dauert wie erlaubt? Welche Folge hätte eine Grenze von null Stunden für die Gruppe?"
+        "reflection": "Wähle als Grenze eine Stunde. Was antwortet jede Vorlage bei genau einer Stunde? Erlaubt die strengere Vorlage eine Kundgebung von einer ganzen Stunde oder länger?"
       },
       "thought": {
         "shared": "Eine friedliche Kundgebung möchte am Samstag auf den Marktplatz. Die Zahl der Teilnehmenden und die beantragte Dauer bleiben gleich.",
@@ -803,7 +803,7 @@
       "law_refs": [
         0
       ],
-      "law_simple": "Die Gemeinde muss prüfen, wie die Gruppe ihr Publikum erreichen kann und wer den Platz sonst braucht. Sie kann zum Beispiel einen anderen Weg oder eine andere Zeit prüfen."
+      "law_simple": "Menschen dürfen sich friedlich versammeln. Die Gemeinde muss prüfen, wie die Gruppe ihr Publikum erreicht und wie die Marktleute ihre Stände nutzen können. Das Bundesrecht legt dafür keine feste Stundenzahl fest."
     },
     {
       "slug": "teamfoto",
@@ -816,7 +816,7 @@
       ],
       "caption": "Das Mannschaftsbild nach dem Turnier",
       "image_alt": "Eine Kamera zeigt die Mannschaft auf dem Sportplatz.",
-      "slider_label": "Für welchen Kreis möchtest du das Einverständnis einholen?",
+      "slider_label": "Wer soll das Foto sehen dürfen, wenn alle auf dem Bild damit einverstanden sind?",
       "format": "options",
       "slider_min": 0,
       "slider_max": 3,
@@ -830,10 +830,10 @@
         "Öffentliche Website"
       ],
       "stories": [
-        "Dein Team hat ein Turnier gespielt. Alle lächeln für das Foto. Ein Kind möchte das Bild als Erinnerung, aber nicht im Internet sehen. Wem würdest du es zeigen wollen?",
-        "Nach dem Turnier macht der Sportverein ein Mannschaftsfoto. Einige möchten, dass auch die Grosseltern es sehen. Eine Spielerin will selbst entscheiden, wo ihr Gesicht erscheint. Für welchen Kreis schlägst du das Foto vor?",
-        "Der Verein braucht ein Titelbild für die neue Saison. Die Spielerinnen haben für ein Erinnerungsfoto posiert. Bevor der Vorstand es verwendet, soll das Team über den gewünschten Empfängerkreis sprechen. Für welchen Kreis würdest du die Zustimmung einholen?",
-        "Ein privater Sportverein will dasselbe Mannschaftsbild im Teamchat, im Jahresbericht und im Netz verwenden. Die abgebildeten Personen hatten nur über das Turnierfoto gesprochen. Welche Verwendung würdest du ihnen konkret zur Zustimmung vorlegen?"
+        "Dein Team hat nach dem Turnier für ein Foto gelächelt. Ein Kind möchte das Bild nur mit dem Team teilen. Auf einer Website will es sein Gesicht nicht zeigen. Wem würdest du das Foto gerne zeigen? Danach musst du die Menschen auf dem Foto fragen.",
+        "Nach dem Turnier möchten einige Kinder das Teamfoto ihren Familien zeigen. Eine Spielerin will wissen, wer es sehen kann, bevor sie Ja sagt. Für welche Verwendung würdest du alle auf dem Foto um ihr Einverständnis bitten?",
+        "Der Verein möchte das Teamfoto für die neue Saison nutzen. Die Spielerinnen hatten bisher nur für ein Erinnerungsfoto posiert. Wem soll das Bild gezeigt werden? Wähle die Verwendung, für die du jede abgebildete Person um Zustimmung bitten würdest.",
+        "Ein privater Sportverein erwägt, dasselbe Bild im Teamchat, im Jahresbericht oder auf der öffentlichen Website zu zeigen. Bisher war nur von einem Turnierfoto die Rede. Für welche Verwendung würdest du die Zustimmung einholen? Was müssten die Abgebildeten darüber wissen?"
       ],
       "roles": [
         {
@@ -850,7 +850,7 @@
       "prompts": [
         "Welche Möglichkeit bleibt einem Kind, das in diesem Kreis nicht erkennbar sein möchte?",
         "Was ändert sich für das Team, wenn jemand das Foto aus dem vorgesehenen Kreis weiterleitet?",
-        "Wie würdest du eine spätere Bitte um Entfernung praktisch umsetzen?"
+        "Eine Person bittet später darum, ihr Foto zu entfernen. Was würdest du dann tun?"
       ],
       "keywords": [
         "zeigen|öffentlich|verein|stolz",
@@ -905,7 +905,7 @@
       "temporal_status": null,
       "workshop": {
         "question": "Ist das Teamfoto für diesen Kreis bereit?",
-        "context": "Zähle nur Zusagen für den gewählten Empfängerkreis. Die Mehrheitsregel ist ein Test für deinen Code. Ein Ja der App gibt dir keine Erlaubnis, ein Foto zu veröffentlichen.",
+        "context": "Zähle nur die Personen, die für genau diese Verwendung Ja sagen. Probiere auch aus, was der Code bei einer Mehrheit macht. Ob du das Bild veröffentlichen darfst, entscheidet die App nicht.",
         "fields": [
           {
             "name": "zusagen",
@@ -966,7 +966,7 @@
         "shared": "Alle auf dem Bild sagen Ja zum Foto im geschlossenen Teamchat. Die Trainerin möchte genau dieses Bild auf der Vereinswebsite zeigen.",
         "a": "Alle stimmen auch der Veröffentlichung auf dieser Website zu.",
         "b": "Eine Person stimmt nur dem Teamchat zu.",
-        "question": "Wie viel Gewicht hat ein einzelnes Nein, wenn der ganze Verein das Bild gerne zeigen würde?"
+        "question": "Würdest du das Bild auf der Website zeigen, wenn eine Person nur zum Teamchat Ja gesagt hat? Begründe deinen Entscheid."
       },
       "research": [
         {
@@ -987,7 +987,7 @@
       "law_refs": [
         0
       ],
-      "law_simple": "Bevor der Verein das Bild zeigt, muss klar sein, wer es sehen soll. Eine Person kann zum Teamchat Ja und zur Website Nein sagen. Auch bei Kindern zählt, ob sie die Folgen selbst verstehen.",
+      "law_simple": "Frag jedes Kind, wer das Foto sehen darf. Ein Ja zum Teamchat gilt nicht automatisch für die Website. Versteht ein Kind die Folgen, zählt seine eigene Entscheidung. Vor einer Veröffentlichung empfiehlt der Datenschutzbeauftragte des Bundes, auch die Erziehungsberechtigten zu fragen.",
       "edge_questions": [
         "Was ändert sich für das Team, wenn jemand das Foto aus dem vorgesehenen Kreis weiterleitet?",
         "Welche Möglichkeit bleibt einem Kind, das in diesem Kreis nicht erkennbar sein möchte?"
@@ -1004,7 +1004,7 @@
       ],
       "caption": "An der offenen Bustür",
       "image_alt": "Ein Fahrgast im Rollstuhl steht an der geöffneten Bustür.",
-      "slider_label": "Welche Haltestelle erhält den ersten Bautermin?",
+      "slider_label": "Welche Haltestelle soll das Bauteam zuerst umbauen?",
       "format": "options",
       "slider_min": 0,
       "slider_max": 2,
@@ -1017,16 +1017,16 @@
         "Im Wohnquartier"
       ],
       "stories": [
-        "An drei Haltestellen ist die Kante zu tief. Wer einen Rollstuhl nutzt, kommt dort schwer in den Bus. Das Bauteam kann morgen an einem Ort anfangen. Wo soll es beginnen?",
-        "Bahnhof, Spital und Wohnquartier brauchen höhere Haltekanten. An allen drei Orten soll man selbstständig einsteigen können. Für den ersten Umbau ist nur ein Bauteam frei. Wem gibst du den ersten Termin?",
-        "Am Bahnhof steigen viele Menschen um. Das Spital ist ein wichtiges Ziel, und im Quartier fehlt eine stufenfreie Alternative. Drei Umbauten stehen fest, das Bauteam schafft zunächst einen. Wie ordnest du die Termine?",
-        "Drei Haltestellen müssen angepasst werden. Am Bahnhof zählt die Zahl der Anschlüsse, beim Spital die Bedeutung des Ziels, im Quartier der lange Umweg. Du vergibst den ersten Bautermin und musst die Zwischenlösung für die beiden anderen Orte erklären."
+        "An drei Haltestellen ist die Stufe zum Bus für Menschen im Rollstuhl zu hoch. Am Bahnhof steigen viele um. Zum Spital fahren Menschen zur Behandlung. Im Wohnquartier ist der nächste Halt ohne Stufe weit weg. Wo soll das Bauteam morgen anfangen?",
+        "Am Bahnhof, beim Spital und im Wohnquartier sollen Menschen mit Rollstuhl selbst in den Bus kommen. Am Bahnhof steigen viele um, im Spital haben Menschen Termine, im Quartier ist der Umweg lang. Welchen Halt soll das Bauteam zuerst umbauen?",
+        "An drei Haltestellen erschwert eine Stufe den Einstieg mit dem Rollstuhl. Am Bahnhof steigen viele Menschen um. Zum Spital fahren Menschen zur Behandlung. Im Quartier fehlt eine stufenfreie Alternative. Nur ein Bauteam steht bereit. Welchen der drei Orte wählst du für den ersten Umbau?",
+        "Am Bahnhof zählen die Anschlüsse, beim Spital die Behandlungen, im Quartier der lange Umweg zu einem stufenfreien Halt. Alle drei Haltestellen werden für den Einstieg mit dem Rollstuhl umgebaut. Vergib den ersten Termin. Welche Zwischenlösung wäre für die Fahrgäste an den beiden anderen Orten brauchbar?"
       ],
       "roles": [
         {
           "name": "Auf dem Weg zur Frühschicht",
           "body": "Im Quartier fährt dein Bus kurz vor sechs. Wenn du mit dem Rollstuhl den Anschluss verpasst, kommst du zu spät zur Arbeit.",
-          "question": "Wäre deine Fahrt morgen auch ohne spontane Hilfe möglich?"
+          "question": "Wie kommst du morgen zur Arbeit, wenn gerade niemand beim Einsteigen helfen kann?"
         },
         {
           "name": "Auf dem Weg zur Behandlung",
@@ -1035,7 +1035,7 @@
         }
       ],
       "prompts": [
-        "Was hilft einer Person an der letzten Haltestelle bis zum Umbau?",
+        "Was hilft den Fahrgästen an den beiden Haltestellen, die noch warten müssen?",
         "Wie würdest du prüfen, ob die angebotene Ersatzfahrt im Alltag funktioniert?",
         "Welche Fahrt würdest du vor der Terminvergabe selbst mit einer betroffenen Person unternehmen?"
       ],
@@ -1047,15 +1047,15 @@
       "norm_primary": "Art. 22 BehiG",
       "norm_second": "Art. 12 Abs. 3 BehiG",
       "docket": "Art. 12 Abs. 3 und Art. 22 BehiG",
-      "feynman": "Für bestehende Anlagen und Fahrzeuge des öffentlichen Verkehrs galt eine Anpassungsfrist von 20 Jahren. Verzichtet die Behörde oder das Gericht aus Gründen der Verhältnismässigkeit auf die Beseitigung einer Benachteiligung, ordnet sie oder es an, dass das Unternehmen eine angemessene Ersatzlösung anbietet.",
-      "erwaegung": "Für bestehende Anlagen und Fahrzeuge des öffentlichen Verkehrs galt eine Anpassungsfrist von 20 Jahren. Verzichtet die Behörde oder das Gericht aus Gründen der Verhältnismässigkeit auf die Beseitigung einer Benachteiligung, ordnet sie oder es an, dass das Unternehmen eine angemessene Ersatzlösung anbietet.",
+      "feynman": "Für bestehende Anlagen und Fahrzeuge des öffentlichen Verkehrs galt eine Anpassungsfrist von 20 Jahren. Gerichte und Behörden wägen die Interessen ab. Wäre ein Umbau unverhältnismässig, verpflichten sie das konzessionierte Unternehmen oder das Gemeinwesen zu einer angemessenen Ersatzlösung.",
+      "erwaegung": "Für bestehende Anlagen und Fahrzeuge des öffentlichen Verkehrs galt eine Anpassungsfrist von 20 Jahren. Gerichte und Behörden wägen die Interessen ab. Wäre ein Umbau unverhältnismässig, verpflichten sie das konzessionierte Unternehmen oder das Gemeinwesen zu einer angemessenen Ersatzlösung.",
       "public_label": "Frage an die Klasse",
       "public_title": "Welche Wege fehlen auf dem Plan?",
       "public_text": "Legt für jede Haltestelle einen Weg vom Zuhause bis zum Ziel fest. Vergleicht Wartezeit, Umsteigen und die Möglichkeit, ohne fremde Hilfe zu fahren.",
       "politics_label": "Öffentliche Planung",
       "politics": {
         "title": "Was geschieht bis zum Umbau?",
-        "body": "Im Bericht zum Postulat Reynard unterschied der Bundesrat zwischen Übergangsmassnahmen bei verspätetem Umbau und Ersatzlösungen, wenn auf einen Umbau aus Verhältnismässigkeitsgründen verzichtet wird.",
+        "body": "Der Bundesrat unterscheidet zwei Fälle. Kommt der Umbau zu spät, braucht es eine Lösung für die Wartezeit. Darf auf den Umbau verzichtet werden, weil der Aufwand unverhältnismässig wäre, braucht es eine geeignete Ersatzlösung.",
         "source": {
           "label": "Bundesrat · Bericht zum Postulat Reynard, Zusammenfassung",
           "url": "https://www.bav.admin.ch/dam/de/sd-web/OYgvsteVrm7F/br-bericht-postulat-reynard.pdf"
@@ -1088,7 +1088,7 @@
       "temporal_status": null,
       "workshop": {
         "question": "Erhält diese Haltestelle im Modell Vorrang?",
-        "context": "Du hast eine Haltestelle für den ersten Umbau gewählt. Prüfe jetzt für je einen Halt die Länge des Umwegs und die Zahl der Fahrgäste. Was bis zum Umbau hilft, müsst ihr gesondert überlegen.",
+        "context": "Prüfe jeden Halt. Wie viele Minuten länger dauert der Umweg? Wie viele Menschen fahren dort pro Tag? Die Grenzwerte sind Beispiele für deine App. Sie kann mehrere Orte vorschlagen. Du vergibst den ersten Termin.",
         "fields": [
           {
             "name": "umweg",
@@ -1138,10 +1138,10 @@
             ]
           }
         ],
-        "reflection": "Welcher Halt fällt aus der Auswahl, wenn ihr beide Kriterien verlangt? Was erfahrt ihr erst bei einem Besuch vor Ort?"
+        "reflection": "Welche Haltestellen würde der Code vorschlagen, wenn ein Merkmal genügt? Welche fallen weg, wenn beide erfüllt sein müssen? Begründe, wo das Bauteam anfangen soll."
       },
       "thought": {
-        "shared": "Zwei Haltestellen warten auf den Umbau. In beiden Situationen benutzen gleich viele Menschen die Haltestelle beim Spital. Das Bauteam ist dasselbe.",
+        "shared": "Stell dir vor, der Halt beim Spital wartet auf den Umbau. In A und B fahren gleich viele Menschen dorthin. Der Umbau beginnt in beiden Fällen am selben Tag.",
         "a": "Bis zum Umbau gibt es beim Spital einen verlässlichen Ersatzbus ohne Voranmeldung.",
         "b": "Der gleiche Ersatzbus muss einen Tag im Voraus bestellt werden.",
         "question": "Welche Freiheit geht verloren, wenn eine Fahrt einen Tag vorher feststehen muss?"
@@ -1165,7 +1165,7 @@
         1,
         0
       ],
-      "law_simple": "Der öffentliche Verkehr soll auch für Menschen mit Behinderungen zugänglich sein. Darf ein Umbau ausnahmsweise unterbleiben, muss das Unternehmen eine passende Ersatzlösung anbieten."
+      "law_simple": "Menschen mit Behinderungen sollen Bus und Bahn benutzen können. Darf der Umbau ausnahmsweise entfallen, muss das Verkehrsunternehmen oder die zuständige öffentliche Stelle eine geeignete andere Lösung anbieten."
     },
     {
       "slug": "ferienjob",
@@ -1178,7 +1178,7 @@
       ],
       "caption": "Die erste Schicht im Obstladen",
       "image_alt": "Junge Hände legen rote Äpfel in eine Holzkiste.",
-      "slider_label": "Wie lange soll die tägliche Schicht im Ferienjob dauern?",
+      "slider_label": "Wie viele Stunden soll Noa an einem Tag arbeiten?",
       "format": "workhours",
       "slider_min": 1,
       "slider_max": 8,
@@ -1187,10 +1187,10 @@
       "step": 1,
       "options": null,
       "stories": [
-        "Noa ist 14 und hilft in den Ferien im Obstladen. Am Nachmittag wollen die Freunde an den See. Wie viele Stunden pro Tag würdest du für die leichte Arbeit einplanen?",
-        "Noa, 14, möchte in der ersten Hälfte der Schulferien im Obstladen Geld verdienen. Die Arbeit ist leicht. Der Laden kann kurze oder lange Schichten anbieten. Wie viel Zeit planst du für einen Arbeitstag ein?",
-        "Ein Obstladen bietet einer schulpflichtigen 14-jährigen Person einen leichten Ferienjob an fünf Tagen pro Woche an. Mehr Stunden bringen mehr Lohn, lassen aber weniger Zeit zur Erholung. Welche Schicht würdest du vereinbaren?",
-        "Noa ist 14 und schulpflichtig. In der ersten Hälfte der Ferien soll Noa im Laden Obst sortieren. Der Betrieb kann die Schichten einteilen. Wie würdest du Verdienst, Pausen und Erholung berücksichtigen?"
+        "Noa ist 14 und sortiert in den Schulferien an fünf Tagen pro Woche Obst. Jede Stunde bringt Geld. Am Nachmittag möchte Noa mit Freunden an den See. Wie viele Stunden soll Noa an einem Tag arbeiten?",
+        "Noa ist 14 und sortiert in der ersten Hälfte der Schulferien Obst. Der Laden bietet an fünf Tagen in der Woche leichte Arbeit an. Mit einer längeren Schicht verdient Noa mehr und hat weniger Zeit zum Spielen und Ausruhen. Wie viele Stunden soll ein Arbeitstag dauern?",
+        "Noa ist 14 und schulpflichtig. Ein Obstladen bietet an fünf Tagen pro Woche leichte Ferienarbeit an. Mehr Arbeitsstunden bringen mehr Lohn und lassen weniger Freizeit. Welche tägliche Arbeitszeit schlägst du für Noa vor?",
+        "Noa ist 14 und soll während der ersten Hälfte der Schulferien an fünf Tagen pro Woche Obst sortieren. Lege die tägliche Arbeitszeit fest. Wie sollen der Laden und Noa Verdienst, Pausen und Erholung im Wochenplan berücksichtigen?"
       ],
       "roles": [
         {
@@ -1225,7 +1225,7 @@
       "politics_label": "Arbeitsschutz",
       "politics": {
         "title": "Was gilt für einen ersten Job?",
-        "body": "Das SECO erläutert die Ausnahmen vom allgemeinen Mindestalter. Leichte Arbeit ist ab 13 unter Schutzbedingungen möglich. Die Aufgabe und ihre Folgen für Gesundheit und Schule zählen.",
+        "body": "Das Mindestalter für eine Beschäftigung liegt in der Regel bei 15 Jahren. Für leichte Arbeit gibt es ab 13 eine gesetzliche Ausnahme. Die Arbeit darf die Sicherheit, Gesundheit und Entwicklung der Jugendlichen und den Schulbesuch nicht beeinträchtigen.",
         "source": {
           "label": "SECO · FAQ Jugendarbeitsschutz",
           "url": "https://www.seco.admin.ch/de/faq-jugendarbeitsschutz"
@@ -1258,7 +1258,7 @@
       "temporal_status": null,
       "workshop": {
         "question": "Passt der Ferienplan zu deiner Regel?",
-        "context": "Du legst die tägliche Höchstdauer fest. Im Planspiel gilt zusätzlich ein Wochenbudget von fünf solchen Schichten. Bei acht Stunden pro Tag ergibt das 40 Stunden. Pausen und Ferienwochen prüft die App noch nicht.",
+        "context": "Deine Zahl begrenzt die Stunden pro Tag. Die Wochenregel im Spiel lässt höchstens fünfmal so viele Stunden zu. Wählst du vier Stunden, sind es in der Woche höchstens 20. Pausen und Ferienwochen stehen nicht im Code.",
         "fields": [
           {
             "name": "stunden",
@@ -1314,7 +1314,7 @@
         "shared": "Noa ist 14 und arbeitet in den Ferien im Obstladen. Schicht, Aufgabe und Lohn sind gleich.",
         "a": "Noa spart den Lohn für ein eigenes Velo.",
         "b": "Noas Familie braucht den Lohn für den nächsten Lebensmitteleinkauf.",
-        "question": "Soll die Verwendung des Lohns die Arbeitszeit verändern dürfen? Wer trägt die Folgen einer Ausnahme?"
+        "question": "Soll Noa länger arbeiten dürfen, wenn die Familie das Geld braucht? Wessen Aufgabe wäre es, Noa zu helfen?"
       },
       "research": [
         {
@@ -1328,7 +1328,7 @@
           "portal": "gav",
           "label": "Für wen gilt ein Arbeitsvertrag der Branche?",
           "task": "Wähle einen allgemeinverbindlichen Gesamtarbeitsvertrag. Lies seinen Geltungsbereich. Woran würdest du erkennen, ob er eine Ferienaushilfe erfasst?",
-          "first_step": "Wähle mit jemandem einen Vertrag für einen Beruf. Für wen gilt er?"
+          "first_step": "Wählt mit einer erwachsenen Person einen Gesamtarbeitsvertrag. Solche Verträge legen Arbeitsbedingungen für bestimmte Betriebe und Beschäftigte fest. Welchen Beruf findet ihr im Titel?"
         }
       ],
       "law_refs": [
@@ -1352,7 +1352,7 @@
       ],
       "caption": "Ein Gesuch auf dem Gemeindetisch",
       "image_alt": "Zwei Personen besprechen ein Gesuch an einem Gemeindetisch.",
-      "slider_label": "Welchen Einblick soll die Gemeinde zusätzlich zum persönlichen Entscheidbrief geben?",
+      "slider_label": "Den Brief erhält nur die betroffene Person. Was soll die Gemeinde zusätzlich öffentlich zeigen?",
       "format": "options",
       "slider_min": 0,
       "slider_max": 2,
@@ -1360,21 +1360,21 @@
       "unit": "",
       "step": 1,
       "options": [
-        "Keinen weiteren Einblick",
+        "Nichts zusätzlich veröffentlichen",
         "Jährliche Zahlen",
         "Beispiele ohne Namen"
       ],
       "stories": [
-        "Eine Person bittet um das Schweizer Bürgerrecht. Wenn sie ein Nein erhält, muss sie die Gründe erfahren. Was sollen andere im Dorf darüber lernen können, ohne private Dinge zu erfahren?",
-        "Die Gemeinde erklärt einer Person im Brief, warum sie ihr Einbürgerungsgesuch ablehnt. Im Quartier fragen andere, welche Gründe bei solchen Entscheiden zählen. Was soll die Gemeinde zusätzlich veröffentlichen?",
-        "Die Gründe für einen abgelehnten Antrag gehen an die betroffene Person. Die Gemeinde überlegt, ihre Praxis für weitere Interessierte verständlich zu machen. In einem kleinen Ort können selbst anonymisierte Beispiele erkennbar sein. Was soll die Gemeinde veröffentlichen?",
-        "Nach einem begründeten Einzelentscheid diskutiert der Gemeinderat, wie seine Einbürgerungspraxis öffentlich überprüfbar wird. Wähle zwischen Vertraulichkeit, Jahresstatistik und anonymisierten Fallbeispielen. Wie schützt du vor Rückschlüssen auf Einzelpersonen?"
+        "Eine Person möchte Schweizerin oder Schweizer werden. Die Gemeinde sagt Nein. In einem Brief erklärt sie der Person den Grund. Was sollen auch andere im Dorf erfahren dürfen?",
+        "Die Gemeinde lehnt ein Gesuch um das Schweizer Bürgerrecht ab. Die Person bekommt einen Brief mit den Gründen. Andere im Dorf möchten verstehen, wie die Gemeinde entscheidet. Was soll die Gemeinde zusätzlich öffentlich machen?",
+        "Eine Person erfährt im Brief, warum die Gemeinde ihr Gesuch um das Bürgerrecht abgelehnt hat. Auch andere sollen die Praxis verstehen können. In einem kleinen Dorf erkennt man jemanden manchmal an seiner Geschichte, selbst wenn sein Name fehlt. Was würdest du veröffentlichen?",
+        "Die Gemeinde hat der betroffenen Person die Ablehnung begründet. Jetzt geht es um die öffentliche Kontrolle der Einbürgerungspraxis. Würdest du zusätzlich jährliche Gesamtzahlen oder anonymisierte Beispiele veröffentlichen oder beim persönlichen Brief bleiben? Welche Rückschlüsse auf Einzelne wären möglich?"
       ],
       "roles": [
         {
           "name": "Mit dem Entscheidbrief",
           "body": "Du willst den Grund verstehen und prüfen, ob du den Entscheid anfechten möchtest. Deine Lebensgeschichte kennen im Quartier schon einige Menschen.",
-          "question": "Welche Einzelheit soll wirklich nur in deinem Brief stehen?"
+          "question": "Welche Einzelheit soll nur in dem Brief an dich stehen?"
         },
         {
           "name": "Vor dem eigenen Gesuch",
@@ -1385,7 +1385,7 @@
       "prompts": [
         "Wie schützt du jemanden, den das Dorf trotz weggelassenem Namen erkennen könnte?",
         "Wie könnten andere unter deiner Regel eine ungleiche Behandlung erkennen?",
-        "An welchem Beispiel würdest du prüfen, ob deine Regel verständlich und diskret ist?"
+        "Lies dein Beispiel wie jemand aus dem Dorf. Woran könnte man die Person erkennen?"
       ],
       "keywords": [
         "offen|beispiel|wissen|öffentlich",
@@ -1414,7 +1414,7 @@
       "lit": {
         "author": "Bundesgericht",
         "work": "BGE 129 I 232, E. 3.7",
-        "question": "Warum lässt sich eine fehlende Begründung aus einer geheimen Abstimmung später kaum rekonstruieren?"
+        "question": "In einer geheimen Abstimmung steht auf jedem Zettel nur Ja oder Nein. Wie könnte eine Person später erfahren, warum ihr Gesuch abgelehnt wurde?"
       },
       "sources": [
         {
@@ -1440,7 +1440,7 @@
       "temporal_status": null,
       "workshop": {
         "question": "Darf dieser Bericht nach deiner Regel erscheinen?",
-        "context": "Du prüfst einen Entwurf. Format 1 zeigt die jährlichen Zahlen, Format 2 einen Beispielfall. Wenn du keine Veröffentlichung gewählt hast, soll jeder Entwurf ein Nein erhalten. Kann man jemanden trotzdem erkennen?",
+        "context": "Du prüfst einen Bericht vor der Veröffentlichung. Im Code bedeutet 1: Zahlen zum ganzen Jahr. 2 bedeutet: ein Beispielfall. Hast du «Nichts zusätzlich veröffentlichen» gewählt, sollte die App beide Berichte ablehnen.",
         "fields": [
           {
             "name": "format",
@@ -1490,10 +1490,10 @@
             ]
           }
         ],
-        "reflection": "Könnte jemand auch ohne Namen erkannt werden? Woran merkt die Redaktion, dass sie selbst urteilen muss?"
+        "reflection": "Jemand im Dorf erkennt die Person auch ohne Namen. Welche Einzelheiten müsste die Gemeinde vor der Veröffentlichung nochmals prüfen?"
       },
       "thought": {
-        "shared": "Die Gemeinde möchte einen anonymisierten Entscheid erklären. Der persönliche Entscheidbrief ist bereits zugestellt.",
+        "shared": "Die Person hat ihren Brief bereits erhalten. Nun möchte die Gemeinde ein Beispiel ohne Namen veröffentlichen.",
         "a": "Die knappe Beschreibung könnte im Dorf auf zwanzig Personen zutreffen.",
         "b": "Die gleiche Beschreibung passt im Dorf nur auf eine Person.",
         "question": "Wie kann die Gemeinde ihr Handeln erklären und die Person schützen, wenn beide Ziele auseinanderfallen?"
@@ -1504,7 +1504,7 @@
           "label": "Was zählt die Einbürgerungsstatistik?",
           "task": "Wähle einen Kanton und zwei Jahre. Vergleiche die ordentlichen Einbürgerungen. Kann die Tabelle erklären, weshalb ein einzelnes Gesuch abgelehnt wurde?",
           "url": "https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-0103030100_101/px-x-0103030100_101/px-x-0103030100_101.px/",
-          "first_step": "Wählt in der Tabelle euren Kanton und ein Jahr. Was könnt ihr zählen? Was erfahrt ihr über eine einzelne Person?"
+          "first_step": "Wähle mit jemandem einen Kanton und ein Jahr. Wie viele Menschen wurden ordentlich eingebürgert? Verrät die Zahl, warum ein bestimmtes Gesuch abgelehnt wurde?"
         },
         {
           "portal": "sem",
@@ -1534,7 +1534,7 @@
       ],
       "caption": "Ein Bach zwischen Flussbett und Turbine",
       "image_alt": "Ein Bergbach teilt sich vor einem kleinen Wasserkraftwerk.",
-      "slider_label": "Wie viel Wasser lässt du im Rechenmodell pro Sekunde im Bach?",
+      "slider_label": "Wie viele der 500 Liter pro Sekunde sollen im Bach bleiben?",
       "format": "water",
       "slider_min": 130,
       "slider_max": 500,
@@ -1543,10 +1543,10 @@
       "step": 10,
       "options": null,
       "stories": [
-        "Ein Teil des Bachwassers fliesst zur Turbine und macht Strom. Im anderen Teil leben Fische. Heute kommen 500 Liter in jeder Sekunde an. Wie viel lässt du im Bachbett?",
-        "Ein Bergbach liefert Wasser für ein kleines Kraftwerk. Heute fliessen 500 Liter pro Sekunde zur Fassung. Das Wasser kann an der Turbine Strom erzeugen oder im natürlichen Bett weiterfliessen. Wie teilst du es auf?",
-        "Heute erreichen 500 Liter pro Sekunde die Wasserfassung. Im vereinfachten Beispiel beträgt die langjährige Niedrigwasser-Kenngrösse Q347 genau 160 Liter pro Sekunde. Wo ziehst du die Grenze zwischen Stromproduktion und Lebensraum?",
-        "Das Kraftwerk soll eine neue Bewilligung erhalten. Für das Rechenbeispiel gilt Q347 = 160 l/s, der heutige Zufluss beträgt 500 l/s. Die Verteilung muss die gesetzlichen Anforderungen und die örtlichen ökologischen Verhältnisse berücksichtigen. Welchen Vorschlag willst du prüfen?"
+        "In einem Bergbach kommen jede Sekunde 500 Liter Wasser an. Ein Teil kann ein Rad im Kraftwerk antreiben, das Strom erzeugt. Das übrige Wasser fliesst bei den Fischen im Bach weiter. Wie viele Liter sollen jede Sekunde im Bach bleiben?",
+        "Heute kommen an der Abzweigung zum Kraftwerk jede Sekunde 500 Liter Wasser an. Ein Teil kann zur Turbine fliessen und Strom erzeugen. Wo der Bach flach ist, brauchen die Fische genug Wasser zum Schwimmen. Wie viele Liter pro Sekunde lässt du im Bach?",
+        "Heute kommen an der Abzweigung zum Kraftwerk jede Sekunde 500 Liter Wasser an. Der Vergleichswert für trockene Zeiten liegt hier bei 160 Litern pro Sekunde. Für diesen Wert schreibt die gesetzliche Tabelle mindestens 130 Liter pro Sekunde im Bach vor. Wie viel würdest du im Bach lassen?",
+        "Der langjährige Niedrigwasserwert Q347 beträgt hier 160 l/s. Dafür verlangt die gesetzliche Tabelle mindestens 130 l/s Restwasser. Heute fliessen 500 l/s zu. Welche Menge soll im Bach bleiben? Welche Beobachtung am Bach könnte für eine höhere Mindestmenge in der Bewilligung sprechen?"
       ],
       "roles": [
         {
@@ -1573,8 +1573,8 @@
       "norm_primary": "Art. 31 GSchG",
       "norm_second": "Art. 33 GSchG",
       "docket": "Art. 31 und 33 GSchG",
-      "feynman": "Q347 ist ein Mass für wenig Wasser im Bach, berechnet über mehrere Jahre. Bei einem Q347 von 160 l/s ergibt die gesetzliche Tabelle eine Mindestrestwassermenge von 130 l/s. Weitere Anforderungen können mehr Wasser im Bach verlangen. Die heutigen 500 l/s sind der Zufluss.",
-      "erwaegung": "Q347 ist ein Mass für wenig Wasser im Bach, berechnet über mehrere Jahre. Bei einem Q347 von 160 l/s ergibt die gesetzliche Tabelle eine Mindestrestwassermenge von 130 l/s. Weitere Anforderungen können mehr Wasser im Bach verlangen. Die heutigen 500 l/s sind der Zufluss.",
+      "feynman": "Q347 ist der Abfluss, der im Mittel über zehn Jahre an 347 Tagen pro Jahr erreicht oder überschritten wird, wenn Wasserentnahmen, Stauungen und Zuleitungen ihn kaum beeinflussen. Bei Q347 = 160 l/s verlangt die gesetzliche Tabelle mindestens 130 l/s Restwasser. Weitere Anforderungen können mehr verlangen. Heute fliessen im Beispiel 500 l/s zu.",
+      "erwaegung": "Q347 ist der Abfluss, der im Mittel über zehn Jahre an 347 Tagen pro Jahr erreicht oder überschritten wird, wenn Wasserentnahmen, Stauungen und Zuleitungen ihn kaum beeinflussen. Bei Q347 = 160 l/s verlangt die gesetzliche Tabelle mindestens 130 l/s Restwasser. Weitere Anforderungen können mehr verlangen. Heute fliessen im Beispiel 500 l/s zu.",
       "public_label": "Historische Abstimmung",
       "public_title": "Was entschied das Stimmvolk?",
       "public_text": "Am 17. Mai 1992 entfielen rund 66 Prozent der gültigen Stimmen auf das Ja zum Gewässerschutzgesetz. Am selben Tag lehnten Volk und Stände die Volksinitiative «zur Rettung unserer Gewässer» ab. Es waren zwei getrennte Vorlagen.",
@@ -1622,7 +1622,7 @@
       "temporal_status": null,
       "workshop": {
         "question": "Bleibt genug Wasser im Bach?",
-        "context": "Vom Zufluss geht die Turbinenmenge ab. Vergleiche den Rest mit der Wassermenge, die du für den Bach vorgesehen hast.",
+        "context": "Ziehe vom ankommenden Wasser ab, was zur Turbine fliesst. Der Rest bleibt im Bach. Erreicht er die Menge, die du für den Bach gewählt hast?",
         "fields": [
           {
             "name": "zufluss",
@@ -1672,7 +1672,7 @@
             ]
           }
         ],
-        "reflection": "Welches Kraftwerk bekäme von der zweiten Regel ein Ja, obwohl zu wenig Wasser im Bach bleibt?",
+        "reflection": "Probiere einen Tag mit wenig Zufluss und setze die Entnahme auf null. Reicht das Wasser für deine Zielmenge? Woran liegt das Ergebnis?",
         "input_check": {
           "left": "turbine",
           "right": "zufluss",
@@ -1681,8 +1681,8 @@
       },
       "thought": {
         "shared": "Zufluss und Strombedarf bleiben gleich. Du entscheidest über die Wassermenge im Bach.",
-        "a": "Im Kiesbett unterhalb der Fassung liegt heute kein Fischlaich.",
-        "b": "Im selben Kiesbett liegt heute Fischlaich.",
+        "a": "Im Kies unterhalb der Stelle, wo das Kraftwerk Wasser abzweigt, liegen heute keine Fischeier.",
+        "b": "An derselben Stelle liegen heute Fischeier im Kies.",
         "question": "Was bedeutet das für deine Regel? Welche Beobachtungen brauchst du über den Verlauf eines Jahres?"
       },
       "research": [
@@ -1691,7 +1691,7 @@
           "label": "Wie viel Wasser fliesst heute durch Basel?",
           "task": "Lies an der Station Rheinhalle den Abfluss mit Uhrzeit und Einheit ab. Rechne in Liter pro Sekunde um. Was müsstest du über den Bach im Fall zusätzlich wissen?",
           "url": "https://www.hydrodaten.admin.ch/de/seen-und-fluesse/stationen-und-daten/2289",
-          "first_step": "Suche an der Station den Abfluss. Wie viel Wasser fliesst pro Sekunde vorbei? Schreibe die Einheit dazu."
+          "first_step": "Sucht an der Station die Zahl zum Abfluss. Schreibt die Uhrzeit und die Einheit ab. Steht dort l/s für Liter pro Sekunde oder m³/s für Kubikmeter pro Sekunde?"
         },
         {
           "portal": "swissvotes",
@@ -1706,7 +1706,7 @@
         1
       ],
       "public_ref": 3,
-      "law_simple": "Heute kommen 500 Liter Wasser pro Sekunde an. Für diesen Bach ergibt die Tabelle im Gesetz zuerst 130 Liter, die pro Sekunde im Bach bleiben. Fische und andere Lebewesen können mehr Wasser brauchen."
+      "law_simple": "Heute fliessen 500 Liter pro Sekunde im Bach an der Stelle vorbei, wo das Kraftwerk Wasser abzweigen kann. Das Gesetz schaut auch auf trockene Zeiten. Für den Bach im Beispiel verlangt die Tabelle deshalb mindestens 130 Liter pro Sekunde. Brauchen die Fische mehr Wasser, kann eine höhere Menge nötig sein."
     },
     {
       "slug": "quartierbudget",
@@ -1719,7 +1719,7 @@
       ],
       "caption": "Zwei Vorschläge auf einem Quartierplan",
       "image_alt": "Hände verteilen Marken auf einem Quartierplan mit Bäumen und einem Werkraum.",
-      "slider_label": "Wie viel vom Quartierbudget erhält der schattige Treffpunkt?",
+      "slider_label": "Wie viel von den 20 000 Franken gibst du dem Treffpunkt im Schatten?",
       "format": "budget",
       "slider_min": 0,
       "slider_max": 20,
@@ -1728,10 +1728,10 @@
       "step": 1,
       "options": null,
       "stories": [
-        "Dein Quartier hat Geld für einen Platz mit Schatten und eine offene Werkstatt. Du darfst zwanzig Marken verteilen. Jede Marke steht für tausend Franken. Wie teilst du das Geld?",
-        "Das Quartier darf 20 000 Franken verteilen. Der eine Vorschlag schafft einen schattigen Treffpunkt. Der andere öffnet eine Werkstatt für gemeinsame Reparaturen. Welchen Betrag gibst du dem Treffpunkt?",
-        "Für einen Treffpunkt unter Bäumen und einen offenen Werkraum gibt es im Modell zusammen 20 000 Franken. Beide Gruppen müssen ihren Vorschlag an den verfügbaren Betrag anpassen. Wie verteilst du das Geld?",
-        "In einem Modell für ein Quartierbudget konkurrieren ein beschatteter Treffpunkt und ein Reparaturraum um 20 000 Franken. Entscheide über die Aufteilung. Welche Mindestkosten und welche späteren Betriebskosten müsstest du vor der Umsetzung kennen?"
+        "Dein Quartier hat zwanzig Geldmarken. Jede steht für 1 000 Franken. Ein Teil ist für einen Platz im Schatten, der Rest für eine Werkstatt zum Reparieren. Wie viele Marken gibst du dem Platz im Schatten?",
+        "Das Quartier hat 20 000 Franken. Ein Projekt schafft einen Treffpunkt mit Schatten. Das andere öffnet eine Werkstatt, in der man Dinge reparieren kann. Wie viel gibst du dem Treffpunkt? Den Rest bekommt die Werkstatt.",
+        "Ein Treffpunkt unter Bäumen und ein offener Reparaturraum teilen sich im Modell 20 000 Franken. Du legst den Betrag für den Treffpunkt fest. Für den Reparaturraum bleibt der Rest. Was lässt sich mit deiner Aufteilung verwirklichen?",
+        "Für einen schattigen Treffpunkt und einen Reparaturraum stehen zusammen 20 000 Franken zur Verfügung. Teile das Geld auf. Welche Bau- und Betriebskosten müsstest du kennen, bevor du den beiden Gruppen den Betrag verbindlich zusagst?"
       ],
       "roles": [
         {
@@ -1762,11 +1762,11 @@
       "erwaegung": "Wie viel ein Quartier selbst entscheiden kann, hängt vom kantonalen Recht und von den kommunalen Regeln ab. In Lausanne prüft die Stadt die Machbarkeit, bevor die Wohnbevölkerung über die verbleibenden Projekte abstimmt. Die 20 000 Franken gehören zum Planspiel.",
       "public_label": "Mitwirkung in Lausanne",
       "public_title": "Wer darf mitbestimmen?",
-      "public_text": "Die Stadt Lausanne öffnet die Projektabstimmung der Ausgabe 2026/27 ihrer Wohnbevölkerung unabhängig von Alter und Nationalität. Das Beteiligungsverfahren hat eigene Regeln.",
+      "public_text": "Beim Mitmachbudget 2026/27 der Stadt Lausanne dürfen alle mitentscheiden, die dort wohnen, auch Kinder und Menschen ohne Schweizer Pass. Das ist eine Regel dieses Budgets.",
       "politics_label": "Gemeindepraxis",
       "politics": {
         "title": "Vom Vorschlag zur Abstimmung",
-        "body": "In Lausanne prüft die Stadt die eingereichten Ideen auf technische und rechtliche Machbarkeit. Erst die ausgewählten Projekte kommen zur Abstimmung.",
+        "body": "In Lausanne prüft die Stadt zuerst, ob sich eine Idee bauen oder organisieren lässt und ob sie rechtlich erlaubt ist. Über die Projekte, die diese Prüfung bestehen, kann die Bevölkerung abstimmen.",
         "source": {
           "label": "Stadt Lausanne · Ablauf und Teilnahme (französisch)",
           "url": "https://participer.lausanne.ch/processes/budget-participatif-2026/f/681/?locale=fr"
@@ -1777,7 +1777,7 @@
       "lit": {
         "author": "Stadt Lausanne",
         "work": "Budget participatif 2026/27",
-        "question": "Wer entscheidet in welcher Phase, ob aus einer Idee ein Projekt wird?"
+        "question": "Eine Idee wird eingereicht und erhält später Stimmen. Welche Entscheidung trifft die Stadt dazwischen? Wer entscheidet bei der Abstimmung?"
       },
       "sources": [
         {
@@ -1795,7 +1795,7 @@
       "temporal_status": null,
       "workshop": {
         "question": "Passt die Verteilung ins Quartierbudget?",
-        "context": "Du verteilst den ganzen Betrag auf zwei Projekte. Im Code steht 1 für 1 000 Franken. Zusammen müssen es genau 20 sein. Teste, ob auch der gewählte Anteil für den Treffpunkt stimmt.",
+        "context": "Im Code steht 1 für 1 000 Franken. Verteile alle 20 Einheiten auf Treffpunkt und Werkstatt. Prüfe beides: Stimmt die Summe? Bekommt der Treffpunkt den Betrag, den du gewählt hast?",
         "fields": [
           {
             "name": "treffpunkt",
@@ -1854,10 +1854,10 @@
         "reflection": "Wann hält ein Plan das Gesamtbudget ein und widerspricht trotzdem eurem Entscheid über den Treffpunkt?"
       },
       "thought": {
-        "shared": "Die Quartierversammlung hat gleich viele Stimmen für den schattigen Treffpunkt abgegeben. Das Budget bleibt bei 20 000 Franken.",
+        "shared": "In A und B stehen 20 000 Franken zur Verfügung. Die Auszählung ergibt zweimal dasselbe Resultat für beide Projekte.",
         "a": "Die Bewohnerinnen und Bewohner des Pflegeheims konnten bei der Abstimmung mitmachen.",
         "b": "Die Bewohnerinnen und Bewohner des Pflegeheims erhielten wegen eines Fehlers keinen Stimmzettel.",
-        "question": "Würdest du die gleiche Stimmenzahl in beiden Situationen gleich behandeln? Wem schuldet die Gemeinde eine Erklärung?"
+        "question": "Würdest du das Ergebnis in beiden Situationen gelten lassen? Wie erklärst du deinen Entscheid den Menschen im Pflegeheim?"
       },
       "research": [
         {
@@ -1870,7 +1870,7 @@
         {
           "portal": "finanzen",
           "label": "Wofür geben Gemeinden Geld aus?",
-          "task": "Wähle in der Finanzstatistik die Gemeinden und ein Rechnungsjahr. Welche Ausgaben zählen dort dazu? Welche davon stehen beim Lausanner Quartierbudget überhaupt zur Wahl?",
+          "task": "Wähle in der Finanzstatistik die Gemeinden und ein Rechnungsjahr. Suche einen Ausgabenbereich. Welche deiner Projektideen würde dazu passen? Was bezahlt die Gemeinde dort ohnehin?",
           "url": "https://www.efv.admin.ch/de/finanzstatistik-daten",
           "first_step": "Sucht zusammen eine Ausgabe von Gemeinden. Wofür braucht eine Gemeinde dieses Geld?"
         }
@@ -1892,7 +1892,7 @@
       ],
       "caption": "Zwei Wasserproben nach dem Regen",
       "image_alt": "Am Bach vergleicht eine Person zwei Wasserproben. Eine ist deutlich trüber als die andere.",
-      "slider_label": "Nach wie vielen Messtagen soll die Gemeinde einen ersten Zwischenbericht veröffentlichen?",
+      "slider_label": "An welchem Messtag soll die Gemeinde zum ersten Mal öffentlich berichten?",
       "format": "days",
       "slider_min": 1,
       "slider_max": 5,
@@ -1901,10 +1901,10 @@
       "step": 1,
       "options": null,
       "stories": [
-        "Nach dem Regen sieht der Dorfbach braun aus. Die Gemeinde meldet das sofort der Fachstelle. Diese misst jeden Tag. Wann soll die Gemeinde den Leuten im Dorf zum ersten Mal erzählen, was sie weiss?",
-        "Nach starkem Regen ist der Bach an der Brücke trüb. Die Fachstelle hat die Meldung und beginnt zu messen. Einige im Dorf möchten heute etwas hören, andere warten lieber auf Vergleichswerte. An welchem Messtag soll der erste Bericht erscheinen?",
-        "Nach Regen ist der Dorfbach an der Brücke trüb. Die Fachstelle misst täglich. Der erste Wert im Planspiel beträgt 30 Trübungseinheiten (NTU). Die Ursache ist noch unbekannt. An welchem Messtag soll die Gemeinde einen ersten Zwischenstand veröffentlichen?",
-        "Nach Regen ist der Bach an der Brücke sichtbar trüb. Die Fachstelle misst täglich. Der erste Wert im Planspiel beträgt 30 Trübungseinheiten (NTU). Feine Schwebstoffe können die Trübung erhöhen. Ein Wert von vor dem Regen fehlt. An welchem Messtag soll die Gemeinde erstmals berichten? Was kann sie dann über die Ursache sagen?"
+        "Nach dem Regen ist der Dorfbach braun. Die Gemeinde meldet das sofort den Fachleuten. Heute messen sie zum ersten Mal. Sie kommen jeden Tag wieder. Die Leute im Dorf möchten wissen, was los ist. An welchem Messtag soll die Gemeinde zum ersten Mal berichten?",
+        "Nach starkem Regen ist das Wasser an der Brücke trüb. Die Fachstelle misst ab heute jeden Tag. Einige im Dorf wollen sofort etwas erfahren. Andere möchten erst mehrere Messungen vergleichen. An welchem Messtag soll die Gemeinde zum ersten Mal berichten?",
+        "Nach dem Regen messen Fachleute täglich an der Brücke die Trübung des Bachs. Der erste Wert im Spiel ist 30 NTU. Je höher der Wert, desto trüber das Wasser. Die Ursache ist offen. An welchem Messtag soll die Gemeinde ihre ersten Ergebnisse veröffentlichen?",
+        "Nach dem Regen beträgt die Trübung an der Brücke im Modell 30 NTU. Feine Teilchen im Wasser können den Wert erhöhen. Eine Messung vor dem Regen fehlt. Die Fachstelle misst ab jetzt täglich. Wähle den Tag des ersten öffentlichen Berichts. Was kann die Gemeinde dann über die Ursache sagen?"
       ],
       "roles": [
         {
@@ -1931,8 +1931,8 @@
       "norm_primary": "Art. 47 Abs. 1 GSchV",
       "norm_second": "Anhang 2 GSchV",
       "docket": "Art. 47 Abs. 1 GSchV",
-      "feynman": "Erfüllt ein Gewässer die geltenden Anforderungen an die Wasserqualität nicht, muss die Behörde unter anderem Ausmass und Ursache der Verunreinigung abklären. Ein einzelner Trübungswert allein weist weder einen Verstoss noch dessen Ursache nach. Den Zeitpunkt des Zwischenberichts wählt ihr im Planspiel.",
-      "erwaegung": "Erfüllt ein Gewässer die geltenden Anforderungen an die Wasserqualität nicht, muss die Behörde unter anderem Ausmass und Ursache der Verunreinigung abklären. Ein einzelner Trübungswert allein weist weder einen Verstoss noch dessen Ursache nach. Den Zeitpunkt des Zwischenberichts wählt ihr im Planspiel.",
+      "feynman": "Art. 47 GSchV verlangt eine Untersuchung, wenn das Gewässer die Qualitätsanforderungen in Anhang 2 verfehlt oder seine besondere Nutzung nicht gewährleistet ist. Die Behörde klärt Ursache und Ausmass ab und sorgt für die erforderlichen Massnahmen. Ein einzelner Trübungswert zeigt für sich allein weder eine Überschreitung noch die Ursache der Trübung. Der Berichtstermin ist eure Entscheidung im Planspiel.",
+      "erwaegung": "Art. 47 GSchV verlangt eine Untersuchung, wenn das Gewässer die Qualitätsanforderungen in Anhang 2 verfehlt oder seine besondere Nutzung nicht gewährleistet ist. Die Behörde klärt Ursache und Ausmass ab und sorgt für die erforderlichen Massnahmen. Ein einzelner Trübungswert zeigt für sich allein weder eine Überschreitung noch die Ursache der Trübung. Der Berichtstermin ist eure Entscheidung im Planspiel.",
       "public_label": "Frage an die Klasse",
       "public_title": "Was gehört in eine erste Nachricht?",
       "public_text": "Schreibt einen Satz über das, was beobachtet wurde. Schreibt darunter eine Frage, die noch offen ist. Würdet ihr beide Sätze schon heute veröffentlichen?",
@@ -1976,7 +1976,8 @@
       "court_value": null,
       "temporal_status": null,
       "law_refs": [
-        0
+        0,
+        3
       ],
       "workshop": {
         "question": "Ist der Zwischenbericht nach deiner Regel fällig?",
@@ -1991,7 +1992,7 @@
           },
           {
             "name": "vergleich",
-            "label": "Vergleich von oberhalb vorhanden (0 = nein, 1 = ja)",
+            "label": "Messung flussaufwärts am selben Tag (0 = nein, 1 = ja)",
             "min": 0,
             "max": 1,
             "value": 0
@@ -2044,10 +2045,10 @@
         }
       },
       "thought": {
-        "shared": "Nach demselben Regen werden gleichzeitig zwei Proben genommen. An der Brücke beträgt die Trübung in beiden Situationen 30 NTU. Die Zahlen sind für die Übung erfunden. Ein höherer Wert bedeutet stärker getrübtes Wasser.",
-        "a": "Oberhalb der Brücke misst die Fachstelle ebenfalls 30 NTU.",
-        "b": "Oberhalb der Brücke misst die Fachstelle gleichzeitig nur 5 NTU.",
-        "question": "Was ändert der zweite Messwert an deinem Bericht? Welche Aussage über die Ursache wäre weiterhin eine Vermutung?"
+        "shared": "Nach dem Regen misst die Fachstelle an zwei Stellen gleichzeitig. An der Brücke misst sie in A und B jeweils 30 NTU. NTU ist eine Einheit für die Trübung. Je höher der Wert, desto trüber das Wasser. Die Zahlen sind für diese Übung erfunden.",
+        "a": "Flussaufwärts, bevor das Wasser zur Brücke kommt, misst die Fachstelle ebenfalls 30 NTU.",
+        "b": "An derselben Stelle flussaufwärts misst sie nur 5 NTU.",
+        "question": "Was würdest du dem Dorf in A sagen, was in B? Welche Frage zur Ursache bleibt offen?"
       },
       "research": [
         {
@@ -2062,10 +2063,10 @@
           "label": "Was liegt oberhalb der Messstelle?",
           "url": "https://map.geo.admin.ch/#/map?lang=de&center=2766756,1250605&z=7",
           "task": "Die Karte öffnet bei Diepoldsau. Folge dem Rhein flussaufwärts. Wo würdest du eine Vergleichsmessung machen? Begründe den Ort.",
-          "first_step": "Suche den Rhein auf der Karte. Zeige zwei Stellen, an denen du die Trübung vergleichen würdest."
+          "first_step": "Suche mit jemandem Diepoldsau am Rhein. Zeige zwei Stellen, an denen du das Wasser vergleichen möchtest."
         }
       ],
-      "law_simple": "Braunes Wasser zeigt zunächst, dass das Wasser trüb ist. Wenn die Vorschriften zur Wasserqualität verletzt sind, muss die Behörde klären, was passiert ist und woher die Verunreinigung kommt. Den Zeitpunkt des ersten öffentlichen Berichts bestimmst du im Planspiel."
+      "law_simple": "Braunes Wasser allein erklärt die Ursache nicht. Die Behörde muss handeln, wenn das Wasser die verlangte Qualität verfehlt oder man es nicht mehr wie vorgesehen nutzen kann. Sie sucht die Ursache und prüft, was hilft. Im Spiel wissen die Fachleute schon Bescheid. Du wählst den Zeitpunkt des Berichts an das Dorf."
     },
     {
       "slug": "lehrstellenfilter",
@@ -2078,7 +2079,7 @@
       ],
       "caption": "Eine Arbeitsprobe in der Velowerkstatt",
       "image_alt": "Eine junge Person zeigt der Berufsbildnerin ein repariertes Rad. Auf der Werkbank steht ein Laptop.",
-      "slider_label": "Wie viele von zehn vorgeschlagenen Absagen soll ein Mensch von sich aus prüfen?",
+      "slider_label": "Wie viele der zehn Absagen soll ein Mensch vor dem Verschicken von sich aus prüfen?",
       "format": "files",
       "slider_min": 0,
       "slider_max": 10,
@@ -2087,16 +2088,16 @@
       "step": 1,
       "options": null,
       "stories": [
-        "Eine Velowerkstatt sucht jemanden für eine Lehre. Ein Programm schlägt zehn Absagen vor. Es übersieht, dass eine Bewerberin selbst ein Velo geflickt hat. Wie viele dieser zehn Vorschläge soll ein Mensch vor dem Versand anschauen?",
-        "Für eine Lehrstelle sind viele Bewerbungen eingegangen. Bei zehn davon schlägt ein Programm eine Absage vor. Eine Bewerberin hat ein Rad repariert, doch das Programm hat nur die Formularfelder gelesen. Wie viele der zehn Absagen soll die Werkstatt von sich aus prüfen?",
-        "Ein privater Velobetrieb nutzt ein Programm zur Vorauswahl. Es schlägt zehn Absagen vor und berücksichtigt nur das Formular. Wer eine Prüfung verlangt, erhält sie im Planspiel immer. Wie viele Dossiers soll die Berufsbildnerin zusätzlich von sich aus prüfen, bevor der Betrieb die Absagen verschickt?",
-        "Ein privater Ausbildungsbetrieb erwägt, zehn vom Programm vorgeschlagene Absagen zu verschicken. Wer eine Prüfung verlangt, erhält sie im Planspiel immer. Wie viele der zehn Vorschläge soll ein Mensch von sich aus vor dem Versand prüfen? Was verändert deine Stichprobe für die Bewerbenden?"
+        "Eine Velowerkstatt sucht jemanden für eine Lehre. Ein Programm schlägt zehn Absagen vor. Es hat übersehen, dass ein Mädchen selbst ein Velorad geflickt hat. Wie viele der zehn Bewerbungen soll ein Mensch lesen, bevor die Werkstatt die Absagen verschickt?",
+        "Ein Programm schlägt einer Velowerkstatt zehn Absagen vor. Es liest nur die Formularfelder und übersieht das Foto eines selbst geflickten Velorads. Wer nach einer Absage um eine Prüfung bittet, bekommt sie im Spiel immer. Wie viele Bewerbungen soll die Werkstatt schon vor dem Versand prüfen?",
+        "In einem Velobetrieb schlägt ein Programm zehn Absagen vor. Es hat nur die Formularfelder ausgewertet. Wer eine Prüfung verlangt, bekommt sie im Spiel immer. Bei wie vielen der zehn Vorschläge soll die Berufsbildnerin bereits vor dem Versand von sich aus nachsehen?",
+        "Ein Programm schlägt einem Lehrbetrieb zehn Absagen vor. Im Modell kann jede betroffene Person eine Prüfung durch einen Menschen verlangen. Wie viele der zehn Vorschläge soll die Werkstatt schon vor dem Versand von sich aus prüfen? Welche Fehler könnten in den übrigen Dossiers unentdeckt bleiben?"
       ],
       "roles": [
         {
           "name": "Mit einer Arbeitsprobe",
           "body": "Du hast ein Rad selbst repariert und ein Bild beigelegt. Im Formular gab es dafür kein Feld. Du möchtest wissen, wer die Arbeit anschaut.",
-          "question": "Wie könntest du deinen Standpunkt zeigen, wenn du vom Filter nichts weisst?"
+          "question": "Das Programm hat dein Foto übersehen. Was müsste dir die Werkstatt sagen, damit du um einen zweiten Blick bitten kannst?"
         },
         {
           "name": "In der Velowerkstatt",
@@ -2167,7 +2168,7 @@
       ],
       "workshop": {
         "question": "Soll ein Mensch dieses Dossier prüfen?",
-        "context": "Die Werkstatt kündigt an, dass ein Programm vorsortiert. Die zehn Dossiers erhalten zufällig die Losnummern 1 bis 10. Deine Zahl bestimmt, wie gross die Stichprobe ist. Wer um Prüfung bittet, wird im Planspiel immer angehört. Die App entscheidet, ob ein Mensch das Dossier prüft. Über die Lehrstelle entscheidet die Werkstatt.",
+        "context": "Jede der zehn Bewerbungen bekommt eine zufällige Nummer von 1 bis 10. Wählst du drei, prüft die Werkstatt die Nummern 1 bis 3 von sich aus. Bittet jemand um eine Prüfung, schaut im Spiel immer ein Mensch hin. Die App zeigt, wer die Bewerbung liest. Wer die Lehrstelle bekommt, entscheidet die Werkstatt.",
         "fields": [
           {
             "name": "los",
@@ -2221,8 +2222,8 @@
       },
       "thought": {
         "shared": "Ein Dossier kommt zur Berufsbildnerin. Sie liest in beiden Situationen vor dem Versand dieselben Unterlagen. Sie entdeckt eine gute Arbeitsprobe und möchte die Person zum Gespräch einladen.",
-        "a": "Sie darf die vom Programm vorgeschlagene Absage ändern.",
-        "b": "Sie darf die vorgeschlagene Absage nur bestätigen.",
+        "a": "Sie darf die Absage ändern und die Person einladen.",
+        "b": "Sie darf die Absage nur bestätigen. Einladen kann sie die Person nicht.",
         "question": "In welcher Situation hat ein Mensch wirklich über die Bewerbung entschieden? Was bedeutet das für deine Regel?"
       },
       "research": [
@@ -2231,13 +2232,13 @@
           "label": "Was darf die betroffene Person verlangen?",
           "url": "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_21",
           "task": "Lies Abs. 1 und 2. Welche Voraussetzungen lösen die Rechte aus? Vergleiche die beiden Situationen aus dem Gedankenexperiment mit dem Gesetz.",
-          "first_step": "Lies Abs. 2 mit jemandem. Wer kann verlangen, dass ein Mensch den Entscheid prüft?"
+          "first_step": "Lies den zweiten Absatz mit jemandem. Was kann eine Person tun, wenn sie meint, das Programm habe etwas Wichtiges übersehen?"
         },
         {
           "portal": "evals",
           "label": "Wie prüft man eine Software mit Beispielen?",
           "task": "Schau dir eine Prüfaufgabe von SwissLegalEvals an. Entwirf nach dem gleichen Muster zwei fiktive Testfälle für deine App. Welcher Fehler würde trotz beider Tests verborgen bleiben?",
-          "first_step": "Denke dir zwei erfundene Dossiers aus. In einem bittet jemand um Prüfung, im anderen nicht. Wie soll deine App antworten? Vergleiche mit einem Test des Projekts."
+          "first_step": "Wählt drei Prüfungen und für beide Testfälle die Losnummer 8. Nur im zweiten Fall bittet die Person um eine Prüfung. Was soll die App jeweils antworten? Probiert es aus."
         }
       ],
       "edge_questions": [
@@ -2382,13 +2383,13 @@
       "portal": "apertus",
       "label": "Woraus lernt Apertus?",
       "task": "Öffne auf GitHub die Tabelle «Apertus dataset repository.tsv». Wähle eine Zeile mit «text» in der Spalte «modalities». Folge dem Link unter «url». Wer stellt diese Texte bereit? Welche Sprachen findest du? Wessen Sicht könnte in einem Text über euren Fall fehlen?",
-      "first_step": "Öffnet die englische Liste gemeinsam. Von wem stammt ein Eintrag? Was würdet ihr über die Texte gerne wissen?"
+      "first_step": "Apertus ist ein Sprachmodell aus der Schweiz. Öffne die englische Tabelle mit jemandem, der dir beim Lesen hilft. Wähle einen Eintrag. Wer hat die Texte bereitgestellt?"
     },
     {
       "portal": "evals",
       "label": "Woran erkennt man eine gute Antwort?",
       "task": "Schau dir bei SwissLegalEvals eine Aufgabe und ihre Bewertung an. Entwirf für deine eigene Regel einen Test, den sie bestehen könnte, obwohl ihr Ergebnis jemandem unfair erscheint.",
-      "first_step": "Denkt euch einen Test für eure App aus. Kann sie ihn bestehen, obwohl ihr Entscheid für jemanden unfair ist? Schaut danach gemeinsam an, wie das Projekt Tests beschreibt."
+      "first_step": "Denkt euch ein Beispiel für eure Regel aus. Welche Antwort erwartet ihr? Probiert es aus. Könnte die App genau diese Antwort geben und trotzdem jemanden unfair behandeln?"
     }
   ]
 }

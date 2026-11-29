@@ -18,7 +18,8 @@ jobs:
           python3 tools/bundle.py browser
           python3 tools/bundle.py guide
           python3 tools/bundle.py titles
-          git diff --exit-code -- public/index.html cloud/titles.json 'data/RECHERCHE*.md'
+          python3 tools/bundle.py debate
+          git diff --exit-code -- public/index.html cloud/titles.json cloud/debate.json 'data/RECHERCHE*.md'
       - name: Build and exercise the Linux epoll server
         run: |
           sudo apt-get update -qq

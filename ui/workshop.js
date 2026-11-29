@@ -147,12 +147,7 @@ $("work-open").onclick = () => {
         ? uiText(` (Wert ${n.value} im Code)`)
         : ""),
   );
-  text(
-    "work-guide",
-    pick.age <= 12
-      ? uiText("Klicke auf einen der beiden Startpunkte. Ändere dann ein Zeichen oder eine Zahl und probiere die App aus.")
-      : uiText("Wähle eine Vorlage oder schreibe einen eigenen Vergleich. Prüfe, was sich durch ein anderes Zeichen ändert."),
-  );
+  text("work-guide", learnerPrompt("program"));
   $("work-code").value = n.program ?? w.seeds[0].code;
   $("work-seeds").replaceChildren(
     ...w.seeds.map((seed) => {
@@ -213,7 +208,7 @@ $("test-view").onclick = $("start-trials").onclick = () => {
 $("run-trials").onclick = () => {
   const missing = guesses.indexOf(null);
   if (missing >= 0) {
-    text("trial-status", uiText("Wähle für jede Situation zuerst Ja oder Nein."));
+    text("trial-status", uiText("Was glaubst du, antwortet die App? Wähle für jede Situation Ja oder Nein."));
     $("trials").children[missing].querySelector("input").focus();
     return;
   }
@@ -231,7 +226,7 @@ $("run-trials").onclick = () => {
   text(
     "trial-status",
     agreements === 3
-      ? uiText("Alle drei Antworten entsprechen deiner Vorhersage.")
+      ? uiText("Alle drei Antworten stimmen mit deinen Vorhersagen überein.")
       : agreements === 2 ? uiText("Bei einer Situation antwortet die App anders als vorausgesagt.") : uiText(`Bei ${3 - agreements} Situationen antwortet die App anders als vorausgesagt.`),
   );
   $("work-reflection").hidden = false;
@@ -241,16 +236,16 @@ function readValues(id) {
     (input) => input.valueAsNumber,
   );
 }
+function fieldRangeMessage(field) {
+  return uiText(`«${field.label}» braucht eine ganze Zahl von ${field.min} bis ${field.max}.`);
+}
 function invalidValues(workshop, values) {
-  if (
-    !Array.isArray(values) ||
-    values.length !== workshop.fields.length ||
-    workshop.fields.some(
-      (f, i) =>
-        !Number.isInteger(values[i]) || values[i] < f.min || values[i] > f.max,
-    )
-  )
+  if (!Array.isArray(values) || values.length !== workshop.fields.length)
     return uiText("Eingaben prüfen");
+  const invalidField = workshop.fields.find(
+    (f, i) => !Number.isInteger(values[i]) || values[i] < f.min || values[i] > f.max,
+  );
+  if (invalidField) return fieldRangeMessage(invalidField);
   const inputCheck = workshop.input_check;
   if (inputCheck) {
     const names = workshop.fields.map((f) => f.name);
@@ -325,7 +320,7 @@ function showOwnTest() {
   for (const [name, result] of [
     [uiText("Gerecht fände ich"), trial.expected],
     [uiText("Antwort meiner App"), actual],
-    [uiText(`Vorlage «${alternative.label}»`), alternative.rule.calculate(fields)],
+    [uiText(`Startregel «${alternative.label}»`), alternative.rule.calculate(fields)],
   ]) {
     const pair = makeElement("div");
     pair.append(makeElement("dt", name), makeElement("dd", yesNo(result)));
@@ -392,7 +387,7 @@ $("find-difference").onclick = () => {
   if (!match) {
     text(
       "find-status",
-      uiText("Unter den geprüften Beispielen ergab sich kein Unterschied. Probiere eigene Werte oder ändere den Code."),
+      uiText("Dein Code und die Startregel geben bei allen geprüften Beispielen dieselbe Antwort. Probiere andere Zahlen oder ändere den Code."),
     );
     return;
   }
@@ -404,7 +399,7 @@ $("find-difference").onclick = () => {
   clearOwnFeedback();
   text(
     "find-status",
-    uiText(`Dein Code und die Vorlage «${alt.label}» entscheiden bei diesen Werten verschieden. Welche Antwort findest du gerecht?`),
+    uiText(`Dein Code und die Startregel «${alt.label}» geben bei diesen Zahlen verschiedene Antworten. Welche findest du gerecht?`),
   );
 };
 /* A complete local HTML document containing the pupil's readable JavaScript
@@ -539,11 +534,11 @@ async function studentApp(d, tree, values) {
       ]
     : [];
   const labels = {
-    invalid: uiText("Eingaben prüfen"),
+    ranges: w.fields.map(fieldRangeMessage),
     yes: yesNo(true),
     no: yesNo(false),
     matches: uiText("Der Code gibt die Antwort, die ich gewählt habe."),
-    differs: uiText("Der Code weicht von meinem Entscheid ab."),
+    differs: uiText("Der Code gibt eine andere Antwort als ich."),
   };
   run.textContent = [
     "const labels = " + scriptData(labels) + ";",
@@ -554,8 +549,9 @@ async function studentApp(d, tree, values) {
     "const vergleich = document.getElementById('test-result');",
     "function anzeigen() {",
     "  if (vergleich) vergleich.textContent = '';",
-    "  if (eingaben.some(f => f.value === '' || !f.validity.valid)) {",
-    "    antwort.textContent = labels.invalid;",
+    "  const ungueltig = eingaben.findIndex(f => f.value === '' || !f.validity.valid);",
+    "  if (ungueltig >= 0) {",
+    "    antwort.textContent = labels.ranges[ungueltig];",
     "    return;",
     "  }",
     "  const werte = eingaben.map(f => f.valueAsNumber);",
@@ -602,7 +598,7 @@ $("export-app").onclick = async () => {
   if (!globalThis.crypto?.subtle) {
     text(
       "export-status",
-      uiText("Öffne das Labor auf citizenlab.ch oder als lokale Datei in einem aktuellen Browser, um deine App sicher zu speichern."),
+      uiText("Öffne das Labor auf citizenlab.ch oder öffne die heruntergeladene HTML-Datei in einem aktuellen Browser. Dort kannst du deine App speichern."),
     );
     return;
   }

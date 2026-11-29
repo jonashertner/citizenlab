@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { handle } from "../cloud/voice.mjs";
 import titles from "../cloud/titles.json" with { type: "json" };
-const root = "https://worker.example/api/realtime/session?dossier=11";
+const root = "https://worker.example/api/realtime/session?dossier=11&age=16";
 const base = {
   Origin: "https://citizenlab.ch",
   "X-Gerecht-Voice": "1",
@@ -78,4 +78,28 @@ test("the public coach receives the chosen teaching language and localised case"
   }
   const invalid = new Request(root + "&lang=unknown", { method: "POST", headers: base });
   assert.equal((await handle(invalid)).status, 400);
+});
+
+test("only explicit oldest-tier profiles can exchange a voice credential", async () => {
+  for (const age of [null, "", "8", "15", "19", "16.5"]) {
+    const url = new URL(root);
+    if (age === null) url.searchParams.delete("age");
+    else url.searchParams.set("age", age);
+    let contacted = false;
+    const result = await handle(new Request(url, {method: "POST", headers: base}), () => { contacted = true; });
+    assert.equal(contacted, false);
+    assert.deepEqual(await result.json(), {error:"voice_age"});
+    assert.equal(result.status, 403);
+  }
+  for (const age of [16,17,18]) {
+    const url = new URL(root);
+    url.searchParams.set("age", age);
+    const response = await handle(new Request(url, {method:"POST", headers:base}), (_, init) => {
+      const prompt = JSON.parse(init.body).session.instructions;
+      assert.match(prompt, /sokratisches Streitgespräch/);
+      assert.match(prompt, /Gedankenexperiment:/);
+      return Response.json({value:"temporary"});
+    });
+    assert.equal(response.status, 200);
+  }
 });

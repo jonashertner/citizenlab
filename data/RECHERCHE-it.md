@@ -1,12 +1,25 @@
 # Fonti per la classe
 
-Ogni caso propone fonti originali e due percorsi per esplorare dati, sentenze o registri pubblici. Puoi svolgere la lezione offline. Per aprire le fonti serve una connessione.
+Ogni caso propone fonti originali e due percorsi per esplorare dati, sentenze o registri pubblici. Fino a 12 anni, ogni percorso propone un primo passo guidato. Dai 13 anni, il compito chiede di confrontare o verificare un’informazione. La lezione funziona offline. Per aprire le fonti serve una connessione.
+
+## Consegne per la classe
+
+- 8–9 anni: Leggete la storia ad alta voce. Ogni bambino indica una possibilità e spiega con parole proprie a chi sarebbe utile.
+- 10–12 anni: Lavorate in coppia. Spiegatevi la vostra scelta e leggete insieme una frase della fonte. Poi fatevi una domanda a vicenda.
+- 13–15 anni: Confrontate un dettaglio del caso con la fonte. Formulate la vostra regola. Va bene anche per chi ha l’altro ruolo?
+- 16–18 anni: Spiegate quale principio guida la vostra regola. Esaminate l’obiezione più forte. Quale fatto potrebbe farvi cambiare idea?
+
+### Un dialogo facoltativo a voce con un’IA
+
+Con il profilo 16–18 anni, una persona può difendere a voce la propria proposta. L’IA conosce il caso e pone una domanda alla volta. Chiedete poi alla persona di annotare l’obiezione che l’ha fatta riflettere.
+
+Per iniziare occorrono una connessione internet, una chiave per un progetto API OpenAI autorizzato e l’accesso al microfono. Chi parla conferma di avere almeno 16 anni e l’autorizzazione a usare il progetto. Sotto i 18 anni serve il consenso di un genitore o del rappresentante legale. OpenAI elabora l’audio e addebita il costo al progetto. Si può terminare in qualunque momento. Il dialogo si chiude automaticamente dopo cinque minuti.
 
 ## Le tre raccolte
 
 - **[Awesome Open Government Data Switzerland](https://rnckp.github.io/awesome-ogd-switzerland/)** Statistiche, carte e portali di dati dalla Svizzera. Elenco in inglese. [Versione della raccolta utilizzata](https://github.com/rnckp/awesome-ogd-switzerland/blob/496e25a4d98ff7b7a470cae0e8ee5db1e46cd13c/README.md)
 - **[Awesome Open Legal Data Switzerland](https://github.com/rnckp/awesome-open-legal-switzerland)** Leggi, sentenze, verbali parlamentari e strumenti di ricerca. Elenco in inglese. [Versione della raccolta utilizzata](https://github.com/rnckp/awesome-open-legal-switzerland/blob/b552699b75c2fa6bc8ab3d9fcd2223c7de58d00f/README.md)
-- **[Awesome AI Switzerland](https://github.com/rnckp/awesome-ai-switzerland)** Modelli linguistici svizzeri, i loro dati di addestramento e i metodi per verificarli. Elenco in inglese. [Versione della raccolta utilizzata](https://github.com/rnckp/awesome-ai-switzerland/blob/b3f48e372457b85873b095e1344025c084235d7c/README.md)
+- **[Awesome AI Switzerland](https://github.com/rnckp/awesome-ai-switzerland)** Modelli linguistici svizzeri, i loro dati di addestramento e i metodi di valutazione. Elenco in inglese. [Versione della raccolta utilizzata](https://github.com/rnckp/awesome-ai-switzerland/blob/b3f48e372457b85873b095e1344025c084235d7c/README.md)
 
 ## Cortile scolastico
 
@@ -26,9 +39,9 @@ A chi appartiene la sera?
 ### Fai una ricerca
 
 - **[Dove si può giocare a Basilea?](https://data.bs.ch/explore/assets/100462/)** Cerca due parchi giochi sulla mappa. Come capisci se la sera i bambini possono giocarci? Quale informazione ti manca? [Portale dati di Basilea Città (in tedesco)](https://data.bs.ch/explore/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Cerca due parchi giochi sulla mappa. Quale potresti raggiungere più facilmente a piedi?
+  - Per iniziare, fino a 12 anni · Sulla carta di Basilea trova due parchi giochi e scegli un punto da cui partire. Da quel punto, quale dei due raggiungeresti più facilmente a piedi?
 - **[Come valutano il rumore i tribunali?](https://opencaselaw.ch/search/?q=Pausenplatz+L%C3%A4rm)** Scegli una seconda sentenza. Confronta l’ora del giorno e il vicinato con quelli del nostro piazzale. Quali differenze potrebbero cambiare la decisione? [OpenCaseLaw](https://opencaselaw.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Cerca con un adulto la parola «Lärm» (rumore). Chi ha sentito il rumore?
+  - Per iniziare, fino a 12 anni · Con qualcuno che legge il tedesco, cerca «Lärm» in una sentenza. Vuol dire «rumore». Trova il punto in cui si dice da dove veniva il rumore e chi lo sentiva.
 
 ## Età di voto
 
@@ -51,7 +64,7 @@ A che età si dovrebbe votare?
 ### Fai una ricerca
 
 - **[Chi era favorevole all’abbassamento nel 1991?](https://swissvotes.ch/vote/369.00)** Apri le raccomandazioni di voto («Parolen» in tedesco) sull’oggetto 369. Confronta la posizione di un partito con il risultato di un Cantone. Che cosa scopri sui singoli votanti? [Swissvotes](https://swissvotes.ch/page/dataset) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Cerca la data della votazione. Quanti anni bisognava avere prima e quanti dopo?
+  - Per iniziare, fino a 12 anni · Cercate il giorno in cui la Svizzera ha votato sull’età di voto. Trovate nel testo le due età. Da quale età si poteva votare prima? E dopo?
 - **[Il tuo Comune esisteva già allora?](https://www.agvchapp.bfs.admin.ch/de/home)** Confronta il tuo Comune il 3 marzo 1991 con quello di oggi. Che cosa significherebbe una fusione per il confronto dei voti? Elenco dei Comuni dell’UST · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per iniziare, fino a 12 anni · Cerca il tuo Comune. Come si chiamava nel 1991? Fatti aiutare a confrontare i due anni.
 
@@ -75,9 +88,9 @@ A quanto fissare la pena pecuniaria?
 ### Fai una ricerca
 
 - **[A quanto ammontano aliquote giornaliere e multe?](https://statistik.admin.ch/de/asset/36532543)** Scegli un anno nella tabella dell’UST. Quali importi corrispondono a una singola aliquota giornaliera («Tagessatz») di una pena pecuniaria e quali a una multa («Busse»)? Spiega la differenza. [Portale dati dell’UST](https://data.bfs.admin.ch/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Con un aiuto, trova il titolo della tabella. Indica un’aliquota giornaliera («Tagessatz») e l’importo di una multa («Busse»). Qual è la differenza?
-- **[Che cosa resta per vivere?](https://opencaselaw.ch/search/?q=Tagessatz+Existenzminimum)** Trova una sentenza sulle aliquote giornaliere. Evidenzia una spesa della persona condannata di cui il tribunale tiene conto nel suo calcolo. [OpenCaseLaw](https://opencaselaw.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Scegliete insieme una sentenza. Quale spesa deve pagare la persona ogni mese?
+  - Per iniziare, fino a 12 anni · Con qualcuno che legge il tedesco, cerca nella tabella «Tagessatz» (aliquota giornaliera) e «Busse» (multa). Scegli un importo per ciascuna voce e leggilo ad alta voce. In quale caso serve anche il numero di aliquote per sapere quanto dovrà pagare in tutto la persona condannata?
+- **[Che cosa resta per vivere?](https://opencaselaw.ch/search/?q=Tagessatz+Existenzminimum)** Trova una sentenza sulle aliquote giornaliere. Individua una spesa che il tribunale considera nel calcolo. Ne esclude un’altra? Annota che cosa dice la sentenza e mostra il passaggio su cui ti basi. [OpenCaseLaw](https://opencaselaw.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per iniziare, fino a 12 anni · Scegli una sentenza con un adulto. Cercate il punto in cui il tribunale parla delle spese della persona condannata. Che cosa deve pagare ogni mese?
 
 ## Protesta
 
@@ -98,7 +111,7 @@ A chi va la piazza?
 ### Fai una ricerca
 
 - **[Quali regole valgono sulle piazze di Basilea?](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/724.110)** Leggi nell’ordinanza la definizione di «Veranstaltung» («evento»). Come tratta gli eventi politici? Quale domanda dovresti poi porre al Comune? [Raccolta delle leggi di Basilea Città (in tedesco)](https://www.gesetzessammlung.bs.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Cerca nel testo, insieme a qualcuno, la parola «Veranstaltung» («evento»). La spiegazione vale anche per una manifestazione politica?
+  - Per iniziare, fino a 12 anni · Con qualcuno che legge il tedesco, cerca la frase che definisce «Veranstaltung» (evento). Leggete insieme questa definizione. Che cosa dice delle manifestazioni politiche?
 - **[Si può manifestare in Piazza federale durante una sessione?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20143333)** Leggi l’atto parlamentare del 2014 e la risposta. Chi voleva autorizzare le manifestazioni? Chi si preoccupava del funzionamento del Parlamento? Cerca un atto parlamentare successivo sulla stessa piazza. [Ricerca del Parlamento svizzero](https://www.parlament.ch/de/suche) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per iniziare, fino a 12 anni · Guardate insieme il titolo dell’atto parlamentare del 2014. Di quale piazza si tratta? Chi vuole utilizzarla?
 
@@ -133,7 +146,7 @@ Quale fermata adeguare per prima?
 ### Fai una ricerca
 
 - **[Quali informazioni aiutano a salire?](https://opentransportdata.swiss/de/cookbook/accessibility-cookbook/)** Guarda le caratteristiche sull’accessibilità. Quali due informazioni ti servono per un viaggio in sedia a rotelle? Quale informazione può mancare per le fermate del bus? [Piattaforma open data Mobilità Svizzera](https://opentransportdata.swiss/de/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Quale informazione ti aiuta a sapere se puoi salire con una sedia a rotelle?
+  - Per iniziare, fino a 12 anni · Pensa a una fermata che conosci. Quale indicazione della guida ti aiuterebbe a capire se una persona in sedia a rotelle può salire sul bus a quella fermata?
 - **[Chi gestisce la linea?](https://www.bav.admin.ch/de/verzeichnis-der-transportunternehmen)** Cerca un’impresa di trasporto della tua regione. Indica una concessione o una linea del registro. Quale domanda sull’accesso al mezzo resta aperta? Elenco delle imprese di trasporto (UFT) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per iniziare, fino a 12 anni · Cerca il nome di un’impresa di bus o di treni del tuo luogo.
 
@@ -151,8 +164,8 @@ Quanto dura una giornata di lavoro?
 
 - **[Quanto può durare il turno?](https://www.seco.admin.ch/de/wegleitung-argv-5)** Leggi le indicazioni della SECO all’art. 11 (in tedesco «Wegleitung»). Pianifica una giornata di lavoro durante le vacanze per una persona di 14 anni soggetta all’obbligo scolastico, con inizio, pausa e fine. Mostra il passaggio su cui ti basi. [Indicazioni della SECO](https://www.seco.admin.ch/de/wegleitungen) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per iniziare, fino a 12 anni · Apri insieme a qualcuno le indicazioni all’art. 11 («Wegleitung» in tedesco). Quando può iniziare il lavoro di Noa e quando deve finire?
-- **[Per chi vale un contratto di lavoro del settore?](https://www.seco.admin.ch/de/gesamtarbeitsvertraege)** Scegli un contratto collettivo di lavoro di obbligatorietà generale. Leggi il suo campo d’applicazione. Da che cosa capiresti se comprende anche un aiuto temporaneo durante le vacanze? Contratti collettivi di lavoro presso la SECO · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Scegli insieme a qualcuno un contratto per una professione. Per chi vale?
+- **[Per chi vale un contratto di lavoro del settore?](https://www.seco.admin.ch/de/gesamtarbeitsvertraege)** Scegli un contratto collettivo di lavoro dichiarato di obbligatorietà generale. Leggi la parte che dice a chi si applica. Come verificheresti se vale anche per una persona assunta per le vacanze? Contratti collettivi di lavoro presso la SECO · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per iniziare, fino a 12 anni · Con una persona adulta scegli dall’elenco un contratto collettivo di lavoro. Leggi il titolo. A quale mestiere o settore si riferisce?
 
 ## Naturalizzazione
 
@@ -168,7 +181,7 @@ Chi può conoscere i motivi del rifiuto?
 ### Fai una ricerca
 
 - **[Che cosa conta la statistica delle naturalizzazioni?](https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-0103030100_101/px-x-0103030100_101/px-x-0103030100_101.px/)** Scegli un Cantone e due anni. Confronta le naturalizzazioni ordinarie. La tabella può spiegare perché una singola domanda è stata respinta? [UST STAT-TAB](https://www.pxweb.bfs.admin.ch/pxweb/de/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Nella tabella scegliete il vostro Cantone e un anno. Che cosa potete contare? Che cosa scoprite su una singola persona?
+  - Per iniziare, fino a 12 anni · In due, scegliete il vostro Cantone e un anno nella tabella. Quante naturalizzazioni ordinarie trovate? Da quel solo numero si può capire perché una persona ha ricevuto un no?
 - **[Come viene motivato un rifiuto?](https://www.sem.admin.ch/de/v-buergerrecht)** Apri nel manuale il capitolo sulla naturalizzazione ordinaria («Ordentliche Einbürgerung» in tedesco). Cerca «Ablehnung» (rifiuto) e confronta la procedura con la sentenza del Tribunale federale. [Direttive della SEM](https://www.sem.admin.ch/de/weisungen-und-kreisschreiben) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per iniziare, fino a 12 anni · Cercate insieme nel manuale la parola «Ablehnung» (rifiuto). A chi deve spiegare i suoi motivi l’autorità?
 
@@ -204,7 +217,7 @@ Per che cosa bastano i nostri soldi?
 ### Fai una ricerca
 
 - **[In che cosa si distinguono i quartieri?](https://www.lausanne.ch/dam/jcr%3A77dbce1e-9ba0-4c3c-aef1-ef00a5422c85/aper%C3%A7u-demographique-des-quartiers-lausannois-donnees-2022.pdf)** Nel ritratto dei quartieri in francese confronta la distribuzione per età di due quartieri. Che cosa dovresti chiedere alle persone che ci abitano prima di distribuire i soldi? [Statistica della Città di Losanna (in francese)](https://www.lausanne.ch/officiel/statistique.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Osservate due quartieri nel rapporto in francese. Dove abitano più bambini? Quale domanda fareste loro?
+  - Per iniziare, fino a 12 anni · Con una persona adulta, scegli due quartieri nel rapporto di Losanna, scritto in francese. Confronta il numero o la percentuale di bambini, secondo quello che mostra la tabella. Che cosa vorresti chiedere ai bambini di quei quartieri?
 - **[Per che cosa spendono soldi i Comuni?](https://www.efv.admin.ch/de/finanzstatistik-daten)** Nella statistica finanziaria scegli i Comuni («Gemeinden») e un anno contabile («Rechnungsjahr»). Quali spese vi rientrano? Quali di queste sono davvero tra le scelte possibili nel budget di quartiere di Losanna? [Amministrazione federale delle finanze](https://www.efv.admin.ch/de/finanzstatistik-daten) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per iniziare, fino a 12 anni · Cercate insieme una spesa dei Comuni. Per che cosa serve questo denaro a un Comune?
 
@@ -224,7 +237,7 @@ Che cosa rivela il campione torbido?
 - **[Dove misura la torbidità la Confederazione?](https://www.hydrodaten.admin.ch/de/seen-und-fluesse/messstationen-truebung)** Scegli una stazione sulla carta. Nella pagina in tedesco «Trübung» significa torbidità e «Schwebstoffe» indica il materiale in sospensione. Leggi come l’UFAM confronta le misure della torbidità con i campioni di materiale in sospensione. Perché usa entrambi? [Dati idrologici dell’UFAM](https://www.hydrodaten.admin.ch/de/aktuelle-lage) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per iniziare, fino a 12 anni · Trova una stazione di misurazione sulla carta. Come si chiama il suo fiume? Che cosa si misura lì?
 - **[Che cosa c’è a monte della stazione di misurazione?](https://map.geo.admin.ch/#/map?lang=de&center=2766756,1250605&z=7)** La carta si apre su Diepoldsau. Segui il Reno («Rhein» sulla carta) verso monte. Dove faresti una misurazione di confronto? Motiva la scelta del luogo. [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Cerca il Reno («Rhein») sulla carta. Indica due punti in cui confronteresti la torbidità.
+  - Per iniziare, fino a 12 anni · Cerca il Reno («Rhein») e il paese di Diepoldsau sulla carta. Seguendo il corso del fiume, indica un punto prima del paese e un altro dopo. Potresti confrontare l’acqua in quei due punti.
 
 ## Filtro delle candidature
 
@@ -240,13 +253,13 @@ Chi esamina le candidature?
 ### Fai una ricerca
 
 - **[Che cosa può chiedere la persona interessata?](https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_21)** Leggi i cpv. 1 e 2. Quali condizioni fanno scattare i diritti? Confronta con la legge le due situazioni dell’esperimento mentale. [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Leggi il cpv. 2 insieme a qualcuno. Chi può chiedere che un essere umano riesamini la decisione?
+  - Per iniziare, fino a 12 anni · Leggi con qualcuno il cpv. 2 dell’art. 21 LPD. Chi può chiedere che una persona riesamini una decisione presa da un programma?
 - **[Come si verifica un software con degli esempi?](https://github.com/JoelNiklaus/SwissLegalEvals)** Guarda un compito di verifica di SwissLegalEvals. Seguendo lo stesso schema, inventa due casi di test fittizi per la tua app. Quale errore resterebbe nascosto nonostante entrambi i test? SwissLegalEvals (in inglese) · [IA in Svizzera](https://github.com/rnckp/awesome-ai-switzerland)
-  - Per iniziare, fino a 12 anni · Inventa due dossier. In uno qualcuno chiede una verifica, nell’altro no. Come deve rispondere la tua app? Confronta con un test del progetto.
+  - Per iniziare, fino a 12 anni · Scegli di far rileggere cinque candidature su dieci. Fai due prove con la candidatura estratta con il numero 8. La prima volta la persona non chiede nulla. La seconda volta chiede una nuova lettura. Prima di ogni prova, prevedi la risposta dell’app. Quale regola tiene conto della richiesta? Con una persona adulta, guarda come SwissLegalEvals descrive uno dei suoi test.
 
-## I modelli linguistici nel laboratorio di programmazione
+## I modelli di linguaggio nel laboratorio di programmazione
 
 - **[Da che cosa impara Apertus?](https://github.com/swiss-ai/apertus-data-transparency)** Nella pagina GitHub di Apertus apri la tabella «Apertus dataset repository.tsv». Le versioni precedenti si trovano nella cartella «reports». Scegli una riga con «text» nella colonna «modalities». Apri il link nella colonna «url». Chi fornisce i testi? Quali lingue trovi? Quale punto di vista potrebbe mancare in un testo sul vostro caso? Swiss AI Initiative (in inglese) · [IA in Svizzera](https://github.com/rnckp/awesome-ai-switzerland)
-  - Per iniziare, fino a 12 anni · Aprite insieme la tabella in inglese. Da dove provengono i dati di una delle righe? Che cosa vorreste ancora sapere sui testi?
+  - Per iniziare, fino a 12 anni · Apertus è un modello svizzero di intelligenza artificiale che lavora con i testi. Con una persona adulta che legge l’inglese, cerca «Apertus dataset repository.tsv» nella pagina del progetto. Apri la tabella. Nella colonna «modalities» trova una riga con la parola «text». Su quella riga apri il link della colonna «url». Chi ha raccolto quei testi?
 - **[Come si riconosce una buona risposta?](https://github.com/JoelNiklaus/SwissLegalEvals)** Su SwissLegalEvals guarda un compito e la sua valutazione. Poi inventa, per la tua regola, un test che potrebbe superare anche se il risultato sembra ingiusto a qualcuno. SwissLegalEvals (in inglese) · [IA in Svizzera](https://github.com/rnckp/awesome-ai-switzerland)
-  - Per iniziare, fino a 12 anni · Inventate un test per la vostra regola. Potrebbe superarlo anche se il risultato è ingiusto per qualcuno? Poi guardate insieme come il progetto descrive i test.
+  - Per iniziare, fino a 12 anni · In due, inventate un esempio da provare nella vostra app. Scrivete la risposta che vi aspettate, poi fate il test. Anche se l’app dà quella risposta, chi potrebbe trovarla ingiusta? Con una persona adulta, guardate come il progetto descrive uno dei suoi test.

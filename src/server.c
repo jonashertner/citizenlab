@@ -178,7 +178,6 @@ static void percent(char *out, uint32_t yes, uint32_t valid) {
     snprintf(out, 16, "%.1f", 100.0 * yes / valid);
 }
 static const char *const languages[] = {"de", "fr", "it", "rm", "en"};
-static const char *const voice_languages[] = {"Schweizer Hochdeutsch", "Französisch", "Italienisch", "Rumantsch Grischun", "Englisch"};
 static void state(client_t *c, int bfs, int age, int dossier, int language) {
     uint16_t ix = (bfs > 0 && bfs < MAX_BFS_ID) ? db->bfs_to_idx[bfs] : 0;
     if (!ix) {
@@ -326,6 +325,10 @@ static void dispatch(client_t *c) {
             json(c, 400, "{\"error\":\"invalid_selection\"}");
             return;
         }
+        if (pick.age < 16) {
+            json(c, 403, "{\"error\":\"voice_age\"}");
+            return;
+        }
         const char *key = getenv("OPENAI_API_KEY");
         if (auth) {
             if (strncmp(auth, "Bearer ", 7)) {
@@ -344,9 +347,7 @@ static void dispatch(client_t *c) {
             json(c, 401, "{\"error\":\"invalid_key\"}");
             return;
         }
-        const char *title = pick.language ? translated[pick.language - 1].titles[pick.dossier]
-                                          : db->dossiers[pick.dossier].title;
-        if (!voice_submit(c->tag, key, title, voice_languages[pick.language])) {
+        if (!voice_submit(c->tag, key, debate_payload[pick.language][pick.dossier])) {
             json(c, 429, "{\"error\":\"voice_busy\"}");
             return;
         }
