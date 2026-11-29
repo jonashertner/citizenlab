@@ -1,0 +1,113 @@
+{
+  "/eli/cc/1984/1122_1122_1122": {
+    "languages": [
+      "de",
+      "en",
+      "fr",
+      "it"
+    ],
+    "version": "2026-08-01"
+  },
+  "/eli/cc/1992/1860_1860_1860": {
+    "languages": [
+      "de",
+      "en",
+      "fr",
+      "it",
+      "rm"
+    ],
+    "version": "2025-08-01"
+  },
+  "/eli/cc/1998/2863_2863_2863": {
+    "languages": [
+      "de",
+      "en",
+      "fr",
+      "it"
+    ],
+    "version": "2025-12-01"
+  },
+  "/eli/cc/1999/404": {
+    "languages": [
+      "de",
+      "en",
+      "fr",
+      "it",
+      "rm"
+    ],
+    "version": "2024-03-03"
+  },
+  "/eli/cc/2003/667": {
+    "languages": [
+      "de",
+      "en",
+      "fr",
+      "it",
+      "rm"
+    ],
+    "version": "2020-07-01"
+  },
+  "/eli/cc/2006/551": {
+    "languages": [
+      "de",
+      "fr",
+      "it",
+      "rm"
+    ],
+    "version": "2025-07-01"
+  },
+  "/eli/cc/2007/692": {
+    "languages": [
+      "de",
+      "fr",
+      "it"
+    ],
+    "version": "2024-04-01"
+  },
+  "/eli/cc/2010/262": {
+    "languages": [
+      "de",
+      "en",
+      "fr",
+      "it"
+    ],
+    "version": "2026-07-01"
+  },
+  "/eli/cc/2016/404": {
+    "languages": [
+      "de",
+      "en",
+      "fr",
+      "it",
+      "rm"
+    ],
+    "version": "2023-09-01"
+  },
+  "/eli/cc/2022/491": {
+    "languages": [
+      "de",
+      "en",
+      "fr",
+      "it"
+    ],
+    "version": "2025-07-07"
+  },
+  "/eli/cc/24/233_245_233": {
+    "languages": [
+      "de",
+      "en",
+      "fr",
+      "it"
+    ],
+    "version": "2026-07-01"
+  },
+  "/eli/cc/54/757_781_799": {
+    "languages": [
+      "de",
+      "en",
+      "fr",
+      "it"
+    ],
+    "version": "2026-11-01"
+  }
+}

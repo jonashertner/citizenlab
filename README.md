@@ -1,4 +1,4 @@
-# GERECHT?
+# GERECHT? · JUSTE ? · GIUSTO? · GIST? · FAIR?
 
 Ein Schweizer Demokratielabor für eine Lektion von 45 Minuten. Schülerinnen und Schüler entscheiden über einen von zwölf Fällen, übernehmen eine Rolle und halten fest, ob ein Gegenargument ihre Regel verändert. Der eigene Entscheid und die Quellen stehen am Schluss auf einem A4-Blatt.
 
@@ -9,6 +9,20 @@ Ein Schweizer Demokratielabor für eine Lektion von 45 Minuten. Schülerinnen un
 Entpacke das ZIP und doppelklicke auf **GERECHT starten.command**. Das mitgelieferte Programm für Apple Silicon und Intel startet auf einer freien lokalen Adresse und öffnet den Browser. Solange das Terminalfenster offen ist, läuft das Labor. Mit Ctrl+C beendest du es.
 
 Du kannst auch `public/index.html` direkt öffnen. Fallauswahl, Lernprofil, Rollentausch, schriftlicher Coach und Arbeitsblatt funktionieren vollständig offline. Externe Quellenlinks brauchen eine Internetverbindung. Für ein Live-Gespräch brauchst du eine Internetverbindung und ein Mikrofon. Der Sprachcoach läuft in der öffentlichen Webausgabe oder über den lokalen Server.
+
+## Sprachen und Unterrichtsmaterial
+
+| Sprache | Labor | Zwölf A4-Arbeitsblätter | Quellen und Recherche |
+| --- | --- | --- | --- |
+| Deutsch | [GERECHT?](https://citizenlab.ch/?lang=de) | [Klassensatz](public/arbeitsblaetter.pdf) | [Quellen](data/RECHERCHE.md) |
+| Français | [JUSTE ?](https://citizenlab.ch/?lang=fr) | [Fiches de travail](public/arbeitsblaetter-fr.pdf) | [Sources](data/RECHERCHE-fr.md) |
+| Italiano | [GIUSTO?](https://citizenlab.ch/?lang=it) | [Schede di lavoro](public/arbeitsblaetter-it.pdf) | [Fonti](data/RECHERCHE-it.md) |
+| Rumantsch Grischun | [GIST?](https://citizenlab.ch/?lang=rm) | [Fegls da lavur](public/arbeitsblaetter-rm.pdf) | [Funtaunas](data/RECHERCHE-rm.md) |
+| English | [FAIR?](https://citizenlab.ch/?lang=en) | [Worksheets](public/arbeitsblaetter-en.pdf) | [Sources](data/RECHERCHE-en.md) |
+
+Beim ersten Besuch öffnet sich das Labor nach Möglichkeit in der Browsersprache. Wähle eine andere Sprache oben beim Lernprofil oder im Menü. Der Fall, dein Entwurf und deine Notizen bleiben beim Wechsel im selben Tab erhalten. Alle fünf Ausgaben sind in derselben Offline-Datei enthalten. Für die Regeln im Programmcode gelten in allen Sprachen dieselben Variablennamen. Die Werkstatt erklärt sie in der gewählten Sprache.
+
+Fedlex-Links öffnen die für den zitierten Erlass verfügbare Sprachfassung. Auch acht Artikel von Bundesbehörden öffnen nach Möglichkeit in der gewählten Sprache. Ein Sprachkürzel am Quellenlink weist auf eine andere Sprache hin. Rechercheaufträge behalten die Suchwörter aus der Originalquelle bei.
 
 ## Die zwölf Fälle
 
@@ -51,9 +65,11 @@ Für 8- bis 12-Jährige eignet sich die kurze Rechtsfassung im Fall. Wählt eine
 
 Im Menü erreichst du jeden Abschnitt direkt. Am Ende eines Falls gelangst du zum nächsten oder zur Fallbibliothek. Im Klassensatz auf Papier könnt ihr Teil 3 zunächst nach hinten falten und nach der eigenen Entscheidung aufschlagen.
 
-Notizen bleiben im Sitzungsspeicher dieses Browser-Tabs. Jeder Fall behält seine eigenen Einträge. Der Browser kann Tabs bei einer Sitzungswiederherstellung wiederherstellen. Das Labor führt keine gemeinsame Klassendatenbank. Lokales Diktat und Vorlesen erscheinen nur mit verfügbarer deutscher Gerätesprache. Für externe Quellenlinks ist Internetzugang nötig.
+Notizen bleiben im Sitzungsspeicher dieses Browser-Tabs. Jeder Fall behält seine eigenen Einträge. Der Browser kann Tabs bei einer Sitzungswiederherstellung wiederherstellen. Das Labor führt keine gemeinsame Klassendatenbank. Lokales Diktat und Vorlesen erscheinen nur mit verfügbarer Unterstützung für die gewählte Sprache auf dem Gerät. Für externe Quellenlinks ist Internetzugang nötig.
 
 Die zwölf leeren Vorlagen für das Lernprofil Basel, 11 Jahre, gibt es gemeinsam als [A4-Klassensatz](public/arbeitsblaetter.pdf).
+
+Die fünf PDF-Klassensätze lassen sich mit `python3 tools/worksheets.py` aus der gebauten HTML-Datei neu erzeugen. Dazu werden Playwright mit Chromium und pypdf benötigt.
 
 ## Im Gedankenexperiment urteilen
 
@@ -83,10 +99,10 @@ make run
 Die Standardadresse ist `http://127.0.0.1:8080/`. Ein anderer Port ist mit `make run PORT=8090` möglich. Für einen freien Port verwende `./build/gerecht build/gerecht.mmap 0`. Der Server gibt die gewählte Adresse aus. Das Programm bindet ausschliesslich an die lokale IPv4-Loopbackadresse.
 
 ```sh
-curl 'http://127.0.0.1:8080/api/state?bfs=2701&age=11&dossier=0'
+curl 'http://127.0.0.1:8080/api/state?bfs=2701&age=11&dossier=0&lang=fr'
 ```
 
-`GET /api/municipalities` liefert das Register. `GET /api/state` gibt den gewählten Fall, den altersgerechten Text und die Gemeindedaten aus. In den elf anderen Dossiers bleiben die Felder für diese Abstimmungszahlen leer. Nur das Stimmalter-Dossier zeigt Ergebnisse der genau bezeichneten eidgenössischen Abstimmung von 1991. Zum Abgleich der Daten siehe [Quellen und Zuordnung](data/SOURCES.md).
+`GET /api/municipalities` liefert das Register. `GET /api/state` gibt den gewählten Fall, den altersgerechten Text und die Gemeindedaten aus. Für die optionale Auswahl `lang` gelten `de`, `fr`, `it`, `rm` und `en`. Ohne Angabe wird Deutsch verwendet. In den elf anderen Dossiers bleiben die Felder für diese Abstimmungszahlen leer. Nur das Stimmalter-Dossier zeigt Ergebnisse der genau bezeichneten eidgenössischen Abstimmung von 1991. Zum Abgleich der Daten siehe [Quellen und Zuordnung](data/SOURCES.md).
 
 Der Server verwendet `kqueue` auf macOS und `epoll` auf Linux. Er verarbeitet Teilanfragen und Teilausgaben, prüft das mmap-Abbild beim Start und liest Gemeinden über einen direkten BFS-Index. Drei begrenzte libcurl-Arbeiter bearbeiten Sprachanfragen ausserhalb der Ereignisschleife. `make test` prüft auch die Schlüsselübergabe gegen einen lokalen Testdienst mit fiktiven Schlüsseln.
 
@@ -97,6 +113,6 @@ Alte mmap-Abbilder lassen sich aus den Quelldaten mit `make all` neu bauen. Der 
 
 GitHub Pages veröffentlicht den Inhalt von `public/`. Der schriftliche Unterrichtsteil ist vollständig in der HTML-Datei enthalten. Der optionale Cloudflare Worker unter `cloud/` tauscht den von einer erwachsenen Person eingegebenen Schlüssel gegen eine kurzlebige Sprachberechtigung. Er hat keinen eigenen OpenAI-Schlüssel und keine Datenbank. `node --test tests/worker.mjs` überprüft den Austausch mit einem lokalen Testdoppel. Der Worker lässt sich mit `npx wrangler deploy --config cloud/wrangler.jsonc` veröffentlichen.
 
-Für die optionale Prüfung im Browser werden Playwright für Python, dessen Chromium und pypdf benötigt. `python3 tests/classroom.py` prüft alle zwölf Gedankenexperimente, die drei Vorhersagen pro Fall, die exportierten Apps und die vollständigen A4-Blätter. `python3 tests/learner_flows.py` prüft die Tastaturnavigation, eigene Prüffälle und die Sicherheitsrichtlinien der Downloads.
+Für die optionale Prüfung im Browser werden Playwright für Python, dessen Chromium und pypdf benötigt. `python3 tests/classroom.py` prüft alle zwölf Gedankenexperimente, die drei Vorhersagen pro Fall, die exportierten Apps und die vollständigen A4-Blätter. `python3 tests/learner_flows.py` prüft die Tastaturnavigation, eigene Prüffälle und die Sicherheitsrichtlinien der Downloads. `python3 tests/languages.py` prüft Browser-Sprachauswahl, Sprachwechsel, Notizen und Quellen in der Offline-Datei und auf dem lokalen Server.
 
-Der Programmcode steht unter der [MIT-Lizenz](LICENSE). Die für GERECHT? verfassten Unterrichtstexte, Arbeitsblätter und Illustrationen dürfen unter [CC BY 4.0](LICENSES/CC-BY-4.0.txt) verwendet und bearbeitet werden. Als Quellenangabe eignet sich **GERECHT? Schweizer Demokratielabor, Jonas Hertner und Mitwirkende, citizenlab.ch**. Bearbeitungen bitte kennzeichnen. Die mitgelieferten Schriften behalten die SIL Open Font License. Für die Daten und verlinkten Werke gelten ihre jeweiligen Bedingungen. [Herkunft, Bearbeitungen und Quellen](data/SOURCES.md).
+Der Programmcode steht unter der [MIT-Lizenz](LICENSE). Die für GERECHT? verfassten Unterrichtstexte in allen fünf Sprachen, Arbeitsblätter und Illustrationen dürfen unter [CC BY 4.0](LICENSES/CC-BY-4.0.txt) verwendet und bearbeitet werden. Als Quellenangabe eignet sich **GERECHT? Schweizer Demokratielabor, Jonas Hertner und Mitwirkende, citizenlab.ch**. Bearbeitungen bitte kennzeichnen. Die mitgelieferten Schriften behalten die SIL Open Font License. Für die Daten und verlinkten Werke gelten ihre jeweiligen Bedingungen. [Herkunft, Bearbeitungen und Quellen](data/SOURCES.md).

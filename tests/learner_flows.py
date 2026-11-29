@@ -37,7 +37,7 @@ def check_policy(page, offline_export=False):
 
 
 def navigation(browser, base):
-    context = browser.new_context(reduced_motion='reduce', viewport={'width': 1280, 'height': 840})
+    context = browser.new_context(locale='de-CH', reduced_motion='reduce', viewport={'width': 1280, 'height': 840})
     page = context.new_page()
     for index, case in enumerate(CASES):
         page.goto(f'{base}/?dossier={index}&age=13')
@@ -81,7 +81,7 @@ def navigation(browser, base):
 
 
 def student_programs(browser, tmp):
-    context = browser.new_context(offline=True, accept_downloads=True, reduced_motion='reduce')
+    context = browser.new_context(locale='de-CH', offline=True, accept_downloads=True, reduced_motion='reduce')
     remote = []
     context.on('request', lambda req: remote.append(req.url) if req.url.startswith(('https:', 'http:')) else None)
     context.add_init_script("window.violations = []; document.addEventListener('securitypolicyviolation', e => violations.push([e.effectiveDirective, e.blockedURI, e.lineNumber]));")

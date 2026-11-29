@@ -6,7 +6,7 @@ Der Rechercheführer nennt zu jedem Unterrichtsfall die Originaldokumente, zwei 
 
 ## Gemeinden und Abstimmung
 
-Die 2 110 Gemeinden entsprechen dem BFS-Register am Stichtag. Die Sprachangabe stammt aus der BFS-Klassifikation der Sprachgebiete und beschreibt die Gemeinde statistisch. Das Unterrichtsmaterial ist auf Deutsch.
+Die 2 110 Gemeinden entsprechen dem BFS-Register am Stichtag. Die Sprachangabe stammt aus der BFS-Klassifikation der Sprachgebiete und beschreibt die Gemeinde statistisch. Die Unterrichtssprache lässt sich unabhängig von der Gemeinde wählen.
 
 Vorlage 369 vom 3. März 1991 betraf die Senkung des eidgenössischen Stimm- und Wahlrechtsalters von 20 auf 18 Jahre. Für alle drei geografischen Ebenen verwendet diese Ausgabe dieselbe Ergebnistabelle des BFS bei Swissvotes. Schweizweit sind darin 981 425 Ja-Stimmen bei 1 349 072 gültigen Stimmen ausgewiesen. Die Anzeige berechnet den Ja-Anteil auf eine Dezimalstelle. Die ausgewiesene Genauigkeit ist wichtig, weil die Erwahrung und die statistische Aufbereitung geringfügig unterschiedliche Zählstände enthalten. [Vorlage, Ergebnistabelle und Erwahrung bei Swissvotes](https://swissvotes.ch/vote/369).
 
@@ -35,3 +35,7 @@ Schriftquellen sind das [Projekt Hedvig Letters von Kanon Foundry](https://githu
 ## Weiterverwendung
 
 Die eigenen Falltexte, Fallpaare, Aufgaben und Illustrationen stehen unter CC BY 4.0. Die Schriften behalten die beigefügten OFL-Lizenzen. Gemeindeidentitäten und Zählwerte stammen aus den oben genannten Quellen. Die bearbeitete Tabelle verbindet Registerstände und errechnet Anteile aus den Stimmen. Das Quellenverzeichnis nennt die beteiligten Stellen, Stichtage und Bearbeitungsschritte. Swissvotes bezeichnet seinen Datensatz und sein Codebuch als CC BY 4.0. [Lizenzhinweis von Swissvotes](https://swissvotes.ch/page/dataset). Verlinkte Urteile, Erlasse, politische Dokumente und literarische Werke behalten ihren eigenen Status.
+
+Die verlinkten Fedlex-Sprachfassungen stehen in `fedlex-languages.json`. Der Abgleich am 29. November 2026 erfasste über den [Fedlex-SPARQL-Dienst](https://fedlex.data.admin.ch/sparqlendpoint) für jeden verwendeten Erlass die jüngste an diesem Tag anwendbare Fassung und deren publizierte Sprachfassungen. Der Unterricht verlinkt auf den Artikel. Bei den Rechercheaufträgen bleiben die Originaldokumente mit den im Auftrag genannten Suchwörtern verknüpft.
+
+Für acht weitere Artikel von Bundesbehörden enthält `source-editions.json` die Sprachfassungen, welche die Herausgeber selbst als Übersetzungen verknüpfen. Die Zielartikel wurden auf gemeinsame Artikelkennung und Sprache geprüft.

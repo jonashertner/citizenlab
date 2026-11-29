@@ -15,7 +15,7 @@ const ruleOperators = new Map([
 ]);
 function readRule(source, names, expected = "boolean") {
   if (source.length > 220)
-    throw Error("Kürze deinen Ausdruck auf 220 Zeichen.");
+    throw Error(uiText("Kürze deinen Ausdruck auf 220 Zeichen."));
   const tokens =
     source.match(
       /!==|===|>=|<=|&&|\|\||[a-zA-Z_][a-zA-Z0-9_]*|\d+(?:\.\d+)?|[^\s]/g,
@@ -25,13 +25,13 @@ function readRule(source, names, expected = "boolean") {
     const token = tokens[pos++];
     if (token === "(") {
       const inner = expression(1);
-      if (tokens[pos++] !== ")") throw Error("Schliesse die Klammer mit ).");
+      if (tokens[pos++] !== ")") throw Error(uiText("Schliesse die Klammer mit )."));
       return inner;
     }
     if (token === "-") {
       const child = primary();
       if (child.type !== "number")
-        throw Error("Nach dem Minus braucht es eine Zahl.");
+        throw Error(uiText("Nach dem Minus braucht es eine Zahl."));
       return {
         type: "number",
         calculate: (v) => -child.calculate(v),
@@ -50,11 +50,9 @@ function readRule(source, names, expected = "boolean") {
       return { type: "boolean", calculate: () => token === "true", js: token };
     if (token && /^[a-z_]/i.test(token))
       throw Error(
-        "Unbekannter Name «" +
-          token +
-          "». Die erlaubten Namen findest du unter «Was bedeuten die Zeichen?». ",
+        uiText(`Unbekannter Name «${token}». Die erlaubten Namen findest du unter «Was bedeuten die Zeichen?».`),
       );
-    throw Error("Hier fehlt eine Zahl, eine Eingabe oder eine Klammer.");
+    throw Error(uiText("Hier fehlt eine Zahl, eine Eingabe oder eine Klammer."));
   }
   function expression(level) {
     let left = primary();
@@ -67,10 +65,7 @@ function readRule(source, names, expected = "boolean") {
         b = expression(spec[0] + 1);
       if (a.type !== spec[1] || b.type !== spec[1])
         throw Error(
-          "Für " +
-            operator +
-            " brauchst du " +
-            (spec[1] === "number" ? "zwei Zahlen." : "zwei Vergleiche."),
+          spec[1] === "number" ? uiText(`Für ${operator} brauchst du zwei Zahlen.`) : uiText(`Für ${operator} brauchst du zwei Vergleiche.`),
         );
       left = {
         type: spec[2],
@@ -84,14 +79,12 @@ function readRule(source, names, expected = "boolean") {
   if (pos !== tokens.length)
     throw Error(
       tokens[pos] === "="
-        ? "Für Gleichheit schreibe ===."
-        : "Prüfe die Eingabe «" +
-            tokens[pos] +
-            "». Die erlaubten Zeichen stehen unter «Was bedeuten die Zeichen?».",
+        ? uiText("Für Gleichheit schreibe ===.")
+        : uiText(`Prüfe die Eingabe «${tokens[pos]}». Die erlaubten Zeichen stehen unter «Was bedeuten die Zeichen?».`),
     );
   if (tree.type !== expected)
     throw Error(
-      "Deine Regel braucht einen Vergleich, damit sie Ja oder Nein ausgibt.",
+      uiText("Deine Regel braucht einen Vergleich, damit sie Ja oder Nein ausgibt."),
     );
   return tree;
 }

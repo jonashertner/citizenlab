@@ -184,11 +184,15 @@
   margin: 9px 0;
 }
 .work-inputs label {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 5px;
   font: 550 13px/1.35 var(--sans);
 }
 .work-inputs input {
   display: block;
-  margin-top: 5px !important;
+  margin-top: 0 !important;
   margin-bottom: 0 !important;
   width: 100%;
 }

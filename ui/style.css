@@ -2183,3 +2183,65 @@ figcaption,
   background-size: cover;
   background-position: center;
 }
+@media screen {
+  .language-picker {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    position: relative;
+    min-height: 42px;
+    color: var(--ink);
+  }
+  .language-picker svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.45;
+    pointer-events: none;
+  }
+  .language-picker select {
+    font: 600 14px/1.3 DM, Arial, sans-serif;
+    background-color: transparent;
+    border: 0;
+    color: inherit;
+    min-height: 42px;
+    cursor: pointer;
+  }
+  .source-language {
+    display: inline-block;
+    margin-inline-start: .45em;
+    font: 600 .72em/1.45 DM, Arial, sans-serif;
+    letter-spacing: .05em;
+    vertical-align: .1em;
+    color: var(--ink);
+  }
+  #current-case { overflow-wrap: anywhere; }
+}
+@media screen and (max-width: 700px) {
+  .casebar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 3px 8px;
+  }
+  .catalog-nav { display: contents; }
+  .library-open { grid-area: 1 / 1; justify-self: start; text-align: start; }
+  .case-stepper { grid-area: 1 / 2; justify-self: end; min-width: 0; max-width: 100%; }
+  .case-stepper button { flex: none; width: 28px; }
+  .context { grid-area: 2 / 1; justify-self: start; max-width: 100%; margin: 0; }
+  .casebar > .language-picker { grid-area: 2 / 2; justify-self: end; }
+}
+
+.source-language-note {
+  margin-block: .7rem 1rem;
+  max-width: 58ch;
+  font: 400 .85rem/1.45 var(--sans);
+}
+
+@media screen {
+  .nav-scroll > .language-picker {
+    display: flex;
+    width: fit-content;
+    margin-block-start: .6rem;
+  }
+}

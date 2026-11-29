@@ -1,5 +1,6 @@
 #define _POSIX_C_SOURCE 200809L
 #include "gerecht.h"
+#include "editions.h"
 #include "reactor.h"
 #include "realtime.h"
 #include <ui_bundle.h>
@@ -176,7 +177,9 @@ static void percent(char *out, uint32_t yes, uint32_t valid) {
     }
     snprintf(out, 16, "%.1f", 100.0 * yes / valid);
 }
-static void state(client_t *c, int bfs, int age, int dossier) {
+static const char *const languages[] = {"de", "fr", "it", "rm", "en"};
+static const char *const voice_languages[] = {"Schweizer Hochdeutsch", "Französisch", "Italienisch", "Rumantsch Grischun", "Englisch"};
+static void state(client_t *c, int bfs, int age, int dossier, int language) {
     uint16_t ix = (bfs > 0 && bfs < MAX_BFS_ID) ? db->bfs_to_idx[bfs] : 0;
     if (!ix) {
         json(c, 404, "{\"error\":\"unknown_municipality\"}");
@@ -185,7 +188,9 @@ static void state(client_t *c, int bfs, int age, int dossier) {
     const muni_record_t *m = &db->munis[ix - 1];
     const dossier_record_t *d = &db->dossiers[dossier];
     int tier = age <= 9 ? 0 : age <= 12 ? 1 : age <= 15 ? 2 : 3;
-    const char *a = db->ages[age <= 9 ? 0 : age - 9].json;
+    int age_index = age <= 9 ? 0 : age - 9;
+    const char *a = language ? translated[language - 1].ages[age_index] : db->ages[age_index].json;
+    const char *lesson = language ? translated[language - 1].tiers[dossier][tier] : d->tier_json[tier];
     char local[16], ct[16], ch[16], name[80], canton[6], lang[6];
     percent(local, m->yes, dossier == 1 ? m->valid : 0);
     percent(ct, m->canton_yes, dossier == 1 ? m->canton_valid : 0);
@@ -200,7 +205,7 @@ static void state(client_t *c, int bfs, int age, int dossier) {
         "\"municipality\":{\"bfs_id\":%u,\"name\":\"%s\",\"canton\":\"%s\",\"lang\":\"%s\",\"muni_"
         "yes\":%s,\"canton_yes\":%s,\"ch_yes\":%s},\"age_status\":{\"age\":%d,%s,\"dossier\":%s}",
         (unsigned long long)db->fnv1a_hash, (env && *env) ? "true" : "false", m->bfs_id, name,
-        canton, lang, local, ct, ch, age, a + 1, d->tier_json[tier]);
+        canton, lang, local, ct, ch, age, a + 1, lesson);
     if (n < 0 || (size_t)n >= sizeof(c->output))
         json(c, 500, "{\"error\":\"response_size\"}");
     else
@@ -219,7 +224,7 @@ static int integer(const char *value, int *out) {
     return 1;
 }
 typedef struct {
-    int bfs, age, dossier;
+    int bfs, age, dossier, language;
 } choice;
 static int query_params(char *s, choice *pick) {
     char *save = NULL;
@@ -228,6 +233,16 @@ static int query_params(char *s, choice *pick) {
         if (!value)
             return 0;
         *value++ = 0;
+        if (!strcmp(pair, "lang")) {
+            size_t i = 0;
+            size_t count = sizeof(languages) / sizeof(*languages);
+            while (i < count && strcmp(value, languages[i]))
+                ++i;
+            if (i == count)
+                return 0;
+            pick->language = (int)i;
+            continue;
+        }
         int *target = !strcmp(pair, "bfs")       ? &pick->bfs
                       : !strcmp(pair, "age")     ? &pick->age
                       : !strcmp(pair, "dossier") ? &pick->dossier
@@ -296,7 +311,7 @@ static void dispatch(client_t *c) {
         json(c, 403, "{\"error\":\"local_host_required\"}");
         return;
     }
-    choice pick = {db->bfs_to_idx[2701] ? 2701 : db->munis[0].bfs_id, 11, 0};
+    choice pick = {db->bfs_to_idx[2701] ? 2701 : db->munis[0].bfs_id, 11, 0, 0};
     if (!strcmp(url, "/api/realtime/session")) {
         if (strcmp(method, "POST")) {
             method_error(c, "Allow: POST\r\n");
@@ -329,7 +344,9 @@ static void dispatch(client_t *c) {
             json(c, 401, "{\"error\":\"invalid_key\"}");
             return;
         }
-        if (!voice_submit(c->tag, key, db->dossiers[pick.dossier].title)) {
+        const char *title = pick.language ? translated[pick.language - 1].titles[pick.dossier]
+                                          : db->dossiers[pick.dossier].title;
+        if (!voice_submit(c->tag, key, title, voice_languages[pick.language])) {
             json(c, 429, "{\"error\":\"voice_busy\"}");
             return;
         }
@@ -349,7 +366,7 @@ static void dispatch(client_t *c) {
         respond(c, 200, "application/json; charset=utf-8", catalog, catalog_len, "");
     else if (!strcmp(url, "/api/state")) {
         if (query_params(query, &pick))
-            state(c, pick.bfs, pick.age, pick.dossier);
+            state(c, pick.bfs, pick.age, pick.dossier, pick.language);
         else
             json(c, 400, "{\"error\":\"invalid_selection\"}");
     } else

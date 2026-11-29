@@ -21,7 +21,7 @@
       <div class="wrap mast-in">
         <a class="brand" href="#main" aria-label="Gerecht? Zum aktuellen Fall"
           ><span class="mark" aria-hidden="true"><i></i><i></i></span
-          ><b>GERECHT<span>?</span></b></a
+          ><b>__BRAND_STEM__<span>__BRAND_PUNCT__</span></b></a
         ><span class="brand-desc">Schweizer<br />Demokratielabor</span>
         <nav aria-label="Hauptnavigation" class="topnav">
           <button
@@ -100,6 +100,7 @@
           ><span id="identity">Basel · 11 Jahre</span
           ><span class="chevron" aria-hidden="true"></span>
         </button>
+        <!--__LANG_PICKER__-->
       </nav>
       <section id="fall" class="cover" aria-labelledby="title">
         <div class="intro">
@@ -284,6 +285,7 @@
               <h3 class="source-heading">Im Original lesen</h3>
               <p id="law-detail" hidden></p>
               <ul id="source-list"></ul>
+              <!--__SOURCE_LANGUAGE_NOTE__-->
               <div id="source-context" hidden>
                 <h3 class="source-heading">Weitere Lektüre</h3>
                 <ul id="context-list"></ul>
@@ -312,7 +314,7 @@
             <h2>Deine Regel als App</h2>
             <p>
               Programmiert zu zweit eine Regel. Findet eine Situation, in der
-              zwei Regeln anders entscheiden. Welche Antwort findet ihr gerecht?
+              zwei Regeln verschiedene Antworten geben. Welche Antwort findet ihr gerecht?
             </p>
           </div>
         </div>
@@ -408,6 +410,7 @@
             >12 Arbeitsblätter (PDF)</a
           >
         </div>
+        <!--__MENU_LANGUAGE__-->
       </div>
     </dialog>
     <dialog id="thought" aria-labelledby="thought-title">
@@ -575,7 +578,7 @@
             Vorschlag änderst.
           </p>
           <button class="outline" id="find-difference" type="button">
-            Ein Beispiel mit Unterschied suchen
+            Fall suchen, in dem die Regeln verschiedene Antworten geben
           </button>
           <p id="find-status" class="work-hint" role="status"></p>
           <form id="own-form">
@@ -697,9 +700,9 @@
       </div>
       <form id="voice-form">
         <p>
-          Hier spricht eine erwachsene Person mit ihrer eigenen Stimme. Ein
-          Gespräch dauert höchstens fünf Minuten. OpenAI verarbeitet den Ton und
-          rechnet die Nutzung über deinen API-Schlüssel ab.
+          Der Sprachcoach ist nur für Erwachsene. Sprich mit deiner eigenen
+          Stimme. Ein Gespräch dauert höchstens fünf Minuten. OpenAI verarbeitet
+          den Ton und rechnet die Nutzung über deinen API-Schlüssel ab.
         </p>
         <label for="api-key">Dein OpenAI-API-Schlüssel</label
         ><input

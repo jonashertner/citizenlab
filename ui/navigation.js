@@ -9,6 +9,7 @@ function writeLocation(push = false) {
   const address = new URL(location.href);
   if (location.protocol !== "file:") {
     address.searchParams.set("dossier", pick.dossier);
+    if (editionLanguage !== "de") address.searchParams.set("lang", editionLanguage);
     // Keep a deliberately shared profile, but do not add a pupil's new profile to a link.
     for (const key of ["age", "bfs"])
       if (
@@ -86,11 +87,11 @@ function markChapter() {
 }
 
 function renderNavigation(dossier, folio) {
-  text("nav-case", `Dossier ${folio} · ${dossier.short}`);
+  text("nav-case", uiText(`Dossier ${folio} · ${dossier.short}`));
   const next = corpus.dossiers[pick.dossier + 1];
   $("end-next").hidden = !next;
   text("end-next-name", next?.short ?? "");
-  document.title = `${dossier.short} | GERECHT? Schweizer Demokratielabor`;
+  document.title = uiText(`${dossier.short} | GERECHT? Schweizer Demokratielabor`);
 }
 
 function setupNavigation() {

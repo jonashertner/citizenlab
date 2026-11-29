@@ -1,7 +1,7 @@
 const judgmentLabels = {
-  keep: "Ich bleibe dabei",
-  revise: "Ich ändere meine Regel",
-  open: "Mir fehlt eine Tatsache",
+  keep: uiText("Ich bleibe dabei"),
+  revise: uiText("Ich ändere meine Regel"),
+  open: uiText("Mir fehlt eine Tatsache"),
 };
 function restoreThought(data) {
   const saved = data && typeof data === "object" ? data : {};
@@ -29,14 +29,14 @@ function showThoughtNote() {
   $("thought-note").hidden = !t.complete;
   text(
     "thought-note",
-    t.complete ? "Dein Urteil · " + judgmentLabels[t.choice] : "",
+    t.complete ? uiText("Dein Urteil · ") + judgmentLabels[t.choice] : "",
   );
   $("thought-jump").hidden = !t.complete || t.choice !== "revise";
   $("thought-open").firstElementChild.textContent = t.complete
-    ? "Gedankenexperiment ansehen"
+    ? uiText("Gedankenexperiment ansehen")
     : t.revealed
-      ? "Gedankenexperiment fortsetzen"
-      : "Gedankenexperiment öffnen";
+      ? uiText("Gedankenexperiment fortsetzen")
+      : uiText("Gedankenexperiment öffnen");
 }
 function printThought(t) {
   document
@@ -46,7 +46,7 @@ function printThought(t) {
   text(
     "p-counter",
     t.complete
-      ? `Mein Grundsatz · ${t.principle} / Mein stärkster Einwand · ${t.counter} / ${judgmentLabels[t.choice]}. ${t.reason}`
+      ? uiText(`Mein Grundsatz · ${t.principle} / Mein stärkster Einwand · ${t.counter} / ${judgmentLabels[t.choice]}. ${t.reason}`)
       : "",
   );
 }
@@ -62,16 +62,16 @@ function thoughtStage() {
   text(
     "reason-label",
     t.choice === "open"
-      ? "Welche Tatsache fehlt dir und wie würdest du sie prüfen?"
+      ? uiText("Welche Tatsache fehlt dir und wie würdest du sie prüfen?")
       : t.choice === "revise"
-        ? "Welche Änderung folgt aus deinem Einwand?"
-        : "Was gibt für dich den Ausschlag?",
+        ? uiText("Welche Änderung folgt aus deinem Einwand?")
+        : uiText("Was gibt für dich den Ausschlag?"),
   );
 }
 $("thought-open").onclick = () => {
   const d = active.dossier,
     t = note().thought;
-  text("thought-case", d.short + " · Gedankenexperiment");
+  text("thought-case", d.short + uiText(" · Gedankenexperiment"));
   text("thought-proposal", proposalCaption());
   for (const key of ["shared", "a", "b", "question"])
     text("thought-" + key, d.thought[key]);
@@ -88,7 +88,7 @@ $("thought-open").onclick = () => {
 $("reveal").onclick = () => {
   const value = $("principle").value.trim();
   $("principle").setCustomValidity(
-    value ? "" : "Halte zuerst kurz deinen Grund fest.",
+    value ? "" : uiText("Halte zuerst kurz deinen Grund fest."),
   );
   if (!$("principle").reportValidity()) return;
   if (note().touched) note().first ??= note().value;
@@ -129,7 +129,7 @@ $("thought-form").onsubmit = (e) => {
     $(key).setCustomValidity(
       $(key).value.trim()
         ? ""
-        : "Halte deinen Gedanken in ein paar Worten fest.",
+        : uiText("Halte deinen Gedanken in ein paar Worten fest."),
     );
     if (!$(key).reportValidity()) return;
   }

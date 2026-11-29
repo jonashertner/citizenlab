@@ -1,5 +1,7 @@
 "use strict";
-const corpus = JSON.parse(document.getElementById("curriculum").textContent);
+// Calls marked with uiText become editionText lookups when the app is bundled.
+const uiLocale = document.documentElement.lang;
+const corpus = editionCorpus;
 const $ = (id) => document.getElementById(id);
 const text = (id, value) => {
   $(id).textContent = value;
@@ -96,40 +98,64 @@ function fallback() {
     },
   };
 }
-const numberFormat = new Intl.NumberFormat("de-CH");
+const numberFormat = new Intl.NumberFormat(uiLocale);
+const percentFormat = new Intl.NumberFormat(uiLocale, { minimumFractionDigits: 1 });
 const francs = {
   format: (value) => numberFormat.format(value).replace(/[’']/g, " "),
 };
 function proposalCaption(n = note()) {
   return (
-    (n.touched ? "Dein Vorschlag · " : "Startwert zum Ausprobieren · ") +
+    (n.touched ? uiText("Dein Vorschlag · ") : uiText("Startwert zum Ausprobieren · ")) +
     unit(n.value)
   );
 }
 function unit(value, d = active.dossier) {
   switch (d.format) {
     case "days":
-      return value === 1 ? "1 Messtag" : `${value} Messtage`;
+      return value === 1 ? uiText("1 Messtag") : uiText(`${value} Messtage`);
     case "files":
-      return `${value} von 10`;
+      return uiText(`${value} von 10`);
     case "clock":
-      return `${value}.00 Uhr`;
+      return uiText(`${value}.00 Uhr`);
     case "hours":
     case "workhours":
       return value === 0
-        ? "keine Zeit"
+        ? uiText("0 Stunden")
         : value === 1
-          ? "1 Stunde"
-          : `${value} Stunden`;
+          ? uiText("1 Stunde")
+          : uiText(`${value} Stunden`);
     case "options":
       return d.options[value];
     case "budget":
-      return `${francs.format(value * 1000)} Fr.`;
+      return uiText(`${francs.format(value * 1000)} Fr.`);
     case "water":
-      return `${value} l/s`;
+      return uiText(`${value} l/s`);
     default:
       return `${value}${d.unit}`;
   }
+}
+function sourceLanguage(href) {
+  const url = new URL(href);
+  const edition = url.hostname === "www.fedlex.admin.ch" && url.pathname.match(/\/(de|fr|it|rm|en)\/?$/);
+  if (edition) return edition[1];
+  const articleLanguage = url.hostname.endsWith(".admin.ch") && url.pathname.match(/^\/(de|fr|it|en|rm)(?:\/|$)/);
+  if (articleLanguage) return articleLanguage[1];
+  if (url.hostname.endsWith("lausanne.ch")) return "fr";
+  if (["github.com", "rnckp.github.io"].includes(url.hostname)) return "en";
+  if (["grosserrat.bs.ch", "gesetze.gl.ch", "search.bger.ch", "mcp.opencaselaw.ch",
+       "www.gesetzessammlung.bs.ch", "data.bs.ch", "swissvotes.ch"].includes(url.hostname)
+      || url.pathname.includes("/de/") || url.searchParams.get("lang") === "1031") return "de";
+  return "";
+}
+function showSourceLanguage(anchor) {
+  const lang = sourceLanguage(anchor.href);
+  if (!lang) return;
+  anchor.hreflang = lang;
+  if (lang === editionLanguage) return;
+  const badge = document.createElement("span");
+  badge.className = "source-language";
+  badge.textContent = lang.toUpperCase();
+  anchor.append(" ", badge);
 }
 function link(s) {
   const a = document.createElement("a");
@@ -137,6 +163,7 @@ function link(s) {
   a.href = s.url;
   a.target = "_blank";
   a.rel = "noopener noreferrer";
+  showSourceLanguage(a);
   return a;
 }
 function sourceLinks(sources) {
@@ -255,12 +282,13 @@ function agePreview() {
   text("age-text", a.summary);
   text("age-link", a.norm);
   $("age-link").href = a.olc_url;
+  showSourceLanguage($("age-link"));
 }
 function placeName(r) {
   return `${r[1]} (${r[2]})`;
 }
 const norm = (s) =>
-  s.trim().toLocaleLowerCase("de-CH").normalize("NFD").replace(/\p{M}/gu, "");
+  s.trim().toLocaleLowerCase(uiLocale).normalize("NFD").replace(/\p{M}/gu, "");
 function resolvePlace(value) {
   const wanted = norm(value);
   const full = entries.find(
@@ -273,7 +301,7 @@ function resolvePlace(value) {
 function fillPlaces() {
   const items = entries
     .slice()
-    .sort((a, b) => a[1].localeCompare(b[1], "de-CH"))
+    .sort((a, b) => a[1].localeCompare(b[1], uiLocale))
     .map((r) => {
       const option = document.createElement("option");
       option.value = placeName(r);
@@ -287,13 +315,13 @@ function renderVote(m) {
   if (pick.dossier !== 1) return;
   for (const [name, p] of [
     [m.name, m.muni_yes],
-    [`Kanton ${m.canton}`, m.canton_yes],
-    ["Schweiz", m.ch_yes],
+    [uiText(`Kanton ${m.canton}`), m.canton_yes],
+    [uiText("Schweiz"), m.ch_yes],
   ]) {
     if (p === null || p === undefined) {
       const hint = document.createElement("p");
       hint.className = "vnote";
-      hint.textContent = `${name} · Historischer Vergleichswert fehlt. Die Gemeinde lässt sich für 1991 nicht eindeutig zuordnen.`;
+      hint.textContent = uiText(`${name} · Historischer Vergleichswert fehlt. Die Gemeinde lässt sich für 1991 nicht eindeutig zuordnen.`);
       chart.append(hint);
       continue;
     }
@@ -302,7 +330,7 @@ function renderVote(m) {
       track = document.createElement("div"),
       fill = document.createElement("i");
     row.className = "vrow";
-    value.textContent = `${p.toLocaleString("de-CH", { minimumFractionDigits: 1 })} % Ja`;
+    value.textContent = uiText(`${percentFormat.format(p)} % Ja`);
     track.className = "vtrack";
     fill.style.width = `${p}%`;
     track.append(fill);
@@ -379,33 +407,33 @@ function renderRule() {
   }
   let result = "";
   if (d.format === "percent")
-    result = `Bei 2 000 Franken Monatslohn sind das ${francs.format(20 * n.value)} Franken, bei 8 000 Franken ${francs.format(80 * n.value)} Franken.`;
+    result = uiText(`Im Planspiel beträgt die Geldstrafe bei 2 000 Franken Monatslohn ${francs.format(20 * n.value)} Franken. Bei 8 000 Franken Monatslohn sind es ${francs.format(80 * n.value)} Franken.`);
   if (d.format === "budget")
-    result = `Für die Werkstatt bleiben ${francs.format((20 - n.value) * 1000)} Franken.`;
+    result = uiText(`Für die Werkstatt bleiben ${francs.format((20 - n.value) * 1000)} Franken.`);
   if (d.format === "water")
-    result = `Im Modell bleiben mindestens 130 l/s im Bach. Von den heutigen 500 l/s fliessen bei deiner Einstellung ${500 - n.value} l/s zur Turbine.`;
+    result = uiText(`Im Modell bleiben mindestens 130 l/s im Bach. Von den heutigen 500 l/s fliessen bei deiner Einstellung ${500 - n.value} l/s zur Turbine.`);
   if (d.format === "workhours")
-    result = `An fünf Arbeitstagen sind das ${n.value * 5} Stunden.`;
+    result = uiText(`An fünf Arbeitstagen sind das ${n.value * 5} Stunden.`);
   $("model-result").hidden = !result;
   text("model-result", result);
   text(
     "comparison",
     n.first === null
-      ? "Besprecht die Gegenfrage zu dritt und haltet euren gemeinsamen Entscheid fest."
-      : `Dein erster Vorschlag war ${unit(n.first)}. Jetzt wählst du ${unit(n.value)}. Welcher Grund überzeugt eure Gruppe?`,
+      ? uiText("Besprecht die Gegenfrage zu dritt und haltet euren gemeinsamen Entscheid fest.")
+      : uiText(`Dein erster Vorschlag war ${unit(n.first)}. Jetzt wählst du ${unit(n.value)}. Welcher Grund überzeugt eure Gruppe?`),
   );
 }
 function renderRole() {
   const idx = note().role,
     r = idx === null ? null : active.dossier.roles[idx];
-  text("role-name", r ? r.name : "Zieh eine Rolle.");
+  text("role-name", r ? r.name : uiText("Zieh eine Rolle."));
   text(
     "role-body",
     r
       ? `${r.body} ${r.question}`
-      : "Du lernst eine erfundene Person kennen, die mit deiner Regel leben würde.",
+      : uiText("Du lernst eine erfundene Person kennen, die mit deiner Regel leben würde."),
   );
-  text("role-button", r ? "Rolle wechseln" : "Rolle ziehen");
+  text("role-button", r ? uiText("Rolle wechseln") : uiText("Rolle ziehen"));
 }
 const argumentClues = corpus.dossiers.map((d) =>
   d.keywords.map(
@@ -436,34 +464,34 @@ function sheet() {
     n = note();
   text(
     "p-meta",
-    `Dossier ${String(pick.dossier + 1).padStart(2, "0")} · ${m.name} (${m.canton}) · ${a.age} Jahre · Planspiel`,
+    uiText(`Dossier ${String(pick.dossier + 1).padStart(2, "0")} · ${m.name} (${m.canton}) · ${a.age} Jahre · Planspiel`),
   );
   text("p-title", d.title);
   text("p-story", d.story);
   const limits =
     d.format === "options"
       ? d.options.join(" · ")
-      : `${unit(d.slider_min)} bis ${unit(d.slider_max)}`;
+      : uiText(`${unit(d.slider_min)} bis ${unit(d.slider_max)}`);
   text("p-prompt", `${d.slider_label} ${limits}.`);
   text(
     "p-rule",
     n.first !== null && n.first !== n.value
-      ? `Zuerst wählte ich «${unit(n.first)}». Jetzt wähle ich «${unit(n.value)}».`
+      ? uiText(`Zuerst wählte ich «${unit(n.first)}». Jetzt wähle ich «${unit(n.value)}».`)
       : n.touched || n.first !== null
-        ? `Mein Vorschlag lautet «${unit(n.value)}».`
-        : "Mein Vorschlag ______________________________________",
+        ? uiText(`Mein Vorschlag lautet «${unit(n.value)}».`)
+        : uiText("Mein Vorschlag ______________________________________"),
   );
   text(
     "p-argument",
     n.argument.trim()
-      ? `Meine Begründung: ${n.argument.trim()}`
-      : "Meine Begründung",
+      ? uiText(`Meine Begründung: ${n.argument.trim()}`)
+      : uiText("Meine Begründung"),
   );
   const role = n.role === null ? null : d.roles[n.role];
   text(
     "p-role",
     role
-      ? `Meine Rolle: ${role.name}. ${role.body}`
+      ? uiText(`Meine Rolle: ${role.name}. ${role.body}`)
       : d.roles.map((r) => `${r.name} · ${r.body}`).join("  /  "),
   );
   text("p-question", n.submitted ? question() : d.prompts[2]);
@@ -473,7 +501,7 @@ function sheet() {
   const firstRoute = d.research[0];
   $("p-source").replaceChildren(
     link(lawSource),
-    ` · Recherche bei ${corpus.portals[firstRoute.portal].label} · `,
+    uiText(` · Recherche bei ${corpus.portals[firstRoute.portal].label} · `),
     researchLink(firstRoute),
   );
 }
@@ -483,8 +511,8 @@ function render() {
     id = String(pick.dossier + 1).padStart(2, "0");
   for (const [i, b] of [...$("case-list").children].entries())
     b.setAttribute("aria-pressed", String(i === pick.dossier));
-  text("identity", `${m.name} · ${pick.age} Jahre`);
-  text("folio", `Dossier ${id} / ${corpus.dossiers.length}`);
+  text("identity", uiText(`${m.name} · ${pick.age} Jahre`));
+  text("folio", uiText(`Dossier ${id} / ${corpus.dossiers.length}`));
   text("current-case", d.short);
   renderNavigation(d, id);
   $("prev-case").disabled = pick.dossier === 0;
@@ -501,7 +529,7 @@ function render() {
   text("story", d.story);
   artwork($("scene"), pick.dossier);
   $("scene").setAttribute("aria-label", d.image_alt);
-  text("figure-id", `ABB. ${id}`);
+  text("figure-id", uiText(`ABB. ${id}`));
   text("caption", d.caption);
   if ($("argument").value !== n.argument) $("argument").value = n.argument;
   renderRule();
@@ -544,10 +572,10 @@ function render() {
   text(
     "mode",
     online
-      ? "Lokaler C11-Server"
+      ? uiText("Lokaler C11-Server")
       : publicEdition
-        ? "Webausgabe"
-        : "Offline-Ausgabe",
+        ? uiText("Webausgabe")
+        : uiText("Offline-Ausgabe"),
   );
   sheet();
 }
@@ -565,7 +593,7 @@ async function change(rewrite = true) {
   if (rewrite) writeLocation(rewrite === "push");
   if (!localOrigin) return;
   try {
-    const r = await fetch(`/api/state?${new URLSearchParams(pick)}`, {
+    const r = await fetch(`/api/state?${new URLSearchParams({ ...pick, lang: editionLanguage })}`, {
       signal: pendingState.signal,
       cache: "no-store",
     });
@@ -595,8 +623,8 @@ async function change(rewrite = true) {
 function localVoice() {
   const voices = window.speechSynthesis?.getVoices() || [];
   return (
-    voices.find((v) => v.localService && /^de[-_]CH/i.test(v.lang)) ||
-    voices.find((v) => v.localService && /^de/i.test(v.lang))
+    voices.find(v => v.localService && v.lang.replace("_", "-").toLowerCase() === uiLocale.toLowerCase()) ||
+    voices.find(v => v.localService && v.lang.split(/[-_]/)[0].toLowerCase() === uiLocale.split("-")[0].toLowerCase())
   );
 }
 $("read-aloud").onclick = () => {
@@ -622,7 +650,7 @@ $("profile-open").onclick = () => {
 for (let a = 8; a <= 18; a++) {
   const o = document.createElement("option");
   o.value = a;
-  o.textContent = `${a} Jahre`;
+  o.textContent = uiText(`${a} Jahre`);
   $("age").append(o);
 }
 $("age").onchange = agePreview;
@@ -632,7 +660,7 @@ $("profile-form").onsubmit = (e) => {
   const r = resolvePlace($("place").value);
   if (!r) {
     $("place").setCustomValidity(
-      "Wähle die Gemeinde mit ihrem Kantonskürzel oder gib ihre BFS-Nummer ein.",
+      uiText("Wähle die Gemeinde mit ihrem Kantonskürzel oder gib ihre BFS-Nummer ein."),
     );
     $("place").reportValidity();
     return;
@@ -670,7 +698,7 @@ $("argument-form").onsubmit = (e) => {
   e.preventDefault();
   const n = note();
   if (!n.argument.trim()) {
-    $("argument").setCustomValidity("Schreib zuerst einen kurzen Grund.");
+    $("argument").setCustomValidity(uiText("Schreib zuerst einen kurzen Grund."));
     $("argument").reportValidity();
     return;
   }

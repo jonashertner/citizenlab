@@ -1,0 +1,1742 @@
+{
+  "ages": [
+    {
+      "cycle": "8 à 9 ans",
+      "headline": "Donner son avis à la maison",
+      "norm": "art. 301, al. 2, CC",
+      "summary": "Pour les questions importantes, tes parents doivent tenir compte de ton avis dans la mesure du possible. Ils te laissent autant de liberté que ta maturité le permet."
+    },
+    {
+      "cycle": "10 à 12 ans",
+      "headline": "Droit pénal des mineurs",
+      "norm": "art. 3, al. 1, DPMin",
+      "summary": "Une personne qui commet une infraction entre son 10e et son 18e anniversaire relève en principe du droit pénal des mineurs. Ce qui compte, c’est l’âge au moment de l’acte."
+    },
+    {
+      "cycle": "10 à 12 ans",
+      "headline": "Petits achats",
+      "norm": "art. 19, al. 2, CC",
+      "summary": "Comprends-tu ce que cet achat signifie pour toi ? Alors, en règle générale, tu peux acheter toi-même de petites choses de la vie quotidienne, par exemple un petit pain."
+    },
+    {
+      "cycle": "10 à 12 ans",
+      "headline": "Être entendu par le tribunal",
+      "norm": "art. 298, al. 1, CPC",
+      "summary": "Lorsqu’un tribunal statue, dans une procédure de droit de la famille, sur des questions qui te concernent, il t’entend en principe personnellement. Le tribunal peut le faire lui-même ou confier cette tâche à une personne mandatée, même avant ton douzième anniversaire."
+    },
+    {
+      "cycle": "13 à 15 ans",
+      "headline": "Un premier job de vacances",
+      "norm": "art. 8 OLT 5",
+      "summary": "Dès 13 ans, les travaux légers sont autorisés à certaines conditions. La santé, le développement et l’école ne doivent pas en souffrir."
+    },
+    {
+      "cycle": "13 à 15 ans",
+      "headline": "Exprimer son opinion",
+      "norm": "art. 16 Cst.",
+      "summary": "Tu as le droit de te forger une opinion, de l’exprimer et de recueillir des informations. Les enfants plus jeunes ont aussi ce droit fondamental."
+    },
+    {
+      "cycle": "13 à 15 ans",
+      "headline": "Amendes en droit pénal des mineurs",
+      "norm": "art. 24, al. 1, DPMin",
+      "summary": "Si tu avais au moins 15 ans au moment des faits, une amende peut être prononcée en droit pénal des mineurs. L’autorité compétente tient compte de ta situation personnelle."
+    },
+    {
+      "cycle": "16 à 18 ans",
+      "headline": "Choisir sa religion",
+      "norm": "art. 303, al. 3, CC",
+      "summary": "Dès 16 ans, tu décides toi-même de ta confession religieuse."
+    },
+    {
+      "cycle": "16 à 18 ans",
+      "headline": "Déposer une pétition",
+      "norm": "art. 33 Cst.",
+      "summary": "Tu peux soumettre une demande à une autorité sous forme de pétition. Pour cela, tu n’as pas besoin du droit de vote. Les personnes plus jeunes ont aussi ce droit."
+    },
+    {
+      "cycle": "16 à 18 ans",
+      "headline": "Atteindre la majorité",
+      "norm": "art. 14 CC",
+      "summary": "À ton 18e anniversaire, tu atteins la majorité. Pour le droit de vote lors des votations fédérales, les conditions de l’art. 136 Cst. s’appliquent en plus."
+    }
+  ],
+  "dossiers": [
+    {
+      "short": "Cour de récréation",
+      "category": "Vivre ensemble",
+      "title": "À qui appartient la soirée ?",
+      "caption": "Le dernier panier dans le préau",
+      "image_alt": "Un ballon de basket vole vers un panier, devant des fenêtres d’appartements éclairées.",
+      "slider_label": "Jusqu’à quelle heure peut-on jouer au ballon sur le terrain ?",
+      "unit": " h",
+      "stories": [
+        "Après le repas, tu veux encore lancer quelques paniers. À côté du terrain, un enfant essaie de s’endormir. Le portail a une serrure. Quand faut-il le fermer ?",
+        "Dans le préau, le dernier match bat son plein. Juste à côté, un père couche son enfant. Par la fenêtre ouverte, on entend chaque rebond. À quelle heure la commune doit-elle fermer le portail ?",
+        "Le seul terrain de basket en libre accès du quartier se trouve sous des fenêtres de chambres à coucher. L’école aimerait laisser le portail ouvert le soir. Une voisine demande des heures de repos fixes. Quelle règle essaierais-tu pendant une semaine ?",
+        "Un quartier discute de l’usage en soirée de son terrain tout temps. Il manque des mesures dans les appartements voisins. Quelle règle provisoire déciderais-tu, et quelle observation pourrait la modifier ?"
+      ],
+      "roles": [
+        {
+          "name": "Au bord du terrain",
+          "body": "Tu n’arrives sur le terrain qu’après le souper. Une salle coûte de l’argent, et le prochain panier libre se trouve à deux arrêts de bus.",
+          "question": "Quand te reste-t-il assez de temps pour un match entier ?"
+        },
+        {
+          "name": "À la fenêtre ouverte",
+          "body": "Tu couches un enfant. Même pendant de courtes parties, tu entends le ballon chaque fois qu’il frappe le panneau.",
+          "question": "Que faudrait-il changer pour que tu puisses laisser la fenêtre ouverte ?"
+        }
+      ],
+      "prompts": [
+        "Qui aurait du mal à jouer avec l’horaire que tu choisis ?",
+        "Comment découvrirais-tu le niveau de bruit quand la fenêtre de la chambre est ouverte ?",
+        "Quelle autre mesure pourrait rendre la soirée plus facile pour les deux côtés ?"
+      ],
+      "norm_primary": "Art. 11 LPE",
+      "norm_second": "Art. 36 Cst.",
+      "docket": "TF 1C_278/2010, consid. 4.4.8 et 4.5",
+      "feynman": "À l’école de Moosmatt, à Lucerne, il manquait une évaluation fiable du bruit des ballons dans les appartements proches. Le Tribunal fédéral a renvoyé l’affaire pour un nouvel examen. Il n’a pas fixé d’heure de fermeture générale.",
+      "public_title": "Qui la commune écouterait-elle ?",
+      "public_text": "Une soirée sur le terrain et une visite dans l’appartement voisin racontent deux histoires différentes. Quelle observation apporterais-tu à la discussion ?",
+      "parl_title": "Temps de jeu ou temps de repos ?",
+      "parl_pro": "Un terrain libre le soir permet aussi de jouer à celles et ceux qui n’ont pas le temps pendant la journée.",
+      "parl_con": "Une heure de fermeture claire garantit aux familles voisines une soirée calme sur laquelle elles peuvent compter.",
+      "sources": [
+        {
+          "label": "Tribunal fédéral · 1C_278/2010, consid. 4.4.8 et 4.5"
+        },
+        {
+          "label": "Conseil d’État de Bâle-Ville · Réponse 20.5237.02, p. 2 (en allemand)"
+        },
+        {
+          "label": "Fedlex · Art. 11 LPE"
+        },
+        {
+          "label": "OpenCaseLaw · Texte intégral"
+        },
+        {
+          "label": "Open Legal Commentary · Commentaire IA de l’art. 36 Cst."
+        }
+      ],
+      "lit": {
+        "question": "Dans le récit de Keller, que se passe-t-il pour les enfants quand chacun des deux pères refuse de céder sur la limite entre leurs champs ?",
+        "work": "Roméo et Juliette au village"
+      },
+      "erwaegung": "À l’école de Moosmatt, à Lucerne, il manquait une évaluation fiable du bruit des ballons dans les appartements proches. Le Tribunal fédéral a renvoyé l’affaire pour un nouvel examen. Il n’a pas fixé d’heure de fermeture générale.",
+      "politics": {
+        "title": "Une question écrite à Bâle",
+        "body": "En 2020, le Conseil d’État de Bâle-Ville a indiqué au Grand Conseil que les panneaux des préaux publics autorisaient le jeu en dehors des heures d’école jusqu’à 20 h.",
+        "source": {
+          "label": "Conseil d’État de Bâle-Ville · Réponse 20.5237.02, p. 2 (en allemand)"
+        }
+      },
+      "keywords": [
+        "bruit|bruy|sommeil|dorm|calme|repos|fenêtre",
+        "joue|jouons|jouant|jeu|sport|ami|terrain|place"
+      ],
+      "politics_label": "Réponse du gouvernement",
+      "law_type": "Jurisprudence",
+      "public_label": "Question à la classe",
+      "workshop": {
+        "question": "Le match peut-il encore commencer ?",
+        "context": "Ton app connaît l’heure de début et l’heure de fermeture que tu as choisie. Elle ne sait rien du niveau de bruit.",
+        "fields": [
+          {
+            "label": "Heure de début (0 à 23)"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Avant l’heure de fermeture"
+          },
+          {
+            "label": "Inclure l’heure de fermeture"
+          }
+        ],
+        "trials": [
+          {
+            "name": "Une heure avant"
+          },
+          {
+            "name": "Pile à l’heure de fermeture"
+          },
+          {
+            "name": "Une heure après"
+          }
+        ],
+        "reflection": "À qui sert une règle qui ne connaît que les heures pleines ? Quelle information sur le quartier manque à l’app ?"
+      },
+      "thought": {
+        "shared": "À l’heure de fermeture choisie, six enfants jouent dans le préau. Le bruit, les joueurs et le voisinage restent les mêmes.",
+        "a": "Un deuxième terrain public est libre à dix minutes à pied.",
+        "b": "Le deuxième terrain est fermé pour cause de travaux.",
+        "question": "Pour ton heure de fermeture, quelle importance a le fait que les enfants puissent aller jouer ailleurs ?"
+      },
+      "research": [
+        {
+          "label": "Où peut-on jouer à Bâle ?",
+          "task": "Cherche deux places de jeux sur la carte. Comment sais-tu si les enfants ont le droit d’y jouer le soir ? Quelle information te manque ?",
+          "first_step": "Cherche deux places de jeux sur la carte. Laquelle serait la plus facile à rejoindre à pied pour toi ?"
+        },
+        {
+          "label": "Comment les tribunaux jugent-ils le bruit ?",
+          "task": "Choisis une deuxième décision. Compare l’heure de la journée et le voisinage avec notre préau. Quelles différences pourraient changer le jugement ?",
+          "first_step": "Avec un adulte, cherche le mot « Lärm » (bruit). Qui a entendu le bruit ?"
+        }
+      ],
+      "law_simple": "Le tribunal ne savait pas quel bruit les voisins entendaient dans leur logement. Il a demandé un nouvel examen. Il n’a pas fixé d’heure de fermeture valable pour toutes les cours d’école.",
+      "display_title": [
+        "À qui appartient",
+        "la soirée ?"
+      ]
+    },
+    {
+      "short": "Âge du vote",
+      "category": "Droits politiques",
+      "title": "À quel âge devrait-on voter ?",
+      "caption": "Une voix glisse dans l’urne",
+      "image_alt": "Une main tient un bulletin de vote plié au-dessus d’une urne bleue.",
+      "slider_label": "À partir de quel âge devrait-on pouvoir voter au niveau fédéral ?",
+      "unit": " ans",
+      "stories": [
+        "La classe discute d’une votation. Certains trouvent la limite d’âge actuelle juste, d’autres voudraient la changer. À partir de quel anniversaire une voix devrait-elle compter ?",
+        "Une jeune de 16 ans aimerait participer à la décision sur un objet qui la concernera longtemps. Son grand frère pense que le droit de vote doit commencer à la majorité. Quelle limite d’âge proposes-tu pour la Suisse ?",
+        "Lors d’un débat de jeunes, une apprentie de 16 ans rencontre un jeune de 18 ans qui vote pour la première fois. Ils veulent proposer une règle valable pour toute la Suisse. Sur quoi la limite d’âge doit-elle se fonder ?",
+        "Tu prépares une proposition sur le droit de vote fédéral. Tu dois aussi expliquer ta limite d’âge à celles et ceux qui se trouvent juste en dessous le jour de la votation. Comment la justifies-tu ?"
+      ],
+      "roles": [
+        {
+          "name": "Juste avant l’anniversaire",
+          "body": "Tu as lu la documentation de vote avec ta famille. Le dimanche de la votation, il te manque exactement un jour.",
+          "question": "Comment ton avis pourrait-il quand même compter dans la décision ?"
+        },
+        {
+          "name": "Première fois aux urnes",
+          "body": "Tu votes pour la première fois. Tu apprécies la limite d’âge claire et tu remarques à quel point les gens se préparent de manière différente.",
+          "question": "À quoi peux-tu reconnaître qu’une limite d’âge est juste ?"
+        }
+      ],
+      "prompts": [
+        "Comment quelqu’un juste en dessous de ta limite pourrait-il déjà donner son avis aujourd’hui ?",
+        "Quelle expérience l’âge que tu as choisi doit-il refléter ?",
+        "Comment expliquerais-tu ta limite à deux personnes nées à un jour d’écart ?"
+      ],
+      "norm_primary": "Art. 136 Cst.",
+      "norm_second": "Art. 56 de la Constitution glaronaise",
+      "docket": "Art. 136, al. 1, Cst. et art. 56, al. 1, de la Constitution glaronaise",
+      "feynman": "Pour les votations et élections fédérales, l’âge minimum est en principe de 18 ans pour les Suissesses et les Suisses. À Glaris, les Suissesses et les Suisses qui y sont domiciliés peuvent en principe voter dès 16 ans aux niveaux cantonal et communal.",
+      "public_title": "Comment la Suisse a-t-elle voté en 1991 ?",
+      "public_text": "Le 3 mars 1991, il s’agissait d’abaisser l’âge de 20 à 18 ans. Les barres montrent la part de oui parmi les suffrages valables lors de cette votation historique.",
+      "parl_title": "Qui fixe la limite ?",
+      "parl_pro": "Qui vivra longtemps avec les conséquences d’une décision veut pouvoir participer tôt.",
+      "parl_con": "Une même limite pour la majorité et le droit de vote est facile à comprendre.",
+      "sources": [
+        {
+          "label": "Fedlex · Art. 136 Cst."
+        },
+        {
+          "label": "Canton de Glaris · Art. 56 Cst./GL (en allemand)"
+        },
+        {
+          "label": "Swissvotes · Objet 369, résultats"
+        },
+        {
+          "label": "Parlement · Histoire du droit de vote"
+        },
+        {
+          "label": "Open Legal Commentary · Commentaire IA de l’art. 136 Cst."
+        },
+        {
+          "label": "Assemblée fédérale · Arrêté fédéral du 5 octobre 1990 (PDF)"
+        },
+        {
+          "label": "Swissvotes · Résultats par commune et par canton, données de l’OFS (XLSX en allemand)"
+        },
+        {
+          "label": "OFS · Répertoire officiel des communes de Suisse"
+        }
+      ],
+      "lit": {
+        "question": "Qui peut décider de ce dont une autre personne est capable ?"
+      },
+      "erwaegung": "Pour les votations et élections fédérales, l’âge minimum est en principe de 18 ans pour les Suissesses et les Suisses. À Glaris, les Suissesses et les Suisses qui y sont domiciliés peuvent en principe voter dès 16 ans aux niveaux cantonal et communal.",
+      "politics": {
+        "title": "La proposition de 1990",
+        "body": "Le Conseil national et le Conseil des États ont soutenu l’abaissement de 20 à 18 ans. En 1991, le peuple et les cantons se sont prononcés sur la modification de la Constitution.",
+        "source": {
+          "label": "Assemblée fédérale · Arrêté fédéral du 5 octobre 1990 (PDF)"
+        }
+      },
+      "keywords": [
+        "mûr|matur|savoir|connaiss|expérience|inform",
+        "jeune|avenir|futur|concern"
+      ],
+      "politics_label": "Au Parlement",
+      "law_type": "Droit en vigueur",
+      "public_label": "Votation populaire",
+      "workshop": {
+        "question": "Dans la simulation, cette personne peut-elle voter ?",
+        "context": "Toutes les personnes de l’essai remplissent les autres conditions. Examine seulement l’âge de vote que tu proposes.",
+        "fields": [
+          {
+            "label": "Âge en années entières"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Dès l’anniversaire"
+          },
+          {
+            "label": "Seulement un an plus tard"
+          }
+        ],
+        "trials": [
+          {
+            "name": "Un an de moins"
+          },
+          {
+            "name": "Anniversaire aujourd’hui"
+          },
+          {
+            "name": "Un an de plus"
+          }
+        ],
+        "reflection": "L’anniversaire dit-il quelque chose sur la manière dont quelqu’un comprend l’objet ? Qu’est-ce qui plaide malgré tout pour une limite d’âge commune ?"
+      },
+      "thought": {
+        "shared": "Une Suissesse de 16 ans aimerait participer à une votation fédérale. Décide si, selon ta règle, elle aurait le droit de voter.",
+        "a": "L’objet s’appliquerait pendant un an.",
+        "b": "Le même objet s’appliquerait pendant trente ans.",
+        "question": "La durée des conséquences peut-elle décider de qui a le droit de voter ?"
+      },
+      "research": [
+        {
+          "label": "Qui était pour l’abaissement en 1991 ?",
+          "task": "Ouvre les mots d’ordre (« Parolen » en allemand) sur l’objet 369. Compare la position d’un parti avec le résultat d’un canton. Qu’apprends-tu sur les votantes et votants pris un par un ?",
+          "first_step": "Cherche la date de la votation. Quel âge fallait-il avoir avant, et quel âge après ?"
+        },
+        {
+          "label": "Ta commune existait-elle déjà à l’époque ?",
+          "task": "Compare ta commune au 3 mars 1991 avec aujourd’hui. Que signifierait une fusion de communes pour la comparaison des voix ?",
+          "first_step": "Cherche ta commune. Comment s’appelait-elle en 1991 ? Demande de l’aide pour comparer les deux années."
+        }
+      ],
+      "law_simple": "Pour les votations fédérales, les Suissesses et les Suisses peuvent en principe voter dès 18 ans. À Glaris, la limite est de 16 ans pour les votations cantonales et communales.",
+      "display_title": [
+        "À quel âge",
+        "devrait-on voter ?"
+      ]
+    },
+    {
+      "short": "Peine pécuniaire",
+      "category": "Droit pénal et égalité",
+      "title": "Quelle peine pécuniaire fixer ?",
+      "caption": "Une peine pécuniaire ne pèse pas de la même façon sur deux revenus différents.",
+      "image_alt": "Deux mains comparent des tas de pièces de tailles différentes.",
+      "slider_label": "Dans la simulation, quelle part d’un salaire mensuel la peine pécuniaire totale doit-elle représenter ?",
+      "stories": [
+        "Deux adultes ont chacun abîmé exprès le vélo d’une autre personne. C’est une infraction. Le tribunal les condamne à une peine pécuniaire. Chacun doit donc payer une somme d’argent. L’une gagne quatre fois le salaire de l’autre. Dans la simulation, combien chacune devrait-elle payer sur chaque tranche de 100 francs de salaire mensuel ?",
+        "Deux adultes ont chacun abîmé exprès le vélo d’une autre personne. Le tribunal les condamne à une peine pécuniaire pour dommages à la propriété. Il estime que leur faute est aussi grave dans les deux cas. L’un gagne 2 000 francs par mois, l’autre 8 000. Dans la simulation, quelle part de son salaire mensuel chacun devrait-il payer pour cette peine ?",
+        "Deux adultes ont chacun abîmé exprès le vélo de quelqu’un d’autre. Le tribunal les condamne tous les deux à une peine pécuniaire pour dommages à la propriété. Leur culpabilité est la même. L’une des personnes gagne 2 000 francs par mois, l’autre 8 000. Dans la simulation, quelle part du salaire mensuel trouves-tu juste pour la peine totale ?",
+        "Deux adultes ont chacun abîmé exprès le vélo de quelqu’un d’autre. Le tribunal les condamne à des peines pécuniaires pour dommages à la propriété. Comme leur culpabilité est la même, il fixe le même nombre de jours-amende. Leurs salaires mensuels s’élèvent à 2 000 et 8 000 francs. Dans la simulation, quelle part du salaire choisis-tu pour la peine totale ? Où le modèle saisit-il la charge de façon imprécise ?"
+      ],
+      "roles": [
+        {
+          "name": "Avec un budget serré",
+          "body": "Une fois le loyer et la caisse maladie payés, il ne te reste que quelques francs pour les dépenses imprévues.",
+          "question": "Quelle facture repousserais-tu au mois suivant ?"
+        },
+        {
+          "name": "Avec un budget plus large",
+          "body": "Tu gagnes quatre fois plus que l’autre personne et tu soutiens des proches.",
+          "question": "Quels frais faudrait-il connaître avant de juger ta situation ?"
+        }
+      ],
+      "prompts": [
+        "Quelles dépenses un tribunal devrait-il connaître ? Comment peut-il appliquer les mêmes critères à d’autres personnes ?",
+        "Qu’est-ce qui changerait si une personne devait en plus s’occuper d’un enfant ?",
+        "Dans quel cas un montant fixe te semblerait-il plus juste qu’une part du revenu ?"
+      ],
+      "norm_primary": "Art. 34 CP",
+      "norm_second": "Art. 106 CP",
+      "docket": "ATF 134 IV 60, consid. 5.3 et 6.1",
+      "feynman": "Pour la peine pécuniaire, la culpabilité détermine le nombre de jours-amende. Leur montant dépend de la situation personnelle et économique. L’amende est un autre type de peine. La part du salaire utilisée dans le labo est un modèle de calcul.",
+      "public_title": "Que veut dire « égal » pour toi ?",
+      "public_text": "En classe, comparez un montant fixe avec une part fixe du salaire. Décrivez chaque fois une personne inventée pour qui cela fait une nette différence.",
+      "parl_title": "Montant ou charge ?",
+      "parl_pro": "La même part du revenu peut faire en sorte que la peine se fasse sentir pour les deux personnes.",
+      "parl_con": "Une part fixe ne dit pas combien il reste à quelqu’un pour vivre après les dépenses nécessaires.",
+      "sources": [
+        {
+          "label": "Fedlex · art. 34 CP"
+        },
+        {
+          "label": "Commission des affaires juridiques du Conseil des États · Communiqué du 4 avril 2014"
+        },
+        {
+          "label": "Fedlex · art. 106 CP"
+        },
+        {
+          "label": "Tribunal fédéral · ATF 134 IV 60, consid. 5.3 et 6.1"
+        },
+        {
+          "label": "OpenCaseLaw · Texte intégral"
+        },
+        {
+          "label": "Open Legal Commentary · Commentaire IA de l’art. 34 CP"
+        },
+        {
+          "label": "Fedlex · art. 144 al. 1 CP, dommages à la propriété"
+        }
+      ],
+      "lit": {
+        "question": "Comment l’argent change-t-il le jugement des habitants de Güllen ?",
+        "work": "La Visite de la vieille dame"
+      },
+      "erwaegung": "Pour la peine pécuniaire, la culpabilité détermine le nombre de jours-amende. Leur montant dépend de la situation personnelle et économique. L’amende est un autre type de peine. La part du salaire utilisée dans le labo est un modèle de calcul.",
+      "politics": {
+        "title": "Jusqu’où un jour-amende peut-il descendre ?",
+        "body": "En 2014, la Commission des affaires juridiques du Conseil des États s’est prononcée, par neuf voix contre quatre, pour un jour-amende minimal de dix francs. La minorité voulait trente francs. Aujourd’hui, un jour-amende s’élève en règle générale à 30 francs au moins. À titre exceptionnel, le tribunal peut le réduire jusqu’à 10 francs.",
+        "source": {
+          "label": "Commission des affaires juridiques du Conseil des États · Communiqué du 4 avril 2014"
+        }
+      },
+      "keywords": [
+        "loyer|famill|enfant|coût|frais",
+        "égal|pourcent|part|proportion"
+      ],
+      "politics_label": "Au Parlement",
+      "law_type": "Jurisprudence",
+      "public_label": "Question à la classe",
+      "workshop": {
+        "question": "Dans la simulation, la peine pécuniaire reste-t-elle dans ta limite ?",
+        "context": "Dans cette app, ton pourcentage fixe la limite supérieure de la peine pécuniaire totale. Avec 10 % de 2 000 francs, elle peut s’élever à 200 francs au plus. Un tribunal calcule en jours-amende et tient compte d’autres circonstances.",
+        "fields": [
+          {
+            "label": "Peine pécuniaire totale en francs"
+          },
+          {
+            "label": "Salaire mensuel en francs"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Part du salaire"
+          },
+          {
+            "label": "Montant maximal fixe"
+          }
+        ],
+        "trials": [
+          {
+            "name": "Pile à la limite"
+          },
+          {
+            "name": "Un franc de plus"
+          },
+          {
+            "name": "Même montant, salaire plus élevé"
+          }
+        ],
+        "reflection": "Pour qui le passage d’un pourcentage à un montant fixe fait-il une différence ? Quelle dépense manque ?"
+      },
+      "thought": {
+        "shared": "La même personne a abîmé exprès le vélo de quelqu’un d’autre. Sa culpabilité et son salaire mensuel restent les mêmes. Tu examines le montant de la peine pécuniaire.",
+        "a": "Une fois le loyer payé, la personne concernée ne doit subvenir qu’à ses propres besoins.",
+        "b": "Une fois le loyer payé, la personne concernée doit aussi s’occuper d’un enfant.",
+        "question": "Que signifie une charge égale quand un même revenu doit suffire pour un nombre différent de personnes ?"
+      },
+      "research": [
+        {
+          "label": "À combien s’élèvent les jours-amende et les amendes ?",
+          "task": "Dans le tableau de l’OFS, choisis une année. Quels montants correspondent à un seul jour-amende (« Tagessatz ») d’une peine pécuniaire, lesquels à une amende (« Busse ») ? Explique la différence.",
+          "first_step": "Avec de l’aide, trouve le titre du tableau. Montre un jour-amende (« Tagessatz ») et une amende (« Busse »). Quelle est la différence ?"
+        },
+        {
+          "label": "Que reste-t-il pour vivre ?",
+          "task": "Trouve un arrêt sur les jours-amende. Surligne une dépense de la personne condamnée dont le tribunal tient compte dans son calcul.",
+          "first_step": "Choisissez ensemble un arrêt. Quelle dépense la personne doit-elle payer chaque mois ?"
+        }
+      ],
+      "law_simple": "Pour fixer une peine pécuniaire, le tribunal calcule en jours-amende. Leur nombre dépend de la gravité de la faute. Le montant d’un jour-amende dépend des moyens de la personne, par exemple de son revenu. Dans le jeu, tu fais un calcul plus simple avec une part du salaire mensuel.",
+      "edge_questions": [
+        "Que signifierait une peine pécuniaire de zéro franc dans la simulation ?",
+        "Après cette peine, que resterait-il à la personne pour le loyer et la nourriture ?"
+      ],
+      "display_title": [
+        "Quelle peine",
+        "pécuniaire fixer ?"
+      ]
+    },
+    {
+      "short": "Manifestation",
+      "category": "Espace public",
+      "title": "À qui revient la place ?",
+      "caption": "Une manifestation sur la place du marché",
+      "image_alt": "Des jeunes portent des pancartes rouges et bleues entre les maisons d’une place du marché.",
+      "slider_label": "Combien de temps la manifestation peut-elle durer sur la place ?",
+      "unit": " h",
+      "stories": [
+        "Un groupe veut attirer l’attention sur sa cause avec des pancartes sur la place du marché. D’autres personnes y vendent des légumes. Combien de temps le groupe doit-il pouvoir rester sur la place ?",
+        "Des jeunes veulent manifester sur la place du marché pour un chemin de l’école sûr. Le même matin, des marchandes montent leurs stands. Combien de temps accordes-tu à la manifestation ?",
+        "Un groupe de jeunes prévoit une manifestation pacifique pour des chemins de l’école sûrs, un jour de marché. Les marchands craignent que l’accès aux stands reste bloqué trop longtemps. Quelle règle autoriserais-tu ?",
+        "La commune doit se prononcer sur une manifestation pacifique un jour de marché. Le groupe veut être visible là où se trouve le public. Les marchands ont besoin d’accès fiables. Quelle durée et quelles conditions sont défendables ?"
+      ],
+      "roles": [
+        {
+          "name": "Avec la pancarte",
+          "body": "En périphérie de la ville, il y aurait assez de place. Mais presque personne n’y remarquerait ta cause.",
+          "question": "Où et quand peux-tu vraiment atteindre ton public ?"
+        },
+        {
+          "name": "Au stand du marché",
+          "body": "Tu as déchargé tes légumes tôt le matin. Une manifestation attire du monde sur la place et peut rendre l’accès à ton stand plus difficile.",
+          "question": "À quoi devraient ressembler les passages pour que les deux activités soient compatibles ?"
+        }
+      ],
+      "prompts": [
+        "Avec ta règle, où le groupe pourrait-il atteindre son public ?",
+        "Qu’est-ce qui devrait rester accessible aux autres pendant la manifestation ?",
+        "Quelle règle la commune pourrait-elle imposer pour apaiser le conflit sur la place ?"
+      ],
+      "norm_primary": "Art. 22 Cst.",
+      "norm_second": "Art. 36 Cst.",
+      "docket": "ATF 132 I 256, consid. 3",
+      "feynman": "Pour une manifestation sur le domaine public, les autorités doivent peser les intérêts en présence. Il importe de savoir si le message peut atteindre son public. Elles doivent aussi examiner des conditions et d’éventuelles solutions de rechange.",
+      "public_title": "Qui d’autre utilise la place ?",
+      "public_text": "Dessinez les trajets d’une personne en fauteuil roulant, d’une marchande et d’un manifestant sur la même place. À quel endroit faut-il un arrangement ?",
+      "parl_title": "Visibilité ou passages libres ?",
+      "parl_pro": "Une manifestation touche aussi des personnes qui n’iraient jamais d’elles-mêmes à un rassemblement.",
+      "parl_con": "Celles et ceux qui ont besoin de la place pour travailler ou pour passer doivent pouvoir continuer à y accéder.",
+      "sources": [
+        {
+          "label": "Tribunal fédéral · ATF 132 I 256, consid. 3"
+        },
+        {
+          "label": "Conseil fédéral · Réponse 20.3948, ch. 1"
+        },
+        {
+          "label": "Fedlex · art. 22 Cst."
+        },
+        {
+          "label": "Fedlex · art. 36 Cst."
+        },
+        {
+          "label": "OpenCaseLaw · Texte intégral"
+        },
+        {
+          "label": "Open Legal Commentary · Commentaire IA de l’art. 22 Cst."
+        }
+      ],
+      "lit": {
+        "question": "Quelle responsabilité porte une personne qui s’élève publiquement contre une injustice ?"
+      },
+      "erwaegung": "Pour une manifestation sur le domaine public, les autorités doivent peser les intérêts en présence. Il importe de savoir si le message peut atteindre son public. Elles doivent aussi examiner des conditions et d’éventuelles solutions de rechange.",
+      "politics": {
+        "title": "Qui décide de l’usage de la place ?",
+        "body": "En 2020, le Conseil fédéral a expliqué au Conseil national que les cantons et les communes réglementent l’utilisation des places publiques. Ils doivent alors respecter les droits fondamentaux.",
+        "source": {
+          "label": "Conseil fédéral · Réponse 20.3948, ch. 1"
+        }
+      },
+      "keywords": [
+        "chemin|stand|circulation|accès",
+        "entend|visib|public|opinion"
+      ],
+      "politics_label": "Au Parlement",
+      "law_type": "Jurisprudence",
+      "public_label": "Question à la classe",
+      "workshop": {
+        "question": "La manifestation respecte-t-elle la durée autorisée ?",
+        "context": "Ta règle fixe la durée maximale. Zéro heure signifie qu’aucune manifestation n’a lieu. L’app vérifie seulement la durée.",
+        "fields": [
+          {
+            "label": "Durée en heures"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Jusqu’à la limite"
+          },
+          {
+            "label": "Seulement sous la limite"
+          }
+        ],
+        "trials": [
+          {
+            "name": "Exactement la limite choisie"
+          },
+          {
+            "name": "Une heure de plus"
+          },
+          {
+            "name": "Une autre durée demandée"
+          }
+        ],
+        "reflection": "Que dit ton code si la manifestation dure exactement le temps autorisé ? Quelle conséquence aurait une limite de zéro heure pour le groupe ?"
+      },
+      "thought": {
+        "shared": "Une manifestation pacifique veut occuper la place du marché le samedi. Le nombre de participantes et participants et la durée demandée restent les mêmes.",
+        "a": "Les stands du marché peuvent se déplacer sur la place voisine, tout aussi fréquentée.",
+        "b": "La place voisine est fermée à cause d’un chantier.",
+        "question": "La durée de la manifestation doit-elle changer si les marchands n’ont pas de solution de repli ?"
+      },
+      "research": [
+        {
+          "label": "Quelles règles s’appliquent sur les places de Bâle ?",
+          "task": "Dans l’ordonnance, lis la définition de « Veranstaltung » (événement). Comment traite-t-elle les événements politiques ? Quelle question devrais-tu ensuite poser à la commune ?",
+          "first_step": "Avec quelqu’un, cherche le mot « Veranstaltung » (événement) dans le texte. L’explication vaut-elle aussi pour une manifestation politique ?"
+        },
+        {
+          "label": "Peut-on manifester sur la Place fédérale pendant une session ?",
+          "task": "Lis l’intervention parlementaire de 2014 et la réponse. Qui voulait autoriser les manifestations ? Qui s’inquiétait du fonctionnement du Parlement ? Cherche une intervention plus récente sur la même place.",
+          "first_step": "Regardez ensemble le titre de l’intervention de 2014. De quelle place s’agit-il ? Qui veut l’utiliser ?"
+        }
+      ],
+      "law_simple": "La commune doit examiner comment le groupe peut atteindre son public et qui d’autre a besoin de la place. Elle peut par exemple envisager un autre parcours ou un autre horaire.",
+      "display_title": [
+        "À qui revient",
+        "la place ?"
+      ]
+    },
+    {
+      "short": "Photo d’équipe",
+      "category": "Personnalité",
+      "title": "Qui peut voir la photo d’équipe ?",
+      "caption": "La photo d’équipe après le tournoi",
+      "image_alt": "Un appareil photo montre l’équipe sur le terrain de sport.",
+      "slider_label": "Pour quel cercle veux-tu demander l’accord ?",
+      "options": [
+        "Seulement l’équipe",
+        "Équipe et familles",
+        "Membres du club",
+        "Site web public"
+      ],
+      "stories": [
+        "Ton équipe a joué un tournoi. Tout le monde sourit pour la photo. Un enfant veut garder l’image en souvenir, mais ne veut pas la voir sur Internet. À qui aimerais-tu la montrer ?",
+        "Après le tournoi, le club sportif prend une photo d’équipe. Certains aimeraient que leurs grands-parents la voient aussi. Une joueuse veut décider elle-même où son visage apparaît. Pour quel cercle proposes-tu la photo ?",
+        "Le club a besoin d’une image de couverture pour la nouvelle saison. Les joueuses ont posé pour une photo souvenir. Avant que le comité l’utilise, l’équipe doit parler du cercle de destinataires souhaité. Pour quel cercle demanderais-tu l’accord ?",
+        "Un club sportif privé veut utiliser la même photo d’équipe dans le chat de l’équipe, dans le rapport annuel et sur Internet. Les personnes photographiées n’avaient parlé que de la photo du tournoi. Quelle utilisation précise leur soumettrais-tu pour accord ?"
+      ],
+      "roles": [
+        {
+          "name": "Sur la photo d’équipe",
+          "body": "Tu veux participer à la soirée d’équipe. Mais tu ne veux pas retrouver ton visage sur Internet, en accès libre.",
+          "question": "Comment peux-tu faire la fête avec les autres et décider quand même de ton image ?"
+        },
+        {
+          "name": "Au journal du club",
+          "body": "Tu veux montrer aux membres et aux familles ce que l’équipe a réussi. Une personne ne veut pas figurer sur la photo.",
+          "question": "Comment racontes-tu le tournoi si quelqu’un s’oppose à la publication ?"
+        }
+      ],
+      "prompts": [
+        "Quelle possibilité reste-t-il à un enfant qui ne veut pas être reconnaissable dans ce cercle ?",
+        "Qu’est-ce qui change pour l’équipe si quelqu’un transmet la photo en dehors du cercle prévu ?",
+        "Comment mettrais-tu en pratique une demande de retrait faite plus tard ?"
+      ],
+      "keywords": [
+        "montr|publi|club|fier|fièr",
+        "priv|famil|équipe|chat"
+      ],
+      "law_type": "Droit en vigueur",
+      "norm_primary": "Art. 28 CC",
+      "norm_second": "Art. 19c CC",
+      "docket": "Art. 28 al. 2 CC",
+      "feynman": "Publier une photo peut porter atteinte aux droits de la personnalité de la personne photographiée. Son consentement peut donc être décisif. Peut-elle comprendre seule les conséquences de la publication ? À quel usage de la photo a-t-elle consenti ? Il faut examiner ces deux questions.",
+      "erwaegung": "Publier une photo peut porter atteinte aux droits de la personnalité de la personne photographiée. Son consentement peut donc être décisif. Peut-elle comprendre seule les conséquences de la publication ? À quel usage de la photo a-t-elle consenti ? Il faut examiner ces deux questions.",
+      "public_label": "Question à l’équipe",
+      "public_title": "Que veut dire donner son accord ?",
+      "public_text": "Expliquez à une nouvelle joueuse à qui la photo est destinée et ce qu’elle peut faire si elle ne veut pas y figurer.",
+      "politics_label": "Pratique du club",
+      "politics": {
+        "title": "Quand quelqu’un retire son accord pour la photo",
+        "body": "Le Préposé fédéral à la protection des données et à la transparence explique que les membres d’une association peuvent révoquer leur consentement. S’il n’existe pas d’autre motif justificatif, l’association doit retirer la photo de son site web.",
+        "source": {
+          "label": "PFPDT · Protection des données dans les associations"
+        }
+      },
+      "parl_pro": "Une photo souvenir commune peut compter beaucoup pour des familles qui vivent loin.",
+      "parl_con": "Une photo publique peut aussi atteindre des personnes que l’équipe ne connaît pas.",
+      "lit": {
+        "question": "Qui peut voir une photo dans le bulletin du club ? Qu’est-ce qui change quand elle paraît sur un site ouvert à tous ?",
+        "author": "PFPDT",
+        "work": "Protection des données dans les associations"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 28 CC"
+        },
+        {
+          "label": "Fedlex · Art. 19c CC"
+        },
+        {
+          "label": "PFPDT · Protection des données dans les associations"
+        },
+        {
+          "label": "PFPDT · Utilisation de photos"
+        }
+      ],
+      "workshop": {
+        "question": "La photo d’équipe est-elle prête pour ce cercle ?",
+        "context": "Compte seulement les accords donnés pour le cercle de destinataires choisi. La règle de la majorité sert à tester ton code. Un oui de l’application ne t’autorise pas à publier une photo.",
+        "fields": [
+          {
+            "label": "Accords pour ce cercle"
+          },
+          {
+            "label": "Personnes sur la photo"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Tout le monde est d’accord"
+          },
+          {
+            "label": "Majorité comme contre-épreuve"
+          }
+        ],
+        "trials": [
+          {
+            "name": "Les six disent oui"
+          },
+          {
+            "name": "Une personne dit non"
+          },
+          {
+            "name": "Trois sur six disent oui"
+          }
+        ],
+        "reflection": "Que devient le non d’une seule personne avec la règle de la majorité ? Quelles conséquences cela aurait-il pour son image ?",
+        "input_check": {
+          "message": "Il y a plus d’accords que de personnes. Vérifie les deux nombres."
+        }
+      },
+      "thought": {
+        "shared": "Toutes les personnes sur la photo disent oui pour le chat fermé de l’équipe. L’entraîneuse veut montrer exactement cette photo sur le site web du club.",
+        "a": "Tout le monde accepte aussi la publication sur ce site web.",
+        "b": "Une personne accepte seulement le chat de l’équipe.",
+        "question": "Quel poids a un seul non, quand tout le club aimerait montrer la photo ?"
+      },
+      "research": [
+        {
+          "label": "Qui peut décider seul d’une photo ?",
+          "task": "Lis ce que la loi entend par capacité de discernement. Que devrait savoir une joueuse sur le cercle de destinataires de sa photo avant de décider ?",
+          "first_step": "Lis l’art. 16 CC avec quelqu’un. Que devrait savoir un enfant sur la photo pour dire oui ou non lui-même ?"
+        },
+        {
+          "label": "Qu’est-ce qui rend une personne reconnaissable ?",
+          "task": "Cherche une décision sur le droit à l’image. Compare le but de la publication avec la photo de votre équipe.",
+          "first_step": "Cherchez « Recht am eigenen Bild » (droit à l’image). Qui voulait montrer une image, et qui y figurait ?"
+        }
+      ],
+      "law_simple": "Avant que le club montre la photo, il faut savoir clairement qui doit la voir. Une personne peut dire oui pour le chat de l’équipe et non pour le site web. Chez les enfants aussi, ce qui compte, c’est s’ils comprennent eux-mêmes les conséquences.",
+      "edge_questions": [
+        "Qu’est-ce qui change pour l’équipe si quelqu’un transmet la photo en dehors du cercle prévu ?",
+        "Quelle possibilité reste-t-il à un enfant qui ne veut pas être reconnaissable dans ce cercle ?"
+      ],
+      "display_title": [
+        "Qui peut voir",
+        "la photo d’équipe ?"
+      ]
+    },
+    {
+      "short": "Arrêt de bus",
+      "category": "Participation",
+      "title": "Quel arrêt aménager en premier ?",
+      "caption": "Devant la porte ouverte du bus",
+      "image_alt": "Une passagère en fauteuil roulant se trouve devant la porte ouverte du bus.",
+      "slider_label": "Quel arrêt obtient la première date de travaux ?",
+      "options": [
+        "Près de la gare",
+        "Près de l’hôpital",
+        "Dans le quartier d’habitation"
+      ],
+      "stories": [
+        "À trois arrêts, le bord du quai est trop bas. Quand on se déplace en fauteuil roulant, on a du mal à monter dans le bus. Demain, l’équipe de chantier peut commencer à un seul endroit. Où doit-elle commencer ?",
+        "La gare, l’hôpital et le quartier d’habitation ont besoin de quais plus hauts. Aux trois endroits, on doit pouvoir monter seul dans le bus. Une seule équipe de chantier est libre pour les premiers travaux. À qui donnes-tu la première date ?",
+        "À la gare, beaucoup de gens changent de ligne. L’hôpital est une destination importante, et dans le quartier il n’existe pas d’autre accès sans marche. Les trois transformations sont décidées, mais l’équipe de chantier ne peut en faire qu’une d’abord. Dans quel ordre places-tu les dates ?",
+        "Trois arrêts doivent être adaptés. À la gare, c’est le nombre de correspondances qui compte ; à l’hôpital, l’importance de la destination ; dans le quartier, le long détour. Tu attribues la première date de travaux et tu dois expliquer la solution provisoire pour les deux autres endroits."
+      ],
+      "roles": [
+        {
+          "name": "En route pour l’équipe du matin",
+          "body": "Dans le quartier, ton bus part peu avant six heures. Si, avec ton fauteuil roulant, tu rates la correspondance, tu arrives en retard au travail.",
+          "question": "Pourrais-tu faire ton trajet demain aussi sans aide improvisée ?"
+        },
+        {
+          "name": "En route pour le traitement",
+          "body": "Tu vas à l’hôpital chaque semaine. L’arrêt accessible le plus proche est plus loin que la distance que tu peux parcourir avec ton déambulateur.",
+          "question": "Comment arrives-tu à ton rendez-vous jusqu’à la fin des travaux ?"
+        }
+      ],
+      "prompts": [
+        "Qu’est-ce qui aiderait les voyageurs à l’arrêt qui sera aménagé en dernier ?",
+        "Comment vérifierais-tu si le trajet de remplacement proposé fonctionne au quotidien ?",
+        "Quel trajet ferais-tu avec une personne directement concernée avant de fixer le calendrier des travaux ?"
+      ],
+      "keywords": [
+        "nombreu|gare|nombre|correspond",
+        "rempla|attend|détour|aide"
+      ],
+      "law_type": "Droit en vigueur",
+      "norm_primary": "Art. 22 LHand",
+      "norm_second": "Art. 12 al. 3 LHand",
+      "docket": "Art. 12 al. 3 et art. 22 LHand",
+      "feynman": "Pour les installations et les véhicules existants des transports publics, un délai d’adaptation de 20 ans s’appliquait. Si l’autorité ou le tribunal renonce, pour des raisons de proportionnalité, à éliminer une inégalité, il ordonne à l’entreprise de proposer une solution de remplacement appropriée.",
+      "erwaegung": "Pour les installations et les véhicules existants des transports publics, un délai d’adaptation de 20 ans s’appliquait. Si l’autorité ou le tribunal renonce, pour des raisons de proportionnalité, à éliminer une inégalité, il ordonne à l’entreprise de proposer une solution de remplacement appropriée.",
+      "public_label": "Question à la classe",
+      "public_title": "Quels trajets manquent sur le plan ?",
+      "public_text": "Pour chaque arrêt, définissez un trajet de la maison jusqu’à la destination. Comparez le temps d’attente, les changements et la possibilité de voyager sans l’aide de quelqu’un.",
+      "politics_label": "Planification publique",
+      "politics": {
+        "title": "Que se passe-t-il en attendant les travaux ?",
+        "body": "Dans son rapport sur le postulat Reynard, le Conseil fédéral a distingué deux cas : les mesures transitoires quand les travaux sont en retard, et les solutions de remplacement quand on renonce aux travaux pour des raisons de proportionnalité.",
+        "source": {
+          "label": "Conseil fédéral · Rapport sur le postulat Reynard, résumé"
+        }
+      },
+      "parl_pro": "Beaucoup de correspondances au même endroit permettent à beaucoup de voyageurs de poursuivre leur trajet seuls.",
+      "parl_con": "Même un arrêt peu utilisé peut être, pour une seule personne, le seul accès à la vie de tous les jours.",
+      "lit": {
+        "question": "À quoi verrais-tu qu’une solution de remplacement convient pour une vraie journée de travail ?",
+        "author": "Conseil fédéral",
+        "work": "Accessibilité des transports publics"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 22 LHand"
+        },
+        {
+          "label": "Fedlex · Art. 12 LHand"
+        },
+        {
+          "label": "Conseil fédéral · Rapport sur le postulat Reynard"
+        }
+      ],
+      "workshop": {
+        "question": "Cet arrêt est-il prioritaire dans le modèle ?",
+        "context": "Tu as choisi un arrêt pour les premiers travaux. Vérifie maintenant, pour chaque arrêt, la longueur du détour et le nombre de voyageurs. Réfléchissez séparément à ce qui pourrait aider les voyageurs en attendant les travaux.",
+        "fields": [
+          {
+            "label": "Trajet supplémentaire en minutes"
+          },
+          {
+            "label": "Voyageurs par jour"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Un critère suffit"
+          },
+          {
+            "label": "Les deux critères sont nécessaires"
+          }
+        ],
+        "trials": [
+          {
+            "name": "Long détour, petit arrêt"
+          },
+          {
+            "name": "Court détour, grand arrêt"
+          },
+          {
+            "name": "Les deux seuils atteints"
+          }
+        ],
+        "reflection": "Quel arrêt sort de la sélection si vous exigez les deux critères ? Qu’apprenez-vous seulement en allant sur place ?"
+      },
+      "thought": {
+        "shared": "Deux arrêts attendent des travaux. Près de l’hôpital, le nombre de voyageurs est le même dans les deux situations. L’équipe qui fera les travaux est la même aussi.",
+        "a": "En attendant les travaux, il y a près de l’hôpital un bus de remplacement fiable, sans réservation.",
+        "b": "Le même bus de remplacement doit être réservé un jour à l’avance.",
+        "question": "Quelle liberté perd-on quand un trajet doit être fixé la veille ?"
+      },
+      "research": [
+        {
+          "label": "Quelles informations aident à monter dans le véhicule ?",
+          "task": "Regarde les critères d’accessibilité. De quelles deux informations as-tu besoin pour voyager en fauteuil roulant ? Quelle information peut manquer pour les arrêts de bus ?",
+          "first_step": "Quelle information t’aide à savoir si tu peux monter avec un fauteuil roulant ?"
+        },
+        {
+          "label": "Qui exploite la ligne ?",
+          "task": "Cherche une entreprise de transport de ta région. Cite une concession ou une ligne figurant dans le registre. Quelle question sur l’accès au véhicule reste ouverte ?",
+          "first_step": "Cherche le nom d’une entreprise de bus ou de train de ta localité."
+        }
+      ],
+      "law_simple": "Les personnes en situation de handicap doivent aussi pouvoir utiliser les transports publics. Si l’on peut exceptionnellement renoncer aux travaux, l’entreprise doit proposer une solution de remplacement adaptée.",
+      "display_title": [
+        "Quel arrêt aménager",
+        "en premier ?"
+      ]
+    },
+    {
+      "short": "Job de vacances",
+      "category": "Monde du travail",
+      "title": "Combien de temps dure une journée de travail ?",
+      "caption": "Une première journée de travail au magasin de fruits",
+      "image_alt": "De jeunes mains déposent des pommes rouges dans une caisse en bois.",
+      "slider_label": "Combien de temps doit durer le service quotidien du job de vacances ?",
+      "unit": " h",
+      "stories": [
+        "Noa a 14 ans et aide au magasin de fruits pendant les vacances. L’après-midi, ses amis veulent aller au lac. Combien d’heures par jour prévoirais-tu pour ce travail léger ?",
+        "Noa, 14 ans, veut gagner de l’argent au magasin de fruits pendant la première moitié des vacances scolaires. Le travail est léger. Le magasin peut proposer des services courts ou longs. Combien de temps prévois-tu pour une journée de travail ?",
+        "Un magasin de fruits propose à une personne de 14 ans en scolarité obligatoire un job de vacances léger, cinq jours par semaine. Plus d’heures rapportent plus de salaire, mais laissent moins de temps pour se reposer. Combien d’heures par jour proposerais-tu de travailler au magasin ?",
+        "Noa a 14 ans et est en scolarité obligatoire. Pendant la première moitié des vacances, Noa doit trier des fruits au magasin. L’entreprise peut répartir les services. Comment tiendrais-tu compte du salaire, des pauses et du repos ?"
+      ],
+      "roles": [
+        {
+          "name": "Avec un objectif d’épargne",
+          "body": "Tu économises pour un vélo d’occasion. Chaque heure de plus te rapproche de ton but.",
+          "question": "Quel temps libre veux-tu quand même garder pour toi ?"
+        },
+        {
+          "name": "Au comptoir",
+          "body": "Tu répartis les services et tu remarques qu’en fin d’après-midi, la personne la plus jeune se concentre moins bien.",
+          "question": "Comment peux-tu modifier le planning sans laisser Noa de côté lors du prochain service ?"
+        }
+      ],
+      "prompts": [
+        "À quoi verras-tu que l’horaire choisi est trop long pour Noa ?",
+        "Comment le magasin pourrait-il organiser le travail pour que Noa gagne assez et puisse quand même se reposer ?",
+        "De quoi parlerais-tu avec Noa après sa première journée de travail ?"
+      ],
+      "keywords": [
+        "salaire|argent|vélo|gagn",
+        "pause|libre|repos|fatigu"
+      ],
+      "law_type": "Droit en vigueur",
+      "norm_primary": "Art. 11 OLT 5",
+      "norm_second": "Art. 8 OLT 5",
+      "docket": "Art. 8 et art. 11, let. b, OLT 5",
+      "feynman": "Lorsqu’un travail léger pendant les vacances est autorisé, une personne en scolarité obligatoire peut travailler dès 13 ans pendant la moitié de la durée des vacances au maximum. La limite est de huit heures par jour et de quarante heures par semaine, entre 6 h et 18 h. Au-delà de cinq heures de travail, une pause d’au moins une demi-heure est obligatoire.",
+      "erwaegung": "Lorsqu’un travail léger pendant les vacances est autorisé, une personne en scolarité obligatoire peut travailler dès 13 ans pendant la moitié de la durée des vacances au maximum. La limite est de huit heures par jour et de quarante heures par semaine, entre 6 h et 18 h. Au-delà de cinq heures de travail, une pause d’au moins une demi-heure est obligatoire.",
+      "public_label": "Question à la classe",
+      "public_title": "Quand un travail est-il léger ?",
+      "public_text": "Trier des pommes et porter de lourdes caisses sont des activités différentes. Quelle tâche observerais-tu en premier au magasin ?",
+      "politics_label": "Protection au travail",
+      "politics": {
+        "title": "Quelles règles pour un premier job ?",
+        "body": "Le SECO explique les exceptions à l’âge minimum général. Un travail léger est possible dès 13 ans, à des conditions protectrices. Ce qui compte, c’est la tâche et ses effets sur la santé et sur l’école.",
+        "source": {
+          "label": "SECO · FAQ Protection des jeunes travailleurs"
+        }
+      },
+      "parl_pro": "Un revenu fiable peut rendre les jeunes plus autonomes.",
+      "parl_con": "Les vacances doivent aussi laisser du temps pour se reposer.",
+      "lit": {
+        "question": "Quelle question poserais-tu à l’entreprise avant ta première journée de travail ?",
+        "work": "Questions fréquentes sur la protection des jeunes travailleurs"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 8 OLT 5"
+        },
+        {
+          "label": "Fedlex · Art. 11 OLT 5"
+        },
+        {
+          "label": "SECO · FAQ Protection des jeunes travailleurs"
+        }
+      ],
+      "workshop": {
+        "question": "Le planning de vacances respecte-t-il ta règle ?",
+        "context": "Tu fixes la durée maximale par jour. Dans le jeu de simulation, un budget hebdomadaire de cinq services de ce type s’applique en plus. Avec huit heures par jour, cela fait 40 heures. L’app ne vérifie pas encore les pauses ni les semaines de vacances.",
+        "fields": [
+          {
+            "label": "Heures par journée de travail"
+          },
+          {
+            "label": "Jours de travail dans la semaine"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Vérifier le jour et la semaine"
+          },
+          {
+            "label": "Vérifier seulement le jour"
+          }
+        ],
+        "trials": [
+          {
+            "name": "Cinq jours comme proposé"
+          },
+          {
+            "name": "Une heure de plus par jour"
+          },
+          {
+            "name": "Six jours avec ta durée quotidienne"
+          }
+        ],
+        "reflection": "Quelle charge reste invisible si votre app n’examine qu’une seule journée de travail ?"
+      },
+      "thought": {
+        "shared": "Noa a 14 ans et travaille pendant les vacances au magasin de fruits. Le service, la tâche et le salaire sont les mêmes.",
+        "a": "Noa met son salaire de côté pour s’acheter un vélo.",
+        "b": "La famille de Noa a besoin du salaire pour les prochaines courses alimentaires.",
+        "question": "L’usage du salaire doit-il pouvoir changer le temps de travail ? Qui supporte les conséquences d’une exception ?"
+      },
+      "research": [
+        {
+          "label": "Combien de temps le service peut-il durer ?",
+          "task": "Lis le commentaire du SECO sur l’art. 11 (« Wegleitung » en allemand). Planifie une journée de travail pendant les vacances pour une personne de 14 ans en scolarité obligatoire, avec le début, la pause et la fin. Montre le passage sur lequel tu t’appuies.",
+          "first_step": "Ouvre avec quelqu’un le commentaire de l’art. 11 (« Wegleitung » en allemand). Quand le travail de Noa peut-il commencer et quand doit-il se terminer ?"
+        },
+        {
+          "label": "À qui s’applique la convention collective d’une branche ?",
+          "task": "Choisis une convention collective de travail (CCT) déclarée de force obligatoire. Lis son champ d’application. À quoi reconnaîtrais-tu qu’elle couvre une aide engagée pour les vacances ?",
+          "first_step": "Choisis avec quelqu’un une convention pour un métier. À qui s’applique-t-elle ?"
+        }
+      ],
+      "law_simple": "À 14 ans, Noa peut faire un travail léger pendant la moitié des vacances au maximum. La limite est de huit heures par jour et de 40 heures par semaine, entre 6 h et 18 h. Si la journée dépasse cinq heures de travail, Noa doit avoir au moins une demi-heure de pause.",
+      "edge_questions": [
+        "Avec un horaire court, comment faire pour que Noa puisse gagner de l’argent tout en gardant du temps libre ?",
+        "Lors d’une longue journée de travail, combien de temps reste-t-il pour les pauses et le repos ?"
+      ],
+      "display_title": [
+        "Combien de temps dure",
+        "une journée de travail ?"
+      ]
+    },
+    {
+      "short": "Naturalisation",
+      "category": "Droit de cité",
+      "title": "Qui peut connaître les motifs du refus ?",
+      "caption": "Une demande sur la table de la commune",
+      "image_alt": "Deux personnes discutent d’une demande à une table de la commune.",
+      "slider_label": "Quelle information la commune doit-elle donner en plus de la lettre de décision personnelle ?",
+      "options": [
+        "Aucune autre information",
+        "Chiffres annuels",
+        "Exemples sans nom"
+      ],
+      "stories": [
+        "Une personne demande la nationalité suisse. Si elle reçoit un non, elle doit en connaître les raisons. Que doivent pouvoir apprendre les autres personnes du village, sans découvrir des choses privées ?",
+        "Dans une lettre, la commune explique à une personne pourquoi elle refuse sa demande de naturalisation. Dans le quartier, d’autres se demandent quels motifs comptent dans ces décisions. Que doit publier la commune en plus ?",
+        "Les motifs d’une demande refusée sont communiqués à la personne concernée. La commune envisage de rendre sa pratique compréhensible pour d’autres personnes intéressées. Dans une petite localité, même des exemples anonymisés peuvent être reconnaissables. Que doit publier la commune ?",
+        "Après une décision individuelle motivée, le conseil communal discute de la manière de rendre sa pratique de naturalisation vérifiable par le public. Choisis entre confidentialité, statistique annuelle et exemples de cas anonymisés. Comment empêches-tu que l’on puisse remonter jusqu’à des personnes précises ?"
+      ],
+      "roles": [
+        {
+          "name": "Avec la lettre de décision",
+          "body": "Tu veux comprendre le motif et examiner si tu souhaites contester la décision. Dans le quartier, plusieurs personnes connaissent déjà ton histoire.",
+          "question": "Quel détail doit vraiment figurer uniquement dans ta lettre ?"
+        },
+        {
+          "name": "Avant de déposer une demande",
+          "body": "Tu envisages de déposer toi-même une demande. Tu veux comprendre quels critères sont appliqués.",
+          "question": "Quelle information t’aide sans que tu apprennes le nom d’une autre personne ?"
+        }
+      ],
+      "prompts": [
+        "Comment protèges-tu une personne que le village pourrait reconnaître même sans son nom ?",
+        "Avec ta règle, comment les autres pourraient-ils repérer une inégalité de traitement ?",
+        "Avec quel exemple vérifierais-tu si ta règle est compréhensible et discrète ?"
+      ],
+      "keywords": [
+        "ouvert|exemple|savoir|public",
+        "priv|protég|secret|noms?\\b"
+      ],
+      "law_type": "Jurisprudence",
+      "norm_primary": "Art. 16 LN",
+      "norm_second": "Art. 17 LN",
+      "docket": "ATF 129 I 232, consid. 3.7",
+      "feynman": "Le Tribunal fédéral a expliqué pourquoi un vote aux urnes rejetant une naturalisation individuelle ne peut pas fournir la motivation nécessaire. Aujourd’hui, les art. 16 et 17 LN exigent une motivation en cas de refus ainsi que la protection de la sphère privée.",
+      "erwaegung": "Le Tribunal fédéral a expliqué pourquoi un vote aux urnes rejetant une naturalisation individuelle ne peut pas fournir la motivation nécessaire. Aujourd’hui, les art. 16 et 17 LN exigent une motivation en cas de refus ainsi que la protection de la sphère privée.",
+      "public_label": "Question à la classe",
+      "public_title": "Qu’explique un chiffre ?",
+      "public_text": "Comparez une statistique annuelle avec un exemple inventé. Quelles questions restent ouvertes avec chaque forme d’information ?",
+      "politics_label": "Au Parlement",
+      "politics": {
+        "title": "Qui doit fixer la procédure ?",
+        "body": "L’Assemblée fédérale a recommandé de rejeter l’initiative populaire « pour des naturalisations démocratiques ». Le 1er juin 2008, le peuple et les cantons l’ont rejetée. Les documents de la votation expliquent le lien avec les arrêts de 2003.",
+        "source": {
+          "label": "Chancellerie fédérale · Votation du 1er juin 2008"
+        }
+      },
+      "parl_pro": "Des critères expliqués aident les personnes qui déposeront une demande à comprendre la procédure.",
+      "parl_con": "Dans une petite commune, une décision anonymisée peut quand même rendre une personne reconnaissable.",
+      "lit": {
+        "question": "Un vote secret aboutit à un refus. Pourquoi est-il si difficile de retrouver ensuite les raisons du refus si personne ne les a données ?",
+        "author": "Tribunal fédéral",
+        "work": "ATF 129 I 232, consid. 3.7"
+      },
+      "sources": [
+        {
+          "label": "Tribunal fédéral · ATF 129 I 232, consid. 3.7"
+        },
+        {
+          "label": "Fedlex · Art. 16 LN"
+        },
+        {
+          "label": "Fedlex · Art. 17 LN"
+        },
+        {
+          "label": "Chancellerie fédérale · Documents 2008"
+        }
+      ],
+      "workshop": {
+        "question": "Selon ta règle, ce rapport peut-il être publié ?",
+        "context": "Tu examines un projet. Le format 1 montre les chiffres annuels, le format 2 un exemple. Si tu n’as choisi aucune publication, chaque projet doit recevoir un non. Peut-on quand même reconnaître quelqu’un ?",
+        "fields": [
+          {
+            "label": "Format du projet (1 = chiffres, 2 = exemple)"
+          },
+          {
+            "label": "Noms de personnes mentionnés"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Vérifier le format et les noms"
+          },
+          {
+            "label": "Vérifier seulement le format"
+          }
+        ],
+        "trials": [
+          {
+            "name": "Chiffres annuels sans nom"
+          },
+          {
+            "name": "Exemple sans nom"
+          },
+          {
+            "name": "Exemple avec un nom"
+          }
+        ],
+        "reflection": "Quelqu’un pourrait-il être reconnu même sans nom ? À quoi la rédaction voit-elle qu’elle doit juger elle-même ?"
+      },
+      "thought": {
+        "shared": "La commune souhaite expliquer une décision anonymisée. La lettre de décision personnelle a déjà été remise.",
+        "a": "La brève description pourrait correspondre à vingt personnes du village.",
+        "b": "La même description ne correspond qu’à une seule personne du village.",
+        "question": "Comment la commune peut-elle expliquer son action et protéger la personne lorsque ces deux objectifs divergent ?"
+      },
+      "research": [
+        {
+          "label": "Que compte la statistique des naturalisations ?",
+          "task": "Choisis un canton et deux années. Compare les naturalisations ordinaires. Le tableau peut-il expliquer pourquoi une demande précise a été refusée ?",
+          "first_step": "Dans le tableau, choisissez votre canton et une année. Que pouvez-vous compter ? Qu’apprenez-vous sur une personne en particulier ?"
+        },
+        {
+          "label": "Comment un refus est-il motivé ?",
+          "task": "Ouvre dans le manuel le chapitre sur la naturalisation ordinaire (« Ordentliche Einbürgerung » en allemand). Cherche « Ablehnung » (refus) et compare la procédure avec l’arrêt du Tribunal fédéral.",
+          "first_step": "Cherchez ensemble « Ablehnung » (refus) dans le manuel. À qui l’autorité doit-elle expliquer ses motifs ?"
+        }
+      ],
+      "law_simple": "Si la commune refuse une demande de naturalisation, elle doit en expliquer les raisons à la personne concernée. Elle doit aussi protéger sa vie privée. Les habitants du village n’ont donc pas automatiquement accès à ses renseignements personnels.",
+      "edge_questions": [
+        "Avec ta règle, comment les autres pourraient-ils repérer une inégalité de traitement ?",
+        "Comment protèges-tu une personne que le village pourrait reconnaître même sans son nom ?"
+      ],
+      "display_title": [
+        "Qui peut connaître",
+        "les motifs du refus ?"
+      ]
+    },
+    {
+      "short": "Débit résiduel",
+      "category": "Protection des eaux",
+      "title": "Que reste-t-il dans le ruisseau ?",
+      "caption": "Un ruisseau entre son lit et la turbine",
+      "image_alt": "Un torrent de montagne se divise devant une petite centrale hydroélectrique.",
+      "slider_label": "Dans le modèle de calcul, combien d’eau laisses-tu dans le ruisseau par seconde ?",
+      "stories": [
+        "Une partie de l’eau du ruisseau va à la turbine et produit de l’électricité. Dans l’autre partie vivent des poissons. Aujourd’hui, 500 litres arrivent chaque seconde. Combien en laisses-tu dans le lit du ruisseau ?",
+        "Un torrent de montagne fournit de l’eau à une petite centrale. Aujourd’hui, 500 litres par seconde arrivent à la prise d’eau. L’eau peut produire de l’électricité dans la turbine ou continuer à couler dans son lit naturel. Comment la partages-tu ?",
+        "Aujourd’hui, 500 litres par seconde atteignent la prise d’eau. Dans cet exemple simplifié, la valeur caractéristique d’étiage à long terme Q347 est de 160 litres par seconde exactement. Où places-tu la limite entre production d’électricité et milieu naturel ?",
+        "La centrale doit recevoir une nouvelle autorisation. Pour l’exemple de calcul, Q347 = 160 l/s et le débit entrant actuel est de 500 l/s. La répartition doit respecter les exigences légales et tenir compte des conditions écologiques locales. Quelle proposition veux-tu examiner ?"
+      ],
+      "roles": [
+        {
+          "name": "Au comptage des poissons",
+          "body": "Tu examines un endroit peu profond. Si le niveau baisse, deux bassins plus profonds ne sont plus reliés pour les poissons.",
+          "question": "Quelle observation au bord du ruisseau devrait changer ta décision ?"
+        },
+        {
+          "name": "À la centrale",
+          "body": "Tu planifies la production d’électricité pour la vallée. L’eau qui reste dans le ruisseau à la prise d’eau ne passe pas par cette turbine.",
+          "question": "Comment expliquerais-tu à la vallée les effets d’un prélèvement plus faible ?"
+        }
+      ],
+      "prompts": [
+        "À quoi vois-tu si les poissons peuvent encore franchir l’endroit le moins profond ?",
+        "Quelle conséquence de ton partage de l’eau discuterais-tu avec la centrale ?",
+        "Quelle mesure sur place serait plus importante qu’un simple regard sur le chiffre ?"
+      ],
+      "keywords": [
+        "courant|electri|électri|energi|énergi|turbine",
+        "poisson|nature|animal|animaux|ruisseau|torrent"
+      ],
+      "law_type": "Droit en vigueur",
+      "norm_primary": "Art. 31 LEaux",
+      "norm_second": "Art. 33 LEaux",
+      "docket": "Art. 31 et 33 LEaux",
+      "feynman": "Q347 mesure un faible débit dans le ruisseau, calculé sur plusieurs années. Pour un Q347 de 160 l/s, le tableau de la loi fixe le débit résiduel minimal à 130 l/s. D’autres exigences peuvent imposer davantage d’eau dans le ruisseau. Les 500 l/s d’aujourd’hui correspondent au débit entrant.",
+      "erwaegung": "Q347 mesure un faible débit dans le ruisseau, calculé sur plusieurs années. Pour un Q347 de 160 l/s, le tableau de la loi fixe le débit résiduel minimal à 130 l/s. D’autres exigences peuvent imposer davantage d’eau dans le ruisseau. Les 500 l/s d’aujourd’hui correspondent au débit entrant.",
+      "public_label": "Votation historique",
+      "public_title": "Qu’ont décidé les votants ?",
+      "public_text": "Le 17 mai 1992, environ 66 % des suffrages valables ont accepté la loi sur la protection des eaux. Le même jour, le peuple et les cantons ont rejeté l’initiative populaire « pour la sauvegarde de nos eaux ». Il s’agissait de deux objets distincts.",
+      "politics_label": "Au Parlement",
+      "politics": {
+        "title": "Une loi pour les cours d’eau",
+        "body": "En 1991, le Parlement a inscrit des exigences sur les débits résiduels dans la loi sur la protection des eaux. Cette loi était le contre-projet indirect à l’initiative populaire « pour la sauvegarde de nos eaux ».",
+        "source": {
+          "label": "OFEV · Dossier Débits résiduels, genèse des prescriptions"
+        }
+      },
+      "parl_pro": "La force hydraulique fournit l’électricité dont les ménages et les entreprises ont besoin.",
+      "parl_con": "Un tronçon trop peu profond peut couper tout un milieu de vie.",
+      "lit": {
+        "question": "Tu te rends une seule fois au ruisseau. Quels effets du prélèvement d’eau risquent de t’échapper ?",
+        "author": "OFEV",
+        "work": "Débits résiduels"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 31 LEaux"
+        },
+        {
+          "label": "Fedlex · Art. 33 LEaux"
+        },
+        {
+          "label": "OFEV · Dossier Débits résiduels"
+        },
+        {
+          "label": "Conseil fédéral · Constatation du résultat de la votation du 17 mai 1992 (PDF)"
+        },
+        {
+          "label": "Chancellerie fédérale · Votation du 17 mai 1992, les deux objets"
+        }
+      ],
+      "workshop": {
+        "question": "Reste-t-il assez d’eau dans le ruisseau ?",
+        "context": "Retranche du débit entrant la quantité envoyée à la turbine. Compare le reste avec la quantité d’eau que tu as prévue pour le ruisseau.",
+        "fields": [
+          {
+            "label": "Débit entrant en litres par seconde"
+          },
+          {
+            "label": "Vers la turbine en litres par seconde"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Calculer le débit restant"
+          },
+          {
+            "label": "Regarder seulement le débit entrant"
+          }
+        ],
+        "trials": [
+          {
+            "name": "Exactement le débit restant choisi"
+          },
+          {
+            "name": "Faible débit entrant, il manque un litre par seconde"
+          },
+          {
+            "name": "Débit entrant plus faible, même prélèvement"
+          }
+        ],
+        "reflection": "Quelle centrale obtiendrait un oui avec la deuxième règle, alors qu’il reste trop peu d’eau dans le ruisseau ?",
+        "input_check": {
+          "message": "La turbine peut recevoir au maximum tout le débit entrant."
+        }
+      },
+      "thought": {
+        "shared": "Le débit entrant et les besoins en électricité ne changent pas. Tu décides de la quantité d’eau dans le ruisseau.",
+        "a": "Aujourd’hui, il n’y a pas d’œufs de poissons dans le lit de gravier en aval de la prise d’eau.",
+        "b": "Aujourd’hui, il y a des œufs de poissons dans ce même lit de gravier.",
+        "question": "Qu’est-ce que cela signifie pour ta règle ? De quelles observations as-tu besoin tout au long d’une année ?"
+      },
+      "research": [
+        {
+          "label": "Combien d’eau traverse Bâle aujourd’hui ?",
+          "task": "À la station Rheinhalle, relève le débit (« Abfluss ») avec l’heure et l’unité. Convertis-le en litres par seconde. Que devrais-tu savoir en plus sur le ruisseau de notre cas ?",
+          "first_step": "Cherche le débit (« Abfluss ») à la station. Combien d’eau passe par seconde ? Note l’unité."
+        },
+        {
+          "label": "Sur quoi a-t-on voté en 1992 ?",
+          "task": "Compare le texte soumis au vote avec un argument des explications du Conseil fédéral (« Abstimmungsbüchlein »). Quelle affirmation sur le débit résiduel retrouves-tu vraiment dans la loi ?",
+          "first_step": "Cherche dans les explications du Conseil fédéral de 1992 (« Abstimmungsbüchlein ») un argument en faveur de la loi. Que voulait-elle protéger ?"
+        }
+      ],
+      "law_simple": "Aujourd’hui, 500 litres d’eau arrivent chaque seconde. Le minimum légal dépend de la quantité d’eau qui coule habituellement quand le niveau est bas. Pour ce ruisseau, il faut laisser au moins 130 litres par seconde dans le lit. Les poissons et les autres êtres vivants peuvent avoir besoin de davantage d’eau.",
+      "display_title": [
+        "Que reste-t-il",
+        "dans le ruisseau ?"
+      ]
+    },
+    {
+      "short": "Budget de quartier",
+      "category": "Politique communale",
+      "title": "Que pouvons-nous payer avec notre argent ?",
+      "caption": "Deux propositions sur un plan du quartier",
+      "image_alt": "Des mains répartissent des jetons sur un plan du quartier avec des arbres et un atelier.",
+      "slider_label": "Quelle part du budget de quartier reçoit le lieu de rencontre ombragé ?",
+      "stories": [
+        "Ton quartier a de l’argent pour une place à l’ombre et pour un atelier ouvert. Tu peux répartir vingt jetons. Chaque jeton vaut mille francs. Comment partages-tu l’argent ?",
+        "Le quartier peut répartir 20 000 francs. Une proposition crée un lieu de rencontre ombragé. L’autre ouvre un atelier pour réparer ensemble. Quel montant donnes-tu au lieu de rencontre ?",
+        "Dans le modèle, un lieu de rencontre sous les arbres et un atelier ouvert disposent ensemble de 20 000 francs. Les deux groupes doivent adapter leur proposition au montant disponible. Comment répartis-tu l’argent ?",
+        "Dans un modèle de budget de quartier, un lieu de rencontre ombragé et un atelier de réparation se disputent 20 000 francs. Décide de la répartition. Quels coûts minimaux et quels frais de fonctionnement futurs devrais-tu connaître avant la réalisation ?"
+      ],
+      "roles": [
+        {
+          "name": "Sur le banc brûlant",
+          "body": "En été, tu retrouves tes amis dehors après l’école. Sur la place, il n’y a presque pas d’ombre, et un café coûte de l’argent.",
+          "question": "Avec ta part, qu’est-ce qui changerait vraiment au lieu de rencontre ?"
+        },
+        {
+          "name": "À l’établi",
+          "body": "Tu aides à remettre en état des appareils cassés dans le quartier. Pour un atelier ouvert, il vous faut des outils et un local abordable.",
+          "question": "Que pourriez-vous proposer de manière fiable avec l’argent restant ?"
+        }
+      ],
+      "prompts": [
+        "Quel groupe peut vraiment réaliser sa proposition avec ta répartition ?",
+        "Comment donner la parole aux personnes qui ne viennent à aucune assemblée de quartier ?",
+        "Quels coûts vérifierais-tu avant la décision définitive ?"
+      ],
+      "keywords": [
+        "égal|egal|moitié|moitie|partag|équitable|equitable|juste",
+        "majorit|beaucoup|nombreu|vote|votant|voté|voix"
+      ],
+      "law_type": "Droit communal",
+      "norm_primary": "Art. 50 Cst.",
+      "norm_second": "Règles communales de participation",
+      "docket": "Art. 50 al. 1 Cst.",
+      "feynman": "Ce qu’un quartier peut décider lui-même dépend du droit cantonal et des règles communales. À Lausanne, la Ville examine la faisabilité avant que la population résidante vote sur les projets retenus. Les 20 000 francs font partie de la simulation.",
+      "erwaegung": "Ce qu’un quartier peut décider lui-même dépend du droit cantonal et des règles communales. À Lausanne, la Ville examine la faisabilité avant que la population résidante vote sur les projets retenus. Les 20 000 francs font partie de la simulation.",
+      "public_label": "Participation à Lausanne",
+      "public_title": "Qui peut participer à la décision ?",
+      "public_text": "Pour l’édition 2026/27, la Ville de Lausanne ouvre le vote sur les projets à sa population résidante, sans condition d’âge ni de nationalité. La démarche participative a ses propres règles.",
+      "politics_label": "Pratique communale",
+      "politics": {
+        "title": "De la proposition au vote",
+        "body": "À Lausanne, la Ville examine la faisabilité technique et juridique des idées déposées. Seuls les projets retenus sont soumis au vote.",
+        "source": {
+          "label": "Ville de Lausanne · Déroulement et participation"
+        }
+      },
+      "parl_pro": "Deux contributions plus modestes peuvent associer davantage de personnes à l’aménagement du quartier.",
+      "parl_con": "Un partage peut faire qu’aucune des deux propositions ne reçoive assez d’argent.",
+      "lit": {
+        "question": "Qui décide, et à quelle étape, si une idée devient un projet ?",
+        "author": "Ville de Lausanne"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 50 Cst."
+        },
+        {
+          "label": "Ville de Lausanne · Budget participatif 2026/27"
+        }
+      ],
+      "workshop": {
+        "question": "La répartition respecte-t-elle le budget de quartier ?",
+        "context": "Tu répartis tout le montant entre deux projets. Dans le code, 1 vaut 1 000 francs. Le total doit faire exactement 20. Vérifie aussi que la part choisie pour le lieu de rencontre est juste.",
+        "fields": [
+          {
+            "label": "Milliers de francs pour le lieu de rencontre"
+          },
+          {
+            "label": "Milliers de francs pour l’atelier"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Vérifier la répartition et le total"
+          },
+          {
+            "label": "Vérifier seulement le total"
+          }
+        ],
+        "trials": [
+          {
+            "name": "Ta répartition"
+          },
+          {
+            "name": "L’atelier a besoin de plus"
+          },
+          {
+            "name": "Autre part, même budget total"
+          }
+        ],
+        "reflection": "Quand un plan respecte-t-il le budget total tout en contredisant votre décision sur le lieu de rencontre ?"
+      },
+      "thought": {
+        "shared": "L’assemblée de quartier a donné le même nombre de voix au lieu de rencontre ombragé. Le budget reste de 20 000 francs.",
+        "a": "Les résidentes et résidents de l’EMS ont pu participer au vote.",
+        "b": "À cause d’une erreur, les résidentes et résidents de l’EMS n’ont pas reçu de bulletin de vote.",
+        "question": "Traiterais-tu le même nombre de voix de la même façon dans les deux situations ? À qui la commune doit-elle une explication ?"
+      },
+      "research": [
+        {
+          "label": "En quoi les quartiers sont-ils différents ?",
+          "task": "Dans le portrait des quartiers de Lausanne, compare la répartition par âge de deux quartiers. Que devrais-tu demander aux habitants avant de répartir l’argent ?",
+          "first_step": "Observez deux quartiers dans le rapport de Lausanne. Où vivent le plus d’enfants ? Quelle question leur poseriez-vous ?"
+        },
+        {
+          "label": "À quoi les communes dépensent-elles leur argent ?",
+          "task": "Dans la statistique financière, choisis les communes (« Gemeinden ») et un exercice comptable (« Rechnungsjahr »). Quelles dépenses y sont comptées ? Lesquelles peuvent vraiment être choisies dans le budget de quartier de Lausanne ?",
+          "first_step": "Cherchez ensemble une dépense des communes. À quoi sert cet argent pour une commune ?"
+        }
+      ],
+      "law_simple": "La Ville de Lausanne commence par examiner quelles idées elle peut réaliser. Les habitantes et habitants passent ensuite au vote. Les 20 000 francs de notre histoire sont inventés.",
+      "display_title": [
+        "Que pouvons-nous payer",
+        "avec notre argent ?"
+      ]
+    },
+    {
+      "short": "Qualité de l’eau",
+      "category": "Environnement et information du public",
+      "title": "Que révèle l’échantillon trouble ?",
+      "caption": "Deux échantillons d’eau après la pluie",
+      "image_alt": "Au bord du ruisseau, une personne compare deux échantillons d’eau. L’un est nettement plus trouble que l’autre.",
+      "slider_label": "Après combien de jours de mesure la commune doit-elle publier un premier rapport intermédiaire ?",
+      "unit": " jours",
+      "stories": [
+        "Après la pluie, le ruisseau du village est tout brun. La commune l’annonce tout de suite au service spécialisé. Ce service mesure l’eau chaque jour. Quand la commune doit-elle dire pour la première fois aux gens du village ce qu’elle sait ?",
+        "Après une forte pluie, le ruisseau est trouble près du pont. Le service spécialisé a reçu l’annonce et commence les mesures. Au village, certains veulent des nouvelles aujourd’hui. D’autres préfèrent attendre des valeurs de comparaison. Quel jour de mesure le premier rapport doit-il paraître ?",
+        "Après la pluie, le ruisseau du village est trouble près du pont. Le service spécialisé mesure chaque jour. Dans le jeu de simulation, la première valeur est de 30 unités de turbidité (NTU). La cause est encore inconnue. Quel jour de mesure la commune doit-elle publier un premier point de situation ?",
+        "Après la pluie, le ruisseau est visiblement trouble près du pont. Le service spécialisé mesure chaque jour. Dans le jeu de simulation, la première valeur est de 30 unités de turbidité (NTU). De fines matières en suspension peuvent augmenter la turbidité. Il manque une valeur d’avant la pluie. Quel jour de mesure la commune doit-elle informer pour la première fois ? Que pourra-t-elle alors dire de la cause ?"
+      ],
+      "roles": [
+        {
+          "name": "Sur le chemin du ruisseau",
+          "body": "Tu traverses le pont chaque matin. Dans le voisinage, plusieurs explications circulent déjà au sujet de l’eau brune.",
+          "question": "Quel message t’aiderait aujourd’hui, même si on ne connaît pas encore la cause ?"
+        },
+        {
+          "name": "À la station de mesure",
+          "body": "Tu compares des échantillons d’eau pour le service spécialisé. Tu connais le lieu et le moment de la première mesure. Pour donner une explication, il te manque d’autres observations.",
+          "question": "Que peux-tu déjà dire aujourd’hui ? Quelle affirmation demande davantage de preuves ?"
+        }
+      ],
+      "prompts": [
+        "Comment pourrais-tu informer rapidement sans citer une cause non prouvée ?",
+        "Que deviennent les rumeurs au village pendant que tout le monde attend d’autres mesures ?",
+        "Quelle deuxième mesure t’aiderait le plus, et pourquoi ?"
+      ],
+      "keywords": [
+        "immédiat|vite|rapid|aujourd|rumeur",
+        "attend|certi|sûr|preuve|compar"
+      ],
+      "law_type": "Droit en vigueur",
+      "norm_primary": "Art. 47 al. 1 OEaux",
+      "norm_second": "Annexe 2 OEaux",
+      "docket": "Art. 47 al. 1 OEaux",
+      "feynman": "Lorsque les eaux ne respectent pas les exigences de qualité en vigueur, l’autorité doit notamment déterminer l’ampleur et la cause de la pollution. Une seule mesure de turbidité ne suffit pas à établir que les exigences sont enfreintes ni à déterminer la cause du problème. Dans le jeu de simulation, vous choisissez le moment du rapport intermédiaire.",
+      "erwaegung": "Lorsque les eaux ne respectent pas les exigences de qualité en vigueur, l’autorité doit notamment déterminer l’ampleur et la cause de la pollution. Une seule mesure de turbidité ne suffit pas à établir que les exigences sont enfreintes ni à déterminer la cause du problème. Dans le jeu de simulation, vous choisissez le moment du rapport intermédiaire.",
+      "public_label": "Question à la classe",
+      "public_title": "Que mettre dans un premier message ?",
+      "public_text": "Écrivez une phrase sur ce qui a été observé. En dessous, écrivez une question qui reste ouverte. Publieriez-vous ces deux phrases dès aujourd’hui ?",
+      "politics_label": "Suivi commun de la qualité de l’eau",
+      "politics": {
+        "title": "Comment la Confédération et les cantons surveillent-ils les ruisseaux ?",
+        "body": "Dans le programme NAWA, la Confédération et les cantons étudient les cours d’eau de Suisse. Ils comparent des observations faites à différents endroits et sur une longue durée. Cela comprend des mesures chimiques et l’étude des êtres vivants dans l’eau.",
+        "source": {
+          "label": "OFEV · Observation nationale de la qualité des eaux de surface (en allemand)"
+        }
+      },
+      "parl_title": "Que doit dire la commune ?",
+      "parl_pro": "Un rapport intermédiaire précoce aide les gens à distinguer une observation d’une rumeur.",
+      "parl_con": "Des valeurs de comparaison aident à interpréter correctement une mesure inhabituelle.",
+      "lit": {
+        "question": "Que peut observer une station de mesure automatique toute la journée ? Qu’est-ce que le service spécialisé n’apprend qu’avec d’autres analyses ?",
+        "author": "OFEV",
+        "work": "Turbidité"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · art. 47 OEaux, procédure en cas de pollution des eaux"
+        },
+        {
+          "label": "OFEV · Observation nationale de la qualité des eaux de surface"
+        },
+        {
+          "label": "OFEV · Stations de mesure de la turbidité"
+        },
+        {
+          "label": "Fedlex · annexe 2 OEaux, exigences relatives à la qualité des eaux"
+        }
+      ],
+      "workshop": {
+        "question": "Selon ta règle, faut-il déjà publier le rapport intermédiaire ?",
+        "context": "Le service spécialisé reçoit la première annonce tout de suite. Ta proposition fixe après combien de jours de mesure la commune informe le public. Compare deux règles. La première compte les jours. La seconde exige en plus une mesure en amont du pont, le même jour.",
+        "fields": [
+          {
+            "label": "Jours avec mesures"
+          },
+          {
+            "label": "Comparaison en amont disponible (0 = non, 1 = oui)"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Vérifier seulement le temps"
+          },
+          {
+            "label": "Vérifier le temps et la comparaison"
+          }
+        ],
+        "trials": [
+          {
+            "name": "Il manque un jour de mesure"
+          },
+          {
+            "name": "Délai atteint, comparaison manquante"
+          },
+          {
+            "name": "Délai atteint et comparaison disponible"
+          }
+        ],
+        "reflection": "Que devient le rapport si la seconde règle exige une comparaison et que personne ne mesure en amont ? Que pourraient quand même apprendre les gens dès maintenant ?",
+        "input_check": {
+          "message": "Sans jour de mesure, il n’y a pas encore de mesure de comparaison."
+        }
+      },
+      "thought": {
+        "shared": "Après la même pluie, on prélève deux échantillons en même temps. Près du pont, la turbidité est de 30 NTU dans les deux situations. Les chiffres sont inventés pour l’exercice. Une valeur plus élevée signifie une eau plus trouble.",
+        "a": "En amont du pont, le service spécialisé mesure aussi 30 NTU.",
+        "b": "En amont du pont, le service spécialisé mesure au même moment seulement 5 NTU.",
+        "question": "Que change la deuxième valeur dans ton rapport ? Quelle affirmation sur la cause resterait une supposition ?"
+      },
+      "research": [
+        {
+          "label": "Où la Confédération mesure-t-elle la turbidité ?",
+          "task": "Choisis une station sur la carte. Sur la page allemande, « Trübung » désigne la turbidité et « Schwebstoffe » les matières en suspension. Lis comment l’OFEV compare ses mesures de turbidité et ses échantillons de matières en suspension. Pourquoi utilise-t-il les deux ?",
+          "first_step": "Trouve une station de mesure sur la carte. Comment s’appelle sa rivière ? Que mesure-t-on à cet endroit ?"
+        },
+        {
+          "label": "Qu’y a-t-il en amont du point de mesure ?",
+          "task": "La carte s’ouvre à Diepoldsau. Remonte le Rhin (« Rhein » sur la carte). Où ferais-tu une mesure de comparaison ? Justifie ton choix.",
+          "first_step": "Cherche le Rhin (« Rhein ») sur la carte. Montre deux endroits où tu comparerais la turbidité."
+        }
+      ],
+      "law_simple": "L’eau brune montre d’abord que l’eau est trouble. Si les règles sur la qualité de l’eau ne sont pas respectées, l’autorité doit découvrir ce qui s’est passé et d’où vient la pollution. Dans le jeu de simulation, c’est toi qui fixes le moment du premier rapport public.",
+      "display_title": [
+        "Que révèle",
+        "l’échantillon trouble ?"
+      ]
+    },
+    {
+      "short": "Tri des candidatures",
+      "category": "Travail et protection des données",
+      "title": "Qui examine les candidatures ?",
+      "caption": "Un travail pratique à l’atelier de vélos",
+      "image_alt": "Une jeune personne montre une roue réparée à la formatrice. Un ordinateur portable est posé sur l’établi.",
+      "slider_label": "Sur dix refus proposés, combien une personne doit-elle examiner de sa propre initiative ?",
+      "unit": " sur 10",
+      "stories": [
+        "Un atelier de vélos cherche un apprenti ou une apprentie. Un programme propose dix refus. Il ne remarque pas qu’une candidate a réparé elle-même un vélo. Combien de ces dix propositions une personne doit-elle regarder avant l’envoi ?",
+        "Beaucoup de candidatures sont arrivées pour une place d’apprentissage. Pour dix d’entre elles, un programme propose un refus. Une candidate a réparé une roue, mais le programme a seulement lu les champs du formulaire. Combien de ces dix refus l’atelier doit-il examiner de sa propre initiative ?",
+        "Une entreprise privée de vélos utilise un programme pour faire un premier tri. Il propose dix refus et tient compte uniquement du formulaire. Dans le jeu de simulation, toute personne qui demande un réexamen l’obtient toujours. Combien de dossiers la formatrice doit-elle examiner en plus, de sa propre initiative, avant que l’entreprise envoie les refus ?",
+        "Une entreprise formatrice privée envisage d’envoyer dix refus proposés par le programme. Dans le jeu de simulation, toute personne qui demande un réexamen l’obtient toujours. Combien des dix propositions une personne doit-elle examiner de sa propre initiative avant l’envoi ? Que change ton échantillon pour les candidates et candidats ?"
+      ],
+      "roles": [
+        {
+          "name": "Avec un travail pratique",
+          "body": "Tu as réparé une roue toi-même et joint une photo. Le formulaire n’avait pas de champ pour cela. Tu veux savoir qui regarde ton travail.",
+          "question": "Comment pourrais-tu faire valoir ton point de vue si tu ne sais rien du filtre ?"
+        },
+        {
+          "name": "À l’atelier de vélos",
+          "body": "Tu formes des apprentis et tu peux modifier un refus. Chaque réexamen te prend du temps. Tu veux aussi voir des compétences qui n’apparaissent pas dans le formulaire.",
+          "question": "Que devrais-tu vraiment regarder lors d’un réexamen pour qu’il puisse changer quelque chose ?"
+        }
+      ],
+      "prompts": [
+        "Quelle erreur pourrait passer inaperçue si l’entreprise, faute de temps, n’examine qu’une partie des dossiers ?",
+        "Comment l’atelier pourrait-il organiser le réexamen pour que les candidats reçoivent une réponse à temps ?",
+        "À quoi une candidate pourrait-elle voir que quelqu’un a vraiment lu son dossier ?"
+      ],
+      "keywords": [
+        "temps|vite|rapid|effort|charge",
+        "humain|personne|examin|vérifi|chance"
+      ],
+      "law_type": "Droit en vigueur",
+      "norm_primary": "Art. 21 LPD",
+      "norm_second": "Art. 25 LPD",
+      "docket": "Art. 21 al. 1 à 3 LPD",
+      "feynman": "Si une décision repose exclusivement sur un traitement de données automatisé et qu’elle a un effet juridique pour la personne ou l’affecte de manière significative, l’art. 21 LPD s’applique en principe. La personne concernée doit en être informée. Sur demande, elle peut faire valoir son point de vue et exiger qu’une personne physique réexamine la décision. L’al. 3 prévoit des exceptions.",
+      "erwaegung": "Si une décision repose exclusivement sur un traitement de données automatisé et qu’elle a un effet juridique pour la personne ou l’affecte de manière significative, l’art. 21 LPD s’applique en principe. La personne concernée doit en être informée. Sur demande, elle peut faire valoir son point de vue et exiger qu’une personne physique réexamine la décision. L’al. 3 prévoit des exceptions.",
+      "law_simple": "Pour certaines décisions importantes prises par un programme seul, l’entreprise doit informer la personne. Celle-ci peut alors en principe dire ce qui a été oublié et demander qu’un être humain réexamine la décision. Dans le jeu, une personne réexamine la décision chaque fois que quelqu’un le demande.",
+      "public_label": "Question à la classe",
+      "public_title": "Que manque-t-il dans le formulaire ?",
+      "public_text": "À quoi reconnaissez-vous que quelqu’un sait bien réparer une roue ? Lesquelles de ces compétences risquent de passer inaperçues dans un formulaire ?",
+      "politics_label": "Protection des données en pratique",
+      "politics": {
+        "title": "Quand le programme décide-t-il seul ?",
+        "body": "L’Office fédéral de la justice explique la différence entre un programme qui prépare une décision et une décision que le programme prend lui-même. Tout dépend du rôle réel que joue une personne lors du réexamen.",
+        "source": {
+          "label": "Office fédéral de la justice · FAQ sur le droit de la protection des données, ch. 6.2.1 et 6.2.2 (PDF en allemand)"
+        }
+      },
+      "parl_title": "Qui examine le refus ?",
+      "parl_pro": "Un coup d’œil à chaque travail pratique peut révéler une compétence pour laquelle le formulaire n’a pas de champ.",
+      "parl_con": "Un échantillon laisse plus de temps pour examiner certains dossiers en détail.",
+      "lit": {
+        "question": "Quelles informations aident l’atelier à savoir si une personne convient pour la place d’apprentissage ? Lesquelles serviraient seulement à satisfaire sa curiosité ?",
+        "author": "PFPDT",
+        "work": "Traitement des données par l’employeur"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · art. 21 LPD, décision individuelle automatisée"
+        },
+        {
+          "label": "Office fédéral de la justice · FAQ sur le droit de la protection des données, ch. 6.2.1 et 6.2.2 (PDF)"
+        },
+        {
+          "label": "PFPDT · Traitement de données par l’employeur"
+        },
+        {
+          "label": "Fedlex · art. 25 LPD, droit d’accès à ses propres données personnelles"
+        }
+      ],
+      "workshop": {
+        "question": "Une personne doit-elle examiner ce dossier ?",
+        "context": "L’atelier annonce qu’un programme fait un premier tri. Les dix dossiers reçoivent au hasard les numéros de tirage 1 à 10. Ton nombre fixe la taille de l’échantillon. Dans le jeu de simulation, toute personne qui demande un réexamen est toujours entendue. L’app décide si une personne examine le dossier. C’est l’atelier qui décide de la place d’apprentissage.",
+        "fields": [
+          {
+            "label": "Numéro de tirage du dossier"
+          },
+          {
+            "label": "Réexamen demandé (0 = non, 1 = oui)"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Demande ou échantillon"
+          },
+          {
+            "label": "Échantillon seulement"
+          }
+        ],
+        "trials": [
+          {
+            "name": "Premier numéro sans demande"
+          },
+          {
+            "name": "Dernier numéro sans demande"
+          },
+          {
+            "name": "Dernier numéro avec demande"
+          }
+        ],
+        "reflection": "Pour le dernier numéro de tirage, quelqu’un demande un réexamen. Quand le second code ignore-t-il la demande ? Que se passe-t-il si tu fais examiner les dix dossiers ?"
+      },
+      "thought": {
+        "shared": "La formatrice reçoit un dossier de candidature. Dans les deux situations, elle lit les mêmes documents avant l’envoi de la réponse. La qualité d’un travail joint au dossier lui donne envie de rencontrer la personne.",
+        "a": "Elle peut modifier le refus proposé par le programme.",
+        "b": "Elle peut seulement confirmer le refus proposé.",
+        "question": "Dans quelle situation une personne a-t-elle vraiment décidé de la candidature ? Qu’est-ce que cela signifie pour ta règle ?"
+      },
+      "research": [
+        {
+          "label": "Que peut exiger la personne concernée ?",
+          "task": "Lis les al. 1 et 2. Quelles conditions déclenchent ces droits ? Compare avec la loi les deux situations de l’expérience de pensée.",
+          "first_step": "Lis l’al. 2 avec quelqu’un. Qui peut demander qu’un être humain réexamine la décision ?"
+        },
+        {
+          "label": "Comment tester un logiciel avec des exemples ?",
+          "task": "Regarde une tâche de test de SwissLegalEvals. Sur le même modèle, imagine deux cas de test fictifs pour ton app. Quelle erreur resterait cachée malgré ces deux tests ?",
+          "first_step": "Invente deux dossiers. Dans l’un, quelqu’un demande un réexamen, dans l’autre non. Que doit répondre ton app ? Compare avec un test du projet."
+        }
+      ],
+      "edge_questions": [
+        "Comment l’atelier remarque-t-il un bon travail pratique si personne ne vérifie de sa propre initiative ?",
+        "Comment l’atelier planifie-t-il son temps s’il examine lui-même les dix refus ?"
+      ],
+      "display_title": [
+        "Qui examine",
+        "les candidatures ?"
+      ]
+    }
+  ],
+  "collections": {
+    "ogd": {
+      "short": "Données ouvertes",
+      "about": "Statistiques, cartes et portails de données de Suisse. Répertoire en anglais."
+    },
+    "legal": {
+      "short": "Droit et politique",
+      "about": "Lois, décisions de justice, procès-verbaux parlementaires et outils de recherche. Répertoire en anglais."
+    },
+    "ai": {
+      "short": "IA en Suisse",
+      "about": "Modèles de langue suisses, leurs données d’entraînement et leurs méthodes d’évaluation. Répertoire en anglais."
+    }
+  },
+  "portals": {
+    "basel": {
+      "label": "Portail de données de Bâle-Ville (en allemand)"
+    },
+    "gemeinden": {
+      "label": "Répertoire des communes de l’OFS"
+    },
+    "bfs": {
+      "label": "Portail de données de l’OFS"
+    },
+    "bsrecht": {
+      "label": "Recueil des lois de Bâle-Ville (en allemand)"
+    },
+    "mobil": {
+      "label": "Plateforme Open Data Mobilité Suisse"
+    },
+    "bav": {
+      "label": "Répertoire des entreprises de transport (OFT)"
+    },
+    "wegleitungen": {
+      "label": "Commentaires du SECO"
+    },
+    "gav": {
+      "label": "Conventions collectives de travail au SECO"
+    },
+    "stattab": {
+      "label": "OFS STAT-TAB"
+    },
+    "sem": {
+      "label": "Directives du SEM"
+    },
+    "hydro": {
+      "label": "Données hydrologiques de l’OFEV"
+    },
+    "lausanne": {
+      "label": "Statistique de la Ville de Lausanne"
+    },
+    "finanzen": {
+      "label": "Administration fédérale des finances"
+    },
+    "apertus": {
+      "label": "Swiss AI Initiative (en anglais)"
+    },
+    "evals": {
+      "label": "SwissLegalEvals (en anglais)"
+    },
+    "geo": {
+      "label": "Géoportail de la Confédération"
+    },
+    "parlament": {
+      "label": "Recherche du Parlement suisse"
+    }
+  },
+  "ai_research": [
+    {
+      "label": "À partir de quoi Apertus apprend-il ?",
+      "task": "Sur la page GitHub d’Apertus, ouvre le tableau « Apertus dataset repository.tsv ». Les versions précédentes se trouvent dans le dossier « reports ». Choisis une ligne qui indique « text » sous « modalities ». Suis le lien « url ». Qui fournit ces textes ? Quelles langues trouves-tu ? Quel point de vue pourrait manquer dans un texte sur votre cas ?",
+      "first_step": "Ouvrez ensemble le tableau en anglais. D’où viennent les données d’une des lignes ? Qu’aimeriez-vous encore savoir sur les textes ?"
+    },
+    {
+      "label": "À quoi reconnaît-on une bonne réponse ?",
+      "task": "Sur SwissLegalEvals, regarde une tâche et son évaluation. Pour ta propre règle, conçois un test qu’elle pourrait réussir même si son résultat paraît injuste à quelqu’un.",
+      "first_step": "Inventez un test pour votre règle. Peut-elle réussir ce test même si le résultat est injuste pour quelqu’un ? Regardez ensuite ensemble comment le projet décrit les tests."
+    }
+  ]
+}

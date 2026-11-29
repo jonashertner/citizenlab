@@ -62,27 +62,31 @@ def core(temp):
             assert request(port, url)[0] == 200
             partial.sendall(b'\r\n'); partial.shutdown(socket.SHUT_WR)
             assert partial.recv(100).startswith(b'HTTP/1.1 200')
-        cases = [(a,d) for a in range(8,19) for d in range(12)]
+        languages = json.loads((ROOT/'cloud/titles.json').read_text())
+        cases = [(lang,a,d) for lang in languages for a in range(8,19) for d in range(12)]
         def check(case):
-            age,dossier=case
-            status,j=request(port,'/api/state?'+urlencode({'age':age,'bfs':2701,'dossier':dossier}))
+            lang,age,dossier=case
+            status,j=request(port,'/api/state?'+urlencode({'age':age,'bfs':2701,'dossier':dossier,'lang':lang}))
             assert status==200 and j['age_status']['age']==age and j['dossier']['story']
+            assert j['dossier']['title'] == languages[lang][dossier]
             assert j['municipality']['muni_yes']==(76.4 if dossier==1 else None)
             assert j['municipality']['ch_yes']==(72.7 if dossier==1 else None)
         with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:list(ex.map(check,cases))
         assert request(port,'/api/state?bfs=291&dossier=1')[1]['municipality']['muni_yes'] is None
         assert request(port,'/api/state?bfs=7999')[0]==404
         assert request(port,'/api/state?age=bad')[0]==400
+        assert request(port,'/api/state?lang=unknown')[0]==400
         assert request(port,'/api/state?dossier=12')[0]==400
     independent=temp/'repeat.mmap'
     subprocess.run([ROOT/'build/gerecht-compile',independent],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
     assert independent.read_bytes()==IMAGE.read_bytes()
     damaged=bytearray(independent.read_bytes());damaged[-1]^=1;independent.write_bytes(damaged)
     assert subprocess.run([binary,independent,'0'],capture_output=True,timeout=2).returncode!=0
-    print('Passed native UI, Basel API, 132 age/case combinations, municipality register, concurrent reads and image integrity.')
+    print('Passed native UI, Basel API, 660 language/age/case combinations, municipality register, concurrent reads and image integrity.')
 
 
 class Provider(BaseHTTPRequestHandler):
+    instructions=""
     entered=threading.Event()
     proceed=threading.Event()
     def log_message(self,*args):pass
@@ -92,6 +96,7 @@ class Provider(BaseHTTPRequestHandler):
         assert self.path=='/v1/realtime/client_secrets'
         assert data['session']['type']=='realtime' and data['session']['audio']['output']['voice']=='marin'
         assert data['expires_after']['seconds']==60
+        Provider.instructions=data['session']['instructions']
         code=200
         if auth=='Bearer fixture-client-only':
             self.entered.set();assert self.proceed.wait(4)
@@ -113,6 +118,10 @@ def voice(temp):
             assert request(port,path)[0]==405
             assert request(port,path,'POST',{'X-Gerecht-Voice':'1'})[0]==403
             assert request(port,path,'POST',headers)==(200,{'value':'fixture-ephemeral'})
+            titles=json.loads((ROOT/'cloud/titles.json').read_text())
+            for lang,name in zip(('de','fr','it','rm','en'),('Schweizer Hochdeutsch','Französisch','Italienisch','Rumantsch Grischun','Englisch')):
+                assert request(port,path+'&lang='+lang,'POST',headers)[0]==200
+                assert name in Provider.instructions and titles[lang][2] in Provider.instructions
             with concurrent.futures.ThreadPoolExecutor() as pool:
                 waiting=pool.submit(request,port,path,'POST',{**headers,'Authorization':'Bearer fixture-client-only'})
                 assert Provider.entered.wait(3)

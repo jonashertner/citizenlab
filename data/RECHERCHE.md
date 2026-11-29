@@ -15,7 +15,7 @@ Wem gehört der Abend?
 ### Originalquellen
 
 - [Bundesgericht · 1C_278/2010, E. 4.4.8 und 4.5](https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F31-01-2011-1C_278-2010&lang=de&type=show_document)
-- [Regierungsrat Basel-Stadt · Antwort 20.5237.02, S. 2](https://grosserrat.bs.ch/dokumente/100392/000000392384.pdf)
+- [Regierungsrat Basel-Stadt · Schriftliche Anfrage, Antwort 20.5237.02, S. 2](https://grosserrat.bs.ch/dokumente/100392/000000392384.pdf)
 - [Fedlex · Art. 11 USG](https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/de#art_11)
 
 ### Weitere Lektüre
@@ -40,7 +40,7 @@ Wann zählt deine Stimme?
 - [Kanton Glarus · Art. 56 KV GL](https://gesetze.gl.ch/app/de/texts_of_law/I%20A%2F1%2F1)
 - [Parlament · Geschichte des Stimmrechts](https://www.parlament.ch/de/%C3%BCber-das-parlament/Seiten/Wer-durfte-w%C3%A4hlen.aspx)
 - [Bundesversammlung · Bundesbeschluss vom 5. Oktober 1990 (PDF)](https://swissvotes.ch/vote/369.00/abstimmungstext-de.pdf)
-- [BFS · Abstimmungsergebnisse nach Gemeinde und Kanton (XLSX)](https://swissvotes.ch/vote/369.00/staatsebenen-de.xlsx)
+- [BFS · Abstimmungsergebnisse nach Gemeinde und Kanton (XLSX bei Swissvotes)](https://swissvotes.ch/vote/369.00/staatsebenen-de.xlsx)
 - [BFS · Amtliches Gemeindeverzeichnis](https://www.agvchapp.bfs.admin.ch/de/home)
 
 ### Weitere Lektüre
@@ -116,7 +116,7 @@ Wer sieht das Teamfoto?
 ### Selbst weiterforschen
 
 - **[Wer kann selbst über ein Foto entscheiden?](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_16)** Lies, was das Gesetz unter Urteilsfähigkeit versteht. Was müsste eine Spielerin über den Empfängerkreis ihres Fotos wissen, bevor sie entscheidet? [Fedlex](https://www.fedlex.admin.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Einstieg bis 12 Jahre · Lies Art. 16 mit jemandem. Was müsste ein Kind über das Foto wissen, um selbst Ja oder Nein zu sagen?
+  - Einstieg bis 12 Jahre · Lies Art. 16 ZGB mit jemandem. Was müsste ein Kind über das Foto wissen, um selbst Ja oder Nein zu sagen?
 - **[Was macht eine Person erkennbar?](https://opencaselaw.ch/search/?q=Recht+am+eigenen+Bild)** Suche einen Entscheid zum Recht am eigenen Bild. Vergleiche den Zweck der Veröffentlichung mit dem Foto eures Teams. [OpenCaseLaw](https://opencaselaw.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Einstieg bis 12 Jahre · Sucht «Recht am eigenen Bild». Wer wollte ein Bild zeigen, und wer war darauf zu sehen?
 
@@ -246,7 +246,7 @@ Wer liest die Bewerbung?
 
 ## Sprachmodelle in der Regelwerkstatt
 
-- **[Woraus lernt Apertus?](https://github.com/swiss-ai/apertus-data-transparency)** Öffne im Datenarchiv die Liste einer Version. Wähle eine Quelle und prüfe Herkunft und Sprache. Wessen Sicht könnte in einem Text über euren Fall fehlen? Swiss AI Initiative (englisch) · [KI in der Schweiz](https://github.com/rnckp/awesome-ai-switzerland)
+- **[Woraus lernt Apertus?](https://github.com/swiss-ai/apertus-data-transparency)** Öffne auf GitHub die Tabelle «Apertus dataset repository.tsv». Wähle eine Zeile mit «text» in der Spalte «modalities». Folge dem Link unter «url». Wer stellt diese Texte bereit? Welche Sprachen findest du? Wessen Sicht könnte in einem Text über euren Fall fehlen? Swiss AI Initiative (englisch) · [KI in der Schweiz](https://github.com/rnckp/awesome-ai-switzerland)
   - Einstieg bis 12 Jahre · Öffnet die englische Liste gemeinsam. Von wem stammt ein Eintrag? Was würdet ihr über die Texte gerne wissen?
 - **[Woran erkennt man eine gute Antwort?](https://github.com/JoelNiklaus/SwissLegalEvals)** Schau dir bei SwissLegalEvals eine Aufgabe und ihre Bewertung an. Entwirf für deine eigene Regel einen Test, den sie bestehen könnte, obwohl ihr Ergebnis jemandem unfair erscheint. SwissLegalEvals (englisch) · [KI in der Schweiz](https://github.com/rnckp/awesome-ai-switzerland)
   - Einstieg bis 12 Jahre · Denkt euch einen Test für eure App aus. Kann sie ihn bestehen, obwohl ihr Entscheid für jemanden unfair ist? Schaut danach gemeinsam an, wie das Projekt Tests beschreibt.

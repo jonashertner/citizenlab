@@ -16,7 +16,7 @@ def choose(page, index):
 
 
 def run(browser, tmp):
-    context = browser.new_context(offline=True, reduced_motion='reduce', accept_downloads=True)
+    context = browser.new_context(locale='de-CH', offline=True, reduced_motion='reduce', accept_downloads=True)
     page = context.new_page()
     errors, remote = [], []
     page.on('pageerror', lambda err: errors.append(str(err)))

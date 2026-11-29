@@ -19,7 +19,7 @@ if (
   "processLocally" in SR.prototype &&
   typeof SR.available === "function"
 ) {
-  SR.available({ langs: ["de-CH"], processLocally: true })
+  SR.available({ langs: [uiLocale], processLocally: true })
     .then((status) => {
       $("dictate").hidden = status !== "available";
     })
@@ -31,30 +31,30 @@ $("dictate").onclick = () => {
   const r = new SR();
   recognition = r;
   r.processLocally = true;
-  r.lang = "de-CH";
+  r.lang = uiLocale;
   r.continuous = false;
   r.onresult = (e) => {
     if (generation !== dictationGeneration) return;
     $("argument").value = e.results[0][0].transcript.slice(0, 360);
     $("argument").dispatchEvent(new Event("input"));
-    text("local-status", "Diktat übernommen. Du kannst den Satz bearbeiten.");
+    text("local-status", uiText("Diktat übernommen. Du kannst den Satz bearbeiten."));
   };
   r.onerror = () => {
     if (generation === dictationGeneration)
-      text("local-status", "Das lokale Diktat ist gerade nicht verfügbar.");
+      text("local-status", uiText("Das lokale Diktat ist gerade nicht verfügbar."));
   };
   r.onend = () => {
     if (recognition === r) {
       recognition = null;
-      if ($("local-status").textContent === "Lokales Mikrofon hört zu …")
-        text("local-status", "Diktat beendet.");
+      if ($("local-status").textContent === uiText("Lokales Mikrofon hört zu …"))
+        text("local-status", uiText("Diktat beendet."));
     }
   };
   try {
     r.start();
-    text("local-status", "Lokales Mikrofon hört zu …");
+    text("local-status", uiText("Lokales Mikrofon hört zu …"));
   } catch {
-    text("local-status", "Das lokale Diktat konnte nicht starten.");
+    text("local-status", uiText("Das lokale Diktat konnte nicht starten."));
   }
 };
 function stopVoice(message = "") {
@@ -90,15 +90,23 @@ $("voice-open").onclick = () => {
     window.isSecureContext &&
     ((localOrigin && online) || publicEdition);
   $("voice-offline").hidden = enabled;
+  if (!enabled) {
+    const link = $("voice-offline").querySelector("a");
+    const address = new URL(link.href);
+    address.searchParams.set("lang", editionLanguage);
+    address.searchParams.set("dossier", String(pick.dossier));
+    address.hash = "coach";
+    link.href = address.href;
+  }
   $("voice-form").hidden = !enabled;
   $("api-key").required = !serverKey;
   text(
     "key-hint",
     publicEdition
-      ? "Der GERECHT?-Sprachdienst auf Cloudflare leitet deinen Schlüssel einmalig an OpenAI weiter und speichert ihn nicht."
+      ? uiText("Der GERECHT?-Sprachdienst auf Cloudflare leitet deinen Schlüssel einmalig an OpenAI weiter und speichert ihn nicht.")
       : serverKey
-        ? "Leer lassen, um den auf diesem Rechner eingerichteten Schlüssel zu verwenden. Ein eingegebener Schlüssel gilt nur für dieses Gespräch."
-        : "Der lokale Server tauscht den Schlüssel einmalig gegen eine kurzlebige Berechtigung. Das Labor speichert ihn nicht.",
+        ? uiText("Leer lassen, um den auf diesem Rechner eingerichteten Schlüssel zu verwenden. Ein eingegebener Schlüssel gilt nur für dieses Gespräch.")
+        : uiText("Der lokale Server tauscht den Schlüssel einmalig gegen eine kurzlebige Berechtigung. Das Labor speichert ihn nicht."),
   );
   $("voice").showModal();
   if (enabled) $("api-key").focus();
@@ -110,16 +118,16 @@ $("voice").addEventListener("close", () => {
   $("adult").checked = false;
 });
 $("voice-stop").onclick = () =>
-  stopVoice("Gespräch beendet. Das Mikrofon ist aus.");
+  stopVoice(uiText("Gespräch beendet. Das Mikrofon ist aus."));
 class VoiceServiceError extends Error {}
 function providerMessage(status) {
   if (status === 401 || status === 403)
-    return "Der Schlüssel oder der Zugriff wurde abgelehnt. Prüfe deinen Schlüssel und seine Realtime-Berechtigung.";
+    return uiText("Der Schlüssel oder der Zugriff wurde abgelehnt. Prüfe deinen Schlüssel und seine Realtime-Berechtigung.");
   if (status === 429)
-    return "Der Sprachdienst ist belegt oder dein OpenAI-Limit ist erreicht. Versuche es später erneut.";
+    return uiText("Der Sprachdienst ist belegt oder dein OpenAI-Limit ist erreicht. Versuche es später erneut.");
   if (status === 503)
-    return "Der Sprachdienst ist gerade nicht bereit. Prüfe, ob ein Schlüssel eingegeben wurde, oder versuche es später erneut.";
-  return "Der Sprachdienst ist gerade nicht erreichbar. Du kannst im Textfeld weiterarbeiten.";
+    return uiText("Der Sprachdienst ist gerade nicht bereit. Prüfe, ob ein Schlüssel eingegeben wurde, oder versuche es später erneut.");
+  return uiText("Der Sprachdienst ist gerade nicht erreichbar. Du kannst im Textfeld weiterarbeiten.");
 }
 $("voice-form").onsubmit = async (e) => {
   e.preventDefault();
@@ -132,7 +140,7 @@ $("voice-form").onsubmit = async (e) => {
   )
     return;
   if (!navigator.mediaDevices?.getUserMedia || !window.RTCPeerConnection) {
-    stopVoice("Dieser Browser bietet hier keinen Mikrofonzugriff über WebRTC.");
+    stopVoice(uiText("Dieser Browser bietet hier keinen Mikrofonzugriff über WebRTC."));
     return;
   }
   const run = ++voiceRun;
@@ -142,7 +150,7 @@ $("voice-form").onsubmit = async (e) => {
   $("voice-stop").hidden = false;
   $("adult").disabled = true;
   $("api-key").disabled = true;
-  text("voice-state", "Bitte erlaube den Mikrofonzugriff.");
+  text("voice-state", uiText("Bitte erlaube den Mikrofonzugriff."));
   let permanent = "";
   try {
     const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
@@ -156,15 +164,15 @@ $("voice-form").onsubmit = async (e) => {
     const headers = { "X-Gerecht-Voice": "1" };
     if (permanent) headers.Authorization = `Bearer ${permanent}`;
     permanent = "";
-    text("voice-state", "Verbindung wird aufgebaut …");
+    text("voice-state", uiText("Verbindung wird aufgebaut …"));
     sessionTimer = setTimeout(() => {
       if (run === voiceRun)
         stopVoice(
-          "Der Verbindungsaufbau dauerte zu lange. Das Mikrofon ist aus.",
+          uiText("Der Verbindungsaufbau dauerte zu lange. Das Mikrofon ist aus."),
         );
     }, 25000);
     const tokenRequest = fetch(
-      `${publicEdition ? publicVoiceURL : "/api/realtime/session"}?dossier=${pick.dossier}`,
+      `${publicEdition ? publicVoiceURL : "/api/realtime/session"}?dossier=${pick.dossier}&lang=${editionLanguage}`,
       {
         method: "POST",
         headers,
@@ -181,7 +189,7 @@ $("voice-form").onsubmit = async (e) => {
     const data = await tokenResponse.json();
     if (typeof data.value !== "string" || !data.value)
       throw new VoiceServiceError(
-        "OpenAI hat keine Sprachberechtigung zurückgegeben.",
+        uiText("OpenAI hat keine Sprachberechtigung zurückgegeben."),
       );
     if (run !== voiceRun) return;
     const pc = new RTCPeerConnection();
@@ -200,18 +208,18 @@ $("voice-form").onsubmit = async (e) => {
         clearTimeout(sessionTimer);
         text(
           "voice-state",
-          "Mikrofon aktiv. Nenne deine Regel und begründe sie in einem Satz.",
+          uiText("Mikrofon aktiv. Nenne deine Regel und begründe sie in einem Satz."),
         );
         sessionTimer = setTimeout(() => {
           if (run === voiceRun)
             stopVoice(
-              "Die fünf Gesprächsminuten sind vorbei. Das Mikrofon ist aus.",
+              uiText("Die fünf Gesprächsminuten sind vorbei. Das Mikrofon ist aus."),
             );
         }, 300000);
       } else if (
         ["failed", "disconnected", "closed"].includes(pc.connectionState)
       )
-        stopVoice("Verbindung beendet. Das Mikrofon ist aus.");
+        stopVoice(uiText("Verbindung beendet. Das Mikrofon ist aus."));
     };
     for (const track of stream.getAudioTracks()) pc.addTrack(track, stream);
     pc.createDataChannel("oai-events");
@@ -236,12 +244,12 @@ $("voice-form").onsubmit = async (e) => {
     if (run !== voiceRun) return;
     const msg =
       err.name === "NotAllowedError"
-        ? "Mikrofonzugriff abgelehnt. Du kannst im Textfeld weiterarbeiten."
+        ? uiText("Mikrofonzugriff abgelehnt. Du kannst im Textfeld weiterarbeiten.")
         : err.name === "NotFoundError"
-          ? "Kein Mikrofon gefunden."
+          ? uiText("Kein Mikrofon gefunden.")
           : err instanceof VoiceServiceError
             ? err.message
-            : "Die Sprachverbindung ist fehlgeschlagen. Prüfe Internetzugang und Mikrofon.";
+            : uiText("Die Sprachverbindung ist fehlgeschlagen. Prüfe Internetzugang und Mikrofon.");
     stopVoice(msg);
   } finally {
     permanent = "";

@@ -1,0 +1,38 @@
+{
+  "https://www.bafu.admin.ch/de/dossier-restwasser": {
+    "fr": "https://www.bafu.admin.ch/fr/debits-residuels",
+    "it": "https://www.bafu.admin.ch/it/deflussi-residuali"
+  },
+  "https://www.bafu.admin.ch/de/nawa": {
+    "en": "https://www.bafu.admin.ch/en/national-surface-water-quality-monitoring-programme-nawa",
+    "fr": "https://www.bafu.admin.ch/fr/observation-nationale-de-la-qualite-des-eaux-de-surface-nawa",
+    "it": "https://www.bafu.admin.ch/it/osservazione-nazionale-della-qualita-delle-acque-superficiali-nawa"
+  },
+  "https://www.bk.admin.ch/de/volksabstimmung-vom-1-juni-2008": {
+    "fr": "https://www.bk.admin.ch/fr/votation-populaire-du-1er-juin-2008",
+    "it": "https://www.bk.admin.ch/it/votazione-popolare-del-1-giugno-2008"
+  },
+  "https://www.bk.admin.ch/de/volksabstimmung-vom-17-mai-1992": {
+    "fr": "https://www.bk.admin.ch/fr/votation-populaire-du-17-mai-1992",
+    "it": "https://www.bk.admin.ch/it/votazione-popolare-del-17-maggio-1992"
+  },
+  "https://www.edoeb.admin.ch/de/datenbearbeitung-durch-den-arbeitgeber": {
+    "en": "https://www.edoeb.admin.ch/en/data-processing-by-the-employer",
+    "fr": "https://www.edoeb.admin.ch/fr/traitement-des-donnees-par-lemployeur",
+    "it": "https://www.edoeb.admin.ch/it/trattamento-dei-dati-da-parte-del-datore-di-lavoro"
+  },
+  "https://www.edoeb.admin.ch/de/datenschutz-in-vereinen": {
+    "en": "https://www.edoeb.admin.ch/en/data-protection-in-clubs-and-associations",
+    "fr": "https://www.edoeb.admin.ch/fr/protection-des-donnees-dans-les-associations",
+    "it": "https://www.edoeb.admin.ch/it/protezione-dei-dati-nelle-associazioni"
+  },
+  "https://www.edoeb.admin.ch/de/umgang-mit-fotos": {
+    "en": "https://www.edoeb.admin.ch/en/photos-and-privacy",
+    "fr": "https://www.edoeb.admin.ch/fr/prendre-et-publier-des-photos",
+    "it": "https://www.edoeb.admin.ch/it/scatto-e-pubblicazione-di-fotografie"
+  },
+  "https://www.seco.admin.ch/de/faq-jugendarbeitsschutz": {
+    "fr": "https://www.seco.admin.ch/fr/faq-protection-des-jeunes-travailleurs",
+    "it": "https://www.seco.admin.ch/it/faq-protezione-dei-giovani-lavoratori"
+  }
+}

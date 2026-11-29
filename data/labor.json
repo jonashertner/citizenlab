@@ -133,7 +133,7 @@
           "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F31-01-2011-1C_278-2010&lang=de&type=show_document"
         },
         {
-          "label": "Regierungsrat Basel-Stadt · Antwort 20.5237.02, S. 2",
+          "label": "Regierungsrat Basel-Stadt · Schriftliche Anfrage, Antwort 20.5237.02, S. 2",
           "url": "https://grosserrat.bs.ch/dokumente/100392/000000392384.pdf"
         },
         {
@@ -165,7 +165,7 @@
         "title": "Eine Anfrage in Basel",
         "body": "2020 berichtete der Basler Regierungsrat dem Grossen Rat, dass die Tafeln auf öffentlichen Pausenplätzen das Spielen ausserhalb der Schulzeit bis 20 Uhr erlaubten.",
         "source": {
-          "label": "Regierungsrat Basel-Stadt · Antwort 20.5237.02, S. 2",
+          "label": "Regierungsrat Basel-Stadt · Schriftliche Anfrage, Antwort 20.5237.02, S. 2",
           "url": "https://grosserrat.bs.ch/dokumente/100392/000000392384.pdf"
         }
       },
@@ -324,7 +324,7 @@
           "url": "https://swissvotes.ch/vote/369.00/abstimmungstext-de.pdf"
         },
         {
-          "label": "BFS · Abstimmungsergebnisse nach Gemeinde und Kanton (XLSX)",
+          "label": "BFS · Abstimmungsergebnisse nach Gemeinde und Kanton (XLSX bei Swissvotes)",
           "url": "https://swissvotes.ch/vote/369.00/staatsebenen-de.xlsx"
         },
         {
@@ -870,7 +870,7 @@
         "title": "Wenn jemand das Foto zurückzieht",
         "body": "Der Datenschutzbeauftragte erklärt, dass Vereinsmitglieder eine Einwilligung widerrufen können. Fehlt eine andere Rechtfertigung, muss der Verein das Foto von seiner Website entfernen.",
         "source": {
-          "label": "EDÖB · Fotos auf der Vereinswebsite",
+          "label": "EDÖB · Datenschutz in Vereinen, Abschnitt zu Fotos",
           "url": "https://www.edoeb.admin.ch/de/datenschutz-in-vereinen"
         }
       },
@@ -974,7 +974,7 @@
           "label": "Wer kann selbst über ein Foto entscheiden?",
           "task": "Lies, was das Gesetz unter Urteilsfähigkeit versteht. Was müsste eine Spielerin über den Empfängerkreis ihres Fotos wissen, bevor sie entscheidet?",
           "url": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_16",
-          "first_step": "Lies Art. 16 mit jemandem. Was müsste ein Kind über das Foto wissen, um selbst Ja oder Nein zu sagen?"
+          "first_step": "Lies Art. 16 ZGB mit jemandem. Was müsste ein Kind über das Foto wissen, um selbst Ja oder Nein zu sagen?"
         },
         {
           "portal": "caselaw",
@@ -1141,7 +1141,7 @@
         "reflection": "Welcher Halt fällt aus der Auswahl, wenn ihr beide Kriterien verlangt? Was erfahrt ihr erst bei einem Besuch vor Ort?"
       },
       "thought": {
-        "shared": "Zwei Haltestellen warten auf den Umbau. Beim Spital benutzen gleich viele Menschen den Bus wie zuvor. Das Bauteam ist dasselbe.",
+        "shared": "Zwei Haltestellen warten auf den Umbau. In beiden Situationen benutzen gleich viele Menschen die Haltestelle beim Spital. Das Bauteam ist dasselbe.",
         "a": "Bis zum Umbau gibt es beim Spital einen verlässlichen Ersatzbus ohne Voranmeldung.",
         "b": "Der gleiche Ersatzbus muss einen Tag im Voraus bestellt werden.",
         "question": "Welche Freiheit geht verloren, wenn eine Fahrt einen Tag vorher feststehen muss?"
@@ -1335,7 +1335,7 @@
         0,
         1
       ],
-      "law_simple": "Noa darf mit 14 in höchstens der Hälfte der Ferien leichte Arbeit machen. Es gelten höchstens acht Stunden am Tag und 40 in der Woche, zwischen 6 und 18 Uhr. Nach mehr als fünf Stunden Arbeit braucht es mindestens eine halbe Stunde Pause.",
+      "law_simple": "Noa darf mit 14 in höchstens der Hälfte der Ferien leichte Arbeit machen. Es gelten höchstens acht Stunden am Tag und 40 in der Woche, zwischen 6 und 18 Uhr. Bei mehr als fünf Stunden Arbeit braucht Noa mindestens eine halbe Stunde Pause.",
       "edge_questions": [
         "Wie kann Noa bei kurzen Schichten Geld verdienen und Zeit für sich behalten?",
         "Wie viel Zeit bleibt an einem langen Arbeitstag für Pausen und Erholung?"
@@ -1440,7 +1440,7 @@
       "temporal_status": null,
       "workshop": {
         "question": "Darf dieser Bericht nach deiner Regel erscheinen?",
-        "context": "Du prüfst einen Entwurf. Format 1 zeigt die jährlichen Zahlen, Format 2 ein Beispiel ohne Namen. Wenn du keine Veröffentlichung gewählt hast, soll jeder Entwurf ein Nein erhalten. Kann man jemanden trotzdem erkennen?",
+        "context": "Du prüfst einen Entwurf. Format 1 zeigt die jährlichen Zahlen, Format 2 einen Beispielfall. Wenn du keine Veröffentlichung gewählt hast, soll jeder Entwurf ein Nein erhalten. Kann man jemanden trotzdem erkennen?",
         "fields": [
           {
             "name": "format",
@@ -1573,8 +1573,8 @@
       "norm_primary": "Art. 31 GSchG",
       "norm_second": "Art. 33 GSchG",
       "docket": "Art. 31 und 33 GSchG",
-      "feynman": "Q347 ist ein Mass für wenig Wasser im Bach, berechnet über mehrere Jahre. Bei Q347 von 160 l/s beginnt die gesetzliche Tabelle bei 130 l/s Restwasser. Weitere Anforderungen können mehr Wasser im Bach verlangen. Die heutigen 500 l/s sind der Zufluss.",
-      "erwaegung": "Q347 ist ein Mass für wenig Wasser im Bach, berechnet über mehrere Jahre. Bei Q347 von 160 l/s beginnt die gesetzliche Tabelle bei 130 l/s Restwasser. Weitere Anforderungen können mehr Wasser im Bach verlangen. Die heutigen 500 l/s sind der Zufluss.",
+      "feynman": "Q347 ist ein Mass für wenig Wasser im Bach, berechnet über mehrere Jahre. Bei einem Q347 von 160 l/s ergibt die gesetzliche Tabelle eine Mindestrestwassermenge von 130 l/s. Weitere Anforderungen können mehr Wasser im Bach verlangen. Die heutigen 500 l/s sind der Zufluss.",
+      "erwaegung": "Q347 ist ein Mass für wenig Wasser im Bach, berechnet über mehrere Jahre. Bei einem Q347 von 160 l/s ergibt die gesetzliche Tabelle eine Mindestrestwassermenge von 130 l/s. Weitere Anforderungen können mehr Wasser im Bach verlangen. Die heutigen 500 l/s sind der Zufluss.",
       "public_label": "Historische Abstimmung",
       "public_title": "Was entschied das Stimmvolk?",
       "public_text": "Am 17. Mai 1992 entfielen rund 66 Prozent der gültigen Stimmen auf das Ja zum Gewässerschutzgesetz. Am selben Tag lehnten Volk und Stände die Volksinitiative «zur Rettung unserer Gewässer» ab. Es waren zwei getrennte Vorlagen.",
@@ -2119,7 +2119,7 @@
       "docket": "Art. 21 Abs. 1 bis 3 DSG",
       "feynman": "Beruht ein Entscheid allein auf automatisierter Datenbearbeitung und hat er eine rechtliche Folge oder beeinträchtigt er die Person erheblich, gilt grundsätzlich Art. 21 DSG. Die betroffene Person ist zu informieren. Auf Antrag kann sie ihren Standpunkt darlegen und eine Prüfung durch einen Menschen verlangen. Abs. 3 nennt Ausnahmen.",
       "erwaegung": "Beruht ein Entscheid allein auf automatisierter Datenbearbeitung und hat er eine rechtliche Folge oder beeinträchtigt er die Person erheblich, gilt grundsätzlich Art. 21 DSG. Die betroffene Person ist zu informieren. Auf Antrag kann sie ihren Standpunkt darlegen und eine Prüfung durch einen Menschen verlangen. Abs. 3 nennt Ausnahmen.",
-      "law_simple": "Bei bestimmten wichtigen Entscheiden, die ein Programm allein trifft, muss der Betrieb die Person informieren. Sie kann dann grundsätzlich sagen, was übersehen wurde, und verlangen, dass ein Mensch den Entscheid prüft. Im Spiel prüft der Betrieb jede solche Bitte.",
+      "law_simple": "Bei bestimmten wichtigen Entscheiden, die ein Programm allein trifft, muss der Betrieb die Person informieren. Sie kann dann grundsätzlich sagen, was übersehen wurde, und verlangen, dass ein Mensch den Entscheid prüft. Im Spiel prüft bei jeder solchen Bitte ein Mensch den Entscheid.",
       "public_label": "Frage an die Klasse",
       "public_title": "Was fehlt im Formular?",
       "public_text": "Überlegt, woran ihr erkennt, dass jemand ein Rad gut reparieren kann. Welche dieser Fähigkeiten wären in einem Formular leicht zu übersehen?",
@@ -2381,7 +2381,7 @@
     {
       "portal": "apertus",
       "label": "Woraus lernt Apertus?",
-      "task": "Öffne im Datenarchiv die Liste einer Version. Wähle eine Quelle und prüfe Herkunft und Sprache. Wessen Sicht könnte in einem Text über euren Fall fehlen?",
+      "task": "Öffne auf GitHub die Tabelle «Apertus dataset repository.tsv». Wähle eine Zeile mit «text» in der Spalte «modalities». Folge dem Link unter «url». Wer stellt diese Texte bereit? Welche Sprachen findest du? Wessen Sicht könnte in einem Text über euren Fall fehlen?",
       "first_step": "Öffnet die englische Liste gemeinsam. Von wem stammt ein Eintrag? Was würdet ihr über die Texte gerne wissen?"
     },
     {
