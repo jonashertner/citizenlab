@@ -20,7 +20,7 @@ TITLES = {
 }
 
 
-# Each printed classroom pack uses one representative Basel learner.
+# Each printed classroom pack uses a representative age without specifying a municipality.
 LEVELS = {'4-7': 5, '8-9': 8, '10-12': 11, '13-15': 14, '16-18': 17, 'adult': 19}
 SCHOOL_TIERS = {'8-9': 0, '10-12': 1, '13-15': 2, '16-18': 3}
 
@@ -59,19 +59,21 @@ def build_pack(browser, lang, level):
     with browser.new_context(offline=True, reduced_motion='reduce', viewport={'width': 1280, 'height': 900}) as context:
         page = context.new_page()
         page.clock.set_fixed_time(datetime(2026, 12, 25, 12, tzinfo=timezone.utc))
-        page.goto((PUBLIC / 'index.html').as_uri() + f'?lang={lang}&age={age}&bfs=2701#tuer-1')
-        # The URL prefills the blank pack's profile. Enter through the pupil's start control.
-        page.locator('#welcome-start').click()  # Confirm the age.
-        page.locator('#welcome-place').wait_for()
-        page.locator('#welcome-start').click()  # Confirm the municipality and choose the first door.
+        page.goto((PUBLIC / 'index.html').as_uri() + f'?lang={lang}')
         page.locator('#calendar-doors a[data-door="1"]').click()
+        for _ in range(2):
+            page.locator('#door-next').click()
+        page.locator('#door-complete').click()
+        page.locator('#door-lab').click()
+        page.locator('#lab-age').select_option(str(age))
+        page.locator('.case-card').first.click()
         page.locator('#main').wait_for()
         page.wait_for_function("document.getElementById('p-story').textContent.trim().length > 0")
         page.evaluate('document.fonts.ready')
         if page.locator('#edition-language').input_value() != lang:
             raise ValueError(f'Unable to open the {lang} edition')
-        if page.evaluate('[pick.bfs, pick.age]') != [2701, age]:
-            raise ValueError(f'Blank {level} packs use the Basel, age {age} profile')
+        if page.evaluate('[placeChosen, pick.age]') != [False, age]:
+            raise ValueError(f'Blank {level} packs use age {age} and no selected municipality')
         pdf.root_object[NameObject('/Lang')] = TextStringObject(page.locator('html').get_attribute('lang'))
         book = page.evaluate('({dossiers: editionCorpus.dossiers, portals: editionCorpus.portals})')
         expected_brand = BRANDS[lang]
@@ -84,11 +86,13 @@ def build_pack(browser, lang, level):
             raise ValueError(f'{lang}: expected 24 calendar doors')
         for index, case in enumerate(book['dossiers']):
             if index:
-                page.locator('#brand-link').click()
-                page.locator(f'#calendar-doors a[href="#tuer-{index + 1}"]').click()
+                page.evaluate('index => openLabCase(index)', index)
             story = expected_story(case, level)
             title = case['door_titles'][list(LEVELS).index(level)]
             page.wait_for_function("title => document.getElementById('p-title').textContent === title", arg=title)
+            header = page.locator('#p-meta').text_content()
+            if 'Basel' in header or '(BS)' in header:
+                raise ValueError(f'{lang}: unchosen municipality on {title}')
             blank = page.locator('#p-rule').text_content()
             expected_blank = not blank if level == '4-7' else '____' in blank
             if not expected_blank:
@@ -102,13 +106,18 @@ def build_pack(browser, lang, level):
                 raise ValueError(f'{lang}: {title} spans {len(raw.pages)} pages')
             pdf.add_page(raw.pages[0])
             pdf.add_outline_item(title=title, page_number=index)
-            required_text = [title, story, case['law_simple'] if age <= 12 else case['feynman'], masthead, footer]
+            required_text = [header, title, story, case['law_simple'] if age <= 12 else case['feynman'], masthead, footer]
             if level == '4-7':
                 required_text.extend(case['early_choices'])
                 headings = page.locator('.print-sheet section h2')
                 required_text.extend(headings.evaluate_all('(nodes) => nodes.map(node => node.firstChild.textContent.trim())'))
                 if headings.count() != 3 or headings.locator('small:not([hidden])').count():
                     raise ValueError(f'{lang}: read-aloud activity must have three untimed steps')
+            else:
+                if len(case['roles']) != 3:
+                    raise ValueError(f'{lang}: {title} needs three classroom roles')
+                for role in case['roles']:
+                    required_text.extend((role['name'], role['body']))
             checks.append((title, required_text, sources))
     pdf.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
     result = BytesIO()

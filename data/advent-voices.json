@@ -1,0 +1,1692 @@
+{
+  "de": {
+    "pausenplatz": [
+      {
+        "name": "Mia am Basketballkorb",
+        "line": "Ich komme erst nach dem Abendessen zum Spielen. Für ein ganzes Spiel brauche ich noch ein bisschen Zeit."
+      },
+      {
+        "name": "Leo im Bett",
+        "line": "Ich höre den Ball durch mein offenes Fenster, gerade wenn ich einschlafen will."
+      },
+      {
+        "name": "Sam mit dem Torschlüssel",
+        "line": "Ich schliesse den Platz ab. Die Kinder fragen mich schon beim Ankommen, wie lange sie spielen dürfen."
+      }
+    ],
+    "stimmrecht16": [
+      {
+        "name": "Nina, die morgen Geburtstag hat",
+        "line": "Ich habe die Abstimmung mit meiner Schwester besprochen. Mir fehlt nur ein Tag, bis ich mitstimmen darf."
+      },
+      {
+        "name": "Kim bei der ersten Abstimmung",
+        "line": "Ich darf heute zum ersten Mal abstimmen. Ein Wort auf dem Zettel verstehe ich noch nicht."
+      },
+      {
+        "name": "Ruth am Abstimmungstisch",
+        "line": "Ich prüfe, wer heute abstimmen darf. Auf meiner Liste steht, wann die Leute geboren sind."
+      }
+    ],
+    "bussen": [
+      {
+        "name": "Jo mit dem kleineren Lohn",
+        "line": "Ich verdiene weniger. Wenn ich hundert Franken abgebe, fehlt mir das Geld beim Einkaufen."
+      },
+      {
+        "name": "Toni mit dem grösseren Lohn",
+        "line": "Ich verdiene viermal so viel. Auch ich habe ein fremdes Velo kaputt gemacht."
+      },
+      {
+        "name": "Alex mit dem kaputten Velo",
+        "line": "Ich brauche mein Velo für den Schulweg. Es ist immer noch kaputt."
+      }
+    ],
+    "versammlung": [
+      {
+        "name": "Nora mit dem Schild",
+        "line": "Ich möchte zeigen, wo der Schulweg gefährlich ist. Auf dem Markt sehen viele Leute mein Schild."
+      },
+      {
+        "name": "Bruno am Gemüsestand",
+        "line": "Ich habe heute früh die Rüebli gebracht. Die Leute sollen bis an meinen Stand kommen können."
+      },
+      {
+        "name": "Alva mit dem Kinderwagen",
+        "line": "Ich möchte das Schild lesen und Gemüse kaufen. Dafür muss mein Kinderwagen zwischen den Leuten durchpassen."
+      }
+    ],
+    "teamfoto": [
+      {
+        "name": "Lea auf dem Mannschaftsfoto",
+        "line": "Ich schaue das Bild gern mit dem Team an. Im Internet möchte ich mein Gesicht nicht sehen."
+      },
+      {
+        "name": "Elin von der Vereinszeitung",
+        "line": "Ich möchte den Familien zeigen, wie das Turnier war. Ich könnte auch über unser letztes Spiel schreiben."
+      },
+      {
+        "name": "Luca mit der Kamera",
+        "line": "Ich mache die Fotos. Bevor ich abdrücke, möchte ich wissen, wer das Bild später sehen soll."
+      }
+    ],
+    "haltestelle": [
+      {
+        "name": "Mara am Bahnhof",
+        "line": "Ich fahre im Rollstuhl zur Arbeit. Wenn der Zug ankommt, muss ich gleich in den Bus."
+      },
+      {
+        "name": "Nino auf dem Weg ins Spital",
+        "line": "Ich brauche den Halt beim Spital. Von der nächsten Haltestelle ohne Stufe ist der Weg mit meinem Rollator zu weit."
+      },
+      {
+        "name": "Dani aus dem Wohnquartier",
+        "line": "Ich wohne neben der Haltestelle. Von hier ist es weit bis zu einem Bus, in den ich ohne Stufe einsteigen kann."
+      }
+    ],
+    "ferienjob": [
+      {
+        "name": "Noa im Obstladen",
+        "line": "Ich spare auf ein Velo. Nach all den Äpfeln, die ich heute sortiert habe, bin ich müde."
+      },
+      {
+        "name": "Eva, die Ladenchefin",
+        "line": "Ich sehe noch volle Kisten im Gang. Ich kann die Arbeit für morgen anders einteilen."
+      },
+      {
+        "name": "Jan, Noas Freund",
+        "line": "Ich würde heute gern noch mit Noa spielen. Ich weiss nicht, wann Noa fertig ist."
+      }
+    ],
+    "einbuergerung": [
+      {
+        "name": "Elia mit dem Entscheidbrief",
+        "line": "Ich weiss jetzt, warum die Gemeinde Nein gesagt hat. Meine Nachbarn sollen meinen Brief nicht lesen."
+      },
+      {
+        "name": "Paul aus dem Dorf",
+        "line": "Ich möchte wissen, ob die Gemeinde bei allen Menschen dieselben Fragen stellt."
+      },
+      {
+        "name": "Rita im Gemeindebüro",
+        "line": "Ich schreibe die Briefe. Selbst ohne Namen könnte im Dorf jemand eine Familie an ihrer Geschichte erkennen."
+      }
+    ],
+    "restwasser": [
+      {
+        "name": "Liv bei den Fischen",
+        "line": "Ich schaue den Fischen zu. Bei wenig Wasser kommen sie nicht mehr von einem tiefen Becken ins andere."
+      },
+      {
+        "name": "Ida im Kraftwerk",
+        "line": "Ich arbeite im Kraftwerk. Mit dem Wasser, das durch unser Rad fliesst, machen wir Strom."
+      },
+      {
+        "name": "Ben mit dem Messstab",
+        "line": "Ich messe, wie viel Wasser im Bach bleibt. Nach einem trockenen Sommer kann das anders sein als heute."
+      }
+    ],
+    "quartierbudget": [
+      {
+        "name": "Luz auf der heissen Bank",
+        "line": "Ich sitze gern mit Freunden auf dem Platz. Im Sommer wird mir die Bank zu heiss."
+      },
+      {
+        "name": "Remo am Werktisch",
+        "line": "Ich kann Stühle flicken. Mit Werkzeug im Quartier könnte ich auch anderen beim Flicken helfen."
+      },
+      {
+        "name": "Bea an der Quartierkasse",
+        "line": "Ich zähle unser Geld. Was ich für das Sonnendach ausgebe, bleibt mir nicht mehr für Werkzeug."
+      }
+    ],
+    "wasserqualitaet": [
+      {
+        "name": "Elio auf der Brücke",
+        "line": "Ich sehe braunes Wasser und möchte wissen, was die Gemeinde schon herausgefunden hat."
+      },
+      {
+        "name": "Sina mit dem Probenglas",
+        "line": "Ich sehe, dass das Wasser trüb ist. Warum es braun ist, kann ich am Glas allein nicht erkennen."
+      },
+      {
+        "name": "Ivo von weiter oben am Bach",
+        "line": "Ich wohne weiter oben. Ich kann dort nachschauen, welche Farbe das Wasser hat."
+      }
+    ],
+    "lehrstellenfilter": [
+      {
+        "name": "Mira mit dem geflickten Rad",
+        "line": "Ich habe ein Velorad geflickt. Auf meinem Foto sieht man, was ich mit den Händen kann."
+      },
+      {
+        "name": "Reto aus der Velowerkstatt",
+        "line": "Ich suche jemanden zum Ausbilden. Ich brauche Zeit, wenn ich alle Briefe selbst lese."
+      },
+      {
+        "name": "Jess, die das Formular macht",
+        "line": "Ich mache das Formular. Was ich dort nicht frage, kann das Programm leicht übersehen."
+      }
+    ],
+    "fundsache": [
+      {
+        "name": "Enya sucht ihre Schlüssel",
+        "line": "Ich suche meinen Schlüsselbund. Am Anhänger könnte ich meinen Bund wiedererkennen."
+      },
+      {
+        "name": "Fritz im Fundbüro",
+        "line": "Ich gebe die Schlüssel zurück. Wer sie abholt, soll mir etwas sagen, das nicht auf dem Zettel steht."
+      },
+      {
+        "name": "Romy hat die Schlüssel gefunden",
+        "line": "Ich habe die Schlüssel gefunden. Ich weiss noch, wo sie lagen, und kann es dem Fundbüro sagen."
+      }
+    ],
+    "waldbeeren": [
+      {
+        "name": "Nils mit dem Becher",
+        "line": "Ich habe einen Becher mitgebracht. Ich möchte mit den anderen Kindern Beeren fürs Zvieri pflücken."
+      },
+      {
+        "name": "Fina kommt am Nachmittag",
+        "line": "Ich komme erst am Nachmittag am Strauch vorbei. Ich würde auch gern ein paar Beeren finden."
+      },
+      {
+        "name": "Theo beobachtet Vögel",
+        "line": "Ich schaue den Vögeln zu. Manchmal landen sie hier am Strauch und picken Beeren."
+      }
+    ],
+    "museumssprachen": [
+      {
+        "name": "Leonie vor dem Koffer",
+        "line": "Ich lerne die Sprache auf dem Schild erst. In meiner Sprache könnte ich die Koffergeschichte verstehen."
+      },
+      {
+        "name": "Luis am Mikrofon",
+        "line": "Ich nehme die Geschichten auf. Für die gleiche Geschichte in zwei Sprachen mache ich zwei Aufnahmen."
+      },
+      {
+        "name": "Emma beim nächsten Gegenstand",
+        "line": "Ich habe die Geschichte vom Koffer gehört. Jetzt möchte ich auch über die anderen Dinge etwas erfahren."
+      }
+    ],
+    "petition": [
+      {
+        "name": "Cleo mit dem Plan",
+        "line": "Ich möchte dem Rat auf unserem Plan zeigen, an welcher Ecke der Schulweg gefährlich ist."
+      },
+      {
+        "name": "Flurin am Ende der Reihe",
+        "line": "Ich habe mit meiner Gruppe auch einen Brief gebracht. Wir warten noch, bis wir etwas sagen dürfen."
+      },
+      {
+        "name": "Anna leitet das Treffen",
+        "line": "Ich achte auf die Zeit. Ich möchte jeder Gruppe sagen können, ob sie heute noch drankommt."
+      }
+    ],
+    "schaufensterlicht": [
+      {
+        "name": "Lara auf dem Heimweg",
+        "line": "Ich komme abends am Laden vorbei. Ich schaue mir die gebastelten Tiere im Fenster gern an."
+      },
+      {
+        "name": "Dora im Zimmer gegenüber",
+        "line": "Ich sehe das helle Schaufenster von meinem Bett aus. Zum Einschlafen hätte ich es gern dunkler."
+      },
+      {
+        "name": "Timo richtet das Fenster ein",
+        "line": "Ich stelle die Tiere ins Fenster. Ich kann schauen, wohin das Licht von meiner Lampe fällt."
+      }
+    ],
+    "elektrosammlung": [
+      {
+        "name": "Lena mit dem Toaster",
+        "line": "Ich bekomme den alten Toaster kaum über den Hügel getragen. Ich bin froh, wenn der Wagen bald kommt."
+      },
+      {
+        "name": "Nico am Steuer",
+        "line": "Ich fahre dieselbe Runde, ob hinten nur ein Toaster liegt oder noch andere Geräte mitfahren."
+      },
+      {
+        "name": "Vera an der Sammelstelle",
+        "line": "Ich nehme die Geräte an. Wenn viele auf einmal kommen, muss ich vorher Platz dafür machen."
+      }
+    ],
+    "buecherfrist": [
+      {
+        "name": "Mila beim letzten Kapitel",
+        "line": "Ich bin fast fertig mit dem Comic. Ich möchte noch lesen, wie die Geschichte ausgeht."
+      },
+      {
+        "name": "Noa vor der Zugfahrt",
+        "line": "Ich warte auf den Comic. Ich habe ihn ausgesucht, weil ich im Zug etwas lesen möchte."
+      },
+      {
+        "name": "Sara am Bücherschalter",
+        "line": "Ich verleihe die Bücher. Noa fragt mich, an welchem Tag der Comic wirklich da sein wird."
+      }
+    ],
+    "vorratsregal": [
+      {
+        "name": "Milo räumt das Regal ein",
+        "line": "Ich stelle den Reis ins Regal. Letztes Mal blieb die Packung mit dem früheren Datum übrig."
+      },
+      {
+        "name": "Evi kocht nächste Woche",
+        "line": "Ich koche den Reis erst nächste Woche. Ich möchte die Daten auf beiden Packungen sehen."
+      },
+      {
+        "name": "Oli kocht heute",
+        "line": "Ich mache heute Reis für meine Nachbarn. Ich kann eine ganze Packung gleich aufbrauchen."
+      }
+    ],
+    "veloplatz": [
+      {
+        "name": "Fiona plant ihre Reise",
+        "line": "Ich brauche mein Velo nach der Zugfahrt. Ich möchte vor dem Losfahren wissen, ob ein Haken frei ist."
+      },
+      {
+        "name": "Silvan am Bahnhof",
+        "line": "Ich weiss erst heute, dass ich mitfahren kann. Jetzt bin ich mit meinem Velo hier."
+      },
+      {
+        "name": "Pia vom Zugteam",
+        "line": "Ich helfe beim Einsteigen. Manchmal sieht ein Haken frei aus, obwohl ihn schon jemand gebucht hat."
+      }
+    ],
+    "schulausflug": [
+      {
+        "name": "Alma aus dem Ortsmuseum",
+        "line": "Ich zeige der Klasse gern unsere Stoffe. Diesen Ausflug kann die Klasse schon jetzt buchen."
+      },
+      {
+        "name": "Ella, die Weberin",
+        "line": "Ich kann den Kindern zeigen, wie aus Fäden Stoff wird. Mein Webstuhl steht im Museum weiter weg."
+      },
+      {
+        "name": "Max aus der Klasse",
+        "line": "Ich freue mich auf den Ausflug. Ich möchte bald wissen, wohin wir zusammen fahren."
+      }
+    ],
+    "strassenname": [
+      {
+        "name": "Ari mit der alten Karte",
+        "line": "Ich habe die alte Wiese auf dieser Karte gefunden. Ich würde ihren Namen gern auf dem neuen Schild sehen."
+      },
+      {
+        "name": "Pina mit dem Brief",
+        "line": "Ich habe von der Hebamme gelesen. Ich möchte anderen erzählen, wie sie den Familien hier geholfen hat."
+      },
+      {
+        "name": "Joël verteilt die Post",
+        "line": "Ich bringe bald Briefe in die neue Gasse. Ihr Name muss für mich leicht von den anderen zu unterscheiden sein."
+      }
+    ],
+    "offener-tisch": [
+      {
+        "name": "Lino ist zum ersten Mal da",
+        "line": "Ich kenne hier nur die Person, mit der ich gekommen bin. Ich würde gern neben ihr sitzen."
+      },
+      {
+        "name": "Julia am Suppentisch",
+        "line": "Ich esse oft hier. Heute möchte ich jemanden kennenlernen und habe neben mir einen Stuhl frei."
+      },
+      {
+        "name": "Robin mit dem Suppentopf",
+        "line": "Ich verteile die Suppe. Ich kann einen Stuhl verrücken, wenn die Gäste lieber anders sitzen möchten."
+      }
+    ]
+  },
+  "fr": {
+    "pausenplatz": [
+      {
+        "name": "Mia, sous le panier",
+        "line": "Je ne viens jouer qu’après le souper. Pour un match entier, il me faut encore un peu de temps."
+      },
+      {
+        "name": "Leo, dans son lit",
+        "line": "J’entends le ballon par ma fenêtre ouverte, juste quand je veux m’endormir."
+      },
+      {
+        "name": "Sam, qui ferme le terrain",
+        "line": "Je ferme le terrain à clé. Dès leur arrivée, les enfants me demandent combien de temps ils peuvent jouer."
+      }
+    ],
+    "stimmrecht16": [
+      {
+        "name": "Nina, qui fête son anniversaire demain",
+        "line": "J’ai parlé de la votation avec ma sœur. Il ne me manque qu’un jour pour pouvoir voter."
+      },
+      {
+        "name": "Kim, qui vote pour la première fois",
+        "line": "Aujourd’hui, je vote pour la première fois. Il y a un mot sur le bulletin que je ne comprends pas encore."
+      },
+      {
+        "name": "Ruth, au bureau de vote",
+        "line": "Je vérifie qui peut voter aujourd’hui. Sur ma liste, je vois quand les gens sont nés."
+      }
+    ],
+    "bussen": [
+      {
+        "name": "Jo, qui gagne moins",
+        "line": "Je gagne moins. Si je dois payer cent francs, cet argent me manque pour faire les courses."
+      },
+      {
+        "name": "Toni, qui gagne plus",
+        "line": "Je gagne quatre fois plus. Moi aussi, j’ai cassé le vélo de quelqu’un d’autre."
+      },
+      {
+        "name": "Alex, dont le vélo est cassé",
+        "line": "J’ai besoin de mon vélo pour aller à l’école. Il est toujours cassé."
+      }
+    ],
+    "versammlung": [
+      {
+        "name": "Nora, avec sa pancarte",
+        "line": "Je veux montrer où le chemin de l’école est dangereux. Au marché, beaucoup de gens voient ma pancarte."
+      },
+      {
+        "name": "Bruno, au stand de légumes",
+        "line": "Ce matin, j’ai apporté les carottes. Les gens doivent pouvoir venir jusqu’à mon stand."
+      },
+      {
+        "name": "Alva, avec la poussette",
+        "line": "Je veux lire la pancarte et acheter des légumes. Pour ça, ma poussette doit pouvoir passer entre les gens."
+      }
+    ],
+    "teamfoto": [
+      {
+        "name": "Lea, sur la photo d’équipe",
+        "line": "J’aime regarder la photo avec l’équipe. Je ne veux pas voir mon visage sur Internet."
+      },
+      {
+        "name": "Elin, du journal du club",
+        "line": "Je veux montrer aux familles comment s’est passé le tournoi. Je pourrais aussi écrire sur notre dernier match."
+      },
+      {
+        "name": "Luca, avec l’appareil photo",
+        "line": "C’est moi qui prends les photos. Avant d’appuyer, je veux savoir qui verra la photo plus tard."
+      }
+    ],
+    "haltestelle": [
+      {
+        "name": "Mara, à la gare",
+        "line": "Je vais au travail en fauteuil roulant. Quand le train arrive, je dois tout de suite prendre le bus."
+      },
+      {
+        "name": "Nino, en route pour l’hôpital",
+        "line": "J’ai besoin de l’arrêt près de l’hôpital. Avec mon déambulateur, l’arrêt sans marche est trop loin."
+      },
+      {
+        "name": "Dani, qui habite le quartier",
+        "line": "J’habite juste à côté de l’arrêt. Pour monter dans le bus sans marche, je dois aller bien plus loin."
+      }
+    ],
+    "ferienjob": [
+      {
+        "name": "Noa, au magasin de fruits",
+        "line": "J’économise pour un vélo. J’ai déjà trié tant de pommes aujourd’hui que j’aimerais faire une pause."
+      },
+      {
+        "name": "Eva, qui tient le magasin",
+        "line": "Je vois encore des caisses pleines dans l’allée. Je peux répartir le travail de demain autrement."
+      },
+      {
+        "name": "Jan, l’ami de Noa",
+        "line": "J’aimerais bien encore jouer avec Noa aujourd’hui. Je ne sais pas quand Noa aura fini."
+      }
+    ],
+    "einbuergerung": [
+      {
+        "name": "Elia, avec la lettre de la commune",
+        "line": "Maintenant, je sais pourquoi la commune a dit non. Je ne veux pas que mes voisins lisent ma lettre."
+      },
+      {
+        "name": "Paul, qui habite le village",
+        "line": "J’aimerais savoir si la commune pose les mêmes questions à tout le monde."
+      },
+      {
+        "name": "Rita, au bureau communal",
+        "line": "J’écris les lettres. Même sans nom, quelqu’un au village pourrait reconnaître une famille à son histoire."
+      }
+    ],
+    "restwasser": [
+      {
+        "name": "Liv, près des poissons",
+        "line": "Je regarde les poissons. Quand il y a peu d’eau, ils ne peuvent plus passer d’un trou d’eau profond à l’autre."
+      },
+      {
+        "name": "Ida, à la centrale",
+        "line": "Je travaille à la centrale. Avec l’eau qui passe dans notre roue, on produit de l’électricité."
+      },
+      {
+        "name": "Ben, avec sa règle de mesure",
+        "line": "Je mesure combien d’eau reste dans le ruisseau. Après un été sec, ça peut être différent d’aujourd’hui."
+      }
+    ],
+    "quartierbudget": [
+      {
+        "name": "Luz, sur le banc au soleil",
+        "line": "J’aime m’asseoir sur la place avec mes amis. En été, le banc devient trop chaud pour moi."
+      },
+      {
+        "name": "Remo, à l’établi",
+        "line": "Je sais réparer des chaises. Avec des outils dans le quartier, je pourrais aussi aider d’autres personnes à réparer."
+      },
+      {
+        "name": "Bea, qui tient la caisse du quartier",
+        "line": "Je compte notre argent. Ce que je dépense pour le toit pare-soleil, je ne l’ai plus pour les outils."
+      }
+    ],
+    "wasserqualitaet": [
+      {
+        "name": "Elio, sur le pont",
+        "line": "Je vois de l’eau brune et j’aimerais savoir ce que la commune a déjà découvert."
+      },
+      {
+        "name": "Sina, avec son flacon",
+        "line": "Je vois que l’eau est trouble. Rien qu’en regardant le bocal, je ne peux pas savoir pourquoi elle est brune."
+      },
+      {
+        "name": "Ivo, qui habite plus haut sur le ruisseau",
+        "line": "J’habite plus haut. Je peux aller voir là-bas de quelle couleur est l’eau."
+      }
+    ],
+    "lehrstellenfilter": [
+      {
+        "name": "Mira, avec la roue qu’elle a réparée",
+        "line": "J’ai réparé une roue de vélo. Sur ma photo, on voit ce que je sais faire de mes mains."
+      },
+      {
+        "name": "Reto, à l’atelier de vélos",
+        "line": "Je cherche quelqu’un à former. Si je lis toutes les lettres moi-même, il me faut du temps."
+      },
+      {
+        "name": "Jess, qui prépare le formulaire",
+        "line": "Je prépare le formulaire. Si je ne pose pas de question sur une réparation, le programme risque de la manquer."
+      }
+    ],
+    "fundsache": [
+      {
+        "name": "Enya cherche ses clés",
+        "line": "Je cherche mon trousseau de clés. Grâce au porte-clés, je pourrais le reconnaître."
+      },
+      {
+        "name": "Fritz, au bureau des objets trouvés",
+        "line": "Je rends les clés. La personne qui vient les chercher doit me dire quelque chose qui n’est pas écrit sur l’affichette."
+      },
+      {
+        "name": "Romy a trouvé les clés",
+        "line": "J’ai trouvé les clés. Je peux montrer au bureau des objets trouvés l’endroit exact où elles étaient."
+      }
+    ],
+    "waldbeeren": [
+      {
+        "name": "Nils, avec son gobelet",
+        "line": "J’ai apporté un gobelet. J’aimerais cueillir des baies avec les autres enfants pour le goûter."
+      },
+      {
+        "name": "Fina arrive l’après-midi",
+        "line": "Je ne passe près du buisson que l’après-midi. Moi aussi, j’aimerais bien trouver quelques baies."
+      },
+      {
+        "name": "Theo observe les oiseaux",
+        "line": "Je regarde les oiseaux. Parfois, ils se posent ici sur le buisson et picorent des baies."
+      }
+    ],
+    "museumssprachen": [
+      {
+        "name": "Leonie, devant la valise",
+        "line": "Je commence seulement à apprendre la langue du panneau. Dans ma langue, je pourrais comprendre l’histoire de la valise."
+      },
+      {
+        "name": "Luis, au micro",
+        "line": "J’enregistre les histoires. Pour la même histoire en deux langues, je fais deux enregistrements."
+      },
+      {
+        "name": "Emma, devant l’objet suivant",
+        "line": "J’ai écouté l’histoire de la valise. Maintenant, j’aimerais aussi apprendre quelque chose sur les autres objets."
+      }
+    ],
+    "petition": [
+      {
+        "name": "Cleo, avec son plan",
+        "line": "Sur notre plan, j’aimerais montrer au conseil le coin où le chemin de l’école est dangereux."
+      },
+      {
+        "name": "Flurin, au bout de la file",
+        "line": "Avec mon groupe, j’ai aussi apporté une lettre. Nous attendons encore de pouvoir prendre la parole."
+      },
+      {
+        "name": "Anna anime la réunion",
+        "line": "Je surveille l’heure. J’aimerais pouvoir dire à chaque groupe s’il passera encore aujourd’hui."
+      }
+    ],
+    "schaufensterlicht": [
+      {
+        "name": "Lara, sur le chemin du retour",
+        "line": "Le soir, je passe devant le magasin. J’aime bien regarder les animaux bricolés dans la vitrine."
+      },
+      {
+        "name": "Dora, dans la chambre d’en face",
+        "line": "Depuis mon lit, je vois la vitrine éclairée. Pour m’endormir, j’aimerais qu’il fasse plus sombre."
+      },
+      {
+        "name": "Timo décore la vitrine",
+        "line": "Je place les animaux dans la vitrine. Je peux regarder où tombe la lumière de ma lampe."
+      }
+    ],
+    "elektrosammlung": [
+      {
+        "name": "Lena, avec son grille-pain",
+        "line": "J’arrive à peine à porter le vieux grille-pain jusqu’en haut de la colline. Vivement que le camion arrive."
+      },
+      {
+        "name": "Nico, au volant",
+        "line": "Je fais la même tournée, qu’il y ait seulement un grille-pain à l’arrière ou d’autres appareils en plus."
+      },
+      {
+        "name": "Vera, au point de collecte",
+        "line": "Je réceptionne les appareils. Quand il en arrive beaucoup en même temps, je dois leur faire de la place à l’avance."
+      }
+    ],
+    "buecherfrist": [
+      {
+        "name": "Mila, au dernier chapitre",
+        "line": "J’ai presque fini la BD. J’aimerais encore lire comment l’histoire se termine."
+      },
+      {
+        "name": "Noa, avant son voyage en train",
+        "line": "J’attends la BD. Je l’ai choisie parce que j’aimerais lire quelque chose dans le train."
+      },
+      {
+        "name": "Sara, au guichet de la bibliothèque",
+        "line": "Je prête les livres. Noa me demande quel jour la BD sera vraiment là."
+      }
+    ],
+    "vorratsregal": [
+      {
+        "name": "Milo remplit l’étagère",
+        "line": "Je pose le riz sur l’étagère. La dernière fois, c’est le paquet avec la date la plus proche qui est resté."
+      },
+      {
+        "name": "Evi cuisinera la semaine prochaine",
+        "line": "Je ne cuisinerai le riz que la semaine prochaine. J’aimerais voir les dates sur les deux paquets."
+      },
+      {
+        "name": "Oli cuisine aujourd’hui",
+        "line": "Aujourd’hui, je fais du riz pour mes voisins. Je peux utiliser tout un paquet tout de suite."
+      }
+    ],
+    "veloplatz": [
+      {
+        "name": "Fiona prépare son voyage",
+        "line": "J’ai besoin de mon vélo après le trajet en train. Avant de partir, j’aimerais savoir si un crochet est libre."
+      },
+      {
+        "name": "Silvan, à la gare",
+        "line": "Je sais seulement depuis aujourd’hui que je peux venir. Maintenant, je suis là avec mon vélo."
+      },
+      {
+        "name": "Pia, dans l’équipe du train",
+        "line": "J’aide les gens à monter. Parfois, un crochet a l’air libre alors que quelqu’un l’a déjà réservé."
+      }
+    ],
+    "schulausflug": [
+      {
+        "name": "Alma, du musée du village",
+        "line": "J’aime montrer nos tissus à la classe. La classe peut déjà réserver cette sortie."
+      },
+      {
+        "name": "Ella, la tisserande",
+        "line": "Je peux montrer aux enfants comment les fils deviennent du tissu. Mon métier à tisser est dans le musée plus éloigné."
+      },
+      {
+        "name": "Max, de la classe",
+        "line": "Je me réjouis de la sortie. J’aimerais savoir bientôt où nous allons ensemble."
+      }
+    ],
+    "strassenname": [
+      {
+        "name": "Ari, avec la vieille carte",
+        "line": "J’ai trouvé l’ancien pré sur cette carte. J’aimerais voir son nom sur le nouveau panneau."
+      },
+      {
+        "name": "Pina, avec la lettre",
+        "line": "J’ai lu des choses sur la sage-femme. J’aimerais raconter aux autres comment elle a aidé les familles d’ici."
+      },
+      {
+        "name": "Joël distribue le courrier",
+        "line": "Je vais bientôt distribuer les lettres dans cette ruelle. Je dois pouvoir reconnaître son nom parmi les autres."
+      }
+    ],
+    "offener-tisch": [
+      {
+        "name": "Lino vient pour la première fois",
+        "line": "Ici, je ne connais que la personne qui est venue avec moi. J’aimerais bien m’asseoir à côté d’elle."
+      },
+      {
+        "name": "Julia, à la table de la soupe",
+        "line": "Je mange souvent ici. Aujourd’hui, j’aimerais rencontrer quelqu’un, et la chaise à côté de moi est libre."
+      },
+      {
+        "name": "Robin, avec la marmite de soupe",
+        "line": "Je sers la soupe. Je peux déplacer une chaise si les gens préfèrent s’asseoir autrement."
+      }
+    ]
+  },
+  "it": {
+    "pausenplatz": [
+      {
+        "name": "Mia, al canestro",
+        "line": "Vengo a giocare solo dopo cena. Per una partita intera mi serve ancora un po’ di tempo."
+      },
+      {
+        "name": "Leo, a letto",
+        "line": "Sento il pallone dalla mia finestra aperta, proprio quando voglio addormentarmi."
+      },
+      {
+        "name": "Sam, con la chiave del cancello",
+        "line": "Io chiudo il campetto. I bambini mi chiedono già quando arrivano quanto tempo possono giocare."
+      }
+    ],
+    "stimmrecht16": [
+      {
+        "name": "Nina, che compie gli anni domani",
+        "line": "Ho parlato della votazione con mia sorella. Mi manca solo un giorno per poter votare anch’io."
+      },
+      {
+        "name": "Kim, al primo voto",
+        "line": "Oggi voto per la prima volta. Sulla scheda c’è una parola che ancora non capisco."
+      },
+      {
+        "name": "Ruth, al seggio",
+        "line": "Controllo chi può votare oggi. Sul mio elenco vedo quando sono nate le persone."
+      }
+    ],
+    "bussen": [
+      {
+        "name": "Jo, che guadagna meno",
+        "line": "Io guadagno meno. Se devo dare cento franchi, poi mi mancano per fare la spesa."
+      },
+      {
+        "name": "Toni, che guadagna di più",
+        "line": "Io guadagno quattro volte tanto. Anch’io ho rotto la bici di qualcun altro."
+      },
+      {
+        "name": "Alex, con la bici rotta",
+        "line": "Mi serve la bici per andare a scuola. È ancora rotta."
+      }
+    ],
+    "versammlung": [
+      {
+        "name": "Nora, con il cartello",
+        "line": "Voglio mostrare dove la strada per la scuola è pericolosa. Al mercato tanta gente vede il mio cartello."
+      },
+      {
+        "name": "Bruno, al banco della verdura",
+        "line": "Stamattina presto ho portato le carote. La gente deve poter arrivare fino alla mia bancarella."
+      },
+      {
+        "name": "Alva, con il passeggino",
+        "line": "Voglio leggere il cartello e comprare la verdura. Per questo il mio passeggino deve passare tra la gente."
+      }
+    ],
+    "teamfoto": [
+      {
+        "name": "Lea, nella foto di squadra",
+        "line": "Mi piace guardare la foto con la squadra. Non voglio vedere la mia faccia su internet."
+      },
+      {
+        "name": "Elin, del giornalino della società",
+        "line": "Voglio far vedere alle famiglie com’è andato il torneo. Potrei anche scrivere della nostra ultima partita."
+      },
+      {
+        "name": "Luca, con la macchina fotografica",
+        "line": "Io faccio le foto. Prima di scattare, voglio sapere chi vedrà la foto dopo."
+      }
+    ],
+    "haltestelle": [
+      {
+        "name": "Mara, alla stazione",
+        "line": "Vado al lavoro in sedia a rotelle. Quando arriva il treno, devo salire subito sul bus."
+      },
+      {
+        "name": "Nino, in cammino verso l’ospedale",
+        "line": "Mi serve la fermata dell’ospedale. Con il mio deambulatore la fermata senza gradino è troppo lontana."
+      },
+      {
+        "name": "Dani, che abita nel quartiere",
+        "line": "Abito vicino alla fermata. Per salire sul bus senza scalini devo andare molto più lontano."
+      }
+    ],
+    "ferienjob": [
+      {
+        "name": "Noa, al negozio di frutta",
+        "line": "Metto via i soldi per una bici. Ho già messo in ordine tante mele e ora vorrei riposarmi."
+      },
+      {
+        "name": "Eva, che gestisce il negozio",
+        "line": "Vedo ancora cassette piene nel corridoio. Posso organizzare il lavoro di domani in un altro modo."
+      },
+      {
+        "name": "Jan, un amico di Noa",
+        "line": "Oggi mi piacerebbe ancora giocare con Noa. Non so quando Noa finisce."
+      }
+    ],
+    "einbuergerung": [
+      {
+        "name": "Elia, con la lettera del Comune",
+        "line": "Adesso so perché il Comune ha detto di no. Non voglio che i miei vicini leggano la mia lettera."
+      },
+      {
+        "name": "Paul, che abita in paese",
+        "line": "Vorrei sapere se il Comune fa le stesse domande a tutti."
+      },
+      {
+        "name": "Rita, in municipio",
+        "line": "Sono io che scrivo le lettere. Anche senza nomi, in paese qualcuno potrebbe riconoscere una famiglia dalla sua storia."
+      }
+    ],
+    "restwasser": [
+      {
+        "name": "Liv, vicino ai pesci",
+        "line": "Guardo i pesci. Quando c’è poca acqua, non riescono più a passare da una pozza profonda all’altra."
+      },
+      {
+        "name": "Ida, alla centrale",
+        "line": "Lavoro alla centrale elettrica. Con l’acqua che passa nella nostra ruota facciamo corrente."
+      },
+      {
+        "name": "Ben, con l’asta per misurare l’acqua",
+        "line": "Misuro quanta acqua resta nel ruscello. Dopo un’estate secca può essere diverso da oggi."
+      }
+    ],
+    "quartierbudget": [
+      {
+        "name": "Luz, sulla panchina al sole",
+        "line": "Mi piace sedermi in piazza con gli amici. D’estate la panchina scotta troppo per me."
+      },
+      {
+        "name": "Remo, al banco da lavoro",
+        "line": "So aggiustare le sedie. Con degli attrezzi nel quartiere potrei aiutare anche altri ad aggiustare le loro cose."
+      },
+      {
+        "name": "Bea, che tiene la cassa del quartiere",
+        "line": "Conto i nostri soldi. Quello che spendo per il tendone parasole non mi resta più per gli attrezzi."
+      }
+    ],
+    "wasserqualitaet": [
+      {
+        "name": "Elio, sul ponte",
+        "line": "Vedo l’acqua marrone e vorrei sapere cosa ha già scoperto il Comune."
+      },
+      {
+        "name": "Sina, con il vasetto per il campione",
+        "line": "Vedo che l’acqua è torbida. Guardando solo il vasetto non posso sapere perché è marrone."
+      },
+      {
+        "name": "Ivo, che abita più a monte",
+        "line": "Abito più a monte. Lì posso andare a vedere di che colore è l’acqua."
+      }
+    ],
+    "lehrstellenfilter": [
+      {
+        "name": "Mira, con la ruota che ha riparato",
+        "line": "Ho aggiustato una ruota della bici. Nella mia foto si vede cosa so fare con le mani."
+      },
+      {
+        "name": "Reto, dell’officina di biciclette",
+        "line": "Cerco qualcuno da formare come apprendista. Se leggo io tutte le lettere, mi ci vuole tempo."
+      },
+      {
+        "name": "Jess, che prepara il modulo",
+        "line": "Preparo il modulo. Se non chiedo quali riparazioni hai fatto, il programma rischia di non vederle."
+      }
+    ],
+    "fundsache": [
+      {
+        "name": "Enya cerca le sue chiavi",
+        "line": "Sto cercando il mio mazzo di chiavi. Dal portachiavi potrei riconoscerlo."
+      },
+      {
+        "name": "Fritz, all’ufficio oggetti smarriti",
+        "line": "Io restituisco le chiavi. Chi viene a prenderle deve dirmi qualcosa che non c’è scritto sul foglietto."
+      },
+      {
+        "name": "Romy ha trovato le chiavi",
+        "line": "Ho trovato io le chiavi. Mi ricordo ancora dov’erano e posso dirlo all’ufficio oggetti smarriti."
+      }
+    ],
+    "waldbeeren": [
+      {
+        "name": "Nils, con il bicchiere",
+        "line": "Ho portato un bicchierino. Voglio raccogliere le bacche per la merenda con gli altri bambini."
+      },
+      {
+        "name": "Fina arriva nel pomeriggio",
+        "line": "Passo vicino al cespuglio solo nel pomeriggio. Anche a me piacerebbe trovare qualche bacca."
+      },
+      {
+        "name": "Theo osserva gli uccelli",
+        "line": "Io guardo gli uccelli. A volte si posano qui sul cespuglio e beccano le bacche."
+      }
+    ],
+    "museumssprachen": [
+      {
+        "name": "Leonie, davanti alla valigia",
+        "line": "Sto ancora imparando la lingua del cartello. Nella mia lingua potrei capire la storia della valigia."
+      },
+      {
+        "name": "Luis, al microfono",
+        "line": "Io registro le storie. Per la stessa storia in due lingue faccio due registrazioni."
+      },
+      {
+        "name": "Emma, davanti all’oggetto successivo",
+        "line": "Ho sentito la storia della valigia. Adesso vorrei sapere qualcosa anche sulle altre cose."
+      }
+    ],
+    "petition": [
+      {
+        "name": "Cleo, con la piantina",
+        "line": "Voglio mostrare al Consiglio comunale, sulla nostra piantina, a quale angolo la strada per la scuola è pericolosa."
+      },
+      {
+        "name": "Flurin, in fondo alla fila",
+        "line": "Anch’io ho portato una lettera con il mio gruppo. Aspettiamo ancora che ci diano la parola."
+      },
+      {
+        "name": "Anna guida l’incontro",
+        "line": "Io tengo d’occhio il tempo. Voglio poter dire a ogni gruppo se oggi riesce ancora a parlare."
+      }
+    ],
+    "schaufensterlicht": [
+      {
+        "name": "Lara, sulla via di casa",
+        "line": "La sera passo davanti al negozio. Mi piace guardare gli animaletti fatti a mano in vetrina."
+      },
+      {
+        "name": "Dora, nella camera di fronte",
+        "line": "Dal mio letto vedo la vetrina illuminata. Per addormentarmi la vorrei più buia."
+      },
+      {
+        "name": "Timo prepara la vetrina",
+        "line": "Io metto gli animaletti in vetrina. Posso guardare dove va a finire la luce della mia lampada."
+      }
+    ],
+    "elektrosammlung": [
+      {
+        "name": "Lena, con il tostapane",
+        "line": "Faccio fatica a portare il vecchio tostapane su per la collina. Non vedo l’ora che arrivi il furgone."
+      },
+      {
+        "name": "Nico, alla guida",
+        "line": "Io faccio sempre lo stesso giro, che dietro ci sia solo un tostapane o anche altri apparecchi."
+      },
+      {
+        "name": "Vera, al punto di raccolta",
+        "line": "Io prendo in consegna gli apparecchi. Se ne arrivano tanti tutti insieme, prima devo fare spazio."
+      }
+    ],
+    "buecherfrist": [
+      {
+        "name": "Mila, all’ultimo capitolo",
+        "line": "Ho quasi finito il fumetto. Voglio ancora leggere come va a finire la storia."
+      },
+      {
+        "name": "Noa, prima del viaggio in treno",
+        "line": "Aspetto il fumetto. L’ho scelto perché in treno voglio leggere qualcosa."
+      },
+      {
+        "name": "Sara, al banco della biblioteca",
+        "line": "Io presto i libri. Noa mi chiede in che giorno il fumetto ci sarà davvero."
+      }
+    ],
+    "vorratsregal": [
+      {
+        "name": "Milo sistema lo scaffale",
+        "line": "Metto il riso sullo scaffale. L’ultima volta è avanzato il pacco con la data più vicina."
+      },
+      {
+        "name": "Evi cucinerà la settimana prossima",
+        "line": "Cucino il riso solo la settimana prossima. Vorrei vedere le date su tutti e due i pacchi."
+      },
+      {
+        "name": "Oli cucina oggi",
+        "line": "Oggi faccio il riso per i miei vicini. Posso usare subito un pacco intero."
+      }
+    ],
+    "veloplatz": [
+      {
+        "name": "Fiona organizza il viaggio",
+        "line": "Dopo il viaggio in treno mi serve la mia bici. Prima di partire vorrei sapere se c’è un gancio libero."
+      },
+      {
+        "name": "Silvan, in stazione",
+        "line": "Solo oggi so che posso venire anch’io. Adesso sono qui con la mia bici."
+      },
+      {
+        "name": "Pia, del personale del treno",
+        "line": "Aiuto la gente a salire. A volte un gancio sembra libero, ma qualcuno l’ha già prenotato."
+      }
+    ],
+    "schulausflug": [
+      {
+        "name": "Alma, del museo del paese",
+        "line": "Mostro volentieri le nostre stoffe ai bambini. La classe può prenotare la visita già oggi."
+      },
+      {
+        "name": "Ella, la tessitrice",
+        "line": "Posso far vedere ai bambini come dai fili nasce la stoffa. Il mio telaio è nel museo più lontano."
+      },
+      {
+        "name": "Max, della classe",
+        "line": "Non vedo l’ora di fare la gita. Vorrei sapere presto dove andiamo insieme."
+      }
+    ],
+    "strassenname": [
+      {
+        "name": "Ari, con la vecchia cartina",
+        "line": "Ho trovato il vecchio prato su questa cartina. Mi piacerebbe vedere il suo nome sul nuovo cartello."
+      },
+      {
+        "name": "Pina, con la lettera",
+        "line": "Ho letto della levatrice. Voglio raccontare agli altri come ha aiutato le famiglie di qui."
+      },
+      {
+        "name": "Joël consegna la posta",
+        "line": "Presto porterò le lettere in questo vicolo. Devo poter distinguere il suo nome da quelli degli altri."
+      }
+    ],
+    "offener-tisch": [
+      {
+        "name": "Lino viene per la prima volta",
+        "line": "Qui conosco solo la persona che mi ha accompagnato. Mi piacerebbe sedermi accanto a lei."
+      },
+      {
+        "name": "Julia, al tavolo della zuppa",
+        "line": "Mangio spesso qui. Oggi vorrei conoscere qualcuno e ho una sedia libera accanto a me."
+      },
+      {
+        "name": "Robin, con la pentola della zuppa",
+        "line": "Servo la minestra. Posso spostare una sedia se gli ospiti preferiscono sedersi in un altro modo."
+      }
+    ]
+  },
+  "rm": {
+    "pausenplatz": [
+      {
+        "name": "Mia sper il chanaster",
+        "line": "Jau vegn a giugar pir suenter la tschaina. Per in gieu entir dovr jau anc in pau temp."
+      },
+      {
+        "name": "Leo en letg",
+        "line": "Jau aud la balla tras mia fanestra averta, gist cura che jau vi m’endurmentar."
+      },
+      {
+        "name": "Sam cun la clav dal plaz",
+        "line": "Jau serr la plazza. Gia cura ch’els arrivan ma dumondan ils uffants quant ditg ch’els dastgan giugar."
+      }
+    ],
+    "stimmrecht16": [
+      {
+        "name": "Nina, che ha damaun anniversari",
+        "line": "Jau hai discurrì cun mia sora davart la votaziun. Ma manca mo in di, fin che jau dastg votar."
+      },
+      {
+        "name": "Kim votescha per l’emprima giada",
+        "line": "Oz votescha jau per l’emprima giada. In pled sin il cedel da votar na chapesch jau anc betg."
+      },
+      {
+        "name": "Ruth a la maisa da votaziun",
+        "line": "Jau guard tgi che dastga votar oz. Sin mia glista ves jau cura che la glieud è naschida."
+      }
+    ],
+    "bussen": [
+      {
+        "name": "Jo cun la paja pli pitschna",
+        "line": "Jau gudogn damain. Sche jau dun giu tschient francs, ma mancan quels daners per far las cumpras."
+      },
+      {
+        "name": "Toni cun la paja pli gronda",
+        "line": "Jau gudogn quatter giadas uschè bler. Er jau hai rut il velo d’insatgi auter."
+      },
+      {
+        "name": "Alex cun il velo rut",
+        "line": "Jau dovr mes velo per ir a scola. El è anc adina rut."
+      }
+    ],
+    "versammlung": [
+      {
+        "name": "Nora cun il placat",
+        "line": "Jau vuless mussar nua che la via da scola è privlusa. Sin il martgà vesan bleras persunas mia tabla."
+      },
+      {
+        "name": "Bruno al stan da verdura",
+        "line": "Jau hai purtà oz marvegl las carottas. La glieud duai pudair vegnir fin tar mes stand."
+      },
+      {
+        "name": "Alva cun la charrotscha d’uffants",
+        "line": "Jau vuless leger la tabla e cumprar verdura. Per quai sto mia charrotscha pudair passar tranter la glieud."
+      }
+    ],
+    "teamfoto": [
+      {
+        "name": "Lea sin la foto da squadra",
+        "line": "Jau guard gugent il maletg cun la squadra. En l’internet na vuless jau betg vesair mia fatscha."
+      },
+      {
+        "name": "Elin da la gasetta da la societad",
+        "line": "Jau vuless mussar a las famiglias co ch’il turnier è stà. Jau pudess er scriver davart noss ultim gieu."
+      },
+      {
+        "name": "Luca cun l’apparat da fotografar",
+        "line": "Jau fatsch las fotos. Avant che smatgar sin il buttun vuless jau savair tgi che vesa pli tard la foto."
+      }
+    ],
+    "haltestelle": [
+      {
+        "name": "Mara a la staziun",
+        "line": "Jau vom cun la sutga a rodas a la lavur. Cura ch’il tren arriva, stoss jau ir dalunga en il bus."
+      },
+      {
+        "name": "Nino sin via a l’ospital",
+        "line": "Jau dovr la fermada sper l’ospital. Cun mes rollator èsi memia lunsch da la fermada senza stgalim."
+      },
+      {
+        "name": "Dani dal quartier",
+        "line": "Jau abit sper la fermada. Per pudair entrar en il bus senza stgalim stoss jau ir bler pli lunsch."
+      }
+    ],
+    "ferienjob": [
+      {
+        "name": "Noa en la butia da fritga",
+        "line": "Jau spargn per in velo. Oz hai jau gia zavrà tanta maila che jau vuless far ina pausa."
+      },
+      {
+        "name": "Eva, la scheffa da la butia",
+        "line": "Jau ves anc chaschas plainas en il corridor. Jau poss repartir auter la lavur per damaun."
+      },
+      {
+        "name": "Jan, l’ami da Noa",
+        "line": "Jau giugass gugent anc oz cun Noa. Jau na sai betg cura che Noa ha finì."
+      }
+    ],
+    "einbuergerung": [
+      {
+        "name": "Elia cun la brev da la vischnanca",
+        "line": "Ussa sai jau pertge che la vischnanca ha ditg na. Mes vischins na duain betg leger mia brev."
+      },
+      {
+        "name": "Paul dal vitg",
+        "line": "Jau vuless savair, sche la vischnanca fa las medemas dumondas a tut las persunas."
+      },
+      {
+        "name": "Rita en il biro communal",
+        "line": "Jau scriv las brevs. Era senza nums pudess insatgi en il vitg renconuscher ina famiglia vi da sia istorgia."
+      }
+    ],
+    "restwasser": [
+      {
+        "name": "Liv sper ils peschs",
+        "line": "Jau guard ils peschs. Cun pauc aua na pon els betg pli nudar d’ina foppa profunda a l’autra."
+      },
+      {
+        "name": "Ida en l’ovra electrica",
+        "line": "Jau lavur en l’ovra electrica. Cun l’aua che passa tras nossa roda producin nus current."
+      },
+      {
+        "name": "Ben cun il bastun da mesirar",
+        "line": "Jau mesir quanta aua che resta en l’ual. Suenter ina stad sitga po quai esser auter ch’oz."
+      }
+    ],
+    "quartierbudget": [
+      {
+        "name": "Luz sin il banc al sulegl",
+        "line": "Jau sun gugent cun amis sin la plazza. Da stad daventa il banc memia chaud per mai."
+      },
+      {
+        "name": "Remo a la maisa da lavur",
+        "line": "Jau sai reparar sutgas. Cun utensils en il quartier pudess jau gidar era auters a reparar."
+      },
+      {
+        "name": "Bea a la cassa dal quartier",
+        "line": "Jau dumbr noss daners. Ils daners ch’jau dovr per il tetg mancan lura per ils utensils."
+      }
+    ],
+    "wasserqualitaet": [
+      {
+        "name": "Elio sin la punt",
+        "line": "Jau ves aua brina e vuless savair tge che la vischnanca ha gia scuvert."
+      },
+      {
+        "name": "Sina cun il magiel per la prova",
+        "line": "Jau ves che l’aua è tuorbla. Pertge ch’ella è brina, na poss jau betg vesair mo vi dal magiel."
+      },
+      {
+        "name": "Ivo, che abita pli ensi sper l’ual",
+        "line": "Jau abit pli ensi. Jau poss guardar là tge colur che l’aua ha."
+      }
+    ],
+    "lehrstellenfilter": [
+      {
+        "name": "Mira cun la roda ch’ella ha reparà",
+        "line": "Jau hai reparà ina roda da velo. Sin mia foto vesa ins tge che jau sai far cun mes mauns."
+      },
+      {
+        "name": "Reto da l’ufficina da velos",
+        "line": "Jau tschertg insatgi che jau poss instruir. Jau dovr temp, sche jau leg sez tut las brevs."
+      },
+      {
+        "name": "Jess, che fa il formular",
+        "line": "Jau fatsch il formular. Quai che jau na dumond betg là, po il program surveser facilmain."
+      }
+    ],
+    "fundsache": [
+      {
+        "name": "Enya tschertga sias clavs",
+        "line": "Jau tschertg mes mazzet da clavs. Vi da la pendaglia pudess jau renconuscher mes mazzet."
+      },
+      {
+        "name": "Fritz en il biro d’objects chattads",
+        "line": "Jau dun enavos las clavs. Tgi che las vegn a prender duai descriver insatge che na stat betg sin il cedel."
+      },
+      {
+        "name": "Romy ha chattà las clavs",
+        "line": "Jau hai chattà las clavs. Jau sai anc nua ch’ellas eran e poss dir quai al biro d’objects chattads."
+      }
+    ],
+    "waldbeeren": [
+      {
+        "name": "Nils cun il bitger",
+        "line": "Jau hai purtà cun mai in bitger. Jau vuless cleger baccas per la marenda cun ils auters uffants."
+      },
+      {
+        "name": "Fina arriva il suentermezdi",
+        "line": "Jau pass sper la chaglia pir il suentermezdi. Jau vuless er chattar in pèr baccas."
+      },
+      {
+        "name": "Theo observa ils utschels",
+        "line": "Jau guard tar ils utschels. Mintgatant vegnan els qua sin la chaglia e pitgan baccas."
+      }
+    ],
+    "museumssprachen": [
+      {
+        "name": "Leonie davant la valischa",
+        "line": "Jau emprend pir la lingua sin la tavla. En mia lingua pudess jau chapir l’istorgia da la valischa."
+      },
+      {
+        "name": "Luis al microfon",
+        "line": "Jau registresch las istorgias. Per la medema istorgia en duas linguas fatsch jau duas registraziuns."
+      },
+      {
+        "name": "Emma sper il proxim object",
+        "line": "Jau hai udì l’istorgia da la valischa. Ussa vuless jau er savair insatge davart las autras chaussas."
+      }
+    ],
+    "petition": [
+      {
+        "name": "Cleo cun il plan",
+        "line": "Jau vuless mussar al cussegl sin noss plan, tar tge cantun che la via da scola è privlusa."
+      },
+      {
+        "name": "Flurin davos en la retscha",
+        "line": "Jau hai er purtà ina brev cun mia gruppa. Nus spetgain anc fin che nus dastgain dir insatge."
+      },
+      {
+        "name": "Anna maina la radunanza",
+        "line": "Jau fatsch attenziun al temp. Jau vuless pudair dir a mintga gruppa, sch’ella vegn anc a pled oz."
+      }
+    ],
+    "schaufensterlicht": [
+      {
+        "name": "Lara sin via a chasa",
+        "line": "Jau pass la saira sper il negozi. Jau guard gugent ils animals fatgs a maun en la vaidrina."
+      },
+      {
+        "name": "Dora en la stanza da l’autra vart",
+        "line": "Jau ves la vaidrina clera da mes letg. Per m’endurmentar l’avess jau gugent pli stgira."
+      },
+      {
+        "name": "Timo endrezza la vaidrina",
+        "line": "Jau met ils animals en la vaidrina. Jau poss guardar nua che la glisch da mia lampa croda."
+      }
+    ],
+    "elektrosammlung": [
+      {
+        "name": "Lena cun il tostader",
+        "line": "Jau hai fadia da purtar il tostader sur la collina. Jau sper ch’il char vegnia bainbaud."
+      },
+      {
+        "name": "Nico al volant",
+        "line": "Jau fatsch il medem gir, schebain i ha davos mo in tostader u schebain auters apparats van cun."
+      },
+      {
+        "name": "Vera al post da rimnada",
+        "line": "Jau prend encunter ils apparats. Sch’i vegnan blers ensemen, stoss jau far plaz ordavant."
+      }
+    ],
+    "buecherfrist": [
+      {
+        "name": "Mila tar l’ultim chapitel",
+        "line": "Jau hai bunamain finì il comic. Jau vuless anc leger co che l’istorgia va a fin."
+      },
+      {
+        "name": "Noa avant il viadi cun il tren",
+        "line": "Jau spetg il comic. Jau al hai tschernì perquai che jau vuless leger insatge en il tren."
+      },
+      {
+        "name": "Sara al spurtegl da la biblioteca",
+        "line": "Jau emprest ils cudeschs. Noa ma dumonda tge di ch’il comic vegn propi ad esser qua."
+      }
+    ],
+    "vorratsregal": [
+      {
+        "name": "Milo metta il ris en la curuna",
+        "line": "Jau met il ris en la scaffa. L’ultima giada è il pachet cun la data pli baud restà anavos."
+      },
+      {
+        "name": "Evi cuschina l’emna proxima",
+        "line": "Jau cuschin il ris pir l’emna proxima. Jau vuless vesair las datas sin omadus pachets."
+      },
+      {
+        "name": "Oli cuschina oz",
+        "line": "Jau fatsch oz ris per mes vischins. Jau poss consumar dalunga in pachet entir."
+      }
+    ],
+    "veloplatz": [
+      {
+        "name": "Fiona planisescha ses viadi",
+        "line": "Jau dovr mes velo suenter il viadi cun il tren. Jau vuless savair avant che partir sch’i dat in crutsch liber."
+      },
+      {
+        "name": "Silvan a la staziun",
+        "line": "Jau sai pir oz che jau poss vegnir cun. Ussa sun jau qua cun mes velo."
+      },
+      {
+        "name": "Pia da l’equipa dal tren",
+        "line": "Jau gid a muntar en il tren. Mintgatant para in crutsch liber, schebain che insatgi l’ha gia reservà."
+      }
+    ],
+    "schulausflug": [
+      {
+        "name": "Alma dal museum dal vitg",
+        "line": "Jau mussel gugent a la classa nossas stoffas. Questa excursiun po la classa gia reservar ussa."
+      },
+      {
+        "name": "Ella, la tessadra",
+        "line": "Jau poss mussar als uffants co che stoffa vegn fatga da fils. Mes taler stat en in museum pli lontan."
+      },
+      {
+        "name": "Max da la classa",
+        "line": "Jau m’allegr da l’excursiun. Jau vuless savair bainbaud nua che nus giain ensemen."
+      }
+    ],
+    "strassenname": [
+      {
+        "name": "Ari cun la charta veglia",
+        "line": "Jau hai chattà il prà vegl sin questa charta. Jau vuless vesair ses num sin la tavla nova."
+      },
+      {
+        "name": "Pina cun la brev",
+        "line": "Jau hai legì da la spendrera. Jau vuless raquintar ad auters co ch’ella ha gidà las famiglias qua."
+      },
+      {
+        "name": "Joël reparta la posta",
+        "line": "Jau port bainbaud brevs en questa vietta. Jau stoss pudair distinguer ses num dals auters."
+      }
+    ],
+    "offener-tisch": [
+      {
+        "name": "Lino è qua per l’emprima giada",
+        "line": "Jau enconusch qua mo la persuna che m’ha accumpagnà. Jau sesess gugent sper ella."
+      },
+      {
+        "name": "Julia a la maisa da suppa",
+        "line": "Jau vegn savens qua a mangiar. Oz vuless jau emprender d’enconuscher insatgi e sper mai è ina sutga libra."
+      },
+      {
+        "name": "Robin cun l’olla da suppa",
+        "line": "Jau distribuesch la suppa. Jau poss spustar ina sutga sch’ils giasts vulessan seser autramain."
+      }
+    ]
+  },
+  "en": {
+    "pausenplatz": [
+      {
+        "name": "Mia at the basketball hoop",
+        "line": "I only come to play after dinner. I still need a bit more time for a whole game."
+      },
+      {
+        "name": "Leo in bed",
+        "line": "I can hear the ball through my open window, just when I want to fall asleep."
+      },
+      {
+        "name": "Sam, who locks the gate",
+        "line": "I lock up the playground. The children ask me as soon as they arrive how long they can play."
+      }
+    ],
+    "stimmrecht16": [
+      {
+        "name": "Nina, whose birthday is tomorrow",
+        "line": "I talked about the vote with my sister. I am just one day too young to vote."
+      },
+      {
+        "name": "Kim, a first-time voter",
+        "line": "I’m voting for the first time today. There’s one word on the voting slip I don’t understand yet."
+      },
+      {
+        "name": "Ruth at the polling station",
+        "line": "I check who can vote today. My list shows when each person was born."
+      }
+    ],
+    "bussen": [
+      {
+        "name": "Jo, who earns less",
+        "line": "I earn less. If I pay a hundred francs, I don’t have that money when I go shopping."
+      },
+      {
+        "name": "Toni, who earns more",
+        "line": "I earn four times as much. I broke someone else’s bike too."
+      },
+      {
+        "name": "Alex, whose bike is broken",
+        "line": "I need my bike to get to school. It is still broken."
+      }
+    ],
+    "versammlung": [
+      {
+        "name": "Nora with the sign",
+        "line": "I want to show people the dangerous corner on our way to school. At the market they’ll see my sign."
+      },
+      {
+        "name": "Bruno at the vegetable stall",
+        "line": "I brought the carrots early this morning. People need to be able to get to my stall."
+      },
+      {
+        "name": "Alva with the pushchair",
+        "line": "I want to read the sign and buy vegetables. For that my pushchair has to fit between the people."
+      }
+    ],
+    "teamfoto": [
+      {
+        "name": "Lea in the team photo",
+        "line": "I like looking at the picture with the team. I don’t want to see my face on the internet."
+      },
+      {
+        "name": "Elin from the club newsletter",
+        "line": "I want to show the families what the tournament was like. I could also write about our last match."
+      },
+      {
+        "name": "Luca with the camera",
+        "line": "I take the photos. Before I press the button, I want to know who is going to see the picture later."
+      }
+    ],
+    "haltestelle": [
+      {
+        "name": "Mara at the station",
+        "line": "I go to work in a wheelchair. When the train arrives, I have to get on the bus straight away."
+      },
+      {
+        "name": "Nino on the way to hospital",
+        "line": "I need the hospital stop. The step-free stop is too far for me to walk with my frame."
+      },
+      {
+        "name": "Dani, who lives in the neighbourhood",
+        "line": "I live beside the bus stop. The nearest place I can board without a step is much further away."
+      }
+    ],
+    "ferienjob": [
+      {
+        "name": "Noa at the fruit shop",
+        "line": "I’m saving up for a bike. After all the apples I’ve sorted today, I’m tired."
+      },
+      {
+        "name": "Eva, the shopkeeper",
+        "line": "I can still see full crates in the aisle. I can plan tomorrow’s work differently."
+      },
+      {
+        "name": "Jan, Noa’s friend",
+        "line": "I’d like to play with Noa later today. I don’t know when Noa will finish."
+      }
+    ],
+    "einbuergerung": [
+      {
+        "name": "Elia with the council’s letter",
+        "line": "Now I know why the municipality said no. I don’t want my neighbours to read my letter."
+      },
+      {
+        "name": "Paul, who lives in the village",
+        "line": "I’d like to know if the municipality asks everyone the same questions."
+      },
+      {
+        "name": "Rita at the council office",
+        "line": "I write the letters. Even without names, someone in the village could recognise a family from its story."
+      }
+    ],
+    "restwasser": [
+      {
+        "name": "Liv watching the fish",
+        "line": "I’m watching the fish. When there’s not much water, they can’t get from one deep pool to the next any more."
+      },
+      {
+        "name": "Ida at the power station",
+        "line": "I work at the power station. We make electricity with the water that flows through our wheel."
+      },
+      {
+        "name": "Ben with the measuring stick",
+        "line": "I measure how much water stays in the stream. After a dry summer, it can be different from today."
+      }
+    ],
+    "quartierbudget": [
+      {
+        "name": "Luz on the bench in the sun",
+        "line": "I like sitting in the square with my friends. In summer the bench gets too hot for me."
+      },
+      {
+        "name": "Remo at the workbench",
+        "line": "I can mend chairs. With tools in the neighbourhood, I could help other people mend things too."
+      },
+      {
+        "name": "Bea, who looks after the money",
+        "line": "I count our money. What I spend on the sunshade, I don’t have left for tools."
+      }
+    ],
+    "wasserqualitaet": [
+      {
+        "name": "Elio on the bridge",
+        "line": "I can see brown water and I want to know what the municipality has already found out."
+      },
+      {
+        "name": "Sina with the sample jar",
+        "line": "I can see that the water is cloudy. I can’t tell why it’s brown just by looking at the jar."
+      },
+      {
+        "name": "Ivo, who lives upstream",
+        "line": "I live further up. I can go and check what colour the water is there."
+      }
+    ],
+    "lehrstellenfilter": [
+      {
+        "name": "Mira with the wheel she fixed",
+        "line": "I mended a bike wheel. My photo shows what I can do with my hands."
+      },
+      {
+        "name": "Reto at the bike workshop",
+        "line": "I’m looking for someone to train as an apprentice. It takes me time if I read all the letters myself."
+      },
+      {
+        "name": "Jess, who designs the form",
+        "line": "I’m making the form. If I don’t ask about something there, the program can easily miss it."
+      }
+    ],
+    "fundsache": [
+      {
+        "name": "Enya, looking for her keys",
+        "line": "I’m looking for my keys. I could recognise them by the keyring."
+      },
+      {
+        "name": "Fritz at the lost property office",
+        "line": "I’m giving the keys back. The person who collects them should tell me something that isn’t written on the notice."
+      },
+      {
+        "name": "Romy, who found the keys",
+        "line": "I found the keys. I still remember where they were lying, and I can tell the lost property office."
+      }
+    ],
+    "waldbeeren": [
+      {
+        "name": "Nils with his cup",
+        "line": "I’ve brought a cup. I’d like to pick berries with the other children for our afternoon snack."
+      },
+      {
+        "name": "Fina, who comes in the afternoon",
+        "line": "I only walk past the bush in the afternoon. I’d like to find a few berries too."
+      },
+      {
+        "name": "Theo, who watches birds",
+        "line": "I watch the birds. Sometimes they land here on the bush and peck at the berries."
+      }
+    ],
+    "museumssprachen": [
+      {
+        "name": "Leonie by the suitcase",
+        "line": "I’m still learning the language on the sign. In my own language, I could understand the story of the suitcase."
+      },
+      {
+        "name": "Luis at the microphone",
+        "line": "I record the stories. For the same story in two languages, I make two recordings."
+      },
+      {
+        "name": "Emma at the next object",
+        "line": "I’ve heard the story of the suitcase. Now I’d like to find out about the other things too."
+      }
+    ],
+    "petition": [
+      {
+        "name": "Cleo with the map",
+        "line": "I want to show the council on our map which corner on the way to school is dangerous."
+      },
+      {
+        "name": "Flurin at the back of the queue",
+        "line": "My group and I have brought a letter too. We’re still waiting until we’re allowed to speak."
+      },
+      {
+        "name": "Anna, who runs the meeting",
+        "line": "I’m keeping time. Each group wants to know if they’ll get a turn today."
+      }
+    ],
+    "schaufensterlicht": [
+      {
+        "name": "Lara on the way home",
+        "line": "I walk past the shop in the evening. I like looking at the handmade animals in the window."
+      },
+      {
+        "name": "Dora in the bedroom opposite",
+        "line": "I can see the bright shop window from my bed. I’d like it darker so I can fall asleep."
+      },
+      {
+        "name": "Timo, who sets up the window display",
+        "line": "I put the animals in the window. I can check where the light from my lamp falls."
+      }
+    ],
+    "elektrosammlung": [
+      {
+        "name": "Lena with the toaster",
+        "line": "I can barely carry the old toaster over the hill. I hope the van comes soon."
+      },
+      {
+        "name": "Nico, the driver",
+        "line": "I drive the same round whether there’s just one toaster in the back or other appliances as well."
+      },
+      {
+        "name": "Vera at the collection point",
+        "line": "I take in the appliances. When lots arrive at once, I have to make room for them first."
+      }
+    ],
+    "buecherfrist": [
+      {
+        "name": "Mila on the last chapter",
+        "line": "I’ve nearly finished the comic. I still want to read how the story ends."
+      },
+      {
+        "name": "Noa, about to take the train",
+        "line": "I’m waiting for the comic. I picked it because I want something to read on the train."
+      },
+      {
+        "name": "Sara at the library desk",
+        "line": "I lend out the books. Noa asks me which day the comic will really be there."
+      }
+    ],
+    "vorratsregal": [
+      {
+        "name": "Milo, who stocks the shelf",
+        "line": "I’m putting the rice on the shelf. Last time, the packet with the earlier date was left over."
+      },
+      {
+        "name": "Evi, who’s cooking next week",
+        "line": "I’m not cooking the rice until next week. I’d like to see the dates on both packets."
+      },
+      {
+        "name": "Oli, who’s cooking today",
+        "line": "I’m making rice for my neighbours today. I can use up a whole packet straight away."
+      }
+    ],
+    "veloplatz": [
+      {
+        "name": "Fiona, planning her trip",
+        "line": "I need my bike after the train journey. I want to know if a hook is free before I set off."
+      },
+      {
+        "name": "Silvan at the station",
+        "line": "I only found out today that I can come along. Now I’m here with my bike."
+      },
+      {
+        "name": "Pia from the train crew",
+        "line": "I help people get on. Sometimes a hook looks free even though someone has already booked it."
+      }
+    ],
+    "schulausflug": [
+      {
+        "name": "Alma from the local museum",
+        "line": "I’d love to show the class our fabrics. They can book their visit here today."
+      },
+      {
+        "name": "Ella, the weaver",
+        "line": "I can show the children how thread turns into fabric. My loom is in the museum further away."
+      },
+      {
+        "name": "Max from the class",
+        "line": "I’m looking forward to the trip. I’d like to know soon where we’re going together."
+      }
+    ],
+    "strassenname": [
+      {
+        "name": "Ari with the old map",
+        "line": "I found the old meadow on this map. I’d like to see its name on the new sign."
+      },
+      {
+        "name": "Pina with the letter",
+        "line": "I’ve read about the midwife. I want to tell others how she helped the families here."
+      },
+      {
+        "name": "Joël, who delivers the post",
+        "line": "I’ll soon deliver letters here. I need to tell this lane’s name apart from the others."
+      }
+    ],
+    "offener-tisch": [
+      {
+        "name": "Lino, here for the first time",
+        "line": "I only know the person I came with. I’d like to sit next to them."
+      },
+      {
+        "name": "Julia at the soup table",
+        "line": "I often eat here. Today I’d like to meet someone new, and there’s a free chair next to me."
+      },
+      {
+        "name": "Robin with the soup pot",
+        "line": "I serve the soup. I can move a chair if the guests would rather sit differently."
+      }
+    ]
+  }
+}

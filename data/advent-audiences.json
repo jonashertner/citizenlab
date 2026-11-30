@@ -8,12 +8,12 @@
         "Jetzt Ruhe geben"
       ],
       "door_titles": [
-        "Noch ein Spiel vor dem Schlafen?",
-        "Wann soll der letzte Ball hüpfen?",
+        "Darf Mia noch eine Runde Ball spielen?",
+        "Wie lange dürfen wir abends Ball spielen?",
         "Wann soll unser Platz schliessen?",
-        "Wessen Abend bestimmt die Schliesszeit?",
+        "Wann soll auf dem Basketballplatz Ruhe sein?",
         "Wie lange darf ein Quartierplatz offen bleiben?",
-        "Was würde eine andere Schliesszeit rechtfertigen?"
+        "Wann sollte die Gemeinde die Schliesszeit ändern?"
       ]
     },
     "stimmrecht16": {
@@ -25,26 +25,26 @@
       ],
       "door_titles": [
         "Wer darf über den Garten entscheiden?",
-        "Ab wann darfst du abstimmen?",
-        "Ab welchem Geburtstag zählt die Stimme?",
-        "Wo würdest du die Altersgrenze ziehen?",
-        "Kann ein einziger Tag jemanden stimmreif machen?",
-        "Was rechtfertigt eine feste Stimmrechtsgrenze?"
+        "Ab welchem Alter soll man abstimmen dürfen?",
+        "Soll man in der Schweiz schon mit 16 abstimmen dürfen?",
+        "Ab welchem Alter soll man bei Abstimmungen des Bundes mitentscheiden?",
+        "Warum zählt beim Abstimmen der Geburtstag?",
+        "Was spricht für ein festes Mindestalter beim Abstimmen?"
       ]
     },
     "bussen": {
-      "read_aloud": "Zwei Erwachsene müssen wegen derselben Tat Geld als Strafe zahlen. Eine Person hat vier volle Geldbeutel, die andere nur einen. Soll jede gleich viele Münzen abgeben?",
+      "read_aloud": "Zwei Erwachsene haben absichtlich je ein fremdes Velo kaputt gemacht. Das Gericht sagt, dass beide zur Strafe Geld zahlen müssen. Eine Person hat vier volle Geldbeutel, die andere nur einen. Soll jede gleich viele Münzen abgeben?",
       "adult_angle": "Gleiche Schuld, ungleiche Mittel. Soll die gleiche Sanktion dasselbe Opfer verlangen? Prüfe deine Regel an gleichem Lohn, aber sehr verschiedenen Unterhaltspflichten.",
       "early_choices": [
         "Gleich viele Münzen geben",
         "Wer mehr hat, gibt mehr Münzen"
       ],
       "door_titles": [
-        "Wie viele Münzen aus jedem Beutel?",
-        "Sollen beide dieselbe Geldstrafe zahlen?",
+        "Sollen beide gleich viele Münzen abgeben?",
+        "Sollen beide zur Strafe gleich viele Franken zahlen?",
         "Soll die Geldstrafe vom Lohn abhängen?",
-        "Was macht zwei Geldstrafen gleich schwer?",
-        "Wie soll der Lohn einen Tagessatz beeinflussen?",
+        "Wann trifft eine Geldstrafe beide gleich hart?",
+        "Wie viel vom Lohn sollen beide bei gleicher Schuld als Geldstrafe zahlen?",
         "Wann belasten Geldstrafen zwei Menschen gleich?"
       ]
     },
@@ -57,10 +57,10 @@
       ],
       "door_titles": [
         "Wer bekommt Platz auf dem Markt?",
-        "Wo haben Schilder und Marktstände Platz?",
-        "Wie lange soll die Kundgebung den Platz nutzen?",
+        "Wie lange darf die Gruppe auf dem Markt ihre Schilder zeigen?",
+        "Wie lange dürfen die Jugendlichen auf dem Marktplatz demonstrieren?",
         "Wer bekommt am Markttag den Platz?",
-        "Wann taugt ein anderer Ort für einen Protest?",
+        "Wann kommt für eine Kundgebung ein anderer Platz infrage?",
         "Wer trägt die Kosten einer verlegten Kundgebung?"
       ]
     },
@@ -74,10 +74,10 @@
       "door_titles": [
         "Wer darf unser Foto sehen?",
         "Dürfen wir das Teamfoto weitergeben?",
-        "Wer soll jeder Nutzung zustimmen?",
+        "Wem darf der Verein unser Teamfoto zeigen?",
         "Wer bestimmt, wer das Teamfoto sieht?",
         "Was ändert sich mit einem öffentlichen Teamfoto?",
-        "Wie weit trägt die Zustimmung bei einer Weitergabe?"
+        "Gilt das Ja zum Teamfoto auch für seine Veröffentlichung?"
       ]
     },
     "haltestelle": {
@@ -89,11 +89,11 @@
       ],
       "door_titles": [
         "Welche Bushaltestelle bauen wir zuerst um?",
-        "Wo soll die hohe Stufe zuerst weg?",
-        "Wer wartet am längsten auf einen stufenfreien Bus?",
+        "An welcher Haltestelle soll die hohe Stufe zuerst weg?",
+        "Welche Haltestelle braucht zuerst einen Einstieg ohne Stufe?",
         "Welches Hindernis soll die Gemeinde zuerst beseitigen?",
-        "Wie ordnet man drei unzugängliche Haltestellen?",
-        "Wessen Wartezeit zählt beim barrierefreien Umbau?"
+        "Welche der drei Haltestellen soll zuerst umgebaut werden?",
+        "Wer fehlt, wenn die Gemeinde nur die heutigen Fahrgäste zählt?"
       ]
     },
     "ferienjob": {
@@ -104,32 +104,32 @@
         "Jetzt Feierabend machen"
       ],
       "door_titles": [
-        "Noch eine Kiste oder ausruhen?",
+        "Soll Noa noch eine Kiste Äpfel packen?",
         "Wann hat Noa Feierabend?",
-        "Wie lang soll eine Ferienschicht dauern?",
-        "Was ist ein fairer Arbeitstag mit vierzehn?",
-        "Wie viel Erholung soll ein Ferienjob lassen?",
-        "Wer trägt die Kosten geschützter Erholungszeit?"
+        "Wie viele Stunden soll Noa im Ferienjob arbeiten?",
+        "Wie lange soll Noa mit 14 am Tag arbeiten dürfen?",
+        "Wie viel freie Zeit soll Noa in den Ferien bleiben?",
+        "Wie frei kann Noa wählen, wenn der Lohn wichtig ist?"
       ]
     },
     "einbuergerung": {
-      "read_aloud": "Die Gemeinde sagt manchen Menschen Ja und anderen Nein. Jede Person bekommt einen Brief mit dem Grund. Andere im Dorf fragen: «Ist das fair?» Was darf die Gemeinde ihnen zeigen?",
+      "read_aloud": "Einige Leute möchten Schweizerinnen oder Schweizer werden. Die Gemeinde entscheidet darüber. Jede Person bekommt einen Brief, in dem steht, warum die Gemeinde Ja oder Nein sagt. Andere im Dorf möchten wissen, ob die Gemeinde fair entscheidet. Was darf die Gemeinde ihnen zeigen?",
       "adult_angle": "Eine Gemeinde erklärt Ablehnungen mit anonymisierten Beispielen. In einem kleinen Dorf erkennen Nachbarn die Person. Welche öffentliche Kontrolle bleibt ohne dieses Risiko möglich?",
       "early_choices": [
         "Sagen, wie oft es Ja und Nein gab",
         "Auch ein Beispiel ohne Namen zeigen"
       ],
       "door_titles": [
-        "Wer darf den Grund erfahren?",
+        "Was darf die Gemeinde den Leuten im Dorf erzählen?",
         "Wer darf lesen, warum die Gemeinde Nein sagt?",
-        "Was darf die Gemeinde den Nachbarn erzählen?",
+        "Was soll das Dorf über eine abgelehnte Einbürgerung erfahren?",
         "Wie erklärt eine Gemeinde eine abgelehnte Einbürgerung?",
-        "Wann erkennt man jemanden trotz fehlendem Namen?",
-        "Wie viel Offenheit braucht öffentliche Kontrolle?"
+        "Woran erkennt man jemanden, obwohl der Name fehlt?",
+        "Wie kann das Dorf prüfen, ob die Gemeinde fair über Einbürgerungen entscheidet?"
       ]
     },
     "restwasser": {
-      "read_aloud": "Ein Bach fliesst an einem Wasserrad vorbei. Das Wasser kann das Rad drehen oder im Bachbett zu den Fischen fliessen. Wie würdest du das Wasser teilen?",
+      "read_aloud": "Ein Bach teilt sich. Auf der einen Seite dreht das Wasser ein Rad. Auf der anderen Seite schwimmen Fische. Wie würdest du das Wasser aufteilen?",
       "adult_angle": "Stromertrag und Lebensraum ändern sich unterschiedlich, wenn der Abfluss sinkt. Welches ökologische Minimum muss auch in einem trockenen Sommer jeder Verhandlung vorausgehen?",
       "early_choices": [
         "Mehr Wasser beim Fisch lassen",
@@ -137,8 +137,8 @@
       ],
       "door_titles": [
         "Wasser für das Rad oder die Fische?",
-        "Wie viel Wasser bleibt bei den Fischen?",
-        "Wie viel Bachwasser soll Strom erzeugen?",
+        "Wie viel Wasser lassen wir für die Fische im Bach?",
+        "Wie viel Wasser soll in den Bach, wie viel ins Kraftwerk?",
         "Wie viel Wasser braucht ein lebendiger Bach?",
         "Reicht das gesetzliche Minimum für diesen Bach?",
         "Wer trägt das Risiko, wenn der Bach wenig Wasser führt?"
@@ -152,12 +152,12 @@
         "Zuerst das Werkzeug kaufen"
       ],
       "door_titles": [
-        "Zuerst Schatten oder Werkzeug?",
+        "Kaufen wir zuerst ein Sonnendach oder Werkzeug?",
         "Wie teilen wir das Geld im Quartier?",
         "Wie viel für Schatten, wie viel fürs Reparieren?",
-        "Welches Quartierprojekt braucht den nächsten Franken?",
-        "Wem nützt ein geteiltes Quartierbudget?",
-        "Welche Folgekosten gehören in den heutigen Entscheid?"
+        "Wie teilst du das Geld zwischen Treffpunkt und Werkstatt auf?",
+        "Wie viel brauchen Treffpunkt und Werkstatt, damit beide zustande kommen?",
+        "Was kosten Treffpunkt und Werkstatt nach der Eröffnung?"
       ]
     },
     "wasserqualitaet": {
@@ -168,16 +168,16 @@
         "Zuerst weiter oben nachsehen"
       ],
       "door_titles": [
-        "Gleich erzählen oder erst am Bach nachschauen?",
+        "Der Bach ist braun. Was sagen wir den Leuten?",
         "Wann erzählen wir dem Dorf vom braunen Bach?",
-        "Was zeigt uns eine trübe Wasserprobe?",
-        "Wann soll die Gemeinde den ersten Messwert melden?",
-        "Wie berichtet man über einen unsicheren Wasserbefund?",
-        "Welche Belege braucht eine öffentliche Aussage zum Wasser?"
+        "Was wissen wir nach der ersten Messung im Bach?",
+        "Wann soll die Gemeinde sagen, was sie im Bach gemessen hat?",
+        "Was kann die Gemeinde sagen, solange die Ursache unklar ist?",
+        "Was muss die Gemeinde wissen, bevor sie eine Ursache nennt?"
       ]
     },
     "lehrstellenfilter": {
-      "read_aloud": "Viele junge Leute möchten in einer Werkstatt lernen. Sie schreiben Briefe. Heute reicht die Zeit für zwei Briefe. Ein Computer wählt zwei aus. Welche zwei würdest du lesen?",
+      "read_aloud": "Viele junge Leute möchten in einer Werkstatt lernen. Sie schreiben Briefe. Heute reicht die Zeit für zwei Briefe. Ein Computer wählt zwei aus. Liest du die beiden Briefe, die der Computer ausgesucht hat, oder tauschst du einen gegen einen anderen?",
       "adult_angle": "Eine Rangliste kann frühere Auswahlfehler wiederholen. Wie würdest du übersehene Bewerbungen prüfen, wenn du den späteren Erfolg abgelehnter Personen kaum beobachten kannst?",
       "early_choices": [
         "Die beiden vorgeschlagenen Briefe lesen",
@@ -185,10 +185,10 @@
       ],
       "door_titles": [
         "Welche zwei Briefe lesen wir?",
-        "Wie viele Absagen soll ein Mensch prüfen?",
+        "Wie viele Absagen soll die Werkstatt zuerst selbst prüfen?",
         "Was übersieht ein Programm vielleicht?",
-        "Wer prüft eine vorgeschlagene Absage?",
-        "Wie viele abgelehnte Bewerbungen brauchen eine Prüfung?",
+        "Wie viele Absagen soll die Werkstatt vor dem Verschicken prüfen?",
+        "Wie viele der zehn Bewerbungen soll der Betrieb vor der Absage prüfen?",
         "Wer trägt die Folgen einer übersehenen Bewerbung?"
       ]
     },
@@ -199,11 +199,11 @@
       ],
       "door_titles": [
         "Was verraten wir über die Schlüssel?",
-        "Welcher Hinweis hilft beim Suchen?",
-        "Wie viel soll auf dem Fundzettel stehen?",
+        "Was schreiben wir über die gefundenen Schlüssel?",
+        "Was schreiben wir auf den Zettel beim Fundbüro?",
         "Welches Merkmal soll das Fundbüro für sich behalten?",
-        "Wann erschwert ein hilfreicher Hinweis die Prüfung?",
-        "Was belegt unabhängig, wem der Fund gehört?"
+        "Wonach kann das Fundbüro fragen, wenn jemand die Schlüssel abholt?",
+        "Woran erkennt das Fundbüro, wem der Schlüsselbund gehört?"
       ]
     },
     "waldbeeren": {
@@ -215,9 +215,9 @@
         "Wer möchte auch noch Beeren?",
         "Wie viele Beeren lassen wir hängen?",
         "Wer bekommt nach uns noch Beeren?",
-        "Wie viel lassen die ersten Sammler übrig?",
-        "Welche Reserve passt, wenn niemand die nächste Gruppe kennt?",
-        "Wann sollte sich eine freiwillige Ernteregel ändern?"
+        "Wie viele Beeren soll die erste Gruppe übrig lassen?",
+        "Wie viel lassen wir übrig, wenn wir nicht wissen, wer noch kommt?",
+        "Wann sollten wir ändern, wie viele Beeren wir pflücken?"
       ]
     },
     "museumssprachen": {
@@ -226,12 +226,12 @@
         "Weniger Dinge in mehreren Sprachen erklären"
       ],
       "door_titles": [
-        "Welche Museumsgeschichte erzählen wir?",
-        "Mehr Dinge oder mehr Sprachen?",
-        "Wer versteht den Museumsführer?",
-        "Wie verteilen wir zwölf Hörtexte?",
-        "Was kommt zuerst, Übersetzung oder Vertiefung?",
-        "Was wäre gleichwertiger Zugang zu einer Sammlung?"
+        "Mehr Geschichten hören oder dieselbe in mehr Sprachen?",
+        "Mehr Dinge erklären oder mehr Sprachen anbieten?",
+        "In wie vielen Sprachen soll man den Rundgang hören können?",
+        "Wie verteilst du zwölf Aufnahmen auf mehrere Sprachen?",
+        "Soll der Rundgang in jeder Sprache dasselbe erzählen?",
+        "Kann man in jeder Sprache gleich viel über die Sammlung erfahren?"
       ]
     },
     "petition": {
@@ -240,11 +240,11 @@
         "Heute mehr Gruppen kurz zuhören"
       ],
       "door_titles": [
-        "Wer darf als Nächstes sprechen?",
+        "Länger zuhören oder mehr Gruppen hören?",
         "Länger erzählen oder mehr Gruppen hören?",
         "Wie teilst du die Zeit im Rat auf?",
-        "Soll jede Petition gleich viel Redezeit erhalten?",
-        "Verschafft dieselbe Redezeit allen gleich viel Gehör?",
+        "Soll jede Gruppe gleich lange mit dem Rat sprechen dürfen?",
+        "Kann jede Gruppe ihr Anliegen in derselben Zeit erklären?",
         "Wessen Anliegen passt kaum in eine kurze Anhörung?"
       ]
     },
@@ -254,12 +254,12 @@
         "Das Fenster am Abend noch leuchten lassen"
       ],
       "door_titles": [
-        "Dürfen die Tiere im Laden noch leuchten?",
+        "Soll das Schaufenster am Abend noch leuchten?",
         "Wann soll das Schaufenster dunkel werden?",
-        "Wie lange soll das Licht im Laden brennen?",
-        "Wer bestimmt, wie dunkel die Strasse wird?",
+        "Wie lange soll das Schaufenster nach Ladenschluss leuchten?",
+        "Wann soll der Laden das Licht im Schaufenster löschen?",
         "Hilft eine Abschirmung mehr als eine feste Ausschaltzeit?",
-        "Wer soll für dunkle Schlafzimmer sorgen?"
+        "Wie lässt sich das Schlafzimmer vor dem Licht des Ladens schützen?"
       ]
     },
     "elektrosammlung": {
@@ -271,8 +271,8 @@
         "Holen wir den alten Toaster heute ab?",
         "Wann soll der Sammelwagen kommen?",
         "Für wie viele alte Geräte lohnt sich die Fahrt?",
-        "Wer wartet länger, wenn der Wagen voll werden soll?",
-        "Wie erreicht ein Abholdienst Menschen mit eingeschränkter Mobilität?",
+        "Wer muss warten, bis genug Geräte für eine Fahrt angemeldet sind?",
+        "Wann soll der Wagen für Menschen fahren, die ihr Gerät kaum tragen können?",
         "Welche Kosten übersieht man, wenn nur die Fahrten zählen?"
       ]
     },
@@ -283,9 +283,9 @@
       ],
       "door_titles": [
         "Wer bekommt das Buch heute Abend?",
-        "Darf Mila das letzte Kapitel fertig lesen?",
+        "Darf Mila den Comic noch zu Ende lesen?",
         "Wie lange soll das nächste Kind auf das Buch warten?",
-        "Soll eine Bibliothek ein vorgemerktes Buch verlängern?",
+        "Darf man den Comic länger behalten, wenn jemand darauf wartet?",
         "Wem hilft eine Ausnahme bei der Rückgabe?",
         "Wie viel Spielraum soll eine Ausleihregel lassen?"
       ]
@@ -296,12 +296,12 @@
         "Zuerst fragen, wann gekocht wird"
       ],
       "door_titles": [
-        "Welchen Reis bietest du zuerst an?",
+        "Welche Packung Reis zeigst du zuerst?",
         "Welche Packung kommt nach vorn?",
-        "Wer wählt, welcher Reis mit nach Hause kommt?",
-        "Wann soll der Laden kürzer haltbare Vorräte zuerst anbieten?",
+        "Wie können alle selbst wählen, welchen Reis sie mitnehmen?",
+        "Wann soll der Laden den Reis mit dem früheren Datum zuerst anbieten?",
         "Wie bleibt bei der Lebensmittelabgabe eine echte Wahl?",
-        "Wie kann eine Abgabestelle einen unausgesprochenen Wunsch erkennen?"
+        "Wie merkt das Team, ob die Leute lieber den anderen Reis hätten?"
       ]
     },
     "veloplatz": {
@@ -313,9 +313,9 @@
         "Wer bekommt einen Haken fürs Velo?",
         "Darf mein Velo ohne Buchung mit?",
         "Wie viele Veloplätze sollen buchbar sein?",
-        "Wer bekommt einen Velohaken, wenn der Zug voll wird?",
+        "Wie viele Veloplätze sollen für Reisende ohne Reservation frei bleiben?",
         "Welche Reisenden fehlen in den Buchungszahlen?",
-        "Was würde mehr reservierbare Veloplätze rechtfertigen?"
+        "Wann sollte die Bahn mehr Veloplätze zur Reservation freigeben?"
       ]
     },
     "schulausflug": {
@@ -324,12 +324,12 @@
         "Auf die Antwort zum Busgeld warten"
       ],
       "door_titles": [
-        "Heute ins Dorfmuseum oder später zum Webstuhl?",
+        "Jetzt den Ausflug im Dorf buchen oder noch aufs Busgeld warten?",
         "Welchen Ausflug buchen wir?",
-        "Wie lange soll die Klasse auf das Busgeld warten?",
-        "Den nahen Besuch buchen oder auf die Weberin warten?",
-        "Wer trägt das Risiko eines späten Ausflugsentscheids?",
-        "Welche Unsicherheit darf die Schule allen zumuten?"
+        "Wie lange wartet die Klasse auf die Zusage fürs Busgeld?",
+        "Jetzt das Ortsmuseum buchen oder auf das Busgeld warten?",
+        "Wer muss kurzfristig planen, wenn die Klasse aufs Busgeld wartet?",
+        "Was gewinnt die Klasse durch das Warten aufs Busgeld, was riskiert sie?"
       ]
     },
     "strassenname": {
@@ -338,12 +338,12 @@
         "Die Hebamme mit dem Namen ehren"
       ],
       "door_titles": [
-        "Wie soll die Gasse heissen: Wiese oder Hebamme?",
+        "Soll die Gasse an die Wiese oder an die Hebamme erinnern?",
         "Welche Geschichte soll das Strassenschild erzählen?",
-        "Wessen Geschichte bekommt einen Platz auf der Karte?",
+        "An wen oder was soll der Name der Gasse erinnern?",
         "Woran soll eine neue Gasse erinnern?",
-        "Wie wählt man zwischen zwei belegten Geschichten?",
-        "Wessen Vergangenheit wird durch eine Adresse sichtbar?"
+        "Was spricht für den Wiesennamen, was für den Namen der Hebamme?",
+        "Wessen Geschichte soll im Namen der Gasse weiterleben?"
       ]
     },
     "offener-tisch": {
@@ -354,10 +354,10 @@
       "door_titles": [
         "Wohin stellen wir zwei leere Stühle?",
         "Nebeneinander oder an zwei Tischen?",
-        "Welche Plätze heissen neue Gäste willkommen?",
-        "Wie macht ein gemeinsames Essen Platz für neue Gäste?",
-        "Kann eine Sitzordnung vertraute und fremde Menschen willkommen heissen?",
-        "Woran wäre zu erkennen, dass eine Sitzregel jemanden ausschliesst?"
+        "Sollen wir den neuen Gästen zwei Plätze nebeneinander anbieten?",
+        "Wie würdest du die zwei freien Stühle für neue Gäste verteilen?",
+        "Wie können neue Gäste selbst wählen, neben wem sie sitzen?",
+        "Woran merkt das Team, ob die Sitzordnung jemanden vom Kommen abhält?"
       ]
     }
   },
@@ -372,10 +372,10 @@
       "door_titles": [
         "Encore jouer au ballon ou laisser dormir Léo ?",
         "À quelle heure fermer le terrain ?",
-        "Qui entend le ballon le soir ?",
-        "Une semaine d’essai suffirait-elle ?",
-        "Quel bruit ferait changer l’horaire ?",
-        "Qui paie le prix d’une fermeture plus tôt ?"
+        "Jusqu’à quelle heure peut-on jouer sous les fenêtres des voisins ?",
+        "Quelle heure de fermeture essaierais-tu pendant une semaine ?",
+        "Qu’aimerais-tu savoir sur le bruit avant de fixer un horaire ?",
+        "Qui perd à fermer le terrain plus tôt, et qui y gagne ?"
       ]
     },
     "stimmrecht16": {
@@ -387,24 +387,24 @@
       ],
       "door_titles": [
         "Qui choisit entre la balançoire et le potager ?",
-        "À quel anniversaire devrait-on pouvoir voter ?",
-        "Quand ta voix devrait-elle compter ?",
+        "À partir de quel âge devrait-on pouvoir voter ?",
+        "À 16 ans, devrait-on déjà pouvoir voter ?",
         "Pourquoi choisir le même âge pour tous ?",
-        "L’âge dit-il qui peut se prononcer ?",
-        "Un âge commun protège-t-il mieux qu’un examen ?"
+        "Que dirais-tu à quelqu’un qui atteint l’âge de voter le lendemain du scrutin ?",
+        "Serait-il plus juste de faire passer un examen pour voter ?"
       ]
     },
     "bussen": {
-      "read_aloud": "Deux adultes doivent payer une peine pour le même acte. L’un a quatre bourses pleines, l’autre une seule. Chacun doit-il donner le même nombre de pièces ?",
+      "read_aloud": "Deux adultes ont chacun cassé exprès le vélo de quelqu’un d’autre. Le juge dit que tous les deux doivent payer de l’argent pour ce qu’ils ont fait. L’un a quatre bourses pleines, l’autre une seule. Chacun doit-il donner le même nombre de pièces ?",
       "adult_angle": "À faute égale, une peine doit-elle demander le même sacrifice ? Teste ta règle avec deux salaires identiques, mais des charges de famille très différentes.",
       "early_choices": [
         "Donner le même nombre de pièces",
         "La personne qui a plus donne plus de pièces"
       ],
       "door_titles": [
-        "Faut-il donner autant de pièces ?",
-        "La même peine pour deux salaires différents ?",
-        "Cent francs pèsent-ils autant pour chacun ?",
+        "Les deux adultes doivent-ils payer le même nombre de pièces ?",
+        "Le juge doit-il faire payer la même somme aux deux adultes ?",
+        "Quand le tribunal fixe une peine, 100 francs représentent-ils autant pour chacun ?",
         "Même somme ou même part du salaire ?",
         "Que manque-t-il si l’on regarde seulement le salaire ?",
         "À faute égale, faut-il imposer un sacrifice égal ?"
@@ -418,12 +418,12 @@
         "D’abord les étals du marché"
       ],
       "door_titles": [
-        "Où mettre les légumes et les pancartes ?",
-        "Qui peut rester sur la place du marché ?",
+        "Qui va d’abord sur la place, les enfants ou les marchands ?",
+        "Combien de temps laisser aux jeunes pour montrer leurs pancartes ?",
         "Combien de temps laisser au rassemblement ?",
-        "Une autre place offre-t-elle le même public ?",
+        "Les jeunes seraient-ils aussi bien entendus sur une autre place ?",
         "Comment partager la place aux heures du marché ?",
-        "Déplacer les deux groupes leur coûte-t-il autant ?"
+        "Un changement de place a-t-il les mêmes conséquences pour les deux groupes ?"
       ]
     },
     "teamfoto": {
@@ -434,10 +434,10 @@
         "Faire une autre photo avec ceux qui veulent bien la montrer aux familles"
       ],
       "door_titles": [
-        "Quelle photo montrer aux grands-parents ?",
+        "Et si quelqu’un ne veut pas montrer sa photo aux grands-parents ?",
         "Qui peut voir la photo d’équipe ?",
         "À qui peut-on envoyer cette photo ?",
-        "Qui décide quand la photo change de public ?",
+        "Qui doit donner son accord si le club veut publier la photo ?",
         "Peut-on consentir pour le groupe entier ?",
         "Peut-on encore retirer une photo déjà transférée ?"
       ]
@@ -450,10 +450,10 @@
         "Commencer par l’hôpital"
       ],
       "door_titles": [
-        "Quel arrêt aménager d’abord ?",
-        "La gare ou l’hôpital en premier ?",
+        "On commence les travaux à la gare ou à l’arrêt de l’hôpital ?",
+        "Auquel des trois arrêts faut-il commencer les travaux ?",
         "À quel arrêt la marche gêne-t-elle le plus ?",
-        "Qui attendra pendant les travaux ?",
+        "Qui devra encore attendre si les travaux commencent à la gare ?",
         "Le nombre de voyageurs suffit-il pour choisir ?",
         "Qui manque dans les chiffres de fréquentation ?"
       ]
@@ -467,31 +467,31 @@
       ],
       "door_titles": [
         "Noa remplit une dernière caisse ou s’arrête là ?",
-        "À quelle heure finit la journée de Noa ?",
-        "Combien d’heures pour une journée de vacances ?",
+        "Combien d’heures de travail par jour proposerais-tu à Noa ?",
+        "Combien d’heures par jour travailler au magasin pendant les vacances ?",
         "Quel horaire laisse assez de temps pour récupérer ?",
         "Quel poids donner au salaire et à la fatigue ?",
         "Quand le besoin d’argent limite-t-il le choix ?"
       ]
     },
     "einbuergerung": {
-      "read_aloud": "La commune dit oui à certaines personnes et non à d’autres. Chacune reçoit une lettre qui dit pourquoi. Au village, on se demande si c’est juste. Que peut montrer la commune ?",
+      "read_aloud": "Des personnes demandent à devenir suisses. La commune dit oui à certaines et non à d’autres. Chacune reçoit une lettre qui explique pourquoi. Au village, on aimerait savoir si la commune décide de façon juste. Que peut-elle montrer aux habitants ?",
       "adult_angle": "Une commune explique ses refus par des exemples anonymisés. Dans un petit village, on reconnaît la personne. Quel contrôle public reste possible sans ce risque ?",
       "early_choices": [
         "Dire combien de fois la commune a dit oui ou non",
         "Montrer aussi un exemple sans nom"
       ],
       "door_titles": [
-        "Que peut-on raconter sans dire le nom ?",
-        "Que montrer aux autres après un refus ?",
+        "Que peut raconter la commune sans dire de qui il s’agit ?",
+        "Comment expliquer un refus aux voisins sans dévoiler la vie de la personne ?",
         "Des chiffres ou aussi un exemple ?",
         "Peut-on reconnaître quelqu’un sans son nom ?",
-        "Comment rendre les refus vérifiables ?",
+        "Comment permettre aux habitants de comprendre les refus de naturalisation ?",
         "Quel contrôle public protège la vie privée ?"
       ]
     },
     "restwasser": {
-      "read_aloud": "Un ruisseau passe près d’une roue. L’eau peut faire tourner la roue ou rester dans le lit du ruisseau avec les poissons. Comment la partager ?",
+      "read_aloud": "Le ruisseau se partage en deux. D’un côté, l’eau fait tourner une roue. De l’autre, des poissons nagent. Comment partagerais-tu l’eau ?",
       "adult_angle": "Production électrique et habitat réagissent différemment à une baisse du débit. Quel minimum écologique doit précéder toute négociation même en été sec ?",
       "early_choices": [
         "Laisser plus d’eau aux poissons",
@@ -500,9 +500,9 @@
       "door_titles": [
         "De l’eau pour les poissons ou pour la roue ?",
         "Combien d’eau laisser dans le ruisseau ?",
-        "Que reste-t-il quand la turbine prend de l’eau ?",
+        "Combien d’eau reste-t-il pour les poissons quand la turbine tourne ?",
         "Un débit mesuré aujourd’hui suffit-il ?",
-        "Quelle marge laisser à un ruisseau changeant ?",
+        "Quand faut-il laisser plus d’eau dans le ruisseau que le minimum du tableau ?",
         "Quel minimum faut-il garantir en année sèche ?"
       ]
     },
@@ -515,11 +515,11 @@
       ],
       "door_titles": [
         "D’abord un abri ou des outils ?",
-        "Combien donner au coin à l’ombre ?",
+        "Combien de jetons pour aménager un coin à l’ombre ?",
         "Comment partager 20 000 francs ?",
-        "Les votes suffisent-ils pour partager l’argent ?",
-        "Faut-il compter les voix ou les besoins ?",
-        "Comment comparer un besoin rare et un bénéfice partagé ?"
+        "Que pourra faire l’atelier avec la somme qui lui reste ?",
+        "De combien chaque projet a-t-il besoin pour démarrer et continuer ?",
+        "Comment comparer un projet utile à beaucoup et un autre indispensable à quelques-uns ?"
       ]
     },
     "wasserqualitaet": {
@@ -533,13 +533,13 @@
         "Que dire quand le ruisseau devient brun ?",
         "Quand donner des nouvelles du ruisseau ?",
         "Faut-il attendre une deuxième mesure ?",
-        "Que montre une mesure prise plus en amont ?",
+        "Que dit une seule mesure sur l’eau trouble du ruisseau ?",
         "Comment informer sans attribuer une cause ?",
-        "Quand l’incertitude justifie-t-elle un premier avis ?"
+        "Quand informer les habitants si la cause reste inconnue ?"
       ]
     },
     "lehrstellenfilter": {
-      "read_aloud": "Des jeunes aimeraient apprendre un métier dans un atelier. Ils écrivent des lettres. Aujourd’hui, on a juste le temps d’en lire deux. Un ordinateur en choisit deux. Lesquelles lirais-tu ?",
+      "read_aloud": "Des jeunes aimeraient apprendre un métier dans un atelier. Ils écrivent des lettres. Aujourd’hui, on a juste le temps d’en lire deux. Un ordinateur en choisit deux. Lis-tu les deux lettres choisies par l’ordinateur ou en remplaces-tu une par une autre ?",
       "adult_angle": "Un classement peut reproduire des erreurs passées. Comment repérer les candidatures manquées si le parcours ultérieur des personnes refusées est rarement observable ?",
       "early_choices": [
         "Lire les deux lettres proposées",
@@ -547,11 +547,11 @@
       ],
       "door_titles": [
         "Quelles lettres lire aujourd’hui ?",
-        "Combien de refus faudrait-il faire relire ?",
+        "Avant de dire non, combien de dossiers l’atelier devrait-il lire ?",
         "Que risque de manquer le programme ?",
         "Combien de dossiers revoir après le premier tri ?",
         "Qui peut repérer une candidature écartée à tort ?",
-        "Comment mesurer les occasions manquées par un classement ?"
+        "Comment savoir qui le classement a écarté à tort ?"
       ]
     },
     "fundsache": {
@@ -560,10 +560,10 @@
         "Décrire plusieurs détails du trousseau"
       ],
       "door_titles": [
-        "Que mettre sur le mot pour les clés ?",
+        "Qu’écrit-on sur l’affichette pour rendre les clés ?",
         "Combien d’indices afficher sur les clés trouvées ?",
-        "Quel détail garder pour le guichet ?",
-        "Un avis précis aide-t-il aussi la mauvaise personne ?",
+        "Quel détail demander à la personne qui vient chercher les clés ?",
+        "Un avis trop précis peut-il aider quelqu’un à se faire passer pour le propriétaire ?",
         "Quels détails permettent vraiment de reconnaître les clés ?",
         "Comment vérifier à qui sont les clés malgré un souvenir imprécis ?"
       ]
@@ -575,8 +575,8 @@
       ],
       "door_titles": [
         "Combien de baies laisser sur le buisson ?",
-        "Combien de tasses laisser pour la suite ?",
-        "Qui viendra cueillir après nous ?",
+        "Combien de tasses de baies laisser pour ceux qui passeront après nous ?",
+        "Combien de baies laisser à ceux qui passeront après nous ?",
         "Garder une quantité fixe ou la moitié ?",
         "Une même réserve convient-elle à toute récolte ?",
         "Qui supporte le risque d’une mauvaise récolte ?"
@@ -590,10 +590,10 @@
       "door_titles": [
         "Plus d’histoires ou plus de langues au musée ?",
         "Combien de langues pour la visite du musée ?",
-        "Plus d’objets ou plus de langues ?",
+        "Plus d’objets à découvrir ou plus de langues à écouter ?",
         "Que peut-on faire avec douze enregistrements ?",
         "Faut-il traduire le parcours ou d’abord l’introduction ?",
-        "Comment entendre les visiteurs qui ne viennent pas ?"
+        "Comment savoir quelles langues manquent aux personnes qui ne viennent pas au musée ?"
       ]
     },
     "petition": {
@@ -604,10 +604,10 @@
       "door_titles": [
         "Écouter longtemps ou donner la parole à d’autres ?",
         "Combien de minutes donner à chaque groupe ?",
-        "Qui passera au micro aujourd’hui ?",
-        "Faut-il garder du temps pour les questions ?",
+        "Combien de groupes pourront parler en 24 minutes ?",
+        "Plus de temps par groupe ou plus de groupes entendus ?",
         "Un temps de parole égal donne-t-il à tous la même chance ?",
-        "Quelle procédure entend aussi les groupes peu organisés ?"
+        "Comment donner aussi la parole aux groupes peu organisés ?"
       ]
     },
     "schaufensterlicht": {
@@ -617,9 +617,9 @@
       ],
       "door_titles": [
         "Quand éteindre la lumière de la vitrine ?",
-        "La vitrine doit-elle briller après la fermeture ?",
+        "Après la fermeture, combien de temps laisser la vitrine allumée ?",
         "Combien de temps éclairer la vitrine le soir ?",
-        "Où vérifier si le soir la lumière gêne ?",
+        "Où regarder pour savoir si la lumière de la vitrine gêne les voisins ?",
         "Éteindre plus tôt ou mieux orienter la lampe ?",
         "Faut-il mesurer la durée ou la lumière reçue ?"
       ]
@@ -630,9 +630,9 @@
         "Attendre d’avoir plus d’appareils"
       ],
       "door_titles": [
-        "Le camion part maintenant ou attend encore ?",
+        "La camionnette part maintenant ou attend encore ?",
         "Quand venir chercher les vieux appareils ?",
-        "Combien d’appareils attendre avant de partir ?",
+        "Combien d’appareils faut-il avoir à ramasser avant de partir ?",
         "Quand le temps d’attente doit-il compter aussi ?",
         "Qui ne peut pas porter son appareil jusqu’au magasin ?",
         "Quels trajets la collecte évite-t-elle vraiment ?"
@@ -645,11 +645,11 @@
       ],
       "door_titles": [
         "Finir la BD ou la passer maintenant ?",
-        "Qui peut lire le dernier chapitre ?",
+        "Mila peut-elle finir la BD ou doit-elle la laisser à Noa aujourd’hui ?",
         "Combien de temps faire attendre le lecteur suivant ?",
-        "Quand prolonger un prêt déjà réservé ?",
-        "Comment aider les lecteurs lents sans bloquer la file ?",
-        "Comment distinguer lenteur de lecture et forte demande ?"
+        "Quand prolonger le prêt d’un livre que quelqu’un d’autre a réservé ?",
+        "Faut-il accorder un délai à tout le monde ou à ceux qui en ont besoin ?",
+        "L’attente vient-elle des prolongations ou du succès de certains livres ?"
       ]
     },
     "vorratsregal": {
@@ -660,8 +660,8 @@
       "door_titles": [
         "Quel paquet de riz proposer d’abord ?",
         "Quel paquet mettre devant sur l’étagère ?",
-        "Quand proposer le riz à utiliser en premier ?",
-        "Que dit la date sur les deux paquets ?",
+        "Quand proposer d’abord le paquet dont la date est la plus proche ?",
+        "Comment proposer un paquet en premier tout en laissant le choix ?",
         "Peut-on réduire les pertes en laissant le choix ?",
         "Où finit le riz que le dépôt ne jette plus ?"
       ]
@@ -672,11 +672,11 @@
         "Garder une place pour une personne sur le quai"
       ],
       "door_titles": [
-        "Quel crochet garder pour un vélo sur le quai ?",
-        "Combien de places vélo peut-on réserver ?",
-        "Quelles places garder pour le voyage du jour ?",
-        "Qui perd sa place quand le train se remplit ?",
-        "Une réservation inutilisée devrait-elle être libérée ?",
+        "Garde-t-on des crochets pour ceux qui arrivent sans avoir réservé ?",
+        "Combien de places pour les vélos laisserais-tu réserver ?",
+        "Combien de places garder pour les cyclistes qui arrivent sans réservation ?",
+        "Comment partager six places entre les réservations et les arrivées sur le quai ?",
+        "Qui manque dans les chiffres si le train ne compte que les réservations ?",
         "Comment compter la demande de celles et ceux qui restent à quai ?"
       ]
     },
@@ -686,11 +686,11 @@
         "Attendre la réponse pour l’argent du bus"
       ],
       "door_titles": [
-        "Au musée près d’ici ou plus loin plus tard ?",
+        "On réserve le musée du village ou on attend une réponse pour le bus ?",
         "Quelle sortie réservons-nous ?",
         "Combien de temps attendre l’aide pour le bus ?",
         "Quand faut-il confirmer une sortie pour toute la classe ?",
-        "Que gagnerait-on à attendre le musée plus éloigné ?",
+        "Combien de temps attendre une réponse pour pouvoir visiter l’autre musée ?",
         "Quel gain d’apprentissage justifie une réservation tardive ?"
       ]
     },
@@ -704,7 +704,7 @@
         "Quel nom donner à la nouvelle rue ?",
         "Quelle histoire raconter avec un nom de rue ?",
         "Quelles traces appuient chaque nom proposé ?",
-        "Un souvenir doit-il déjà figurer sur une carte ?",
+        "Si les deux noms sont bien documentés, comment choisir ?",
         "Un silence des archives suffit-il pour écarter un nom ?"
       ]
     },
@@ -715,8 +715,8 @@
       ],
       "door_titles": [
         "Les deux chaises ensemble ou séparées ?",
-        "Où placer les deux chaises pour la soupe ?",
-        "S’asseoir avec un ami ou rencontrer quelqu’un ?",
+        "Où proposer aux deux nouveaux invités de s’asseoir ?",
+        "Comment proposer deux places sans choisir à la place des invités ?",
         "Quand proposer deux sièges côte à côte ?",
         "Une place libre est-elle une place où l’on veut s’asseoir ?",
         "Comment entendre les personnes qui ne viennent pas au repas ?"
@@ -733,11 +733,11 @@
       ],
       "door_titles": [
         "Giochiamo ancora o lasciamo dormire Leo?",
-        "A che ora chiude il campo?",
-        "Chi sente il pallone la sera?",
-        "Proviamo un orario per una settimana?",
-        "Quale rumore ci farebbe cambiare orario?",
-        "Chi paga il prezzo di chiudere prima?"
+        "A che ora chiuderesti il campo da basket?",
+        "Fino a che ora si può giocare sotto le finestre dei vicini?",
+        "Quale orario di chiusura proveresti per una settimana?",
+        "Che cosa vorresti sapere sul rumore prima di fissare un orario?",
+        "Chi ci guadagna e chi ci perde se il campo chiude prima?"
       ]
     },
     "stimmrecht16": {
@@ -749,24 +749,24 @@
       ],
       "door_titles": [
         "Chi sceglie fra l’altalena e l’orto?",
-        "Da quale compleanno si dovrebbe poter votare?",
-        "Quando dovrebbe contare il tuo voto?",
+        "Da che età si dovrebbe poter votare?",
+        "A 16 anni si dovrebbe già poter votare?",
         "Perché fissare la stessa età per tutti?",
-        "L’età dice chi sa decidere?",
+        "Come spieghi il limite a chi raggiunge l’età per votare il giorno dopo la votazione?",
         "Un limite d’età è più equo di un esame?"
       ]
     },
     "bussen": {
-      "read_aloud": "Due adulti devono pagare una pena per lo stesso fatto. Uno ha quattro borsellini pieni, l’altro uno solo. Devono dare lo stesso numero di monete?",
+      "read_aloud": "Due adulti hanno rotto apposta una bicicletta a testa. Le bici erano di altre persone. Il giudice dice che entrambi devono pagare dei soldi come punizione. Uno ha quattro borsellini pieni, l’altro uno solo. Devono dare lo stesso numero di monete?",
       "adult_angle": "A parità di colpa, la pena deve comportare lo stesso sacrificio? Prova la regola con due stipendi identici e obblighi familiari molto diversi.",
       "early_choices": [
         "Dare lo stesso numero di monete",
         "Chi ne ha di più dà più monete"
       ],
       "door_titles": [
-        "Si devono dare le stesse monete?",
-        "La stessa pena per due stipendi diversi?",
-        "Cento franchi pesano allo stesso modo?",
+        "I due adulti devono pagare lo stesso numero di monete?",
+        "Per lo stesso reato i due adulti devono pagare la stessa somma?",
+        "Se il giudice fa pagare 100 franchi, per entrambi è lo stesso sacrificio?",
         "Stessa somma o stessa parte dello stipendio?",
         "Che cosa sfugge se si guarda solo al salario?",
         "A parità di colpa, anche il sacrificio dev’essere uguale?"
@@ -780,12 +780,12 @@
         "Prima le bancarelle del mercato"
       ],
       "door_titles": [
-        "Dove mettiamo le verdure e i cartelli?",
-        "Chi può restare in piazza?",
+        "Chi usa per primo la piazza, i bambini con i cartelli o i venditori?",
+        "Quanto tempo lasceresti ai ragazzi per mostrare i cartelli?",
         "Quanto tempo lasciare a chi manifesta?",
         "In un’altra piazza si raggiungono le stesse persone?",
         "Come condividere la piazza nelle ore di mercato?",
-        "Spostarsi costa lo stesso ai due gruppi?"
+        "Cambiare piazza ha le stesse conseguenze per chi manifesta e per chi vende?"
       ]
     },
     "teamfoto": {
@@ -796,10 +796,10 @@
         "Fare un’altra foto con chi vuole mostrarla alle famiglie"
       ],
       "door_titles": [
-        "Quale foto mostriamo ai nonni?",
+        "E se qualcuno non vuole mostrare la sua foto ai nonni?",
         "Chi può vedere la foto di squadra?",
         "A chi possiamo mandare la foto?",
-        "Chi decide se la foto cambia pubblico?",
+        "Chi deve dare il consenso se la società vuole pubblicare la foto?",
         "Si può dare il consenso per tutta la squadra?",
         "Si può ritirare una foto già inoltrata?"
       ]
@@ -813,9 +813,9 @@
       ],
       "door_titles": [
         "Quale fermata sistemiamo per prima?",
-        "Prima la stazione o l’ospedale?",
+        "Quale delle tre fermate sistemeresti per prima?",
         "Dove è più difficile salire sul bus?",
-        "Chi aspetta mentre si fanno i lavori?",
+        "Chi dovrà ancora aspettare se i lavori cominciano dalla stazione?",
         "Per scegliere basta contare i viaggiatori?",
         "Chi manca dai conteggi dei passeggeri?"
       ]
@@ -829,7 +829,7 @@
       ],
       "door_titles": [
         "Ancora una cassa o si finisce qui?",
-        "A che ora può smettere Noa?",
+        "Quante ore di lavoro al giorno consiglieresti a Noa?",
         "Quante ore lavorare in un giorno di vacanza?",
         "Quale orario lascia tempo per riposare?",
         "Quanto pesano la paga e la stanchezza?",
@@ -837,7 +837,7 @@
       ]
     },
     "einbuergerung": {
-      "read_aloud": "Il Comune dice di sì ad alcune persone e di no ad altre. Ognuna riceve una lettera che spiega perché. In paese ci si chiede se è giusto. Che cosa può mostrare il Comune?",
+      "read_aloud": "Alcune persone chiedono di diventare svizzere. Il Comune dice di sì ad alcune e di no ad altre. Ognuna riceve una lettera che spiega perché. In paese si vuole sapere se il Comune decide in modo giusto. Che cosa può mostrare agli abitanti?",
       "adult_angle": "Un comune illustra i rifiuti con esempi anonimi. In un piccolo paese i vicini riconoscono la persona. Quale controllo pubblico resta possibile senza questo rischio?",
       "early_choices": [
         "Dire quante volte il Comune ha detto sì o no",
@@ -845,15 +845,15 @@
       ],
       "door_titles": [
         "Che cosa raccontiamo senza fare nomi?",
-        "Che cosa mostrare agli altri dopo un rifiuto?",
+        "Come spiegare un rifiuto ai vicini senza raccontare fatti privati?",
         "Bastano i numeri o serve anche un esempio?",
         "Si può riconoscere qualcuno anche senza nome?",
         "Come rendere verificabili i motivi di un rifiuto?",
-        "Quale verifica pubblica tutela la sfera privata?"
+        "Come può il paese verificare i rifiuti senza rivelare di chi si tratta?"
       ]
     },
     "restwasser": {
-      "read_aloud": "Un ruscello scorre accanto a una ruota. L’acqua può far girare la ruota o restare nel letto del ruscello con i pesci. Come dividerla?",
+      "read_aloud": "Il ruscello si divide in due. Da una parte l’acqua fa girare una ruota. Dall’altra nuotano i pesci. Come divideresti l’acqua?",
       "adult_angle": "Produzione elettrica e habitat reagiscono diversamente a una portata ridotta. Quale minimo ecologico deve precedere ogni trattativa anche con un’estate secca?",
       "early_choices": [
         "Lasciare più acqua ai pesci",
@@ -861,10 +861,10 @@
       ],
       "door_titles": [
         "Acqua per i pesci o per la ruota?",
-        "Quanta acqua lasciamo nel ruscello?",
-        "Che cosa resta quando la turbina prende acqua?",
+        "Quant’acqua lasciamo nel ruscello?",
+        "Quanta acqua resta per i pesci quando la turbina gira?",
         "Basta misurare la portata di oggi?",
-        "Quale margine lasciare a un ruscello che cambia?",
+        "Quando occorre lasciare nel ruscello più acqua del minimo indicato in tabella?",
         "Quale minimo garantire anche in un anno secco?"
       ]
     },
@@ -877,10 +877,10 @@
       ],
       "door_titles": [
         "Prima la tettoia o gli attrezzi?",
-        "Quanto diamo al ritrovo all’ombra?",
+        "Quanti gettoni daresti per creare un posto all’ombra?",
         "Come dividere 20 000 franchi?",
-        "I voti bastano per dividere i soldi?",
-        "Contano di più i voti o i bisogni?",
+        "Che cosa potrà fare il laboratorio con i soldi che gli restano?",
+        "Quanti soldi servono a ciascun progetto per partire e restare aperto?",
         "Come confrontare un bisogno di pochi e un vantaggio per molti?"
       ]
     },
@@ -894,14 +894,14 @@
       "door_titles": [
         "Che cosa diciamo se l’acqua diventa marrone?",
         "Quando dare notizie del ruscello?",
-        "Aspettiamo una seconda misura?",
-        "Che cosa mostra una misura più a monte?",
+        "Aspettiamo la seconda misurazione prima di dare notizie?",
+        "Che cosa ci dice una sola misurazione dell’acqua torbida?",
         "Come informare senza indovinare la causa?",
         "Quando conviene informare anche se la causa è ignota?"
       ]
     },
     "lehrstellenfilter": {
-      "read_aloud": "Ragazze e ragazzi scrivono per imparare un mestiere in un’officina. Oggi c’è tempo per leggere solo due lettere. Un computer ne sceglie due. Quali leggeresti?",
+      "read_aloud": "Ragazze e ragazzi scrivono per imparare un mestiere in un’officina. Oggi c’è tempo per leggere solo due lettere. Un computer ne sceglie due. Leggeresti le due lettere scelte dal computer o ne cambieresti una con un’altra?",
       "adult_angle": "Una graduatoria può ripetere errori precedenti. Come scoprire candidature trascurate se il futuro successo delle persone respinte resta poco osservabile?",
       "early_choices": [
         "Leggere le due lettere proposte",
@@ -909,11 +909,11 @@
       ],
       "door_titles": [
         "Quali lettere leggiamo oggi?",
-        "Quanti rifiuti deve ricontrollare una persona?",
+        "Quante domande dovrebbe leggere l’officina prima di dire di no?",
         "Che cosa potrebbe sfuggire al programma?",
         "Quante candidature ricontrollare dopo la selezione?",
         "Chi può accorgersi di una candidatura scartata per errore?",
-        "Come misurare le occasioni perse a causa di una graduatoria?"
+        "Come capire quali candidature la graduatoria ha escluso per errore?"
       ]
     },
     "fundsache": {
@@ -922,12 +922,12 @@
         "Descrivere diversi dettagli del mazzo di chiavi"
       ],
       "door_titles": [
-        "Che cosa scriviamo sul foglio delle chiavi?",
+        "Che cosa scriviamo sull’avviso per restituire le chiavi?",
         "Quanti indizi dare sulle chiavi trovate?",
         "Quale dettaglio tenere per la riconsegna?",
         "Un annuncio preciso aiuta anche chi si finge il proprietario?",
         "Quali dettagli permettono davvero di riconoscere le chiavi?",
-        "Come verificare a chi sono le chiavi se il ricordo è impreciso?"
+        "Come capire di chi sono le chiavi se chi le ha perse non ricorda ogni dettaglio?"
       ]
     },
     "waldbeeren": {
@@ -937,8 +937,8 @@
       ],
       "door_titles": [
         "Quante bacche lasciamo sul cespuglio?",
-        "Quante tazze lasciamo per dopo?",
-        "Chi raccoglierà le bacche dopo di noi?",
+        "Quante tazze di bacche lasciamo per chi passa dopo di noi?",
+        "Quante bacche lasciamo a chi verrà dopo di noi?",
         "Lasciare sempre la stessa quantità o la metà?",
         "Va bene la stessa riserva per ogni raccolto?",
         "Chi sopporta il rischio di un raccolto scarso?"
@@ -951,9 +951,9 @@
       ],
       "door_titles": [
         "Più storie o più lingue al museo?",
-        "In quante lingue ascoltiamo la visita?",
-        "Più oggetti o più lingue?",
-        "Che cosa entra in dodici registrazioni?",
+        "In quante lingue si potranno ascoltare le storie del museo?",
+        "Meglio spiegare più oggetti o registrare le storie in più lingue?",
+        "Come divideresti dodici registrazioni tra oggetti e lingue?",
         "Tradurre tutto il percorso o prima l’introduzione?",
         "Come ascoltare anche chi al museo non viene?"
       ]
@@ -966,8 +966,8 @@
       "door_titles": [
         "Ascoltare più a lungo o far parlare più gruppi?",
         "Quanti minuti dare a ogni gruppo?",
-        "Chi arriva al microfono oggi?",
-        "Teniamo del tempo per le domande?",
+        "Quanti gruppi potranno parlare in 24 minuti?",
+        "Più minuti per ogni gruppo o più gruppi ascoltati?",
         "Stesso tempo di parola, stessa possibilità di farsi capire?",
         "Come ascoltare anche i gruppi meno organizzati?"
       ]
@@ -979,7 +979,7 @@
       ],
       "door_titles": [
         "Quando spegniamo la luce in vetrina?",
-        "La vetrina deve brillare anche dopo la chiusura?",
+        "Per quanto tempo lasciamo accesa la vetrina dopo la chiusura?",
         "Per quante ore illuminare la vetrina la sera?",
         "Dove verificare se la luce disturba?",
         "Spegnere prima o orientare meglio la lampada?",
@@ -994,7 +994,7 @@
       "door_titles": [
         "Il furgone parte adesso o aspetta?",
         "Quando ritirare i vecchi apparecchi?",
-        "Quanti apparecchi aspettare prima di partire?",
+        "Quanti apparecchi devono essere pronti per il ritiro prima di partire?",
         "Quando conta anche il tempo di attesa?",
         "Chi non riesce a portare l’apparecchio in negozio?",
         "Quali spostamenti evita davvero la raccolta?"
@@ -1007,11 +1007,11 @@
       ],
       "door_titles": [
         "Finire il fumetto o passarlo subito?",
-        "Chi può leggere l’ultimo capitolo?",
+        "Mila può finire il fumetto o deve lasciarlo a Noa oggi?",
         "Quanto può aspettare chi leggerà dopo?",
         "Quando prolungare il prestito di un fumetto prenotato?",
         "Come aiutare chi legge piano e chi aspetta?",
-        "Come distinguere i tempi di lettura dalla forte domanda?"
+        "L’attesa dipende dalle proroghe o dai tanti lettori che cercano lo stesso libro?"
       ]
     },
     "vorratsregal": {
@@ -1022,8 +1022,8 @@
       "door_titles": [
         "Quale pacco di riso offriamo per primo?",
         "Quale pacco mettere davanti sullo scaffale?",
-        "Quando proporre il riso da usare prima?",
-        "Che cosa indica la data sui due pacchi?",
+        "Quando offrire per primo il pacco con la data più vicina?",
+        "Come proporre un pacco per primo lasciando liberi di scegliere?",
         "Come ridurre gli sprechi lasciando la scelta?",
         "Dove finisce il riso che il centro non scarta più?"
       ]
@@ -1034,12 +1034,12 @@
         "Tenere un posto per chi arriva al binario"
       ],
       "door_titles": [
-        "Quale gancio teniamo per chi arriva con la bici?",
-        "Quanti posti bici si potranno prenotare?",
-        "Quanti posti tenere per chi è già sul binario?",
-        "Chi resta a terra quando il treno è pieno?",
-        "Quando liberare un posto prenotato ma inutilizzato?",
-        "Come contare la domanda di chi resta sul binario?"
+        "Teniamo qualche gancio per chi arriva con la bici senza aver prenotato?",
+        "Quanti dei sei posti per le bici lasceresti prenotare?",
+        "Quanti posti tenere per chi arriva con la bici senza prenotazione?",
+        "Come dividere i sei posti bici tra chi prenota e chi arriva in stazione?",
+        "Chi manca nei conteggi se si registrano solo le prenotazioni riuscite?",
+        "Come contare anche i ciclisti che non trovano posto sul treno?"
       ]
     },
     "schulausflug": {
@@ -1048,7 +1048,7 @@
         "Aspettare la risposta per i soldi del bus"
       ],
       "door_titles": [
-        "Al museo qui vicino o più lontano un altro giorno?",
+        "Prenotiamo il museo del paese o aspettiamo la risposta per il bus?",
         "Quale gita prenotiamo?",
         "Quanto aspettare il contributo per il bus?",
         "Quando confermare la gita di tutta la classe?",
@@ -1062,11 +1062,11 @@
         "Dare alla strada il nome della levatrice"
       ],
       "door_titles": [
-        "Sulla targa mettiamo il prato o la levatrice?",
+        "Sulla targa scriviamo il nome del prato o quello della levatrice?",
         "Quale nome diamo alla nuova via?",
         "Quale storia racconta il nome di una via?",
-        "Quali tracce sostengono ciascun nome?",
-        "Un ricordo deve già figurare su una carta?",
+        "Quali documenti raccontano la storia dei due nomi?",
+        "Se entrambi i nomi sono ben documentati, come scegliere?",
         "Una lacuna negli archivi basta per scartare un nome?"
       ]
     },
@@ -1077,8 +1077,8 @@
       ],
       "door_titles": [
         "Le due sedie insieme o separate?",
-        "Dove mettiamo le due sedie per la zuppa?",
-        "Sedersi con un amico o conoscere qualcuno?",
+        "Quali posti offriresti ai due ospiti che arrivano insieme?",
+        "Come proporre due posti lasciando scegliere chi si siede?",
         "Quando offrire due posti vicini?",
         "Un posto libero è anche un posto gradito?",
         "Come ascoltare anche chi al pranzo non viene?"
@@ -1095,10 +1095,10 @@
       ],
       "door_titles": [
         "Anc in gieu cun la balla?",
-        "Cura duai il gieu finir?",
+        "A tge ura duain nus smetter da giugar?",
         "Quant ditg dastga la plazza restar averta?",
-        "Cura paisa il ruaus dapli ch’il gieu?",
-        "Tge po ina mesiraziun da la canera mussar?",
+        "A tge ura duai il plaz da basketball serrar?",
+        "Tge ta faschess midar l’ura da serrar il plaz?",
         "Tgi porta ils custs da serrar pli baud?"
       ]
     },
@@ -1111,27 +1111,27 @@
       ],
       "door_titles": [
         "Tgi po votar davart l’iert?",
-        "Tgi po votar cun ils creschids?",
-        "A partir da tge vegliadetgna votar?",
-        "Tge pleda per votar cun sedesch?",
+        "Quants onns duai ins avair per votar?",
+        "A partir da tge vegliadetgna duai ins pudair votar?",
+        "Pertge laschar votar cun 16 u cun 18 onns?",
         "Co giustifitgar ina limita per votar?",
-        "Tge motiv giustifitgescha d’excluder ina vusch?"
+        "Pertge fixar ina vegliadetgna per pudair votar?"
       ]
     },
     "bussen": {
-      "read_aloud": "Dus creschids ston pajar in chasti per il medem delict. Ina persuna ha quatter bursas plainas, l’autra mo ina. Duain omaduas dar tuttina bleras munaidas?",
+      "read_aloud": "Dus creschids han rut apposta mintgin il velo d’in’autra persuna. La dretgira di che tuts dus ston pajar daners sco chasti. Ina persuna ha quatter bursas plainas, l’autra mo ina. Duain omaduas dar tuttina bleras munaidas?",
       "adult_angle": "Duai il medem chasti per la medema culpa muntar il medem sacrifizi? Emprova la regla cun duas pajas tuttina autas, ma obligaziuns da mantegniment fitg differentas.",
       "early_choices": [
         "Dar tuttina bleras munaidas",
         "Tgi che ha dapli dat dapli munaidas"
       ],
       "door_titles": [
-        "Tuttina bleras munaidas sco chasti?",
-        "Tuttina blers francs sco chasti per omadus?",
-        "Chasti fix u tenor il salari?",
+        "Duain omadus dar tuttina bleras munaidas?",
+        "Duain tuts dus pajar tuttina blers francs sco chasti?",
+        "Duai il chasti pecuniar depender da la paja?",
         "Duai il chasti tutgar tuts tuttina ferm?",
         "Tge rolla ha il salari tar il chasti?",
-        "Co cumparegliar il pais d’in chasti pecuniar?"
+        "È il medem chasti pecuniar er il medem sacrifizi?"
       ]
     },
     "versammlung": {
@@ -1142,11 +1142,11 @@
         "L’emprim ils stans dal martgà"
       ],
       "door_titles": [
-        "Tgi survegn la plazza oz?",
+        "Tgi dastga duvrar la plazza l’emprim?",
         "Co parter la plazza cun il martgà?",
-        "Quant temp survegn la radunanza?",
-        "Nua pon omaduas gruppas vegnir udidas?",
-        "Tge perda la radunanza en in auter lieu?",
+        "Quant ditg dastga la manifestaziun restar sin la plazza?",
+        "Quant temp survegnan ils giuvenils il di da martgà?",
+        "Co pon la manifestaziun ed il martgà parter la plazza?",
         "È in’autra plazza propi ina alternativa?"
       ]
     },
@@ -1159,11 +1159,11 @@
       ],
       "door_titles": [
         "Tgi dastga vesair nossa fotografia?",
-        "Po la fotografia ir tar las famiglias?",
+        "Dastgain nus mussar la foto a nossas famiglias?",
         "Tgi decida nua che la fotografia cumpara?",
-        "Per tge public vala il consentiment?",
+        "Dastga l’uniun duvrar la foto per la nova stagiun?",
         "Tge mida la publicaziun sin internet?",
-        "Co po la squadra respectar in na?"
+        "Po ina persuna anc retrair ses consentiment suenter che la foto è vegnida tramessa vinavant?"
       ]
     },
     "haltestelle": {
@@ -1174,12 +1174,12 @@
         "Cumenzar tar l’ospital"
       ],
       "door_titles": [
-        "Nua duai il stgalim svanir l’emprim?",
-        "Tge fermada survegn l’emprim agid?",
+        "Nua duain ils lavurers cumenzar, tar la staziun u tar il spital?",
+        "Tge fermada da bus duain nus meglierar l’emprim?",
         "Tge fermada duain ins transfurmar l’emprim?",
-        "Quants viadis na figureschan en nagina statistica?",
+        "Nua gida ina fermada senza stgalims il pli fitg?",
         "Tgi manca, sche nus quintain mo passagiers?",
-        "Co cumparegliar la frequenza e la mancanza d’alternativas?"
+        "Tgi manca en la statistica perquai ch’il stgalim è memia aut?"
       ]
     },
     "ferienjob": {
@@ -1191,31 +1191,31 @@
       ],
       "door_titles": [
         "Anc ina chascha u finir per oz?",
-        "Cura duai Noa finir la lavur?",
-        "Quant ditg duai in di da lavur durar?",
-        "Tgi decida cur ch’igl è avunda?",
-        "Tge di il plan da lavur davart il ruaus?",
-        "Cura è la tscherna da lavurar dapli libra?"
+        "Quantas uras al di duai Noa lavurar?",
+        "Quant ditg duai Noa lavurar durant in di da vacanzas?",
+        "Quant ditg duess ins lavurar cun 14 onns?",
+        "Quant temp duai restar a Noa per sa recrear?",
+        "Quant libra è la tscherna, sche Noa dovra ils daners?"
       ]
     },
     "einbuergerung": {
-      "read_aloud": "La vischnanca di gea a tschertas persunas e na ad autras. Mintga persuna survegn ina brev cun il motiv. En il vitg vulan ins savair sche quai è gist. Tge po la vischnanca mussar?",
+      "read_aloud": "Intginas persunas dumondan sche ellas pon daventar svizras. La vischnanca di gea a tschertinas e na ad autras. Mintga persuna survegn ina brev che declera pertge. La glieud dal vitg vul savair sche la vischnanca decida en moda gista. Tge po ella mussar?",
       "adult_angle": "La vischnanca declera refusas cun exempels anonims. En in pitschen vitg enconuschan ils vischins la persuna. Tge controlla publica resta pussaivla senza quest ristg?",
       "early_choices": [
         "Dir quants gea e quants na ch’i ha dà",
         "Mussar era in exempel senza num"
       ],
       "door_titles": [
-        "Tge dastgan ils auters savair?",
-        "Tgi duai pudair leger ils motivs?",
-        "Quant bler duai il vitg raquintar?",
-        "Po in exempel tradir ina persuna?",
+        "Tge po la vischnanca dir als vischins?",
+        "Tge dastgan ils vischins savair davart la refusa?",
+        "Tge po la vischnanca dir davart ina dumonda da natiralisaziun?",
+        "Pon ils vischins renconuscher insatgi er senza num?",
         "Co declerar ina refusa senza tradir insatgi?",
-        "Quant detagl dovra la controlla publica?"
+        "Co po la glieud controllar las decisiuns senza identifitgar las persunas?"
       ]
     },
     "restwasser": {
-      "read_aloud": "In aual passa sper ina roda d’aua. L’aua po volver la roda u restar en il letg da l’aual cun ils peschs. Co la partir?",
+      "read_aloud": "L’aual sa divida en duas parts. D’ina vart fa l’aua girar ina roda. Da l’autra vart nodan peschs. Co partissas ti l’aua?",
       "adult_angle": "Producziun d’electricitad e spazi vital reageschan differentamain, sche l’aua sa reducescha. Tge minimum ecologic sto valair avant mintga tractativa era en ina stad sitga?",
       "early_choices": [
         "Laschar dapli aua als peschs",
@@ -1225,9 +1225,9 @@
         "Quanta aua resta per ils peschs?",
         "Quanta aua laschain nus en l’aual?",
         "Quanta aua po ir tar la turbina?",
-        "Quanta aua resta suenter la derivaziun?",
-        "Quant segir è il minimum per l’aual?",
-        "Tge pretenda l’aual ultra dal minimum legal?"
+        "Quanta aua duai restar en l’aual per ils peschs?",
+        "Basta il minimum legal per quest aual?",
+        "Quanta aua sto restar en l’aual er en ina stad sitga?"
       ]
     },
     "quartierbudget": {
@@ -1238,12 +1238,12 @@
         "Cumprar l’emprim l’iseglia"
       ],
       "door_titles": [
-        "Il tetg u l’iseglia l’emprim?",
-        "Per tge tanschan noss daners?",
+        "Tge cumprain nus l’emprim, il tetg da sumbriva u l’iseglia?",
+        "Quants daners das ti al lieu cun sumbriva?",
         "Co parter ils daners dal quartier?",
-        "Tge pais ha in basegn da paucs?",
-        "Tge na di il dumber da vuschs betg?",
-        "Co valitar il niz per ina minoritad?"
+        "Co partissas ti 20 000 francs tranter ils dus projects?",
+        "Quants daners dovra mintga project per restar avert?",
+        "Co partissas ti ils daners en ina stad fitg chauda?"
       ]
     },
     "wasserqualitaet": {
@@ -1254,16 +1254,16 @@
         "Guardar l’emprim pli ensi"
       ],
       "door_titles": [
-        "Pertge è l’aua brina?",
-        "Tge vesain nus en l’aual?",
-        "Cura duai il vitg infurmar?",
-        "Tge po ina segunda mesiraziun mussar?",
+        "Dir ussa tge che nus vesain u guardar pli ensi en l’aual?",
+        "Cura duain nus dir al vitg che l’aua è brina?",
+        "Cura duai la vischnanca publitgar l’emprima mesiraziun?",
+        "Quant ditg spetgassas ti avant l’emprim rapport davart l’aua?",
         "Co rapportar ina midada senza enconuscher la causa?",
-        "Tge evidenza giustifitgescha in emprim rapport?"
+        "Tge po la vischnanca dir avant ch’ella sappia pertge che l’aua è turbla?"
       ]
     },
     "lehrstellenfilter": {
-      "read_aloud": "Giuvnas e giuvens vulan emprender in mastergn en in lavuratori. Els scrivan brevs. Oz tanscha il temp per leger duas brevs. In computer tscherna duas. Tgeninas legessas ti?",
+      "read_aloud": "Giuvnas e giuvens vulan emprender in mastergn en in lavuratori. Els scrivan brevs. Oz tanscha il temp per leger duas brevs. In computer tscherna duas. Legessas ti las duas brevs ch’il computer ha tschernì u remplazzassas ti ina da quellas cun in’autra?",
       "adult_angle": "Ina rangaziun po repeter sbagls da pli baud. Co chattar annunzias survesidas, sche ti na pos strusch observar il success da persunas refusadas?",
       "early_choices": [
         "Leger las duas brevs proponidas",
@@ -1271,11 +1271,11 @@
       ],
       "door_titles": [
         "Tge duas brevs legiain nus?",
-        "Quantas refutaziuns duai ina persuna controllar?",
+        "Quantas dumondas duai insatgi leger avant da dir na?",
         "Tge pudess il program survesair?",
-        "Tgi controlla la tscherna dal computer?",
-        "Tge mussan las candidaturas betg legidas?",
-        "Cura dovri ina controlla senza dumonda?"
+        "Quantas candidaturas duai ina persuna controllar avant la refusa?",
+        "Tgi pudess anc vegnir survesì tar la controlla?",
+        "Co chattassas ti candidaturas ch’il program ha survesì?"
       ]
     },
     "fundsache": {
@@ -1284,12 +1284,12 @@
         "Descriver plirs detagls dal maz da clavs"
       ],
       "door_titles": [
-        "Tge scrivain nus davart la clav?",
-        "Tge dastga star sin l’avis?",
-        "Quants indizis pon ins dar davart la clav?",
+        "Tge scrivain nus sin il cedel davart las clavs?",
+        "Quants detagls davart las clavs scrivas ti sin il cedel?",
+        "Quants indizis davart las clavs duai il biro publitgar?",
         "Tge detagl duai restar zuppà?",
-        "Co distinguer il possessur d’in bun engiavinader?",
-        "Co restituir la clav senza revelar tut ils indizis?"
+        "Co po il biro controllar a tgi che las clavs appartegnan?",
+        "Co restituir las clavs senza revelar tut ils indizis?"
       ]
     },
     "waldbeeren": {
@@ -1299,10 +1299,10 @@
       ],
       "door_titles": [
         "Quantas baccas laschain nus pender?",
-        "Tgi vegn anc tar la chaglia?",
-        "Quantas tazzas laschain nus enavos?",
+        "Quantas baccas laschain nus per ils proxims?",
+        "Quantas tazzas da baccas laschain nus sin la chaglia?",
         "Tanscha la medema reserva per mintga racolta?",
-        "Co parter ina racolta ch’ins na po betg prevesair?",
+        "Quant laschain nus, sche nus na savain betg tgi che vegn pli tard?",
         "Tgi porta il ristg d’ina nauscha racolta?"
       ]
     },
@@ -1312,12 +1312,12 @@
         "Explitgar damain objects en pliras linguas"
       ],
       "door_titles": [
-        "Tgi chapescha la vusch en il museum?",
+        "Dapli istorgias u la medema istorgia en dapli linguas?",
         "Dapli objects u dapli linguas?",
-        "En quantas linguas tadlain nus la visita?",
-        "Tge va a perder tar mintga tscherna?",
-        "Tge visita fan ils dudesch texts pussaivla?",
-        "Co valitar l’access linguistic e la profunditad?"
+        "En quantas linguas duai il museum raquintar sias istorgias?",
+        "En quantas linguas duai il museum porscher l’entir percurs?",
+        "Translatar l’entir percurs u l’emprim mo l’introducziun?",
+        "Co pon persunas da differentas linguas profitar tuttina fitg da la visita?"
       ]
     },
     "petition": {
@@ -1328,10 +1328,10 @@
       "door_titles": [
         "Tgi dastga discurrer ussa?",
         "Quant ditg dastga mintga gruppa discurrer?",
-        "Co parter il temp al microfon?",
+        "Co partissas ti las 24 minutas tranter las gruppas?",
         "Dovran tut las gruppas tuttina bler temp?",
-        "Cura basta in curt pled per vegnir udì?",
-        "Co distinguer il temp da pled da l’influenza?"
+        "Tanscha il medem temp per explitgar giavischs differents?",
+        "Tge gruppas vegnan strusch a pled en in’audiziun curta?"
       ]
     },
     "schaufensterlicht": {
@@ -1341,11 +1341,11 @@
       ],
       "door_titles": [
         "Duai la glisch restar envidada?",
-        "Cura vegn la fanestra stgira?",
+        "Cura duai la butia stizzar la glisch?",
         "Cura stizzain nus la glisch da la vaidrina?",
-        "Tgi vesa la glisch suenter la serrada?",
+        "Quant ditg duai la vaidrina glischar suenter la serrada?",
         "Basta ina ura fixa per proteger il ruaus?",
-        "È il temp u la direcziun da la glisch decisiva?"
+        "Tge gida dapli, stizzar la glisch pli baud u la drizzar autramain?"
       ]
     },
     "elektrosammlung": {
@@ -1354,10 +1354,10 @@
         "Spetgar sin dapli apparats"
       ],
       "door_titles": [
-        "Cura vegn il char per il tostader?",
-        "Partir ussa u spetgar dapli apparats?",
-        "Quants apparats fan vegnir il char?",
-        "Quant ditg vala la paina da spetgar?",
+        "Ir per il tostader oz u anc spetgar?",
+        "Duai il char partir ussa u spetgar sin dapli apparats?",
+        "Quants apparats duain esser pronts avant ch’il char parta?",
+        "Tgi sto spetgar, sche nus dumbrain mo ils apparats?",
         "Tgi na po betg ir al post da rimnada?",
         "Co mesirar ils viadis che la rimnada spargna?"
       ]
@@ -1368,11 +1368,11 @@
         "Dar vinavant ussa il comic"
       ],
       "door_titles": [
-        "Dastga Mila finir il comic?",
+        "Dastga l’uffant finir il cudesch?",
         "Tgi survegn il comic oz?",
-        "Quants dis supplementars per finir da leger?",
-        "Quant ditg po Noa spetgar il comic?",
-        "Cura è in termin da return fidaivel?",
+        "Quants dis dapli dastga Mila tegnair il comic?",
+        "Quant ditg duai Noa spetgar sin il comic?",
+        "Tgi duai survegnir dapli temp per returnar in cudesch?",
         "Co valitar il temp da lectura e da spetga?"
       ]
     },
@@ -1383,11 +1383,11 @@
       ],
       "door_titles": [
         "Tge pachet da ris mussas ti l’emprim?",
-        "Tge ris vegn davant sin la scaffa?",
+        "Tge pachet da ris mettain nus davant?",
         "Cura porschain nus il pachet cun la data pli proxima?",
-        "Co evitar rument e laschar tscherner?",
-        "Co vesain nus tge che la glieud vuless propi?",
-        "Reducescha l’offerta il rument er a chasa?"
+        "Co pudain nus evitar da bittar davent ris e tuttina laschar tscherner?",
+        "Co savain nus sche la glieud avess preferì l’auter pachet?",
+        "Vegni propi bittà davent main ris en tut?"
       ]
     },
     "veloplatz": {
@@ -1397,11 +1397,11 @@
       ],
       "door_titles": [
         "Tgi survegn in crutsch per il velo?",
-        "Quants plazs reservain nus per ils velos?",
-        "Quants plazs per velos restan al perrun?",
+        "Quants plazs per velos duai ins pudair reservar ordavant?",
+        "Quants plazs restan per tgi che vegn senza reservaziun?",
         "A tgi gida ina reservaziun anticipada?",
         "Tgi manca en la statistica da las reservaziuns?",
-        "Co mesirar la dumonda da tgi che na po betg viagiar?"
+        "Co chattassas ti quels che n’han survegnì nagin plaz per lur velo?"
       ]
     },
     "schulausflug": {
@@ -1410,11 +1410,11 @@
         "Spetgar la resposta davart ils daners per il bus"
       ],
       "door_titles": [
-        "Ir al museum oz u spetgar?",
+        "Reservain nus il museum dal vitg u spetgain nus ils daners per il bus?",
         "Tge excursiun reservain nus?",
-        "Quant ditg spetgain nus il sustegn finanzial?",
+        "Quant ditg duai la classa spetgar ils daners per il bus?",
         "Cura duai la classa reservar l’excursiun?",
-        "Tge pudess giustifitgar da spetgar il subsid?",
+        "Tge giustifitgass da spetgar la resposta davart la contribuziun?",
         "Tge gudogn per la classa giustifitgescha la spetga?"
       ]
     },
@@ -1427,8 +1427,8 @@
         "Tge num survegn nossa vietta?",
         "Il num dal prà u da la spendrera?",
         "Tge istorgia duai la tavla raquintar?",
-        "Co evitar dus nums che sa sumeglian?",
-        "Tge po in vegl plan u ina brev cumprovar?",
+        "Tge part da l’istorgia dal vitg duai il num da via conservar?",
+        "Co tschernessas ti tranter dus nums ch’èn omadus bain documentads?",
         "Tge istorgias restan zuppadas en l’archiv?"
       ]
     },
@@ -1441,7 +1441,7 @@
         "Nua mettain nus las duas sutgas?",
         "Duain ils novs giasts seser ensemen?",
         "Co purschain nus ils dus plazs libers?",
-        "Tge gida a far in emprim contact?",
+        "Offrissas ti dus plazs a la medema maisa u in a mintga maisa?",
         "Tgi po tscherner ses plaz senza sa giustifitgar?",
         "Co vesain nus sch’ils giasts han propi ina tscherna?"
       ]
@@ -1457,11 +1457,11 @@
       ],
       "door_titles": [
         "One more game before bed?",
-        "When should the last ball bounce?",
+        "When should we stop playing basketball?",
         "When should our court close?",
-        "Whose evening sets closing time?",
+        "What time should the basketball court close?",
         "How late can a shared court stay open?",
-        "What would justify changing closing time?"
+        "What would make you change the court’s closing time?"
       ]
     },
     "stimmrecht16": {
@@ -1472,27 +1472,27 @@
         "Children advise and the adults vote"
       ],
       "door_titles": [
-        "Who gets to choose our garden?",
+        "Who should vote on what goes in the garden?",
         "When is it your turn to vote?",
-        "Which birthday should bring a vote?",
-        "Where would you draw the voting-age line?",
-        "Can one day make a voter ready?",
-        "What makes an age limit defensible?"
+        "How old should you have to be to vote?",
+        "What voting age would you choose for Switzerland?",
+        "What would you say to someone one day too young to vote?",
+        "What makes a voting age fair?"
       ]
     },
     "bussen": {
-      "read_aloud": "Two adults have to pay a penalty for doing the same wrong. One has four full purses and the other has one. Should they give up the same number of coins?",
+      "read_aloud": "Two adults each broke someone else’s bike on purpose. A judge says each must pay money as punishment. One has four full purses and the other has one. Should they give up the same number of coins?",
       "adult_angle": "Should equal guilt require an equal sacrifice? Test your rule on two equal salaries where only one person supports several dependants.",
       "early_choices": [
         "Give the same total number of coins",
         "The person with more gives more coins"
       ],
       "door_titles": [
-        "How many coins from each purse?",
-        "Should both adults pay the same penalty?",
+        "Should both people give up the same number of coins?",
+        "For the same crime, should both adults pay the same amount?",
         "Should a criminal penalty depend on pay?",
-        "What makes two criminal penalties equal?",
-        "How should income affect a day-fine?",
+        "For the same crime, should both adults pay the same share of their income?",
+        "What could a court miss if it set a penalty by income alone?",
         "What makes a criminal penalty an equal burden?"
       ]
     },
@@ -1505,10 +1505,10 @@
       ],
       "door_titles": [
         "Who gets space in the square?",
-        "Where can the protesters and market stalls go?",
+        "How long can the protesters use the market square?",
         "How long should the protest have the square?",
         "Who gets the square on market day?",
-        "When is another protest site good enough?",
+        "How could the protest leave room for market customers?",
         "Who bears the cost of moving a protest?"
       ]
     },
@@ -1522,10 +1522,10 @@
       "door_titles": [
         "Who can see our photo?",
         "Can we share the team photo?",
-        "Who needs to agree to each use?",
-        "Can a team choose its photo’s audience?",
+        "Who should agree before we share the team photo?",
+        "Can the club use the team photo for something new?",
         "What changes when a photo goes public?",
-        "Can consent survive redistribution?"
+        "Can a player take back permission once the photo has been shared?"
       ]
     },
     "haltestelle": {
@@ -1537,11 +1537,11 @@
       ],
       "door_titles": [
         "Which bus stop shall we fix first?",
-        "Which bus step comes out first?",
-        "Whose wait for an accessible stop is longest?",
+        "Which bus stop should the builders fix first?",
+        "Where is a step-free bus stop needed most?",
         "Which barrier should the town remove first?",
         "How should a town rank inaccessible stops?",
-        "Whose delay counts in an accessibility budget?"
+        "Who is missing from the bus passenger count?"
       ]
     },
     "ferienjob": {
@@ -1553,31 +1553,31 @@
       ],
       "door_titles": [
         "One more box or time to rest?",
-        "When can Noa finish work?",
+        "How many hours should Noa work each day?",
         "How long should a holiday shift be?",
         "What makes a fair working day at fourteen?",
-        "How much rest should a paid holiday job leave?",
-        "Who should bear the cost of protecting rest?"
+        "How should Noa balance working hours and time off?",
+        "How much choice does Noa have if the pay is needed?"
       ]
     },
     "einbuergerung": {
-      "read_aloud": "The town says yes to some people and no to others. Each person gets a letter saying why. People in the town wonder whether that is fair. What could the town show them?",
+      "read_aloud": "Some people ask if they can become Swiss. The town says yes to some and no to others. Each person gets a letter explaining why. People in the village want to know if the town is being fair. What could it show them?",
       "adult_angle": "A town explains refusals using anonymised examples. In a small village, neighbours recognise the applicant. What public scrutiny is still possible without that risk?",
       "early_choices": [
         "Say how many people got a yes or a no",
         "Also share an example without names"
       ],
       "door_titles": [
-        "Who gets to hear the reason?",
+        "What can the town tell the neighbours?",
         "Who may read why the town said no?",
-        "What can a town tell its neighbours?",
+        "What can the town say about a citizenship decision?",
         "How can a town explain a citizenship refusal?",
         "When might an unnamed case identify someone?",
-        "How much disclosure makes public scrutiny possible?"
+        "How can residents check decisions while applicants keep their privacy?"
       ]
     },
     "restwasser": {
-      "read_aloud": "A stream passes a waterwheel. Water can turn the wheel or stay in the stream bed where the fish live. How would you share the flow?",
+      "read_aloud": "The stream splits in two. On one side, water turns a wheel. Fish swim on the other side. How would you share the water?",
       "adult_angle": "Electricity production and habitat respond differently to falling flow. What ecological floor should precede negotiation even in a dry summer?",
       "early_choices": [
         "Leave more water for the fish",
@@ -1585,9 +1585,9 @@
       ],
       "door_titles": [
         "Water for the wheel or the fish?",
-        "How much water stays with the fish?",
-        "How much of the stream should power the town?",
-        "How much flow does a living stream need?",
+        "How much water should we leave for the fish?",
+        "How much water should stay in the stream?",
+        "How much water should the power station leave for wildlife?",
         "Is the legal minimum enough for this stream?",
         "Who bears the risk when the stream runs low?"
       ]
@@ -1600,12 +1600,12 @@
         "Buy the repair tools first"
       ],
       "door_titles": [
-        "Shade or tools first?",
-        "How should we share our town’s money?",
+        "Should we buy the shade canopy or the tools first?",
+        "How should we share the money for shade and tools?",
         "How much for shade and how much for repairs?",
-        "Which neighbourhood project needs the next franc?",
-        "Who benefits from a divided budget?",
-        "Which future costs belong in today’s budget?"
+        "How would you split the neighbourhood’s 20,000 francs?",
+        "How much does each project need to open and keep going?",
+        "How much should the meeting place get if a hot summer is forecast?"
       ]
     },
     "wasserqualitaet": {
@@ -1619,13 +1619,13 @@
         "Tell people now or check upstream?",
         "When should we tell the village about the stream?",
         "What can one cloudy water sample tell us?",
-        "When is it fair to publish the first reading?",
+        "When should the town share its first water test result?",
         "How should a town report an uncertain water result?",
-        "What evidence warrants a public claim about water?"
+        "What can the town say before it knows why the water is cloudy?"
       ]
     },
     "lehrstellenfilter": {
-      "read_aloud": "Young people write to a workshop to ask if they can learn a trade there. There is time to read two letters today. A computer picks two. Which two would you read?",
+      "read_aloud": "Young people write to a workshop to ask if they can learn a trade there. There is time to read two letters today. A computer picks two. Would you read both letters the computer picked, or swap one for a different letter?",
       "adult_angle": "A ranking can repeat earlier selection errors. How would you check for overlooked applicants when you rarely observe the later success of those rejected?",
       "early_choices": [
         "Read the two suggested letters",
@@ -1635,8 +1635,8 @@
         "Which two letters shall we read?",
         "How many rejections should a person check?",
         "What might the program miss?",
-        "Who checks an automated rejection?",
-        "How many rejected applications deserve review?",
+        "How many applications should a person check before saying no?",
+        "Which applications should a person review before a rejection goes out?",
         "Who bears the cost of an overlooked applicant?"
       ]
     },
@@ -1649,7 +1649,7 @@
         "What shall we say about the keys?",
         "Which clue helps someone find their keys?",
         "How much should the lost-key notice say?",
-        "Which detail should the finder hold back?",
+        "Which details should the lost property office keep back?",
         "When does a useful clue make a claim harder to check?",
         "What counts as independent proof of ownership?"
       ]
@@ -1662,9 +1662,9 @@
       "door_titles": [
         "Who else wants some berries?",
         "How many berries should we leave?",
-        "Who gets a share after we leave the woods?",
+        "How many berries should we leave for whoever comes next?",
         "How much should the first pickers leave?",
-        "What reserve makes sense when the next group is unknown?",
+        "How much should we leave if we don’t know who comes next?",
         "When should a voluntary harvest rule change?"
       ]
     },
@@ -1674,11 +1674,11 @@
         "Explain fewer objects in more languages"
       ],
       "door_titles": [
-        "Which museum story shall we tell?",
+        "More stories or the same story in more languages?",
         "More objects or more languages?",
         "Who can understand the museum guide?",
-        "How should twelve recordings be shared?",
-        "Which comes first, translation or depth?",
+        "How many languages should the museum tour offer?",
+        "Should the museum translate the whole tour or start with the introduction?",
         "What would count as equal access to a collection?"
       ]
     },
@@ -1691,7 +1691,7 @@
         "Who gets a turn to speak?",
         "Longer turns or more speakers?",
         "How would you divide the council’s time?",
-        "Should every petition get equal speaking time?",
+        "How long should each group get to speak?",
         "Does an equal time limit give each group a fair hearing?",
         "Whose case is hardest to make in a short hearing?"
       ]
@@ -1702,11 +1702,11 @@
         "Leave the shop window lit a little longer"
       ],
       "door_titles": [
-        "Can the shop animals glow a little longer?",
+        "Shall we leave the shop window lit a little longer?",
         "When should the shop window go dark?",
         "How late should the window light stay on?",
-        "Who gets to decide how dark the street is?",
-        "Would a screen work better than a curfew for light?",
+        "How late should the shop keep its window lit?",
+        "Should the shop switch the light off earlier or shield it?",
         "Who should pay to keep light out of bedrooms?"
       ]
     },
@@ -1719,8 +1719,8 @@
         "Pick up the old toaster today?",
         "When should the collection van come?",
         "How many old appliances make a trip worthwhile?",
-        "Who waits when a collection van needs a full load?",
-        "How should a pickup rule account for limited mobility?",
+        "Who has to wait if the van collects more appliances per trip?",
+        "What about people who can’t carry an appliance to a collection point?",
         "Which costs disappear when only trips are counted?"
       ]
     },
@@ -1733,9 +1733,9 @@
         "Who gets the book tonight?",
         "Can Mila finish the last chapter?",
         "How long should the next reader wait?",
-        "Should a library ever extend a reserved loan?",
+        "Should you be able to keep a book longer if another reader is waiting?",
         "Who gains from an exception to a return date?",
-        "How much discretion should a lending rule allow?"
+        "How would we know who benefits from extra reading time?"
       ]
     },
     "vorratsregal": {
@@ -1744,12 +1744,12 @@
         "Ask when the person wants to cook first"
       ],
       "door_titles": [
-        "Which rice would you offer first?",
+        "Which bag of rice would you show first?",
         "Which pack should go to the front?",
-        "Who chooses which rice goes home?",
-        "When should the pantry favour shorter dates?",
+        "When should the shop offer the rice with the earlier date first?",
+        "When should the earlier-dated pack go to the front?",
         "How can a pantry offer a real choice?",
-        "How could a food pantry notice an unspoken preference?"
+        "Does offering one pack first cut waste or move it into people’s homes?"
       ]
     },
     "veloplatz": {
@@ -1761,7 +1761,7 @@
         "Who gets a hook for a bike?",
         "Can I bring my bike without booking?",
         "How many bike spaces should be bookable?",
-        "Who gets a bike hook when the train fills up?",
+        "How many bike spaces should stay free for people who turn up?",
         "Which travellers are missing from booking figures?",
         "What evidence would justify reserving more bike spaces?"
       ]
@@ -1772,7 +1772,7 @@
         "Wait to hear whether the bus money will come"
       ],
       "door_titles": [
-        "The nearby museum now or the loom later?",
+        "Shall we book the village museum or wait for the bus money?",
         "Which trip should the class book?",
         "How long should the class wait for bus money?",
         "Book the local visit or wait for the weaver?",
@@ -1786,12 +1786,12 @@
         "Name the street for the village midwife"
       ],
       "door_titles": [
-        "Name the lane for a meadow or a midwife?",
+        "Shall we name the lane after the meadow or the midwife?",
         "Which story should our street sign tell?",
         "Whose story gets a place on the map?",
         "What should a new street name preserve?",
-        "How should a town choose between two documented histories?",
-        "Whose past becomes visible in a public address?"
+        "How should the town choose between the meadow and the midwife?",
+        "Whose history do our street names leave out?"
       ]
     },
     "offener-tisch": {
@@ -1802,8 +1802,8 @@
       "door_titles": [
         "Where shall we put two empty chairs?",
         "Together or at two tables?",
-        "Which seats would welcome the next guests?",
-        "How should a shared meal make space for newcomers?",
+        "How would you offer the guests their seats?",
+        "Should the hosts offer two seats together or one at each table?",
         "Can a seating rule welcome friends and strangers alike?",
         "How would you tell whether a seating rule excludes anyone?"
       ]

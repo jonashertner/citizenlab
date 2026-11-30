@@ -145,7 +145,7 @@ def translated_interface(template, program):
     for lang, name in NAMES.items():
         base = 'arbeitsblaetter' if lang == 'de' else f'arbeitsblaetter-{lang}'
         tiers = [('4–7', '-4-7'), ('8–9', '-8-9'), ('10–12', ''), ('13–15', '-13-15'), ('16–18', '-16-18'), (book_adults[lang], '-adult')]
-        downloads = ' · '.join(f'<a href="https://citizenlab.ch/{base}{suffix}.pdf">{label}</a>' for label, suffix in tiers)
+        downloads = ' · '.join(f'<a href="https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/{base}{suffix}.pdf">{label}</a>' for label, suffix in tiers)
         links.append(f'<li lang="{lang}">{BRANDS[lang]} · {name} · {WORKSHEETS[lang]} (PDF): {downloads}</li>')
     fallback = '<noscript><main class="wrap"><h1>Citizenlab</h1><ul>' + ''.join(links) + '</ul></main></noscript>'
     all_bodies = '\n' + fallback + '\n' + '\n'.join(templates) + '\n'

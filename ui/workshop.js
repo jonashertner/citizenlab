@@ -173,7 +173,7 @@ function buildTrials(w) {
   );
 }
 $("work-open").onclick = () => {
-  if (!active || welcomeShowing || !canOpenDoor(pick.dossier)) return;
+  if (!active || welcomeShowing || !canUseLabCase(pick.dossier)) return;
   const d = active.dossier,
     w = d.workshop,
     n = note();
@@ -500,6 +500,27 @@ function startStudentApp(config, rule, steps) {
   });
   update();
 }
+async function standaloneFontFace(face) {
+  const match = face.match(/url\((assets\/[a-z0-9.-]+\.woff2)\)/);
+  if (!match) return face;
+  try {
+    const response = await fetch(match[1], {
+      mode:"same-origin", credentials:"omit", redirect:"error", cache:"force-cache", signal:AbortSignal.timeout(5000),
+    });
+    if (!response.ok) return "";
+    const font = await response.blob();
+    const data = await new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(reader.result);
+      reader.onerror = reject;
+      reader.readAsDataURL(font);
+    });
+    return face.replace(match[1], data);
+  } catch {
+    // The system font stack keeps the downloaded app usable if a font is unavailable.
+    return "";
+  }
+}
 /* A complete local HTML document containing the pupil's readable JavaScript
    function. Only parsed literals, approved field names and operators form code. */
 async function studentApp(d, tree, values) {
@@ -531,9 +552,7 @@ async function studentApp(d, tree, values) {
   const rawStyle = document.querySelector("style").textContent;
   const style = doc.createElement("style"),
     fonts = rawStyle.match(/@font-face\s*\{[^}]+\}/g) || [];
-  style.textContent = fonts.join("\n");
-  style.textContent +=
-    "\n" + document.getElementById("student-styles").textContent;
+  style.textContent = document.getElementById("student-styles").textContent;
   head.append(style);
   const license = doc.createElement("script");
   license.type = "text/plain";
@@ -691,6 +710,8 @@ async function studentApp(d, tree, values) {
       "'sha256-" + btoa(String.fromCharCode(...new Uint8Array(hash))) + "'"
     );
   };
+  const offlineFonts = await Promise.all(fonts.map(standaloneFontFace));
+  style.textContent = offlineFonts.join("\n") + "\n" + style.textContent;
   const [scriptHash, styleHash] = await Promise.all([
     digest(run.textContent),
     digest(style.textContent),
@@ -704,7 +725,7 @@ async function studentApp(d, tree, values) {
   return "<!doctype html>\n" + root.outerHTML;
 }
 $("export-app").onclick = async () => {
-  if (!ruleTree || welcomeShowing || !canOpenDoor(pick.dossier)) return;
+  if (!ruleTree || welcomeShowing || !canUseLabCase(pick.dossier)) return;
   const d = active.dossier,
     values = readValues("work-inputs");
   if (invalidValues(d.workshop, values)) return;

@@ -82,6 +82,11 @@
           "name": "At the open window",
           "body": "You're putting a child to bed. Even during short games, you hear the ball every time it hits the backboard.",
           "question": "What would have to change for you to be able to leave the window open?"
+        },
+        {
+          "name": "With the gate key",
+          "body": "In the evening you lock the gate to the playground. One group is only just arriving, and another has been playing for a long time.",
+          "question": "When would you tell the children the closing time so they can plan their game?"
         }
       ],
       "prompts": [
@@ -170,10 +175,10 @@
         }
       },
       "thought": {
-        "shared": "When the gate closes at the time you chose, six children are still playing on the school playground and want to keep going. The noise level, the players and the neighbours stay the same.",
-        "a": "A second public court ten minutes' walk away is still open and empty.",
-        "b": "The second court is closed because of building work.",
-        "question": "How much does it matter for your closing time whether the children can go somewhere else?"
+        "shared": "Children are playing ball in the school playground in the evening. Someone next door is trying to sleep.",
+        "a": "There is another place to play, ten minutes away on foot. The children can carry on playing there.",
+        "b": "There is building work at the other playground. Today the children can only play in the school playground.",
+        "question": "When should the game end in each case? Why?"
       },
       "research": [
         {
@@ -216,6 +221,11 @@
           "name": "At the ballot box for the first time",
           "body": "You're voting for the first time. You value the clear age limit and notice how differently people prepare.",
           "question": "How can you tell whether an age limit is fair?"
+        },
+        {
+          "name": "At the table with the list",
+          "body": "At the polling station you show people where to cast their vote. Two young people whose birthdays are one day apart come in together.",
+          "question": "How do you explain to both of them how you know who can vote this Sunday?"
         }
       ],
       "prompts": [
@@ -310,10 +320,10 @@
         }
       },
       "thought": {
-        "shared": "A 16-year-old Swiss girl wants to take part in a federal vote. Check what your rule says in both cases. Does the same answer seem right in each?",
-        "a": "If the proposal is accepted, the decision has an effect for one year.",
-        "b": "If the same proposal is accepted, the decision has an effect for thirty years.",
-        "question": "Should it matter how long the consequences last when deciding who gets a vote?"
+        "shared": "A 16-year-old girl wants to vote on a rule for the whole of Switzerland.",
+        "a": "The rule would last one year.",
+        "b": "The same rule would last thirty years.",
+        "question": "Does it matter to you how long the rule will last? Should she be allowed to vote?"
       },
       "research": [
         {
@@ -340,9 +350,9 @@
       "slider_label": "Choose how many francs each person pays out of every 100 francs of monthly pay. If you would give both the same penalty in francs, say so in your written reason.",
       "stories": [
         "Two adults each damage someone else's bike on purpose. Both are equally to blame. A court orders each to pay money to the state as punishment. One earns four times as much as the other. If both paid 100 francs, that would take more of the smaller pay. In the game, choose how many francs each should pay out of every 100 they earn in a month.",
-        "Two adults each damage someone else's bike on purpose. In each case the damage was substantial and intended. The court finds them equally to blame and orders each to pay a criminal penalty. One earns 2,000 francs a month and the other earns 8,000. A penalty of 100 francs would cost both the same number of francs. What if both paid the same share of their pay instead? Choose how many francs out of every 100 each should pay.",
-        "Two adults each deliberately damage someone else's bike. In each case the damage was substantial and intended. A court finds them equally to blame for damage to property and sentences both to a monetary penalty. One earns 2,000 francs a month, the other 8,000. A fixed penalty of 100 francs would take 5% of the lower pay but only 1.25% of the higher pay. A share of 5% would mean 100 francs for one and 400 francs for the other. In the simulation, choose the percentage of a month's pay that each should pay as the whole penalty.",
-        "Two adults each deliberately damage someone else's bike. In each case the damage was substantial and intended. They are equally to blame. One earns 2,000 francs a month, the other 8,000. A fixed penalty of 100 francs takes a larger share of the lower income. In the simulation, you choose a share of monthly pay for the whole penalty. In a Swiss court, equal blame calls for the same number of day-fines, whose value depends on each person’s circumstances. What would your percentage miss?"
+        "Two adults each damaged someone else’s bike on purpose. Both meant to cause serious damage. Both bikes were badly damaged. The court finds them equally to blame and orders each to pay a criminal penalty. One earns 2,000 francs a month and the other earns 8,000. A penalty of 100 francs would cost both the same number of francs. What if both paid the same share of their pay instead? Choose how many francs out of every 100 each should pay.",
+        "Two adults each damaged someone else’s bike on purpose. Both meant to cause serious damage. Both bikes were badly damaged. A court finds them equally to blame for damage to property and sentences both to a monetary penalty. One earns 2,000 francs a month, the other 8,000. A fixed penalty of 100 francs would take 5% of the lower pay but only 1.25% of the higher pay. A share of 5% would mean 100 francs for one and 400 francs for the other. In the simulation, choose the percentage of a month's pay that each should pay as the whole penalty.",
+        "Two adults each damaged someone else’s bike on purpose. Both meant to cause serious damage. Both bikes were badly damaged. They are equally to blame. One earns 2,000 francs a month, the other 8,000. A fixed penalty of 100 francs takes a larger share of the lower income. In the simulation, you choose a share of monthly pay for the whole penalty. In a Swiss court, equal blame calls for the same number of day-fines, whose value depends on each person’s circumstances. What would your percentage miss?"
       ],
       "roles": [
         {
@@ -354,6 +364,11 @@
           "name": "With a bigger budget",
           "body": "You earn four times as much as the other person and you support members of your family.",
           "question": "Which costs would someone need to know about before judging your situation?"
+        },
+        {
+          "name": "With the broken bike",
+          "body": "Someone damaged your bike. The money from the penalty goes to the state. Your bike still needs to be repaired.",
+          "question": "Once both penalties are decided, what do you want to know about the repair?"
         }
       ],
       "prompts": [
@@ -446,10 +461,10 @@
         }
       },
       "thought": {
-        "shared": "Imagine one adult who has deliberately damaged someone else's bike. In both situations, how much they are to blame and their monthly pay stay the same. You're checking the amount of the monetary penalty.",
-        "a": "After paying the rent, the person only has to provide for themselves.",
-        "b": "After paying the rent, the person also has to provide for a child.",
-        "question": "Would the same penalty hit this person harder in one situation than in the other? Why?"
+        "shared": "Someone damaged another person’s bike on purpose. As a punishment, the court orders them to pay money. Their pay and rent are the same in both cases.",
+        "a": "The person lives alone and only has to pay for their own needs.",
+        "b": "The person also has a child to provide for.",
+        "question": "Should the court make them pay the same amount in both cases? Why?"
       },
       "research": [
         {
@@ -494,6 +509,11 @@
           "name": "At the market stall",
           "body": "You unloaded your vegetables early. A demonstration brings people onto the square and can make it harder to get to your stall.",
           "question": "What would the walkways need to look like so that both can work side by side?"
+        },
+        {
+          "name": "With the pushchair",
+          "body": "You want to buy vegetables and look at the signs about the way to school. With the pushchair you can hardly get through a narrow gap.",
+          "question": "Where do you need a clear path so you can do both?"
         }
       ],
       "prompts": [
@@ -580,10 +600,10 @@
         }
       },
       "thought": {
-        "shared": "A peaceful demonstration wants to use the market square on Saturday. The number of participants and the requested length stay the same.",
-        "a": "The market stalls can move to the side square, which is just as busy.",
-        "b": "The side square is closed because of building works.",
-        "question": "Should the length of the demonstration change if the market traders have nowhere else to go?"
+        "shared": "A group wants to hold a protest in the market square on Saturday. The weekly market is on that day too.",
+        "a": "The stalls can move to the square next door. Just as many people shop there.",
+        "b": "There is building work in the square next door. The stalls cannot move there.",
+        "question": "How much time would you give the group in the market square? What would that mean for the market?"
       },
       "research": [
         {
@@ -631,9 +651,14 @@
           "question": "How can you join the celebration and still have a say in what happens to your picture?"
         },
         {
-          "name": "Writing the club newsletter",
-          "body": "You want to show members and families what the team has achieved. One person wants to be left out of the picture.",
-          "question": "How do you tell the story of the tournament if someone objects to the photo being published?"
+          "name": "Writing for the club newsletter",
+          "body": "You’re covering the tournament for the club newsletter. Lea is in the team photo. She tells you, “I don’t want my picture in the newsletter.”",
+          "question": "What could you tell or show families about the tournament without using a photo of Lea?"
+        },
+        {
+          "name": "Behind the camera",
+          "body": "You are taking photos at the tournament. Some children want a picture for their family, others only for the team.",
+          "question": "What do you ask the children before you take a photo for the families?"
         }
       ],
       "prompts": [
@@ -714,10 +739,10 @@
         }
       },
       "thought": {
-        "shared": "Everyone in the picture agrees to the photo being shared in the closed team chat. The coach wants to show exactly this picture on the club website.",
-        "a": "Everyone also agrees to it being published on this website.",
-        "b": "One person agrees only to the team chat, not to the website.",
-        "question": "In case B, would you show the picture on the club website? Give a reason for your decision."
+        "shared": "The coach wants to put the team photo on the club’s website. So far, only people in the private team chat can see it.",
+        "a": "Everyone in the photo has also said yes to putting it on the website.",
+        "b": "One person only said yes to sharing it in the team chat.",
+        "question": "What would you advise the coach to do in each case?"
       },
       "research": [
         {
@@ -731,7 +756,7 @@
           "first_step": "With an adult, search for «Recht am eigenen Bild» (the right to your own image). Choose a decision you can read together. Who wanted to show a picture? Who was in it?"
         }
       ],
-      "law_simple": "The club needs to say who will see the photo. A player can say yes to the team chat and no to the public website. A child who understands what sharing the photo could lead to can decide for themselves. If the child cannot judge that yet, the club asks a parent or legal guardian.",
+      "law_simple": "The club tells the children who will see the photo. A child can agree to the team chat and still say no to the club website. If the child understands what sharing the photo means, their decision counts. The Swiss data protection commissioner says that before publishing the photo, the club must also get permission from a parent or legal guardian.",
       "edge_questions": [
         "What changes for the team if someone forwards the photo beyond the intended group?",
         "What choice does a child still have if they don't want to be recognisable to this group?"
@@ -771,6 +796,11 @@
           "name": "On the way to treatment",
           "body": "You go to the hospital every week. The nearest accessible stop is further away than you can walk with your wheeled walker.",
           "question": "How do you get to your appointment until the rebuild is finished?"
+        },
+        {
+          "name": "At home in the neighbourhood",
+          "body": "The bus stop near you has a high step. The next stop without a step is far away, and you make that trip every day.",
+          "question": "What should the building team know about your route before they choose the first stop?"
         }
       ],
       "prompts": [
@@ -848,10 +878,10 @@
         }
       },
       "thought": {
-        "shared": "Imagine the stop at the hospital is waiting to be rebuilt. In situation A and situation B, the same number of people travel there by bus. In both situations, the rebuild starts on the same day.",
-        "a": "Until the rebuild, there's a reliable replacement bus at the hospital that you don't need to book in advance.",
-        "b": "The same replacement bus has to be booked a day in advance.",
-        "question": "In situation B, which journey could you no longer make at short notice? What freedom does that take away?"
+        "shared": "At the hospital stop, wheelchair users cannot yet get on the regular bus. They can use another bus until the stop is rebuilt.",
+        "a": "Anyone who needs the other bus can use it without booking.",
+        "b": "Anyone who needs the other bus must book it the day before.",
+        "question": "What happens if someone only finds out today that they need to go to the hospital?"
       },
       "research": [
         {
@@ -895,8 +925,13 @@
         },
         {
           "name": "Behind the counter",
-          "body": "You draw up the shifts and notice that Noa, the youngest person in the team, finds it harder to concentrate in the late afternoon.",
-          "question": "How can you change the plan without leaving Noa out of the next shift?"
+          "body": "You plan the shifts at the fruit shop. Noa is 14. By late afternoon, Noa finds it hard to concentrate.",
+          "question": "What hours would you suggest for Noa’s next shift?"
+        },
+        {
+          "name": "Meeting up after work",
+          "body": "You want to go to the lake with Noa after work. You know that Noa is saving money for a bike.",
+          "question": "How could you arrange to meet Noa if Noa finishes work at a different time every day?"
         }
       ],
       "prompts": [
@@ -972,10 +1007,10 @@
         }
       },
       "thought": {
-        "shared": "Noa is 14 and works at the fruit shop in the holidays. Start with the same shift, the same work and the same hourly pay in both situations.",
-        "a": "Noa is saving the pay to buy a bike.",
-        "b": "Noa's family needs the pay to buy food.",
-        "question": "Should the reason Noa needs the pay change the hours you chose? What would that mean for Noa's time to rest? The legal limits still apply."
+        "shared": "Noa is 14 and works in a fruit shop during the school holidays. The work and the pay are the same in both cases.",
+        "a": "Noa is saving up for a bike.",
+        "b": "Noa’s family needs the money to buy food.",
+        "question": "Should Noa be allowed to work the same number of hours in both cases? Why?"
       },
       "research": [
         {
@@ -1022,13 +1057,18 @@
       "roles": [
         {
           "name": "With the decision letter",
-          "body": "You want to understand the reason for the decision and decide whether to challenge it. Some people in the neighbourhood already know your life story.",
-          "question": "Which detail should really appear only in your letter?"
+          "body": "The town has turned down your application to become Swiss. It sent you a letter explaining why. Some people in the village know your story.",
+          "question": "What could the town explain about its decision without revealing that it was about you?"
         },
         {
-          "name": "Before your own application",
-          "body": "You're thinking about applying yourself. You'd like to understand which criteria are applied.",
-          "question": "What information helps you without you learning another person's name?"
+          "name": "Thinking of becoming Swiss",
+          "body": "You’re thinking about applying. You want to know what the town considers when it decides whether to say yes.",
+          "question": "How could the town explain its rules without telling you someone else’s life story?"
+        },
+        {
+          "name": "At the municipal office",
+          "body": "You are explaining to the village how the municipality makes its decisions. An example without names tells of a job that only one person in the village does.",
+          "question": "How could you change the example so that it explains the decision and nobody can tell who the person is?"
         }
       ],
       "prompts": [
@@ -1110,10 +1150,10 @@
         }
       },
       "thought": {
-        "shared": "The municipality has refused an application and sent the applicant a private letter with its reasons. Now it wants to describe that decision to residents. It leaves the applicant's name out.",
-        "a": "The short description could apply to twenty people in the village.",
-        "b": "The same description fits only one person in the village.",
-        "question": "How can the municipality explain what it has done and protect the person when the two aims pull in different directions?"
+        "shared": "The local council has decided on someone’s request to become a Swiss citizen. It wants to explain its decision to the village. It leaves out the person’s name.",
+        "a": "The description fits twenty people in the village.",
+        "b": "The same description fits just one person in the village.",
+        "question": "What could the council explain without giving away who the person is?"
       },
       "research": [
         {
@@ -1162,6 +1202,11 @@
           "name": "At the power station",
           "body": "You plan electricity production for the valley. Any water left in the stream at the intake, where water is taken out for the power station, does not go through this turbine.",
           "question": "How would you explain to people in the valley the effects of taking less water?"
+        },
+        {
+          "name": "With the measuring stick",
+          "body": "You always measure the stream at the same spot, even on dry summer days. Today more water is arriving than on some other days.",
+          "question": "Which measurements would you bring along when you all talk about a rule for several years?"
         }
       ],
       "prompts": [
@@ -1247,10 +1292,10 @@
         }
       },
       "thought": {
-        "shared": "The inflow and the demand for electricity stay the same. You decide how much water stays in the stream.",
-        "a": "Today there are no fish eggs in the gravel downstream from the place where the water is taken out.",
-        "b": "Today there are fish eggs in that same patch of gravel.",
-        "question": "What does this mean for your proposal? Which observations do you need over the course of a year?"
+        "shared": "A power station takes water from a stream. You are discussing how much water should stay in the stream.",
+        "a": "There are no fish eggs in the gravel just downstream from where the water is taken.",
+        "b": "There are fish eggs in the gravel in that same spot.",
+        "question": "What would you like to know about the fish eggs before you decide?"
       },
       "research": [
         {
@@ -1288,13 +1333,18 @@
       "roles": [
         {
           "name": "On the hot bench",
-          "body": "In summer you meet up outside after school. So far there's hardly any shade at the square, and a café costs money.",
-          "question": "With the share of money you give it, how much would really change at the meeting place?"
+          "body": "In summer you meet your friends in the square after school. There’s hardly any shade. To sit in the café, you’d have to buy something.",
+          "question": "What would change for you and your friends if the neighbourhood paid for a shady place to meet?"
         },
         {
           "name": "At the workbench",
           "body": "You help people in the neighbourhood fix broken appliances. For an open workshop, you need tools and an affordable room.",
           "question": "What could you reliably offer with the money that's left?"
+        },
+        {
+          "name": "At the neighbourhood cash box",
+          "body": "You do the buying for both groups. You still need to find out how much the sunshade and the tools cost.",
+          "question": "Which prices do you want to find out before you promise money to the two groups?"
         }
       ],
       "prompts": [
@@ -1371,10 +1421,10 @@
         }
       },
       "thought": {
-        "shared": "Compare two versions of the same neighbourhood vote. The meeting place gets the same number of votes in A as it does in B. The budget is 20,000 francs in both.",
-        "a": "The residents of the care home were able to take part in the vote.",
-        "b": "Because of a mistake, the residents of the care home didn't receive a ballot paper.",
-        "question": "Should the result carry the same weight in A and B? How would you explain your decision to the residents of the care home?"
+        "shared": "People in the neighbourhood vote on how to divide 20,000 francs between two projects. The votes are counted and the result is the same in both cases.",
+        "a": "People living in the care home were able to vote too.",
+        "b": "By mistake, the people living in the care home never got their ballot papers.",
+        "question": "Should the result count in both cases? What would you say to the people in the care home?"
       },
       "research": [
         {
@@ -1420,6 +1470,11 @@
           "name": "At the measuring station",
           "body": "You compare water samples for the specialist office. You know where and when the first measurement was taken. To explain what's happening, you need more observations.",
           "question": "What can you already say today, and which statement needs more evidence?"
+        },
+        {
+          "name": "Further up the stream",
+          "body": "You live above the measuring point. You can check the water at your bridge at the same time.",
+          "question": "What would you need to say along with what you saw so that the experts can compare both places?"
         }
       ],
       "prompts": [
@@ -1508,10 +1563,10 @@
         }
       },
       "thought": {
-        "shared": "After the same rainfall, the specialist office measures the stream at the same moment in two places, at the bridge and further upstream. In both case A and case B, the turbidity at the bridge is 30 NTU. Turbidity means how cloudy the water is, and NTU is its unit. A higher value means cloudier water. The numbers are made up for this exercise.",
-        "a": "Upstream of the bridge, the specialist office also measures 30 NTU.",
-        "b": "Upstream of the bridge, the specialist office measures only 5 NTU at the same time.",
-        "question": "How would your report to the village differ between A and B? In each case, which statement about the cause would still be a guess?"
+        "shared": "After the rain, a team measures how cloudy the river water is. They take one reading at the bridge and another further upstream, both at the same time.",
+        "a": "The water is just as cloudy in both places.",
+        "b": "The water is cloudy at the bridge. Further upstream it is much clearer.",
+        "question": "What do the readings tell you? What do you still need to find out?"
       },
       "research": [
         {
@@ -1550,13 +1605,18 @@
       "roles": [
         {
           "name": "With a work sample",
-          "body": "You repaired a wheel yourself and attached a photo. There was no box for this on the form. You'd like to know who looks at your work.",
-          "question": "You know a program reads the form first. What would you ask the trainer to look at, and why?"
+          "body": "You’re applying for an apprenticeship. With your application you sent a photo of a bike wheel you repaired yourself. The program only reads the form and misses the photo.",
+          "question": "What would you tell the bike shop about the photo when you ask someone to take another look at your application?"
         },
         {
           "name": "In the bike workshop",
-          "body": "You train apprentices and can change a rejection. Every review takes time. You'd also like to see skills that the form leaves out.",
-          "question": "What would you actually need to look at in a review so that it can change something?"
+          "body": "You train apprentices in the bike shop. The program suggests turning down an application. You can still invite the person for an interview. They have included a photo of a repair.",
+          "question": "What would you like to know about the repair before you decide whether to invite them?"
+        },
+        {
+          "name": "Building the form",
+          "body": "You are designing the form for the apprenticeship. A photo of a repair comes with the application. The program can only read the fields in the form.",
+          "question": "What would you ask in the form so that someone can describe a repair they did themselves?"
         }
       ],
       "prompts": [
@@ -1641,10 +1701,10 @@
         }
       },
       "thought": {
-        "shared": "An application reaches the apprenticeship trainer. In both situations, the trainer reads the same documents before the answer is sent. The trainer finds a good work sample and would like to invite the applicant for an interview.",
-        "a": "The trainer is allowed to change the rejection suggested by the program.",
-        "b": "The trainer is only allowed to confirm the suggested rejection.",
-        "question": "In which situation did a human really decide on the application? What must a reviewer be allowed to do so that your number of checks really counts?"
+        "shared": "A computer suggests turning someone down for an apprenticeship. The person who trains apprentices reads the application and likes the example of their work.",
+        "a": "She is allowed to invite the applicant for an interview.",
+        "b": "All she is allowed to do is confirm the rejection.",
+        "question": "Who decides in each case whether the applicant gets a chance?"
       },
       "research": [
         {
@@ -1675,7 +1735,7 @@
       "unit": " features",
       "read_aloud": "Someone finds a bunch of keys with a colourful charm. A notice at the counter can help return the keys. What would you put on it? The person who comes for the keys should still be able to describe one detail.",
       "stories": [
-        "A bunch of keys was lying on the footpath. Now it is at the lost property office. Four things about it stand out. Lots of detail on the notice helps people recognise their keys. A detail that is left out can be named later by the right person. How many of the four things should go on the notice?",
+        "Someone found a bunch of keys on the footpath. The lost property office is putting up a notice. Four details help you recognise the keys, such as how many there are and the colour of the tag. Whoever collects them should be able to describe a detail the notice leaves out. How many of the four details would you put on the notice?",
         "The lost property office knows four details about a bunch of keys. It gives no address. The more details on the notice, the easier it is for someone to recognise their keys. How many of the four details would you publish? What could the office still ask when someone comes to collect the keys?",
         "A notice with only a few details may reach lots of people who are looking for a different bunch of keys. Too many details make it easy to simply describe what was found. Out of four features, choose how many go into the public text. Explain what should be kept back for checking.",
         "The lost property office is planning a notice without a name, address or photo. Four distinguishable features are available. How would you weigh the information gained by people who are searching against the loss of independent identifying features?"
@@ -1691,6 +1751,11 @@
           "name": "At the counter",
           "body": "Two people come forward on the same day. Both have read the notice.",
           "question": "What other question can you ask whose answer is not on the notice?"
+        },
+        {
+          "name": "On the footpath",
+          "body": "You handed in the keys and you know exactly where they were lying. There is still space on the notice for a clue.",
+          "question": "What would you tell the lost property office about where you found the keys, and which part of that should go on the notice?"
         }
       ],
       "prompts": [
@@ -1773,10 +1838,10 @@
         "reflection": "When do the two rules allow different notices? What else would help you when returning the keys?"
       },
       "thought": {
-        "shared": "The same bunch of keys is at the same office. The notice lists the same features.",
-        "a": "Only one person comes forward.",
-        "b": "Two people come forward, and both know all the published details.",
-        "question": "What extra question would you ask now?"
+        "shared": "Someone has handed in a set of keys. A notice describes what they look like.",
+        "a": "One person comes forward. They describe the keys just as they appear in the notice.",
+        "b": "Two people come forward. Both can describe what it says in the notice.",
+        "question": "What would you ask before handing over the keys?"
       },
       "research": [
         {
@@ -1803,13 +1868,13 @@
       "title": "How many do we leave on the bush?",
       "caption": "A bush with ripe berries, a small cup and the path to the next group.",
       "image_alt": "A child picks berries into a cup as other people approach along the woodland path.",
-      "slider_label": "What is the smallest number of cups of berries, out of eight small cups, that your group should leave on the bush?",
+      "slider_label": "How many cups should people still be able to fill with the berries you leave on the bush?",
       "unit": " cups",
       "read_aloud": "There are lots of berries on the bush. Your group would like some for an afternoon snack. Other people will come by later. How can you take some now and still leave some for them?",
       "stories": [
-        "Imagine a bush with eight small cups' worth of ripe berries. Your group would like to eat some. Other people will come by later. What is the smallest number of cups that should stay on the bush?",
-        "In the game, your group finds a bush with eight cups' worth of berries. Other groups and animals come by too. Choose the smallest amount you will leave on the bush. Who gets a say in this decision today?",
-        "In the model, the bushes carry eight cups of ripe berries. The first group decides for itself how much to leave for animals and for groups that come later. What are the arguments for a fixed reserve, even if you don't know how many will come after you?",
+        "The bush has enough ripe berries to fill eight small cups. Your group would like to eat some. Other people will come by later. What is the smallest amount your group should leave, measured in cups?",
+        "Your group finds a bush with enough berries to fill eight cups. Other groups and animals come by too. Choose the smallest amount you will leave on the bush. Who gets a say in this decision today?",
+        "There are enough ripe berries on the bushes to fill eight cups. The first group decides for itself how much to leave for animals and for groups that come later. What are the arguments for a fixed reserve, even if you don't know how many will come after you?",
         "The group introduces a voluntary reserve for one picking spot. It knows how many berries there are today but knows little about other groups and animals. What observation would cast doubt on using a fixed number for the next visit?"
       ],
       "adult_angle": "Compare a fixed reserve with a rule that grows with the amount available. Who bears the risk under each rule when the harvest is poor, and how could you take account of the interests of later visitors and of the animals?",
@@ -1823,6 +1888,11 @@
           "name": "In the afternoon",
           "body": "You come to the same bush later. You were not with the first group.",
           "question": "What should the first group think about regarding your visit?"
+        },
+        {
+          "name": "With the binoculars",
+          "body": "You often come to the bush to watch birds. They eat ripe berries too. You don’t know how many will come tomorrow.",
+          "question": "What would you show the group before they start picking?"
         }
       ],
       "prompts": [
@@ -1905,10 +1975,10 @@
         "reflection": "When does a fixed reserve leave nothing at all to pick? Which rule suits a small harvest better?"
       },
       "thought": {
-        "shared": "Today there are eight cups' worth of berries on the bush. Your group is the first to arrive.",
-        "a": "You know that one more group is coming in the afternoon.",
-        "b": "You know that three more groups are coming in the afternoon.",
-        "question": "Would you leave more on the bush now? What remains uncertain in both cases?"
+        "shared": "There are enough ripe berries on a bush to fill eight cups. Your group gets there first.",
+        "a": "One more group is coming to pick berries in the afternoon.",
+        "b": "Three more groups are coming to pick berries in the afternoon.",
+        "question": "How many berries would you leave for the others? Why?"
       },
       "research": [
         {
@@ -1922,7 +1992,7 @@
           "task": "Compare two ways into the same woods. What does the map tell you about the paths, and what can it not tell you about how many berries there are?"
         }
       ],
-      "argument_fact": "If the group picks three cups out of eight, five stay on the bush.",
+      "argument_fact": "There are enough ripe berries for eight cups. If you pick three cups of berries, there will be enough left for five.",
       "look_closer": "Along the path, the berries on one side are ripe and on the other side still green. Which ones would you include in today's count?",
       "display_title": [
         "How many do we",
@@ -1939,7 +2009,7 @@
       "unit": " languages",
       "read_aloud": "In the museum, a pair of headphones hangs in front of an old suitcase. The museum can explain more things, or it can record the same story in more languages. Which would you start with?",
       "stories": [
-        "A museum can record twelve short audio texts. A story about a suitcase in two languages needs two recordings. Is it better to hear about lots of things in one language, or fewer things in several languages? Choose how many languages the same tour should be in.",
+        "The museum can make twelve recordings. By an old suitcase, you can hear what people used to pack for a trip. Telling that story in German and French takes two recordings. Twelve recordings can cover six objects in two languages or twelve objects in one language. How many of Switzerland’s four national languages would you choose for the tour?",
         "There is enough money for twelve recordings. In two languages, you can explain six objects. In four languages, you can explain three. How many languages should the same tour have? Who does your choice help?",
         "The museum wants to offer a tour in several national languages. Twelve recordings are possible. Each new language version takes up one slot in the plan. How many languages should visitors be able to choose from for the whole tour?",
         "For the first edition, twelve recordings are available, each costing the same. One model offers the same content in every chosen national language. Another translates the introduction first and then explores individual objects in more depth in one language. Which kind of access do you want to prioritise?"
@@ -1948,13 +2018,18 @@
       "roles": [
         {
           "name": "First visit",
-          "body": "There is an old suitcase in the display case. You understand the language of the recording better than the written text.",
-          "question": "Which explanation do you really want to hear?"
+          "body": "In the museum you see an old suitcase. The label is in a language you’ve just started learning. With headphones you could listen to the story in your own language.",
+          "question": "What would you like the recording to tell you about the suitcase?"
         },
         {
           "name": "In the recording studio",
           "body": "You can record twelve short texts. Each additional language version takes up one slot.",
           "question": "How could you make a first visit possible in several languages?"
+        },
+        {
+          "name": "At the next object",
+          "body": "You understand the recording about the suitcase. At the next object you put the headphones on again, but there is no recording there yet.",
+          "question": "How could you find out more about this object if there’s no recording for it?"
         }
       ],
       "prompts": [
@@ -2037,10 +2112,10 @@
         "reflection": "Both plans can fit the budget. With which plan does the same person also understand the last stop?"
       },
       "thought": {
-        "shared": "Twelve recordings are possible. The suitcase is the first stop. The visitor groups are the same size.",
-        "a": "Everyone can read the text next to the suitcase in the language provided.",
-        "b": "One group understands neither the text nor the recording in the language provided.",
-        "question": "Which slot in the recording plan would you offer this group? Why?"
+        "shared": "The museum can make twelve recordings about the things on display. One of those things is an old suitcase.",
+        "a": "Every group can understand the label beside the suitcase.",
+        "b": "One group cannot understand the label or the recording the museum already has.",
+        "question": "Which recording would you plan for this group? Why that one?"
       },
       "research": [
         {
@@ -2071,7 +2146,7 @@
       "stories": [
         "Every letter with a wish for the municipality gets read. Today there are 24 minutes left so that groups can also tell the council about their wish. How many minutes does each group get? Anyone who can't speak today waits for the next meeting.",
         "The council has received all the written requests. There are 24 minutes left for a voluntary discussion. Four minutes each is enough for six groups, eight minutes each for three. How much time should each group get?",
-        "In a voluntary hearing, each group presents its written request. There are 24 minutes available. Choose equal speaking times. What do you lose if everyone speaks only briefly, or if only a few groups get their turn today?",
+        "All the groups have sent in their requests in writing. Some will also get to speak at today’s meeting. There are 24 minutes available. Choose equal speaking times. What do you lose if everyone speaks only briefly, or if only a few groups get their turn today?",
         "The council takes note of every petition. In addition, it is trying out a hearing with 24 minutes in total and contributions of equal length. Can equal speaking time do justice to requests that need very different amounts of explanation?"
       ],
       "adult_angle": "Design a reasoned procedure for allocating scarce speaking time. Compare equal speaking time with a supported short summary followed by questions. How would you check whether the selection systematically disadvantages less organised groups?",
@@ -2085,6 +2160,11 @@
           "name": "At the back of the queue",
           "body": "Your group has handed in a letter. Other groups are still waiting ahead of you.",
           "question": "What should happen today so that your request is heard?"
+        },
+        {
+          "name": "With the clock",
+          "body": "You are chairing the meeting and you have 24 minutes. Some groups need to explain their map, others only need one sentence.",
+          "question": "What do you tell the people who are waiting before the first group starts?"
         }
       ],
       "prompts": [
@@ -2167,10 +2247,10 @@
         "reflection": "Whose request becomes easier to understand when follow-up questions are possible? Who might then have to wait longer?"
       },
       "thought": {
-        "shared": "The groups have equal speaking time. One group wants a safe crossing at the stream. Its letter is already with the council.",
-        "a": "The group can explain its proposal with a single, easy-to-read map.",
-        "b": "The map alone isn't enough. The group has to describe two possible routes.",
-        "question": "For the second group, would you change the time rule or offer a different kind of help?"
+        "shared": "A group wants a safe way across the stream. Each group gets the same amount of time to speak to the local council.",
+        "a": "One map is enough to explain the group’s idea.",
+        "b": "One map is not enough. The group needs to explain two possible routes.",
+        "question": "Would you give the group more time? What else might help?"
       },
       "research": [
         {
@@ -2201,7 +2281,7 @@
       "read_aloud": "The shop is closing. Some people like to look at the handmade animals in the window in the evening. Across the street, someone wants to sleep in the dark. Should the window go dark straight away, or stay lit a little longer?",
       "stories": [
         "The shop closes at eight o'clock in the evening. There are handmade animals in the window. Some people like to look at them on their way home. Across the street, light shines into a bedroom. The pavement has its own lamp. How long should the window stay lit?",
-        "The light in the shop window is only there so people can look at the display. The pavement stays lit even without it. The shop closes at 8 p.m. For how many hours afterwards should the shop be allowed to light its window?",
+        "The shop lights its window so people can see the display in the evening. The pavement has a separate light. The shop closes at 8 p.m. For how many hours afterwards should the shop be allowed to light its window?",
         "The shop closes at 8 p.m. People look into the window on their way home. Across the street, residents complain about light in their bedroom. What length of time after closing would you try out first? Where would you check how much light gets through?",
         "For a voluntary agreement about the shop window, the options range from zero to four hours after closing. The pavement lighting is separate. When does a fixed time make sense, and when would changing the direction of the light or shielding it be the more effective step?"
       ],
@@ -2216,6 +2296,11 @@
           "name": "In the room across the street",
           "body": "From your bed you can see the bright shop window. The pavement lamp is on a separate switch.",
           "question": "What should change in your room?"
+        },
+        {
+          "name": "Setting up the window display",
+          "body": "You are putting the handmade animals in the shop window and pointing the lamp. Opposite there is a bedroom, and the pavement has its own street lamp.",
+          "question": "What could you try out after the shop closes to see where the light ends up?"
         }
       ],
       "prompts": [
@@ -2297,10 +2382,10 @@
         "reflection": "If the light only comes on once someone is standing in front of the window, who can see from a distance what is on display?"
       },
       "thought": {
-        "shared": "The shop window is lit just as brightly and for just as long. The pavement has its own lighting.",
-        "a": "The light shines straight into the bedroom across the street.",
-        "b": "A shade keeps the light away from the bedroom. The display is still easy to see.",
-        "question": "Would you keep the same switch-off time? Whose experience changes?"
+        "shared": "A shop window is lit up in the evening. The pavement has its own lights.",
+        "a": "Light from the shop window shines into a bedroom across the road.",
+        "b": "A screen keeps the bedroom dark. People can still see the shop window clearly.",
+        "question": "When should the shop window lights go out? What makes a difference to you?"
       },
       "research": [
         {
@@ -2347,6 +2432,11 @@
           "name": "At the wheel",
           "body": "You pick up the appliances. Even with an almost empty van, each trip means driving the same full round.",
           "question": "When would you drive even though only a few appliances are registered?"
+        },
+        {
+          "name": "At the collection point",
+          "body": "You take the appliances from the collection van. For a big load, you need to get more space ready than for a single radio.",
+          "question": "What would you like the collection team to tell you before the next trip?"
         }
       ],
       "prompts": [
@@ -2428,10 +2518,10 @@
         "reflection": "Which rule could leave people waiting a very long time when there are few registrations? What data would you need to compare the trips?"
       },
       "thought": {
-        "shared": "Four appliances have been registered for two weeks. The van has room for all of them.",
-        "a": "The households could also drop off the appliances the way they usually do.",
-        "b": "None of these households can take the appliances to the return point themselves.",
-        "question": "Should the van come just as soon in both situations? What would you need to know to decide?"
+        "shared": "Four households have been waiting two weeks for their old electrical items to be collected. Everything fits in the van.",
+        "a": "They could drop the items off themselves on a trip they usually make.",
+        "b": "None of them can take the items to the collection point themselves.",
+        "question": "How soon should the van come? What would you ask the people who are waiting?"
       },
       "research": [
         {
@@ -2482,6 +2572,11 @@
           "name": "With the pickup slip",
           "body": "You reserved the comic to read on the train. Your trip starts soon.",
           "question": "What promise do you need from the library?"
+        },
+        {
+          "name": "At the lending desk",
+          "body": "You told Noa when the comic would be ready. Now Mila asks if she can still read the ending. There is only this one copy.",
+          "question": "What can you promise them both today that you can really keep?"
         }
       ],
       "prompts": [
@@ -2562,10 +2657,10 @@
         "reflection": "What does a second copy change about your reason for a fixed deadline?"
       },
       "thought": {
-        "shared": "Mila needs three more days. Noa has reserved this very comic.",
-        "a": "There is no second copy on the shelf.",
-        "b": "A second copy is ready for Noa.",
-        "question": "Would your rule give Mila the same amount of time in both cases? Why?"
+        "shared": "Mila would like to keep her comic for three more days. Noa has reserved the same comic at the library.",
+        "a": "Mila has the only copy.",
+        "b": "The library has a second copy ready for Noa.",
+        "question": "Would you let Mila keep the comic for the same number of days in both cases?"
       },
       "research": [
         {
@@ -2599,12 +2694,12 @@
         "Three days before",
         "Seven days before"
       ],
-      "read_aloud": "Here are two closed packs of rice. One should go into the cooking pot soon. The other can stay in the cupboard longer. Do you show the first pack first, or do you first ask when the person wants to cook?",
+      "read_aloud": "Here are two closed packs of rice. Both are good to eat. One has an earlier date on the label. Would you offer that pack first, or ask when the person plans to cook?",
       "stories": [
-        "People can take rice for free at the neighbourhood shop. Two unopened packs have been checked. One has an earlier best-before date. When should the shop start offering that pack first: seven days, three days or one day before the date? Each person can still choose either pack.",
-        "A food distribution point wants to stop rice from being left on the shelf. Some people pick up supplies for tomorrow, others for later. Both packs have been checked and are still before their best-before date. When should the team offer the pack with the earlier date first?",
+        "The local shop gives out free rice. Each pack has a best-before date. Rice can still be good after that date. Two packs have been checked and both are good. One has an earlier date. When should the team start offering that pack first? Seven days, three days or one day before its date? People can still choose either pack.",
+        "A food distribution point wants to stop rice from being left on the shelf. Some people pick up supplies for tomorrow, others for later. Both packs have been checked and are still before their best-before date. When should the team start offering the pack with the earlier date first?",
         "Whoever sees the pack with the earlier date first may well take it. That can reduce waste. Someone who wants to store rice for a long time has a good reason to want the other one. From what point should the team change the order, and how can it keep the choice visible?",
-        "The team proposes a fixed point in time from which short-dated supplies are offered first. Packs that get thrown away can be counted. How would you find out whether people wanted a different pack but did not dare to ask?"
+        "The team is deciding when to start offering food with an earlier best-before date first. Packs that get thrown away can be counted. How would you find out whether people wanted a different pack but did not dare to ask?"
       ],
       "adult_angle": "A trial reduces the number of packs thrown away on site. How would you check whether less rice is thrown away overall, or whether some of the waste simply moves into households? How can freedom of choice be assessed without questioning visitors?",
       "roles": [
@@ -2614,9 +2709,14 @@
           "question": "How do you make both packs visible?"
         },
         {
-          "name": "Picking up food",
-          "body": "You only want to cook next week. You barely know the team.",
-          "question": "How can you tell that you are allowed to take the other pack too?"
+          "name": "At the rice shelf",
+          "body": "You’re picking up rice for next week. The team first offers you the pack with the earlier date. Both packs are still good. You hardly know the team.",
+          "question": "What could the team say so you know you can choose the pack with the later date too?"
+        },
+        {
+          "name": "For today’s meal",
+          "body": "You’re cooking rice for several people today and will need the whole packet. The next person might not cook for another week.",
+          "question": "What could the team ask you before offering you one of the two good packets?"
         }
       ],
       "prompts": [
@@ -2632,8 +2732,8 @@
       "norm_primary": "LIV · Art. 13 and Annex 8",
       "norm_second": "FDHA Ordinance on Food Information",
       "docket": "LIV · Art. 13 and Annex 8",
-      "feynman": "The Swiss ordinance on food information (LIV, SR 817.022.16) distinguishes between the best-before date and the use-by date. The FSVO explains the conditions under which food that has been checked for safety and quality may still be passed on after its best-before date. Once the use-by date has passed, food may not be passed on. This lesson only covers unopened, already checked packs before their best-before date.",
-      "erwaegung": "The Swiss ordinance on food information (LIV, SR 817.022.16) distinguishes between the best-before date and the use-by date. The FSVO explains the conditions under which food that has been checked for safety and quality may still be passed on after its best-before date. Once the use-by date has passed, food may not be passed on. This lesson only covers unopened, already checked packs before their best-before date.",
+      "feynman": "The Swiss ordinance on food information (LIV, SR 817.022.16) distinguishes between the best-before date and the use-by date. The FSVO explains the conditions under which food that has been checked for safety and quality may still be passed on after its best-before date. Once the use-by date has passed, food may not be passed on. In this activity, the packs are unopened and have been checked. Their best-before date is today or later.",
+      "erwaegung": "The Swiss ordinance on food information (LIV, SR 817.022.16) distinguishes between the best-before date and the use-by date. The FSVO explains the conditions under which food that has been checked for safety and quality may still be passed on after its best-before date. Once the use-by date has passed, food may not be passed on. In this activity, the packs are unopened and have been checked. Their best-before date is today or later.",
       "public_label": "For discussion",
       "public_title": "How can the choice stay open?",
       "public_text": "Place two packs side by side. Try out a sentence that lets you offer the pack with the earlier date first while leaving the choice open.",
@@ -2698,10 +2798,10 @@
         "reflection": "What should the team do if someone does not want to share their cooking plan?"
       },
       "thought": {
-        "shared": "The checked packs are the same. The earlier best-before date is in three days.",
-        "a": "The person wants to cook rice tomorrow.",
-        "b": "The person wants supplies for next month.",
-        "question": "Should the team offer the packs the same way in both cases?"
+        "shared": "At a table where people can pick up food, there are two packets of rice. Both have been checked and are fine to eat. One has an earlier best-before date.",
+        "a": "The person at the table wants to cook rice tomorrow.",
+        "b": "They want to save the rice for next month.",
+        "question": "Which packet would you offer them first? What would you ask them?"
       },
       "research": [
         {
@@ -2753,6 +2853,11 @@
           "name": "Last-minute decision",
           "body": "Only today do you know whether your trip is possible. At the station, you can see free hooks.",
           "question": "When should the railway offer you a space?"
+        },
+        {
+          "name": "On the train team",
+          "body": "You help people get on at the station. Someone without a booking points to an empty hook. That space is already booked.",
+          "question": "What would people need to be able to see at the six hooks so travellers know which ones are free?"
         }
       ],
       "prompts": [
@@ -2833,10 +2938,10 @@
         "reflection": "What do you promise five people with bikes if only one of them can book today?"
       },
       "thought": {
-        "shared": "A train has six hooks. Four people each want to book one bike space in advance.",
-        "a": "The next train leaves in ten minutes.",
-        "b": "The next train only leaves in two hours.",
-        "question": "Whose risk changes with the gap until the next train? Would you change your split?"
+        "shared": "There is room for six bikes on the train. Four people each want to reserve a bike space before they travel.",
+        "a": "If there is no room for someone’s bike, they can catch the next train ten minutes later.",
+        "b": "The next train does not leave for another two hours.",
+        "question": "How many spaces would you keep for people who have not booked? Why?"
       },
       "research": [
         {
@@ -2873,22 +2978,27 @@
       ],
       "read_aloud": "The class can go to the museum in the village. Everyone can come along. Farther away, there is a real old loom to look at. But there isn't enough money for the bus yet. Would you book the trip in the village, or wait to hear about the money?",
       "stories": [
-        "The whole class is going to find out about looms. The visit to the local museum is already paid for. At the other museum, the class could watch a weaver at work. But the trip there is still 300 francs short. How long should the class wait to hear about the money?",
+        "At the local museum the class can look at cloth. That trip is already paid for. At a museum further away, a weaver shows how she uses a loom to weave threads into cloth. The class needs another 300 francs for the journey. The local council is deciding whether to give the money. Would you book the local museum now or wait for the council’s answer?",
         "At the local museum, the class can examine fabrics. At the museum farther away, it can watch a weaver at the loom. The nearby trip is funded. The municipality is considering a grant of 300 francs for the longer journey. When would you stop waiting?",
-        "Both museum visits are part of compulsory lessons, and everyone goes. The local museum can be booked. The visit to the working loom costs 300 francs more in travel. The decision on the grant is still open. How long is the extra learning opportunity worth waiting for?",
+        "Whichever museum the class chooses, the visit is part of its compulsory lessons and everyone goes. The local museum can be booked. The visit to the working loom costs 300 francs more in travel. The decision on the grant is still open. How long is the extra learning opportunity worth waiting for?",
         "The teacher can start preparing the nearby visit with the class right away. Booking later leaves less time for this preparation. The visit to the weaver is still 300 francs short in public funding. When would you decide, and what would you need to secure for both options?"
       ],
       "adult_angle": "The two visits meet the learning objective in different ways. What evidence of additional learning benefit would justify waiting? Also consider who carries the extra workload if the school only commits to a plan shortly before the date.",
       "roles": [
         {
-          "name": "With the local museum",
-          "body": "The guided tour is paid for. Booking early leaves more time to prepare the class's own questions about the fabrics.",
-          "question": "What would the class learn especially well on this visit?"
+          "name": "At the village museum",
+          "body": "You guide school groups around the village museum. This visit is already paid for. If the class books now, they’ll have time to prepare questions about the fabrics.",
+          "question": "What could you show the children on a piece of cloth that would be hard to see in a picture?"
         },
         {
-          "name": "With the weaver",
-          "body": "The class could see how single threads turn into fabric. The money for the journey is still missing.",
-          "question": "How long can you hold the date for the class?"
+          "name": "At the loom",
+          "body": "You’re the weaver at the other museum. You want to show the class how threads become cloth. The school doesn’t yet know if it can pay for the bus.",
+          "question": "When do you need to know if the class is coming so you can get the loom ready?"
+        },
+        {
+          "name": "In class",
+          "body": "You’re collecting your class’s questions for the visit. You can already plan for the local museum. It’s not clear yet if the money for the longer trip will come through.",
+          "question": "Which question could you get ready now that you could ask at both museums?"
         }
       ],
       "prompts": [
@@ -2970,10 +3080,10 @@
         "reflection": "If the grant arrives the day after booking, does that make the decision taken the day before wrong?"
       },
       "thought": {
-        "shared": "The nearby visit is paid for. The farther one needs an extra 300 francs. The local museum is holding the date for three more weeks.",
-        "a": "Someone hopes the municipality will provide 300 francs.",
-        "b": "The municipality has committed the 300 francs in writing.",
-        "question": "Which reason for waiting no longer applies in the second situation?"
+        "shared": "The class can book the local museum now. It needs another 300 francs for the trip to the other museum. The local museum will hold the date for three more weeks.",
+        "a": "The class hopes the local council will help pay. It has not said yes yet.",
+        "b": "The council has promised in writing to pay the 300 francs.",
+        "question": "Would you book the local museum now or wait? What do you know in the second case that you did not know in the first?"
       },
       "research": [
         {
@@ -3024,6 +3134,11 @@
           "name": "Holding the letter",
           "body": "An old letter tells of the village midwife. Many people do not know about her work.",
           "question": "What does the letter prove, and what do you need a second source for?"
+        },
+        {
+          "name": "With the postbag",
+          "body": "You deliver letters in the village. A new name should be easy to tell apart from the names of the nearby lanes.",
+          "question": "What would you check on the village map before the sign is made?"
         }
       ],
       "prompts": [
@@ -3105,10 +3220,10 @@
         "reflection": "When would it be too strict to allow only one kind of name even at the shortlist stage?"
       },
       "thought": {
-        "shared": "The map and the letter tell the same stories. Both names suit the village.",
-        "a": "Neither name sounds like any other address.",
-        "b": "The proposed meadow name sounds almost like the name of an existing lane.",
-        "question": "What else would you check before the decision?"
+        "shared": "A village is choosing a street name. There are good historical records for both suggested names.",
+        "a": "Both names are easy to tell apart from the street names already in use.",
+        "b": "One name sounds almost the same as the name of another lane in the village.",
+        "question": "Who might mix up the two addresses? How would that affect your choice?"
       },
       "research": [
         {
@@ -3143,8 +3258,8 @@
       ],
       "read_aloud": "Two children arrive together for a soup lunch. They feel comfortable sitting side by side. At each table, someone would also like to get to know a new child. Do you put both chairs at one table, or one at each?",
       "stories": [
-        "At a meal in the municipal hall, two chairs are kept free. Two new guests arrive together. Side by side, they already know someone at the table. At two different tables, they could meet different neighbours. How would you offer them the chairs first?",
-        "A neighbourhood is sharing a soup meal. At two tables sit people who like meeting new neighbours. Two new guests arrive as a couple and would like to stay together at first. How should the team offer the empty chairs without making the choice for the guests?",
+        "For a meal in the municipal hall, the hosts keep two chairs free. Two new guests arrive together. Side by side, they already know someone at the table. At two different tables, they could meet different neighbours. How would you offer them the chairs first?",
+        "A neighbourhood is sharing a soup meal. At two tables sit people who like meeting new neighbours. Two new guests arrive together and would like to sit together at first. How should the team offer the empty chairs without making the choice for the guests?",
         "The municipality is hosting an open meal. Arriving together can make it easier to join in. A seat at each table can open up new conversations. This is about the first offer. Anyone who wants a different seat may ask for one. What would you make the general rule?",
         "The team wants to encourage neighbours to meet. At the same time, a familiar person should be able to make a first visit easier. Nobody should have to give a personal reason for wanting a particular seat. Which seating arrangement would you offer first, and how would you notice that it isn't working?"
       ],
@@ -3159,6 +3274,11 @@
           "name": "Already at the table",
           "body": "You come often. Today you would like to get to know someone who has never eaten here before.",
           "question": "How can you invite them and still leave them the choice?"
+        },
+        {
+          "name": "With the soup pot",
+          "body": "You serve the soup and can still move one more chair. The two new guests came together. You don’t know yet how they would like to sit.",
+          "question": "How would you ask the two guests whether they’d like to sit together or at different tables?"
         }
       ],
       "prompts": [
@@ -3242,10 +3362,10 @@
         "reflection": "When does the second rule show two empty chairs even though the promised seating offer is not possible?"
       },
       "thought": {
-        "shared": "Two new guests arrive together. Two chairs are free. All other seats remain taken.",
-        "a": "The chairs are next to each other at the same table.",
-        "b": "There is only one empty chair at each table.",
-        "question": "What would you like to ask the guests before you show them the seats?"
+        "shared": "Two new guests arrive together for a meal. There are two seats left.",
+        "a": "The two seats are next to each other.",
+        "b": "There is one free seat at each of two different tables.",
+        "question": "What would you like to ask the guests before showing them the seats?"
       },
       "research": [
         {

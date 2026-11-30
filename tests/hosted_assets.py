@@ -1,0 +1,127 @@
+"""Serve a real static Pages build and check the artwork, fonts and classroom export."""
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from threading import Thread
+from urllib.parse import urlsplit
+import argparse
+import hashlib
+import os
+
+from playwright.sync_api import expect, sync_playwright
+from calendar_fixtures import worker_cases
+from pupil_navigation import enter_door
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class QuietFiles(SimpleHTTPRequestHandler):
+    def log_message(self, *_):
+        pass
+
+
+def resource_names(page):
+    return set(page.evaluate("""() => performance.getEntriesByType('resource')
+        .map(r => new URL(r.name).pathname).filter(p => p.startsWith('/assets/'))
+        .map(p => p.split('/').pop().split('.')[0])"""))
+
+
+def check_fonts(page):
+    page.evaluate('document.fonts.ready')
+    loaded = page.evaluate('Array.from(document.fonts).filter(f => f.status === "loaded").map(f => f.family)')
+    assert {'DM', 'Hedvig'} <= set(loaded), loaded
+
+
+def exercise(browser, origin, width, height, case, scratch, screenshots):
+    with browser.new_context(viewport={'width': width, 'height': height}, accept_downloads=True) as context:
+        page = context.new_page()
+        asset_responses = {}
+        violations = []
+        page.on('response', lambda r: asset_responses.update({urlsplit(r.url).path: r.status})
+                if '/assets/' in r.url else None)
+        page.on('console', lambda m: violations.append(m.text) if 'violates the following Content Security Policy' in m.text else None)
+
+        def worker(route):
+            path = urlsplit(route.request.url).path
+            headers = {'Access-Control-Allow-Origin': origin}
+            if path == '/api/calendar/status':
+                return route.fulfill(json=dict(openDoors=24, today=0, now=1798243200000,
+                                               nextUnlockAt=None, phase='complete', preview=False), headers=headers)
+            if path in ('/api/calendar/cases/1', '/api/lab/cases/1'):
+                return route.fulfill(json=case[path.split('/')[2]][0], headers=headers)
+            return route.abort()
+
+        context.route('https://citizenlab-voice.jonashertner.workers.dev/**', worker)
+        response = page.goto(origin + '/?age=11&bfs=2701&lang=en')
+        assert response.status == 200
+        check_fonts(page)
+        painting = 'advent-portrait' if width / height <= 0.8 else 'advent-village'
+        expect(page.locator('#calendar-doors a')).to_have_count(24)
+        page.wait_for_function("""performance.getEntriesByType('resource').filter(e =>
+            e.name.includes('/assets/advent-first.') || e.name.includes('/assets/advent-stories.')).length === 2""")
+        initial = resource_names(page)
+        assert initial == {painting,'dm-sans','hedvig-letters-serif','advent-first','advent-stories'}, initial
+        assert all(status == 200 for status in asset_responses.values()), asset_responses
+        if screenshots:
+            page.screenshot(path=screenshots / f'{width}-calendar.png')
+
+        if width >= 1000:
+            target = page.locator('[data-door="18"]')
+            target.focus()
+            expect(page.locator('#calendar-preview-title')).to_have_text(target.locator('.door-name').text_content())
+            expect(target.locator('.door-caption')).to_be_hidden()
+            page.keyboard.press('Escape')
+            expect(page.locator('#calendar-preview')).to_be_hidden()
+            expect(target).to_be_focused()
+            enter_door(page,1)
+            page.locator('#nav-open').click()
+            page.locator('.chapter-menu a[href="#werkstatt"]').click()
+            page.locator('#work-open').click()
+            page.locator('#own-view').click()
+            with page.expect_download() as event:
+                page.locator('#export-app').click()
+            export = scratch / 'rule.html'
+            event.value.save_as(export)
+            result = export.read_text()
+            assert result.count('data:font/woff2;base64,') == 2 and 'url(assets/' not in result
+            assert 'SIL OPEN FONT LICENSE' in result
+            context.set_offline(True)
+            app = context.new_page()
+            app.goto(export.as_uri())
+            check_fonts(app)
+            assert app.locator('output').first.inner_text().strip()
+        assert not violations, violations
+    return sorted(initial), sorted(asset_responses)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--site', type=Path, default=ROOT/'build/site')
+    parser.add_argument('--screenshots', type=Path)
+    args = parser.parse_args()
+    if args.screenshots:
+        args.screenshots.mkdir(parents=True, exist_ok=True)
+    for asset in (args.site/'assets').iterdir():
+        assert asset.name.split('.')[-2] == hashlib.sha256(asset.read_bytes()).hexdigest()[:20]
+    lesson = worker_cases('en')
+    server = ThreadingHTTPServer(('127.0.0.1', 0), partial(QuietFiles, directory=str(args.site)))
+    origin = f'http://127.0.0.1:{server.server_port}'
+    thread = Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    try:
+        with sync_playwright() as api, TemporaryDirectory() as tmp:
+            browser = api.chromium.launch(executable_path=os.environ.get('GERECHT_CHROMIUM') or None)
+            for width, height in [(390, 844), (1440, 900)]:
+                initial, responses = exercise(browser, origin, width, height, lesson, Path(tmp), args.screenshots)
+                print(f'{width}×{height}: calendar {initial}; real 200 responses {responses}')
+            browser.close()
+    finally:
+        server.shutdown()
+        server.server_close()
+        thread.join()
+
+
+if __name__ == '__main__':
+    main()

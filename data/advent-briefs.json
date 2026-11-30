@@ -1,0 +1,612 @@
+{
+  "de": {
+    "pausenplatz": {
+      "door_question": "Wie lange darf Mia abends noch Basketball spielen?",
+      "quick_opening": "Nach dem Abendessen kommt Mia zum Basketballplatz. Im Haus daneben liegt Leo schon im Bett. Durch sein offenes Fenster hört er, wie der Ball immer wieder auf den Boden prallt.",
+      "door_law": "Beim Schulhaus Moosmatt in Luzern verlangte das Bundesgericht eine genauere Prüfung des Balllärms in den Wohnungen. Eine Schliesszeit für alle Plätze legte es nicht fest."
+    },
+    "stimmrecht16": {
+      "door_question": "Ab welchem Alter soll man über Fragen für die ganze Schweiz abstimmen dürfen?",
+      "quick_opening": "Am Sonntag ist Abstimmung über eine Frage für die ganze Schweiz. Nina hat sie mit ihrer Schwester besprochen. Erst am Montag ist sie alt genug, um mitzustimmen.",
+      "door_law": "Bei Abstimmungen für die ganze Schweiz dürfen Schweizerinnen und Schweizer in der Regel ab 18 mitstimmen. Im Kanton Glarus dürfen sie, wenn sie dort wohnen, bei kantonalen und kommunalen Fragen grundsätzlich schon ab 16 abstimmen."
+    },
+    "bussen": {
+      "door_question": "Sollen beide zur Strafe gleich viele Franken zahlen?",
+      "quick_opening": "Zwei Erwachsene haben absichtlich je ein fremdes Velo kaputt gemacht. Das Gericht hält beide für gleich schuldig. Beide müssen zur Strafe Geld an den Staat zahlen. Jo verdient 2 000 Franken im Monat, Toni 8 000.",
+      "door_law": "Bei einer Geldstrafe bestimmt die Schuld die Zahl der Tagessätze. Wie viel ein einzelner Tagessatz kostet, hängt auch davon ab, wie viel Geld die Person zum Leben hat."
+    },
+    "versammlung": {
+      "door_question": "Wie lange darf die Gruppe auf dem Markt ihre Schilder zeigen?",
+      "quick_opening": "Jugendliche wollen am Samstag auf dem Marktplatz zeigen, wo ihr Schulweg gefährlich ist. Zur selben Zeit verkaufen dort Leute Gemüse. Zwischen den Ständen und den Schildern brauchen auch Menschen mit Kinderwagen einen Weg.",
+      "door_law": "Friedliche Versammlungen sind geschützt. Die Gemeinde muss beachten, ob die Gruppe ihr Publikum erreicht und ob die Marktleute ihre Stände nutzen können. Eine feste Stundenzahl gibt das Bundesrecht dafür nicht vor."
+    },
+    "teamfoto": {
+      "door_question": "Wer soll unser Teamfoto sehen dürfen?",
+      "quick_opening": "Lea ist gern mit ihrem Team auf dem Foto. Sie möchte das Bild mit dem Team anschauen. Der Verein würde es gern auch Familien zeigen, die beim Turnier nicht dabei waren.",
+      "door_law": "Ein Ja zum Teamchat ist kein Ja zur öffentlichen Website. Der Verein respektiert Leas Nein. Laut dem Datenschutzbeauftragten des Bundes braucht er für die Veröffentlichung von Kinderfotos auch das Ja der Erziehungsberechtigten."
+    },
+    "haltestelle": {
+      "door_question": "Welche Bushaltestelle soll zuerst einen Einstieg ohne Stufe bekommen?",
+      "quick_opening": "Am Bahnhof steigen viele Menschen um. Beim Spital müssen sie zu ihrem Termin. Im Wohnquartier ist der nächste Halt ohne Stufe weit weg. Alle drei Haltestellen haben eine hohe Stufe zum Bus, und es gibt nur ein Bauteam.",
+      "door_law": "Menschen mit Behinderungen sollen Bus und Bahn benutzen können. Darf ein Umbau ausnahmsweise entfallen, muss das Verkehrsunternehmen oder die zuständige öffentliche Stelle eine geeignete andere Lösung anbieten."
+    },
+    "ferienjob": {
+      "door_question": "Wie lange soll Noas Arbeitstag im Obstladen dauern?",
+      "quick_opening": "Noa ist 14 und sortiert in den Ferien Äpfel. Für jede Stunde gibt es Lohn, und Noa spart auf ein Velo. Jetzt ist Noa müde. Vor dem Laden wartet ein Freund.",
+      "door_law": "Mit 14 darf Noa während höchstens der Hälfte der Schulferien leichte Arbeit machen, höchstens acht Stunden am Tag. Bei mehr als fünf Stunden Arbeit braucht Noa mindestens eine halbe Stunde Pause."
+    },
+    "einbuergerung": {
+      "door_question": "Was darf das Dorf über eine abgelehnte Einbürgerung erfahren?",
+      "quick_opening": "Elia möchte Schweizer werden. Die Gemeinde sagt Nein und erklärt ihm in einem Brief, warum. Im Dorf möchten die Leute wissen, ob die Gemeinde alle gleich behandelt. Viele kennen einander.",
+      "door_law": "Die Gemeinde muss der betroffenen Person erklären, warum sie Nein sagt. Zugleich muss sie die persönlichen Angaben dieser Person schützen."
+    },
+    "restwasser": {
+      "door_question": "Wie viel Wasser soll für die Fische im Bach bleiben?",
+      "quick_opening": "An einer Stelle im Bergbach teilt sich das Wasser. Ein Teil treibt im Kraftwerk ein Rad an und macht Strom. Der Rest fliesst bei den Fischen weiter. Heute kommen jede Sekunde 500 Liter an.",
+      "door_law": "Für diesen Bach schreibt das Gesetz vor, wie viel Wasser mindestens weiterfliessen muss. Dafür zählt auch, wie viel Wasser in trockenen Zeiten ankommt. Zum Schutz der Fische kann mehr nötig sein."
+    },
+    "quartierbudget": {
+      "door_question": "Wie viel bekommt der Schattenplatz, wie viel die Werkstatt?",
+      "quick_opening": "Das Quartier hat 20 000 Franken. Auf dem Platz fehlt ein Dach, unter dem man im Schatten sitzen kann. In einer Werkstatt würden Leute gern kaputte Dinge flicken. Jeder Franken für das Dach fehlt nachher bei den Werkzeugen.",
+      "door_law": "Wie ein Quartier mitentscheiden kann, hängt von den Regeln vor Ort ab. In Lausanne prüft die Stadt zuerst, welche Projekte machbar sind. Dann stimmen die Menschen ab, die dort wohnen."
+    },
+    "wasserqualitaet": {
+      "door_question": "Wann soll die Gemeinde sagen, was sie über den braunen Bach weiss?",
+      "quick_opening": "Nach dem Regen ist der Dorfbach braun. Die Gemeinde hat die Fachleute sofort gerufen. Sie nehmen heute eine Probe und morgen noch eine. Am Steg möchten die Leute schon wissen, was los ist.",
+      "door_law": "Erfüllt das Wasser die vorgeschriebene Qualität nicht, muss die Behörde nach der Ursache suchen und geeignete Massnahmen prüfen. Die braune Farbe allein verrät noch nicht, was passiert ist."
+    },
+    "lehrstellenfilter": {
+      "door_question": "Wie viele Bewerbungen soll ein Mensch vor der Absage noch einmal lesen?",
+      "quick_opening": "Eine Velowerkstatt sucht jemanden für eine Lehre. Ein Programm schlägt vor, zehn Bewerbungen abzulehnen. Miras Foto zeigt ein Rad, das sie selbst geflickt hat. Das Programm liest nur das Formular und hat das Foto übersehen.",
+      "door_law": "Trifft ein Programm bestimmte wichtige Entscheide ganz allein, muss der Betrieb die Person grundsätzlich informieren. Sie kann dann in der Regel verlangen, dass ein Mensch den Entscheid prüft. Ein Vorschlag des Programms ist noch keine Absage."
+    },
+    "fundsache": {
+      "door_question": "Wie viel verrätst du über die gefundenen Schlüssel?",
+      "quick_opening": "Ein Schlüsselbund liegt im Fundbüro. Für den Aushang könnte man die Zahl der Schlüssel und die Farbe des Anhängers nennen. Ein Detail, das nicht auf dem Zettel steht, kann die Person beim Abholen selbst beschreiben.",
+      "door_law": "Wer etwas findet und weiss, wem es gehört, muss die Person benachrichtigen. Im Beispiel hat das Fundbüro die Schlüssel schon. Ihr entscheidet, welche Hinweise auf den Aushang kommen."
+    },
+    "waldbeeren": {
+      "door_question": "Wie viele Beeren lassen wir am Strauch?",
+      "quick_opening": "Am Waldrand hängen genug reife Beeren für acht kleine Becher. Eure Gruppe möchte für das Zvieri pflücken. Später kommen andere vorbei. Auch Vögel picken hier Beeren.",
+      "door_law": "Im Wald darf man wilde Beeren in der Menge sammeln, die am Ort üblich ist. Für einzelne Orte können Einschränkungen gelten. Die acht Becher im Beispiel sind keine gesetzliche Grenze."
+    },
+    "museumssprachen": {
+      "door_question": "Mehr Dinge erklären oder mehr Sprachen anbieten?",
+      "quick_opening": "Im Museum steht ein alter Reisekoffer. Über Kopfhörer kann man hören, was Reisende früher einpackten. Das Museum kann zwölf Aufnahmen machen. Die Koffergeschichte in zwei Sprachen braucht zwei davon.",
+      "door_law": "Deutsch, Französisch, Italienisch und Rätoromanisch sind die vier Landessprachen. Die Verfassung nennt sie. Wie viele seiner zwölf Aufnahmen dieses Museum in jeder Sprache macht, entscheidet es selbst."
+    },
+    "petition": {
+      "door_question": "Wie teilen wir die Redezeit vor dem Gemeinderat?",
+      "quick_opening": "Mehrere Gruppen haben dem Gemeinderat Briefe mit ihren Anliegen geschickt. Alle Briefe werden gelesen. Heute gibt es zusätzlich 24 Minuten zum Erzählen. Je länger eine Gruppe spricht, desto weniger Gruppen kommen heute dran.",
+      "door_law": "Jede Person darf eine Bitte oder Beschwerde an eine Behörde schicken. Das heisst Petition. Die Behörde muss sie zur Kenntnis nehmen. Ein Gespräch garantiert das Petitionsrecht nicht."
+    },
+    "schaufensterlicht": {
+      "door_question": "Wie lange soll das Schaufenster nach Ladenschluss leuchten?",
+      "quick_opening": "Um acht Uhr abends schliesst der Laden. Auf dem Heimweg bleiben Leute stehen und schauen die gebastelten Tiere im Schaufenster an. Gegenüber scheint das Licht ins Schlafzimmer. Der Gehweg hat eine eigene Lampe.",
+      "door_law": "Das Umweltschutzgesetz verlangt, störendes Licht schon dort zu begrenzen, wo es entsteht. Aus dieser Vorschrift folgt keine gemeinsame Ausschaltzeit für alle Schaufenster in der Schweiz."
+    },
+    "elektrosammlung": {
+      "door_question": "Wann soll der Wagen die alten Geräte abholen?",
+      "quick_opening": "Ein alter Toaster und ein kaputtes Radio sollen zur Sammelstelle. Das Quartier bietet einen Wagen für die Abholung an. Manche können ihre Geräte kaum selbst tragen. Der Wagen fährt auch für wenige Geräte die ganze Runde.",
+      "door_law": "Ein Geschäft, das Geräte dieser Art verkauft, muss sie kostenlos zurücknehmen, auch ohne Neukauf. Die Abholung im Quartier ist ein zusätzliches Angebot."
+    },
+    "buecherfrist": {
+      "door_question": "Darf Mila den Comic noch zu Ende lesen?",
+      "quick_opening": "Mila ist beim letzten Kapitel. Heute soll sie den Comic zurückbringen. Noa hat ihn für die Zugfahrt reserviert. Die Bibliothek besitzt nur dieses eine Exemplar.",
+      "door_law": "Bei der Pestalozzi-Bibliothek Zürich kann man die Leihfrist vieler Bücher verlängern, solange niemand sie reserviert hat. Unsere erfundene Bibliothek überlegt sich ihre eigene Regel."
+    },
+    "vorratsregal": {
+      "door_question": "Welche Packung Reis würdest du zuerst anbieten?",
+      "quick_opening": "Im Quartierladen gibt es gratis Reis. Zwei Packungen sind zu und geprüft, der Reis in beiden ist gut. Auf einer steht das frühere Mindesthaltbarkeitsdatum. Wer Reis holt, darf selbst wählen, und manche kochen erst nächste Woche.",
+      "door_law": "«Mindestens haltbar bis» beschreibt die Qualität bei richtiger Lagerung. Reis kann auch danach noch gut sein. Lebensmittel mit der Angabe «zu verbrauchen bis» dürfen nach diesem Datum nicht mehr abgegeben werden."
+    },
+    "veloplatz": {
+      "door_question": "Wie viele Velohaken soll man vor der Zugfahrt buchen können?",
+      "quick_opening": "Die kleine Bahn in der Geschichte hat sechs Haken für Velos. Manche möchten schon zu Hause wissen, ob ihr Velo mitkann. Andere wissen erst am Bahnhof, ob sie heute fahren.",
+      "door_law": "Bei den SBB steht im Fahrplan, für welche Züge ein Veloplatz reserviert werden muss. Die sechs Haken und ihre Aufteilung sind eine Idee für unsere erfundene Bahn."
+    },
+    "schulausflug": {
+      "door_question": "Jetzt das Ortsmuseum buchen oder noch auf das Busgeld warten?",
+      "quick_opening": "Im Ortsmuseum kann die Klasse Stoffe anschauen. Dieser Ausflug ist bezahlt. Im Museum weiter weg zeigt eine Weberin, wie auf einem Webstuhl aus Fäden Stoff wird. Für den Bus fehlen noch 300 Franken. Die Gemeinde überlegt, ob sie das Geld gibt.",
+      "door_law": "Muss die ganze Klasse einer öffentlichen Grundschule am Ausflug teilnehmen, gehören die nötigen Reisekosten zum kostenlosen Unterricht. Die Schule darf sie nicht den Familien auferlegen."
+    },
+    "strassenname": {
+      "door_question": "An wen oder was soll der Name der neuen Gasse erinnern?",
+      "quick_opening": "In einem Dorf braucht eine neue Gasse einen Namen. Eine alte Karte zeigt, wie die Wiese dort früher hiess. Ein Brief erzählt von der Hebamme, die im Dorf bei Geburten half. Auf das Schild passt nur ein Name.",
+      "door_law": "In der Stadt Zürich kann man einen Namen vorschlagen und begründen. Eine Kommission prüft unter anderem, ob man den Namen mit einem anderen verwechseln könnte. Am Ende entscheidet der Stadtrat."
+    },
+    "offener-tisch": {
+      "door_question": "Welche Plätze bietest du den beiden Gästen beim Suppenessen an?",
+      "quick_opening": "Beim Suppenessen der Gemeinde sind zwei Stühle frei. Zwei neue Gäste kommen zusammen. Nebeneinander kennen sie schon jemanden. An zwei Tischen könnten sie verschiedene Leute kennenlernen.",
+      "door_law": "Eine Gemeinde muss die Menschen vor dem Gesetz gleich behandeln. Wie die Stühle bei diesem Essen stehen, schreibt die Verfassung nicht vor. Die Gäste können sagen, wo sie sitzen möchten."
+    }
+  },
+  "fr": {
+    "pausenplatz": {
+      "door_question": "Combien de temps Mia peut-elle encore jouer au basket le soir ?",
+      "quick_opening": "Après le souper, Mia arrive au terrain de basket. Dans la maison d’à côté, Leo est déjà au lit. Par sa fenêtre ouverte, il entend chaque rebond du ballon.",
+      "door_law": "Pour l’école de Moosmatt, à Lucerne, le Tribunal fédéral a demandé d’examiner plus précisément le bruit du ballon tel qu’on l’entend dans les logements. Il n’a pas fixé d’heure de fermeture valable pour tous les terrains."
+    },
+    "stimmrecht16": {
+      "door_question": "À quel âge devrait-on pouvoir voter sur les questions qui concernent toute la Suisse ?",
+      "quick_opening": "Dimanche, les Suisses votent sur une question qui concerne tout le pays. Nina en a parlé avec sa sœur. Elle n’aura l’âge de voter que lundi.",
+      "door_law": "Pour les votations fédérales, les Suissesses et les Suisses peuvent en règle générale voter dès 18 ans. À Glaris, les Suissesses et les Suisses qui y habitent peuvent en principe voter dès 16 ans sur les questions du canton et de leur commune."
+    },
+    "bussen": {
+      "door_question": "Les deux adultes devraient-ils payer la même somme pour ce qu’ils ont fait ?",
+      "quick_opening": "Deux adultes ont chacun cassé exprès le vélo de quelqu’un d’autre. Pour le tribunal, les deux ont commis la même faute. Les deux doivent payer de l’argent à l’État comme punition. Jo gagne 2 000 francs par mois, Toni 8 000.",
+      "door_law": "Pour une peine pécuniaire, la gravité de la faute fixe le nombre de jours-amende. Le montant d’un jour-amende dépend aussi de l’argent dont la personne dispose pour vivre."
+    },
+    "versammlung": {
+      "door_question": "Combien de temps le groupe devrait-il pouvoir montrer ses pancartes au marché ?",
+      "quick_opening": "Samedi, des jeunes veulent montrer sur la place du marché où leur chemin de l’école est dangereux. Au même moment, des gens y vendent des légumes. Entre les stands et les pancartes, les personnes avec une poussette doivent aussi pouvoir passer.",
+      "door_law": "Les rassemblements pacifiques sont protégés. La commune doit regarder si le groupe peut atteindre son public et si les marchands peuvent utiliser leurs stands. Le droit fédéral ne fixe pas de nombre d’heures pour cela."
+    },
+    "teamfoto": {
+      "door_question": "Qui doit pouvoir voir notre photo d’équipe ?",
+      "quick_opening": "Lea aime bien être sur la photo avec son équipe. Elle veut regarder l’image avec l’équipe. Le club aimerait aussi la montrer aux familles qui n’étaient pas au tournoi.",
+      "door_law": "Accepter la photo dans la discussion de l’équipe ne veut pas dire accepter sa publication sur le site. Le club respecte le refus de Lea. Selon le Préposé fédéral à la protection des données, pour publier des photos d’enfants, il faut aussi l’accord des parents ou des autres personnes qui en ont la responsabilité."
+    },
+    "haltestelle": {
+      "door_question": "Quel arrêt de bus doit être le premier à avoir un accès sans marche ?",
+      "quick_opening": "À la gare, beaucoup de gens changent de bus ou de train. Près de l’hôpital, les gens doivent arriver à leur rendez-vous. Dans le quartier d’habitation, l’arrêt sans marche le plus proche est loin. Les trois arrêts ont une haute marche pour monter dans le bus, et il n’y a qu’une équipe de chantier.",
+      "door_law": "Les personnes en situation de handicap doivent pouvoir utiliser le bus et le train. Si des travaux peuvent exceptionnellement ne pas être faits, l’entreprise de transport ou la collectivité publique responsable doit proposer une autre solution adaptée."
+    },
+    "ferienjob": {
+      "door_question": "Au magasin de fruits, combien d’heures de travail par jour proposerais-tu à Noa ?",
+      "quick_opening": "Noa a 14 ans et trie des pommes pendant les vacances. Chaque heure de travail est payée, et Noa économise pour un vélo. Maintenant, la fatigue se fait sentir. Devant le magasin, un ami attend.",
+      "door_law": "À 14 ans, Noa peut faire un travail léger pendant la moitié des vacances scolaires au maximum, et au plus huit heures par jour. Pour toute plage de travail de plus de cinq heures, Noa doit avoir une pause d’au moins une demi-heure."
+    },
+    "einbuergerung": {
+      "door_question": "Que peut apprendre le village sur une naturalisation refusée ?",
+      "quick_opening": "Elia aimerait obtenir la nationalité suisse, mais la commune dit non. Une lettre adressée à Elia explique pourquoi. Au village, les gens aimeraient savoir si la commune traite tout le monde de la même façon. Beaucoup se connaissent.",
+      "door_law": "La commune doit expliquer à la personne concernée pourquoi elle dit non. En même temps, elle doit protéger les données personnelles de cette personne."
+    },
+    "restwasser": {
+      "door_question": "Combien d’eau faut-il laisser aux poissons dans le ruisseau ?",
+      "quick_opening": "À un endroit du ruisseau de montagne, l’eau se partage. Une partie fait tourner une roue dans la centrale et produit de l’électricité. Le reste continue de couler pour les poissons. Aujourd’hui, 500 litres arrivent chaque seconde.",
+      "door_law": "Pour ce ruisseau, la loi fixe la quantité d’eau qui doit au moins continuer à couler. Elle tient aussi compte de la quantité d’eau qui arrive pendant les périodes sèches. Pour protéger les poissons, il peut en falloir davantage."
+    },
+    "quartierbudget": {
+      "door_question": "Combien pour le coin à l’ombre, combien pour l’atelier ?",
+      "quick_opening": "Le quartier a 20 000 francs. Sur la place, des gens aimeraient un abri pour s’asseoir à l’ombre. D’autres voudraient des outils pour réparer des objets dans un atelier. Chaque franc dépensé pour l’abri laisse un franc de moins pour les outils.",
+      "door_law": "La façon dont un quartier peut participer aux décisions dépend des règles locales. À Lausanne, la Ville vérifie d’abord quels projets sont réalisables. Ensuite, les personnes qui habitent le quartier votent."
+    },
+    "wasserqualitaet": {
+      "door_question": "Quand la commune devrait-elle dire ce qu’elle sait sur l’eau brune du ruisseau ?",
+      "quick_opening": "Après la pluie, le ruisseau du village est brun. La commune a tout de suite appelé des spécialistes. Ils prélèvent un échantillon aujourd’hui et un autre demain. Sur le pont, les gens veulent déjà savoir ce qui se passe.",
+      "door_law": "Si l’eau ne respecte pas la qualité exigée, l’autorité doit chercher la cause et examiner les mesures adaptées. La couleur brune ne dit pas encore à elle seule ce qui s’est passé."
+    },
+    "lehrstellenfilter": {
+      "door_question": "Combien de dossiers une personne devrait-elle relire avant d’envoyer les refus ?",
+      "quick_opening": "Un atelier de vélos cherche quelqu’un pour un apprentissage. Un programme propose de refuser dix candidatures. La photo de Mira montre une roue qu’elle a réparée elle-même. Le programme ne lit que le formulaire et n’a pas vu la photo.",
+      "door_law": "Quand un programme prend seul certaines décisions importantes, l’entreprise doit en principe informer la personne. Celle-ci peut alors en général demander qu’un être humain examine la décision. Une proposition du programme n’est pas encore un refus."
+    },
+    "fundsache": {
+      "door_question": "Combien d’indices révéler sur les clés trouvées ?",
+      "quick_opening": "Un trousseau de clés attend au bureau des objets trouvés. Sur l’affichette, on pourrait indiquer le nombre de clés et la couleur du porte-clés. La personne qui vient les chercher peut alors décrire elle-même un détail qui ne figure pas sur l’affichette.",
+      "door_law": "Si tu trouves un objet et que tu sais à qui il appartient, tu dois prévenir cette personne. Dans le jeu, les clés sont déjà au bureau des objets trouvés. Vous décidez quels indices figurent sur l’affichette."
+    },
+    "waldbeeren": {
+      "door_question": "Combien de baies laissons-nous sur le buisson ?",
+      "quick_opening": "À la lisière de la forêt, il y a assez de baies mûres pour huit petits gobelets. Votre groupe aimerait en cueillir pour le goûter. Plus tard, d’autres personnes passeront par là. Les oiseaux aussi viennent picorer des baies ici.",
+      "door_law": "En forêt, on peut cueillir des baies sauvages dans la mesure de ce qui se fait habituellement sur place. Des restrictions peuvent s’appliquer à certains endroits. Les huit gobelets du jeu ne sont pas une limite fixée par la loi."
+    },
+    "museumssprachen": {
+      "door_question": "Expliquer plus d’objets ou proposer plus de langues ?",
+      "quick_opening": "Au musée, il y a une vieille valise de voyage. Avec un casque, on peut écouter ce que les voyageurs emportaient autrefois. Le musée peut faire douze enregistrements. L’histoire de la valise en deux langues en utilise deux.",
+      "door_law": "L’allemand, le français, l’italien et le romanche sont les quatre langues nationales. La Constitution les nomme. Ce musée décide lui-même combien de ses douze enregistrements il consacre à chaque langue."
+    },
+    "petition": {
+      "door_question": "Comment partager le temps de parole devant le conseil communal ?",
+      "quick_opening": "Plusieurs groupes ont envoyé au conseil communal des lettres avec leurs demandes. Toutes les lettres seront lues. Aujourd’hui, il y a en plus 24 minutes pour raconter. Plus un groupe parle longtemps, moins de groupes pourront passer aujourd’hui.",
+      "door_law": "Toute personne peut envoyer une demande ou une plainte à une autorité. C’est ce qu’on appelle une pétition. L’autorité doit en prendre connaissance, mais le droit de pétition ne garantit pas d’entretien."
+    },
+    "schaufensterlicht": {
+      "door_question": "Combien de temps la vitrine doit-elle rester allumée après la fermeture ?",
+      "quick_opening": "Le magasin ferme à huit heures du soir. En rentrant chez eux, des passants s’arrêtent pour regarder les animaux bricolés dans la vitrine. En face, la lumière entre dans une chambre à coucher. Le trottoir a son propre lampadaire.",
+      "door_law": "La loi sur la protection de l’environnement demande de limiter la lumière gênante dès l’endroit où elle est produite. Cette règle ne fixe pas une heure d’extinction commune pour toutes les vitrines de Suisse."
+    },
+    "elektrosammlung": {
+      "door_question": "Quand le camion doit-il venir chercher les vieux appareils ?",
+      "quick_opening": "Un vieux grille-pain et une radio cassée doivent aller au point de collecte. Le quartier propose un camion pour venir les chercher. Certaines personnes arrivent à peine à porter leurs appareils elles-mêmes. Le camion fait toute la tournée, même pour quelques appareils.",
+      "door_law": "Un magasin qui vend des appareils de ce type doit les reprendre gratuitement, même sans achat d’un appareil neuf. Le ramassage dans le quartier est une offre supplémentaire."
+    },
+    "buecherfrist": {
+      "door_question": "Mila peut-elle encore finir la BD ?",
+      "quick_opening": "Mila en est au dernier chapitre. Aujourd’hui, elle doit rendre la BD. Noa l’a réservée pour son voyage en train, et la bibliothèque n’en possède qu’un seul exemplaire.",
+      "door_law": "À la Pestalozzi-Bibliothek Zürich (PBZ), on peut prolonger la durée de prêt de nombreux livres tant que personne ne les a réservés. Notre bibliothèque inventée réfléchit à sa propre règle."
+    },
+    "vorratsregal": {
+      "door_question": "Quel paquet de riz proposerais-tu en premier ?",
+      "quick_opening": "À l’épicerie du quartier, il y a du riz gratuit. Deux paquets sont fermés et contrôlés, et le riz est bon dans les deux. L’un porte la date « À consommer de préférence avant » la plus proche. Les personnes qui viennent chercher du riz peuvent choisir elles-mêmes, et certaines ne cuisineront que la semaine prochaine.",
+      "door_law": "« À consommer de préférence avant » décrit la qualité si le produit est bien conservé. Le riz peut encore être bon après cette date. Pour les aliments marqués « à consommer jusqu’au », la distribution est interdite une fois la date passée."
+    },
+    "veloplatz": {
+      "door_question": "Combien de crochets à vélo devrait-on pouvoir réserver avant le voyage ?",
+      "quick_opening": "Dans l’histoire, le petit train a six crochets pour les vélos. Certaines personnes veulent savoir dès la maison si leur vélo pourra monter. D’autres ne savent qu’à la gare si elles partent aujourd’hui.",
+      "door_law": "Aux CFF, l’horaire indique pour quels trains une place vélo doit être réservée. Les six crochets et leur répartition sont une idée pour notre train inventé."
+    },
+    "schulausflug": {
+      "door_question": "Réserver maintenant le musée du village ou attendre l’argent pour le bus ?",
+      "quick_opening": "Au musée du village, la classe peut regarder des tissus, et cette sortie est déjà payée. Dans le musée plus éloigné, une tisserande montre comment les fils deviennent du tissu sur un métier à tisser. Mais il manque encore 300 francs pour le bus, et la commune se demande si elle va donner cet argent.",
+      "door_law": "Si toute la classe d’une école publique obligatoire doit participer à une sortie, les frais de déplacement nécessaires font partie de l’enseignement de base gratuit. L’école ne peut pas les mettre à la charge des familles."
+    },
+    "strassenname": {
+      "door_question": "À qui ou à quoi le nom de la nouvelle ruelle doit-il faire penser ?",
+      "quick_opening": "Dans un village, une nouvelle ruelle a besoin d’un nom. Une vieille carte montre comment s’appelait autrefois le pré qui se trouvait là. Une lettre raconte l’histoire de la sage-femme qui aidait aux naissances dans le village. Un seul nom tient sur le panneau.",
+      "door_law": "En ville de Zurich, on peut proposer un nom et expliquer pourquoi. Une commission vérifie notamment si le nom pourrait être confondu avec un autre. À la fin, c’est l’exécutif de la ville qui décide."
+    },
+    "offener-tisch": {
+      "door_question": "Quelles places proposerais-tu aux deux personnes qui viennent manger la soupe ?",
+      "quick_opening": "Au repas de soupe de la commune, deux chaises sont libres. Deux nouveaux invités arrivent ensemble. Assis côte à côte, ils sont avec quelqu’un qu’ils connaissent déjà. À deux tables, ils pourraient faire connaissance avec des personnes différentes.",
+      "door_law": "Une commune doit traiter les gens de manière égale devant la loi. La Constitution ne dit pas comment placer les chaises lors de ce repas. Les invités peuvent dire où ils aimeraient s’asseoir."
+    }
+  },
+  "it": {
+    "pausenplatz": {
+      "door_question": "Per quanto tempo Mia può ancora giocare a basket la sera?",
+      "quick_opening": "Dopo cena Mia arriva al campo da basket. Nella casa accanto Leo è già a letto. Dalla sua finestra aperta sente ogni rimbalzo del pallone.",
+      "door_law": "Nel caso della sede scolastica Moosmatt a Lucerna, il Tribunale federale ha chiesto di verificare con più precisione quanto rumore del pallone arrivi negli appartamenti. Non ha fissato un orario di chiusura valido per tutti i campi."
+    },
+    "stimmrecht16": {
+      "door_question": "Da che età si dovrebbe poter votare sulle questioni che riguardano tutta la Svizzera?",
+      "quick_opening": "Domenica si vota su una questione che riguarda tutta la Svizzera. Nina ne ha parlato con sua sorella. Avrà l’età per votare soltanto lunedì.",
+      "door_law": "Nelle votazioni federali, le cittadine e i cittadini svizzeri possono di regola votare dai 18 anni. Nel Cantone di Glarona, chi ha la cittadinanza svizzera e abita lì può di regola votare dai 16 anni sulle questioni cantonali e comunali."
+    },
+    "bussen": {
+      "door_question": "I due adulti dovrebbero pagare la stessa somma per quello che hanno fatto?",
+      "quick_opening": "Due adulti hanno rotto apposta ciascuno la bici di un’altra persona. Il tribunale li ritiene colpevoli allo stesso modo. Come pena, entrambi devono pagare una somma allo Stato. Jo guadagna 2 000 franchi al mese, Toni 8 000.",
+      "door_law": "Nella pena pecuniaria, la colpa determina il numero di aliquote giornaliere. Quanto costa una singola aliquota dipende anche da quanto denaro la persona ha per vivere."
+    },
+    "versammlung": {
+      "door_question": "Per quanto tempo il gruppo dovrebbe poter mostrare i cartelli al mercato?",
+      "quick_opening": "Sabato alcuni ragazzi vogliono mostrare sulla piazza del mercato dove la strada per la scuola è pericolosa. Alla stessa ora lì si vende la verdura. Tra le bancarelle e i cartelli serve un passaggio anche per chi spinge un passeggino.",
+      "door_law": "Le manifestazioni pacifiche sono protette. Il Comune deve considerare se il gruppo riesce a raggiungere il suo pubblico e se chi vende al mercato può usare la propria bancarella. Il diritto federale non stabilisce un numero fisso di ore."
+    },
+    "teamfoto": {
+      "door_question": "Chi dovrebbe poter vedere la nostra foto di squadra?",
+      "quick_opening": "A Lea piace essere nella foto con la sua squadra. Vuole guardarla insieme alla squadra. La società sportiva vorrebbe mostrarla anche alle famiglie che non erano al torneo.",
+      "door_law": "Un sì alla chat di squadra non vale anche per il sito pubblico. Il club rispetta il no di Lea. Secondo l’Incaricato federale della protezione dei dati, per pubblicare foto di bambini serve anche il consenso dei genitori o di chi ne ha la responsabilità."
+    },
+    "haltestelle": {
+      "door_question": "Quale fermata dovrebbe permettere per prima di salire sul bus senza gradini?",
+      "quick_opening": "Alla stazione molte persone cambiano mezzo. All’ospedale devono arrivare al loro appuntamento. Nel quartiere la fermata senza gradino più vicina è lontana. Tutte e tre le fermate hanno un gradino alto per salire sul bus, e c’è una sola squadra di cantiere.",
+      "door_law": "Le persone con disabilità devono poter usare bus e treni. Se in via eccezionale si può rinunciare ai lavori, l’impresa di trasporto o l’ente pubblico responsabile deve offrire un’altra soluzione adatta."
+    },
+    "ferienjob": {
+      "door_question": "Quante ore dovrebbe lavorare Noa in un giorno al negozio di frutta?",
+      "quick_opening": "Noa ha 14 anni e durante le vacanze mette in ordine le mele. Ogni ora di lavoro è pagata e Noa risparmia per una bici. Adesso Noa sente la stanchezza. Davanti al negozio aspetta un amico.",
+      "door_law": "A 14 anni Noa può svolgere lavori leggeri al massimo per metà delle vacanze scolastiche, fino a otto ore al giorno. Dopo cinque ore di lavoro ha diritto a una pausa di almeno mezz’ora."
+    },
+    "einbuergerung": {
+      "door_question": "Che cosa può sapere il paese di una naturalizzazione respinta?",
+      "quick_opening": "Elia vorrebbe diventare cittadina o cittadino svizzero, ma il Comune dice di no. In una lettera a Elia il Comune spiega perché. In paese la gente vorrebbe sapere se il Comune tratta tutti allo stesso modo. Molti si conoscono.",
+      "door_law": "Il Comune deve spiegare alla persona interessata perché dice di no. Allo stesso tempo deve proteggere i dati personali di questa persona."
+    },
+    "restwasser": {
+      "door_question": "Quanta acqua deve restare nel ruscello per i pesci?",
+      "quick_opening": "In un punto del ruscello di montagna l’acqua si divide. Una parte fa girare una ruota nella centrale e produce corrente. Il resto continua a scorrere dove vivono i pesci. Oggi arrivano 500 litri al secondo.",
+      "door_law": "Per questo ruscello la legge fissa un deflusso minimo, cioè quanta acqua deve almeno continuare a scorrere. Conta anche quanta acqua arriva nei periodi secchi. Per proteggere i pesci può servirne di più."
+    },
+    "quartierbudget": {
+      "door_question": "Quanto va al posto all’ombra e quanto al laboratorio?",
+      "quick_opening": "Il quartiere ha 20 000 franchi. In piazza c’è chi vorrebbe una tettoia per sedersi all’ombra. Altre persone vorrebbero degli attrezzi per riparare oggetti in un’officina. Ogni franco speso per la tettoia è un franco in meno per gli attrezzi.",
+      "door_law": "Il modo in cui un quartiere partecipa alle decisioni dipende dalle regole locali. A Losanna la Città verifica prima quali progetti si possono realizzare. Poi votano le persone che abitano lì."
+    },
+    "wasserqualitaet": {
+      "door_question": "Quando dovrebbe dire il Comune che cosa ha scoperto sull’acqua marrone?",
+      "quick_opening": "Dopo la pioggia il ruscello del paese è marrone. Il Comune ha chiamato subito gli esperti. Oggi prelevano un campione e domani un altro. Sulla passerella la gente vuole già sapere che cosa succede.",
+      "door_law": "Se l’acqua non rispetta la qualità prescritta, l’autorità deve cercarne la causa ed esaminare misure adeguate. Il colore marrone da solo non dice ancora che cosa è successo."
+    },
+    "lehrstellenfilter": {
+      "door_question": "Quante candidature dovrebbe rileggere una persona prima di mandare le risposte negative?",
+      "quick_opening": "Un’officina di biciclette cerca qualcuno per un apprendistato. Un programma propone di respingere dieci candidature. Nella foto di Mira si vede una ruota che ha riparato da sola. Il programma legge solo il modulo e non ha visto la foto.",
+      "door_law": "Se un programma prende da solo certe decisioni importanti, di principio l’azienda deve informare la persona. Di regola la persona può poi chiedere che un essere umano verifichi la decisione. Una proposta del programma non è ancora un rifiuto."
+    },
+    "fundsache": {
+      "door_question": "Quanti dettagli riveli sulle chiavi trovate?",
+      "quick_opening": "Un mazzo di chiavi è all’ufficio oggetti smarriti. Sull’avviso si potrebbero indicare il numero delle chiavi e il colore del portachiavi. Un dettaglio che non c’è sul foglietto lo può descrivere chi viene a ritirarle.",
+      "door_law": "Chi trova qualcosa e sa a chi appartiene deve avvisare quella persona. Nel gioco le chiavi sono già all’ufficio oggetti smarriti. Voi decidete quali indizi mettere sull’avviso."
+    },
+    "waldbeeren": {
+      "door_question": "Quante bacche lasciamo sul cespuglio?",
+      "quick_opening": "Al margine del bosco ci sono abbastanza bacche mature per otto bicchierini. Il vostro gruppo vuole raccoglierle per la merenda. Più tardi passeranno altre persone. Anche gli uccelli vengono qui a beccare le bacche.",
+      "door_law": "Nel bosco si possono raccogliere bacche selvatiche nella misura abituale sul posto. In certi luoghi possono valere delle limitazioni. Gli otto bicchierini del gioco non sono un limite fissato dalla legge."
+    },
+    "museumssprachen": {
+      "door_question": "Spiegare più oggetti o offrire più lingue?",
+      "quick_opening": "Nel museo c’è una vecchia valigia da viaggio. Con le cuffie si può ascoltare che cosa mettevano in valigia i viaggiatori di una volta. Il museo può fare dodici registrazioni. La storia della valigia in due lingue ne richiede due.",
+      "door_law": "Il tedesco, il francese, l’italiano e il romancio sono le quattro lingue nazionali. La Costituzione le elenca. Quante delle sue dodici registrazioni fare in ciascuna lingua lo decide questo museo."
+    },
+    "petition": {
+      "door_question": "Come dividiamo il tempo per parlare davanti al Consiglio comunale?",
+      "quick_opening": "Diversi gruppi hanno mandato al Consiglio comunale delle lettere con le loro richieste. Tutte le lettere vengono lette. Oggi ci sono in più 24 minuti per raccontare. Più a lungo parla un gruppo, meno gruppi riescono a parlare oggi.",
+      "door_law": "Ogni persona può mandare a un’autorità una richiesta o un reclamo. Si chiama petizione. L’autorità deve prenderne conoscenza. Il diritto di petizione non garantisce però un colloquio."
+    },
+    "schaufensterlicht": {
+      "door_question": "Per quanto tempo deve restare illuminata la vetrina dopo la chiusura?",
+      "quick_opening": "Il negozio chiude alle otto di sera. Tornando a casa, la gente si ferma a guardare gli animaletti fatti a mano in vetrina. Di fronte, la luce entra in una camera da letto. Il marciapiede ha già un suo lampione.",
+      "door_law": "La legge sulla protezione dell’ambiente chiede di limitare la luce molesta già alla fonte. Da questa norma non deriva un orario di spegnimento uguale per tutte le vetrine della Svizzera."
+    },
+    "elektrosammlung": {
+      "door_question": "Quando deve passare il furgone a ritirare i vecchi apparecchi?",
+      "quick_opening": "Un vecchio tostapane e una radio rotta devono andare al punto di raccolta. Il quartiere offre un furgone per il ritiro. Alcune persone riescono a stento a portare da sole i loro apparecchi. Il furgone fa tutto il giro anche per pochi apparecchi.",
+      "door_law": "Un negozio che vende apparecchi di questo tipo deve riprenderli gratis, anche senza un nuovo acquisto. Il ritiro nel quartiere è un’offerta in più."
+    },
+    "buecherfrist": {
+      "door_question": "Mila può finire di leggere il fumetto?",
+      "quick_opening": "Mila è all’ultimo capitolo. Oggi deve riportare il fumetto. Noa l’ha riservato per il viaggio in treno. La biblioteca ne ha un solo esemplare.",
+      "door_law": "Alla Biblioteca Pestalozzi di Zurigo si può prolungare il prestito di molti libri, finché nessuno li ha riservati. La nostra biblioteca inventata sceglie una regola tutta sua."
+    },
+    "vorratsregal": {
+      "door_question": "Quale pacco di riso offriresti per primo?",
+      "quick_opening": "Nel negozio di quartiere si regala riso. Due pacchi sono chiusi e controllati, e il riso in entrambi è buono. Su uno la data «da consumarsi preferibilmente entro» è più vicina. Chi prende il riso può scegliere, e alcuni lo cucineranno solo la settimana prossima.",
+      "door_law": "«Da consumarsi preferibilmente entro» riguarda la qualità del prodotto quando è conservato bene. Il riso può essere ancora buono dopo quella data. Gli alimenti molto deperibili con la scritta «da consumare entro» non si possono distribuire dopo la data indicata."
+    },
+    "veloplatz": {
+      "door_question": "Quanti ganci per bici si dovrebbero poter prenotare prima del viaggio?",
+      "quick_opening": "Il trenino della storia ha sei ganci per le bici. Alcuni vogliono sapere già da casa se la loro bici può salire. Altri sanno solo in stazione se oggi partono.",
+      "door_law": "Alle FFS l’orario indica su quali treni bisogna prenotare un posto bici. I sei ganci e la loro ripartizione sono un’idea per il nostro treno inventato."
+    },
+    "schulausflug": {
+      "door_question": "Prenotare subito il museo del paese o aspettare i soldi per il bus?",
+      "quick_opening": "Al museo del paese la classe può guardare delle stoffe, e questa gita è già pagata. Nel museo più lontano una tessitrice mostra come, sul telaio, dai fili nasce la stoffa. Per il bus mancano ancora 300 franchi. Il Comune sta valutando se dare i soldi.",
+      "door_law": "Se tutta la classe di una scuola pubblica di base deve partecipare alla gita, le spese di viaggio necessarie fanno parte dell’istruzione gratuita. La scuola non può addossarle alle famiglie."
+    },
+    "strassenname": {
+      "door_question": "Chi o che cosa vogliamo ricordare con il nome della nuova via?",
+      "quick_opening": "In un paese una nuova via ha bisogno di un nome. Una vecchia cartina mostra come si chiamava una volta il prato in quel punto. Una lettera racconta della levatrice che in paese aiutava durante le nascite. Sul cartello c’è posto per un solo nome.",
+      "door_law": "Nella città di Zurigo si può proporre un nome e motivarlo. Una commissione verifica, tra l’altro, se il nome si potrebbe confondere con un altro. Alla fine decide il Municipio."
+    },
+    "offener-tisch": {
+      "door_question": "Quali posti offriresti alle due persone venute a mangiare la zuppa?",
+      "quick_opening": "Alla zuppa del Comune ci sono due sedie libere. Arrivano insieme due nuovi ospiti. Seduti vicini conoscono già qualcuno. A due tavoli potrebbero conoscere persone diverse.",
+      "door_law": "Un Comune deve trattare le persone in modo uguale davanti alla legge. La Costituzione non prescrive come disporre le sedie per questo pasto. Gli ospiti possono dire dove vorrebbero sedersi."
+    }
+  },
+  "rm": {
+    "pausenplatz": {
+      "door_question": "Quant ditg dastga Mia anc giugar basketball la saira?",
+      "quick_opening": "Suenter la tschaina va Mia a la plazza da basketball. En la chasa vischina è Leo gia en letg. Tras sia fanestra averta auda el mintga giada che la balla sbatta encunter il terren.",
+      "door_law": "Tar la chasa da scola Moosmatt a Lucerna ha il Tribunal federal pretendì in examen pli exact da la canera da la balla en las abitaziuns. In’ura da serrar per tut las plazzas n’ha el betg fixà."
+    },
+    "stimmrecht16": {
+      "door_question": "A partir da tge vegliadetgna duai ins dastgar votar davart dumondas che pertutgan l’entira Svizra?",
+      "quick_opening": "Dumengia vegn votà davart ina dumonda per l’entira Svizra. Nina ha discurrì cun sia sora davart quella dumonda. Pir glindesdi è ella avunda veglia per votar.",
+      "door_law": "Tar votaziuns federalas dastgan Svizras e Svizzers per regla votar a partir da 18 onns. En il chantun Glaruna dastgan las Svizras ed ils Svizzers che abitan là per regla votar gia a partir da 16 onns davart dumondas chantunalas e communalas."
+    },
+    "bussen": {
+      "door_question": "Duain tuts dus pajar sco chasti tuttina blers francs?",
+      "quick_opening": "Dus creschids han mintgin rut intenziunadamain in velo d’insatgi auter. La dretgira chatta che tuts dus hajan la medema culpa. Tuts dus ston pajar daners al stadi sco chasti. Jo gudogna 2 000 francs il mais, Toni 8 000.",
+      "door_law": "Tar in chasti pecuniar decida la culpa il dumber da taxas per di. Quant che ina singula taxa per di custa, dependa er da quants daners che la persuna ha per viver."
+    },
+    "versammlung": {
+      "door_question": "Quant ditg duai la gruppa dastgar mussar ses placats sin il martgà?",
+      "quick_opening": "Giuvenils vulan mussar sonda sin la plazza da martgà, nua che lur via da scola è privlusa. A la medema ura vendan autras persunas là verdura. Tranter ils stands e las tablas dovran er persunas cun charrotschas d’uffants in passadi.",
+      "door_law": "Radunanzas pacificas èn protegidas. La vischnanca sto resguardar sche la gruppa cuntanscha ses public e sch’ils venditurs dal martgà pon duvrar lur stands. Il dretg federal na prescriva betg in dumber fix d’uras per quai."
+    },
+    "teamfoto": {
+      "door_question": "Tgi duai dastgar vesair nossa foto da squadra?",
+      "quick_opening": "Lea è gugent cun sia squadra sin la foto. Ella vul guardar il maletg cun la squadra. L’uniun vuless mussar la foto er a famiglias che n’eran betg preschentas al turnier.",
+      "door_law": "In gea al chat da la squadra na vala betg era per la pagina d’internet publica. Il club respecta il na da Lea. Tenor l’incumbensà federal per la protecziun da datas dovri per publitgar fotos d’uffants era il consentiment dals geniturs u d’autras persunas responsablas per lur educaziun."
+    },
+    "haltestelle": {
+      "door_question": "Tge fermada da bus duai survegnir l’emprim in’entrada senza stgalim?",
+      "quick_opening": "A la staziun ston bleras persunas midar. Tar l’ospital ston las persunas ir a lur termin. En il quartier d’abitar è la proxima fermada senza stgalim lunsch davent. Tuttas trais fermadas han in aut stgalim al bus, ed i dat mo ina squadra da construcziun.",
+      "door_law": "Persunas cun impediments duain pudair duvrar bus e tren. Sch’ina fermada na sto excepziunalmain betg vegnir renovada, sto l’interpresa da transport u l’autoritad publica responsabla porscher in’autra soluziun adattada."
+    },
+    "ferienjob": {
+      "door_question": "Quant ditg duai Noa lavurar en in di en la butia da fritga?",
+      "quick_opening": "Noa ha 14 onns e zavra maila durant las vacanzas. Per mintga ura survegn Noa paja, e Noa spargna per in velo. Ussa senta Noa la stancladad. Davant la butia spetga in ami.",
+      "door_law": "Cun 14 onns dastga Noa far lavur leva durant maximalmain la mesadad da las vacanzas da scola, maximalmain otg uras al di. Sche Noa lavura dapli che tschintg uras, sto Noa survegnir almain ina mes’ura pausa."
+    },
+    "einbuergerung": {
+      "door_question": "Tge dastga il vitg savair davart ina naturalisaziun refusada?",
+      "quick_opening": "Elia vuless daventar Svizzer, ma la vischnanca di na. En ina brev ad Elia stat pertge. En il vitg vulan las persunas savair, sche la vischnanca tracta tuts egualmain. Blers sa conuschan in l’auter.",
+      "door_law": "La vischnanca sto declerar a la persuna pertutgada pertge ch’ella di na. Il medem mument sto ella proteger las indicaziuns persunalas da questa persuna. Las autras persunas en il vitg n’han nagin dretg general d’udir sia istorgia privata."
+    },
+    "restwasser": {
+      "door_question": "Quanta aua duai restar en l’ual per ils peschs?",
+      "quick_opening": "En in lieu da l’ual da muntogna sa parta l’aua. Ina part fa girar ina roda en l’ovra electrica e producescha current. Il rest cuntinuescha a flussar tar ils peschs. Oz arrivan 500 liters mintga secunda.",
+      "door_law": "Per quest ual prescriva la lescha quanta aua che sto almain cuntinuar a flussar. Per quai quinta era quanta aua che arriva en temps sitgs. Per proteger ils peschs po esser necessari dapli aua."
+    },
+    "quartierbudget": {
+      "door_question": "Quant survegn la plazza da sumbriva, quant l’ufficina?",
+      "quick_opening": "Il quartier ha 20 000 francs. Sin la plazza vuless la glieud in tetg per pudair seser a la sumbriva. Auters vulessan utensils per reparar chaussas en in’ufficina. Mintga franc dà ora per il tetg manca lura per ils utensils.",
+      "door_law": "Co ch’in quartier po participar a la decisiun, dependa da las reglas dal lieu. A Losanna controllescha la citad l’emprim tge projects che sa laschan realisar. Suenter votan las persunas che abitan là."
+    },
+    "wasserqualitaet": {
+      "door_question": "Cura duai la vischnanca dir tge ch’ella sa davart l’aua brina en l’ual?",
+      "quick_opening": "Suenter la plievgia è l’ual dal vitg brin. La vischnanca ha immediatamain clamà ils specialists. Els prendan oz ina prova e damaun anc ina. Sin la punt vulessan las persunas gia ussa savair tge che capita.",
+      "door_law": "Sche l’aua n’ademplescha betg la qualitad prescritta, ston las autoritads tschertgar la chaschun ed examinar mesiras adattadas. Mo la colur brina na di anc betg tge ch’è capità."
+    },
+    "lehrstellenfilter": {
+      "door_question": "Quantas candidaturas duai ina persuna leger anc ina giada avant che trametter las brevs da refusa?",
+      "quick_opening": "In’ufficina da velos tschertga insatgi per in emprendissadi. In program propona da refusar diesch candidaturas. La foto da Mira mussa ina roda ch’ella ha reparà sezza. Il program legia mo il formular ed ha survesì la foto.",
+      "door_law": "Sch’in program prenda tschertas decisiuns impurtantas dal tuttafatg sulet, sto il manaschi per regla infurmar la persuna pertutgada. Questa persuna po lura per regla pretender ch’ina persuna controlleschia la decisiun. Ina proposta dal program n’è anc nagina refusa."
+    },
+    "fundsache": {
+      "door_question": "Quant revelas ti davart las clavs chattadas?",
+      "quick_opening": "In mazzet da clavs è en il biro d’objects chattads. Sin il cedel pudess ins numnar il dumber da clavs e la colur da la pendaglia. In detagl che na stat betg sin il cedel po la persuna descriver sezza, cura ch’ella vegn a prender las clavs.",
+      "door_law": "Tgi che chatta insatge e sa a tgi ch’i tutga, sto infurmar quella persuna. En l’exempel ha il biro d’objects chattads gia las clavs. Vus decidais tge indicaziuns che vegnan sin il cedel."
+    },
+    "waldbeeren": {
+      "door_question": "Quantas baccas laschain nus vi da la chaglia?",
+      "quick_opening": "A l’ur dal guaud pendan avunda baccas madiras per otg bitgers pitschens. Vossa gruppa vul cleger baccas per la marenda. Pli tard passan auters. Er utschels pitgan qua baccas.",
+      "door_law": "En il guaud dastga ins rimnar baccas selvadias en la quantitad ch’è usitada al lieu. Per singuls lieus pon valair restricziuns. Ils otg bitgers en l’exempel n’èn nagin limit legal."
+    },
+    "museumssprachen": {
+      "door_question": "Explitgar dapli objects u porscher dapli linguas?",
+      "quick_opening": "En il museum stat ina veglia valischa da viadi. Cun auriculars po ins tadlar tge che viagiaturs pachetavan pli baud. Il museum po far dudesch registraziuns. L’istorgia da la valischa en duas linguas dovra duas da quellas.",
+      "door_law": "Tudestg, franzos, talian e rumantsch èn las quatter linguas naziunalas. La constituziun las numna. Quantas da sias dudesch registraziuns che quest museum fa en mintga lingua, decida el sez."
+    },
+    "petition": {
+      "door_question": "Co partin nus il temp da pled davant il cussegl communal?",
+      "quick_opening": "Pliras gruppas han tramess al cussegl communal brevs cun lur giavischs. Tut las brevs vegnan legidas. Oz datti ultra da quai 24 minutas per raquintar. Pli ditg ch’ina gruppa discurra, damain gruppas vegnan oz a pled.",
+      "door_law": "Mintga persuna dastga trametter ad in’autoritad ina supplica u ina reclamaziun, ina uschenumnada petiziun. L’autoritad sto prender enconuschientscha da quella, ma il dretg da petiziun na garantescha betg in discurs."
+    },
+    "schaufensterlicht": {
+      "door_question": "Quant ditg duai la vaidrina glischar suenter la serrada da la butia?",
+      "quick_opening": "A las otg la saira serra la butia. Sin via a chasa sa ferma la glieud e guarda ils animals fatgs a maun en la vaidrina. Visavi croda la glisch en ina stanza da durmir. Il trottuar ha sia atgna lampa.",
+      "door_law": "La Lescha davart la protecziun da l’ambient pretenda da limitar la glisch disturbanta gia là, nua ch’ella sa furma. Da questa prescripziun na resulta nagin temp cuminaivel da stizzar per tut las vaidrinas en Svizra."
+    },
+    "elektrosammlung": {
+      "door_question": "Cura duai il char vegnir a prender ils vegls apparats?",
+      "quick_opening": "In vegl tostader ed in radio rut duain vegnir purtads al post da rimnada. Il quartier porscha in char che vegn a prender ils apparats. Intgins na pon strusch purtar sezs lur apparats. Il char fa l’entir gir er per paucs apparats.",
+      "door_law": "Ina butia che venda apparats da quest gener als sto prender enavos gratuitamain, er senza ina nova cumpra. La collecziun en il quartier è ina purschida supplementara."
+    },
+    "buecherfrist": {
+      "door_question": "Dastga Mila anc leger il comic fin a la fin?",
+      "quick_opening": "Mila è tar l’ultim chapitel. Oz duai ella purtar enavos il comic. Noa l’ha reservà per il viadi cun il tren. La biblioteca ha mo quest in exemplar.",
+      "door_law": "Tar la Biblioteca Pestalozzi da Turitg pon ins prolungar il termin d’emprest da blers cudeschs, uschè ditg che nagin n’als ha reservads. Nossa biblioteca inventada tschertga sia atgna regla."
+    },
+    "vorratsregal": {
+      "door_question": "Tge pachet da ris offrissas ti l’emprim?",
+      "quick_opening": "En la butia dal quartier datti ris gratuit. Dus pachets èn serrads e controllads. Il ris è anc bun en omadus. Sin in pachet stat ina data da durabilitad minimala pli proxima. Tgi che prenda ris po tscherner sez. Intgins cuschinan pir l’emna proxima.",
+      "door_law": "«Almain durabel fin» descriva la qualitad, sch’il product vegn magasinà correctamain. Il ris po anc esser bun suenter quella data. Victualias che van svelt a perder e portan «da consumar fin» na dastgan betg vegnir distribuidas suenter la data inditgada."
+    },
+    "veloplatz": {
+      "door_question": "Quants crutschs per velos duai ins pudair reservar avant il viadi cun il tren?",
+      "quick_opening": "La pitschna viafier en l’istorgia ha sis crutschs per velos. Intginas persunas vulessan savair gia a chasa, sche lur velo po vegnir cun. Auters san pir a la staziun, sch’els viagian oz.",
+      "door_law": "Tar las VFF stat en l’urari, per tge trens ch’ins sto reservar in plaz per velos. Ils sis crutschs e lur repartiziun èn ina idea per nossa viafier inventada."
+    },
+    "schulausflug": {
+      "door_question": "Reservar ussa il museum dal vitg u anc spetgar ils daners per il bus?",
+      "quick_opening": "En il museum dal vitg po la classa guardar stoffas, e questa excursiun è pajada. En in museum pli lontan mussa ina tessadra co che fils daventan stoffa sin in taler. Per il bus mancan anc 300 francs. La vischnanca reflectescha, sch’ella dat ils daners.",
+      "door_law": "Sche l’entira classa d’ina scola fundamentala publica sto prender part a l’excursiun, tutgan ils custs da viadi necessaris tar l’instrucziun gratuita. La scola na dastga betg adossar quels custs a las famiglias."
+    },
+    "strassenname": {
+      "door_question": "Vi da tgi u tge duai il num da la nova vietta regurdar?",
+      "quick_opening": "En in vitg dovra ina nova vietta in num. Ina charta veglia mussa co ch’il prà sa numnava pli baud. Ina brev raquinta da la spendrera che gidava en il vitg tar las naschientschas. Sin la tavla ha plaz mo in num.",
+      "door_law": "En la citad da Turitg pon ins proponer e motivar in num. Ina cumissiun examinescha tranter auter, sch’il num pudess vegnir confundì cun in auter. La finala decida il cussegl da citad."
+    },
+    "offener-tisch": {
+      "door_question": "Tge plazzas offrissas ti als dus giasts che vegnan a mangiar suppa?",
+      "quick_opening": "Tar il mangiar da suppa da la vischnanca èn duas sutgas libras. Dus giasts novs arrivan ensemen. Sch’els sesan in sper l’auter, enconuschan els gia insatgi. A duas maisas pudessan els emprender d’enconuscher differentas persunas.",
+      "door_law": "Ina vischnanca sto tractar ils umans a moda egala davant la lescha. La constituziun na prescriva betg co che las sutgas ston esser plazzadas a quest mangiar. Ils giasts pon dir nua ch’els vulessan seser."
+    }
+  },
+  "en": {
+    "pausenplatz": {
+      "door_question": "How long can Mia keep playing basketball in the evening?",
+      "quick_opening": "After dinner, Mia comes to the basketball court. In the house next door, Leo is already in bed. Through his open window he hears every bounce of the ball.",
+      "door_law": "In the case of Moosmatt school in Lucerne, the Federal Supreme Court asked for a closer check of how loud the ball sounds inside the flats. It did not set one closing time for all playgrounds."
+    },
+    "stimmrecht16": {
+      "door_question": "At what age should people be able to vote on questions for the whole of Switzerland?",
+      "quick_opening": "On Sunday, Swiss citizens vote on a question for the whole country. Nina has discussed it with her sister. She’ll be old enough to vote on Monday.",
+      "door_law": "Swiss citizens can generally vote on national questions from age 18. In Glarus, Swiss citizens who live there can generally vote on cantonal and local questions from age 16."
+    },
+    "bussen": {
+      "door_question": "Should the two adults pay the same amount for what they did?",
+      "quick_opening": "Two adults have each deliberately broken someone else’s bike. The court finds them equally to blame. Both must pay money to the state as punishment. Jo earns CHF 2,000 a month, Toni CHF 8,000.",
+      "door_law": "A court sets a monetary penalty in units called day-fines. How much someone is to blame sets the number of units. The value of one unit also depends on how much money the person has to live on."
+    },
+    "versammlung": {
+      "door_question": "How long should the group be able to show its signs at the market?",
+      "quick_opening": "On Saturday, a group wants to hold up signs about a dangerous school route in the market square. People will be selling vegetables there too. Someone with a pushchair needs room to get past.",
+      "door_law": "Peaceful assemblies are protected. The municipality must consider whether the group can reach its audience and whether the market traders can use their stalls. Federal law sets no fixed number of hours for this."
+    },
+    "teamfoto": {
+      "door_question": "Who should be allowed to see our team photo?",
+      "quick_opening": "Lea likes being in the photo with her team. She wants to look at the picture together with the team. The club would also like to show it to families who weren’t at the tournament.",
+      "door_law": "Saying yes to the team chat doesn’t mean saying yes to a public website. The club respects Lea’s no. The Swiss data protection commissioner says the club also needs permission from parents or guardians to publish children’s photos."
+    },
+    "haltestelle": {
+      "door_question": "Which bus stop should get step-free boarding first?",
+      "quick_opening": "At the station, many people change to the bus. At the hospital, people need to get to their appointments. In the residential area, the nearest step-free stop is far away. All three stops have a high step up to the bus, and there is only one building team.",
+      "door_law": "People with disabilities should be able to use buses and trains. If, as an exception, a stop may be left without conversion, the transport company or the public body in charge must offer another suitable solution."
+    },
+    "ferienjob": {
+      "door_question": "How long should Noa’s working day at the fruit shop be?",
+      "quick_opening": "Noa is 14 and sorts apples during the holidays. Noa is paid for every hour and is saving up for a bike. Now Noa is tired. A friend is waiting outside the shop.",
+      "door_law": "At 14, Noa may do light work during no more than half of the school holidays, for at most eight hours a day. If Noa works for more than five hours, Noa needs a break of at least half an hour."
+    },
+    "einbuergerung": {
+      "door_question": "What may the village learn when someone is refused Swiss citizenship?",
+      "quick_opening": "Elia would like to become Swiss, but the municipality says no. A letter to Elia explains why. People in the village want to know whether the municipality treats everyone the same. Many of them know one another.",
+      "door_law": "The municipality must explain to the person concerned why it is saying no. At the same time, it must protect that person’s personal details."
+    },
+    "restwasser": {
+      "door_question": "How much water should stay in the stream for the fish?",
+      "quick_opening": "At one point in the mountain stream, the water splits. Part of it turns a wheel in the power station and makes electricity. The rest flows on past the fish. Today 500 litres arrive every second.",
+      "door_law": "For this stream, the law sets the minimum amount of water that must keep flowing. It also takes into account how much water arrives in dry periods. More may be needed to protect the fish."
+    },
+    "quartierbudget": {
+      "door_question": "How much goes to the shade and how much to the workshop?",
+      "quick_opening": "The neighbourhood has 20,000 francs. Some people want a canopy so they can sit in the shade. Others want tools for a repair workshop. Every franc spent on the canopy leaves one less for tools.",
+      "door_law": "How a neighbourhood can help decide depends on the local rules. In Lausanne, the city first checks which projects can be carried out. Then the people who live there vote."
+    },
+    "wasserqualitaet": {
+      "door_question": "When should the council tell people what it knows about the brown water?",
+      "quick_opening": "After the rain, the village stream is brown. The municipality called the experts straight away. They are taking one sample today and another tomorrow. People on the footbridge already want to know what is going on.",
+      "door_law": "If the water does not meet the required quality, the authorities must look for the cause and consider suitable measures. The brown colour alone does not show what has happened."
+    },
+    "lehrstellenfilter": {
+      "door_question": "How many applications should a person read again before sending out the rejections?",
+      "quick_opening": "A bike workshop is looking for an apprentice. A program suggests turning down ten applications. Mira’s photo shows a wheel she mended herself. The program only reads the form and has missed the photo.",
+      "door_law": "If a program makes certain important decisions entirely on its own, the business must generally tell the person concerned. That person can then usually ask for a human to review the decision. A suggestion from the program is not yet a rejection."
+    },
+    "fundsache": {
+      "door_question": "How much should the notice say about the keys?",
+      "quick_opening": "A bunch of keys is waiting at the lost property office. The notice could mention how many keys there are and the colour of the keyring. A detail that isn’t on the notice can then be described by the owner when they collect them.",
+      "door_law": "Anyone who finds something and knows who it belongs to must tell that person. In this example, the lost property office already has the keys. You decide which clues go on the notice."
+    },
+    "waldbeeren": {
+      "door_question": "How many berries do we leave on the bush?",
+      "quick_opening": "At the edge of the woods, there are enough ripe berries for eight small cups. Your group wants to pick some for the afternoon snack. Other people will come by later. Birds peck at the berries here too.",
+      "door_law": "In the woods, you may pick wild berries in the amounts that are usual in that area. Restrictions may apply in certain places. The eight cups in this example are not a legal limit."
+    },
+    "museumssprachen": {
+      "door_question": "Should we explain more objects or offer more languages?",
+      "quick_opening": "There’s an old travel suitcase in the museum. Through headphones, you can hear what travellers used to pack. The museum can make twelve recordings. The suitcase story in two languages uses up two of them.",
+      "door_law": "German, French, Italian and Romansh are the four national languages. The Federal Constitution names them. This museum decides for itself how many of its twelve recordings it makes in each language."
+    },
+    "petition": {
+      "door_question": "How do we share the speaking time in front of the council?",
+      "quick_opening": "Several groups have sent the council letters about their concerns. All the letters will be read. Today there are also 24 extra minutes for groups to tell their stories. The longer one group speaks, the fewer groups get a turn today.",
+      "door_law": "Everyone may send a request or a complaint to an authority. This is called a petition. The authority must take note of it, but the right of petition does not guarantee a discussion."
+    },
+    "schaufensterlicht": {
+      "door_question": "How long should the shop window stay lit after closing time?",
+      "quick_opening": "The shop closes at eight o’clock in the evening. On their way home, people stop to look at the handmade animals in the window. Across the street, the light shines into a bedroom. The pavement has its own street lamp.",
+      "door_law": "The Environmental Protection Act requires disturbing light to be limited right at its source. This rule does not set one switch-off time for all shop windows in Switzerland."
+    },
+    "elektrosammlung": {
+      "door_question": "When should the van collect the old appliances?",
+      "quick_opening": "An old toaster and a broken radio need to go to the collection point. The neighbourhood offers to collect appliances by van. Some people can hardly carry their own. The van travels the whole route, even for just a few items.",
+      "door_law": "A shop that sells this kind of appliance must take them back for free, even if you don’t buy anything new. The neighbourhood pick-up is an extra service."
+    },
+    "buecherfrist": {
+      "door_question": "Can Mila still finish the comic?",
+      "quick_opening": "Mila is on the last chapter. She is supposed to return the comic today. Noa has reserved it for a train journey. The library only has this one copy.",
+      "door_law": "At the Pestalozzi Library Zurich (PBZ), you can extend the loan period for many books as long as nobody has reserved them. Our made-up library is working out its own rule."
+    },
+    "vorratsregal": {
+      "door_question": "Which packet of rice would you offer first?",
+      "quick_opening": "The neighbourhood shop gives away rice. Two sealed packets have been checked and both are good. One has an earlier best-before date. People can choose either packet. Some won’t be cooking until next week.",
+      "door_law": "“Best before” tells you about quality if the food is stored properly. Rice can still be good after that date. Food marked “use by” must not be handed out once its date has passed."
+    },
+    "veloplatz": {
+      "door_question": "How many bike hooks should people be able to book before the journey?",
+      "quick_opening": "The little train in the story has six hooks for bikes. Some people want to know at home whether their bike can come along. Others only find out at the station whether they’re travelling today.",
+      "door_law": "With SBB, the timetable shows which trains need a bike space reservation. The six hooks and how they are shared out are an idea for our made-up railway."
+    },
+    "schulausflug": {
+      "door_question": "Book the local museum now or wait for the bus money?",
+      "quick_opening": "At the local museum, the class can look at fabrics, and this trip is already paid for. At the museum further away, a weaver shows how a loom turns thread into fabric. The bus there is still 300 francs short, and the municipality is deciding whether to give the money.",
+      "door_law": "If the whole class at a state primary school must take part in a trip, the necessary travel costs are part of free schooling. The school may not pass them on to families."
+    },
+    "strassenname": {
+      "door_question": "Who or what should the new lane’s name remind us of?",
+      "quick_opening": "A village needs a name for a new lane. An old map shows what the meadow there used to be called. A letter tells of the midwife who helped at births in the village. Only one name fits on the sign.",
+      "door_law": "In the City of Zurich, anyone can propose a name and give their reasons. A commission checks, among other things, whether the name could be confused with another one. In the end, the city executive decides."
+    },
+    "offener-tisch": {
+      "door_question": "Which seats would you offer the two guests who’ve come for soup?",
+      "quick_opening": "At the municipality’s soup lunch, two chairs are free. Two new guests arrive together. Side by side, they already know someone. At two tables, they could each meet different people.",
+      "door_law": "A municipality must treat people equally before the law. The Constitution does not say how the chairs should be arranged at this meal. The guests can say where they would like to sit."
+    }
+  }
+}

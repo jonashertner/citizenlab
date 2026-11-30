@@ -110,8 +110,9 @@ export async function handle(request, send = fetch, now = Date.now()) {
 }
 export default {
   fetch(request, env) {
-    if (new URL(request.url).pathname.startsWith("/api/calendar/")) return calendarRequest(request);
-    if (new URL(request.url).pathname.startsWith("/api/sponsored/")) {
+    const path = new URL(request.url).pathname;
+    if (path.startsWith("/api/calendar/") || path.startsWith("/api/lab/")) return calendarRequest(request);
+    if (path.startsWith("/api/sponsored/")) {
       return sponsoredRequest(request, env);
     }
     return handle(request);

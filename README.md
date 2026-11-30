@@ -1,12 +1,14 @@
 # GERECHT? · JUSTE ? · GIUSTO? · GIST? · FAIR?
 
-Ein Adventskalender mit 24 Schweizer Alltagsfragen für Kinder ab vier Jahren, Jugendliche und Erwachsene. Hinter jeder Tür treffen zwei berechtigte Anliegen aufeinander. Wer entscheidet, darf die eigene Regel nach einem Einwand ändern. Am 30. November 2026 ist Vorschau. Ab 1. Dezember öffnet sich täglich um Mitternacht Schweizer Zeit die nächste Tür. Offene Türen bleiben dauerhaft zugänglich. **Zum Demokratielabor** im Kalender führt zu den schon geöffneten Fällen.
+24 Schweizer Alltagsfragen für Familien, Jugendliche und Erwachsene. Am 30. November 2026 ist Vorschau. Vom 1. bis zum 24. Dezember öffnet sich täglich um Mitternacht Schweizer Zeit eine Tür. Einmal geöffnete Türen bleiben zugänglich. Wer eine Tür bis zum Schluss besucht, kann anschliessend im Demokratielabor alle 24 Themen vertiefen.
 
 [Webausgabe auf citizenlab.ch](https://citizenlab.ch) · [Projekt und Downloads](https://github.com/jonashertner/citizenlab/releases)
 
 ## Im Browser oder auf dem Mac öffnen
 
-Wähle zuerst dein Alter oder **Erwachsen**, dann eine Schweizer Gemeinde. Der Kalender zeigt dir zu jedem Thema eine passende Frage. Mit vier bis sieben Jahren kann jemand die Geschichte vorlesen. Du kannst auf eine der beiden Ideen zeigen, darüber sprechen und noch einmal wählen. Ab acht Jahren führen dich Rollen, Gegenfragen, Originalquellen und die Regelwerkstatt durch den Fall. Erwachsene prüfen zusätzlich, welche Belege ihren Entscheid ändern könnten.
+Öffne eine freigegebene Kalendertür. Lies die kurze Geschichte, lerne drei Menschen mit verschiedenen Sichtweisen kennen und erfahre, was in der Schweiz zu dieser Frage gilt. Am Ende kannst du der Originalquelle nachgehen und die Tür abschliessen.
+
+Über **Zum Demokratielabor** kommst du danach zur Themenauswahl. Dort kannst du ein Alter wählen. Ohne Auswahl siehst du die Texte für 10 bis 12 Jahre. Für vier- bis siebenjährige Kinder gibt es Geschichten zum Vorlesen und zwei Ideen zum Zeigen und Besprechen. Ältere Lernende können Rollen übernehmen, Quellen prüfen und eigene Regeln als Mini-App testen. Im Fall zum Stimmalter lässt sich das Schweizer Abstimmungsergebnis mit dem einer Gemeinde vergleichen.
 
 Für die Mac-Ausgabe: Entpacke das ZIP und doppelklicke auf **GERECHT starten.command**. Das mitgelieferte Programm für Apple Silicon und Intel startet auf einer freien lokalen Adresse und öffnet den Browser. Solange das Terminalfenster offen ist, läuft das Labor. Mit Ctrl+C beendest du es.
 
@@ -22,7 +24,7 @@ Du kannst auch `public/index.html` direkt öffnen. Fallauswahl, Lernprofil, Roll
 | Rumantsch Grischun | [GIST?](https://citizenlab.ch/?lang=rm) | [4–7](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-rm-4-7.pdf) · [8–9](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-rm-8-9.pdf) · [10–12](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-rm.pdf) · [13–15](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-rm-13-15.pdf) · [16–18](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-rm-16-18.pdf) · [Creschids](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-rm-adult.pdf) | [Funtaunas](data/RECHERCHE-rm.md) |
 | English | [FAIR?](https://citizenlab.ch/?lang=en) | [4–7](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-en-4-7.pdf) · [8–9](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-en-8-9.pdf) · [10–12](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-en.pdf) · [13–15](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-en-13-15.pdf) · [16–18](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-en-16-18.pdf) · [Adult](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-en-adult.pdf) | [Sources](data/RECHERCHE-en.md) |
 
-Beim ersten Besuch öffnet sich das Labor nach Möglichkeit in der Browsersprache. Wähle eine andere Sprache oben auf der Seite oder im Menü. Der Fall, dein Entwurf und deine Notizen bleiben beim Wechsel im selben Tab erhalten. Alle fünf Ausgaben sind in derselben Offline-Datei enthalten. Für die Regeln im Programmcode gelten in allen Sprachen dieselben Variablennamen. Die Werkstatt erklärt sie in der gewählten Sprache.
+Beim ersten Besuch öffnet sich der Kalender nach Möglichkeit in der Browsersprache. Wähle eine andere Sprache oben auf der Seite oder im Menü. Der Fall, dein Entwurf und deine Notizen bleiben beim Wechsel im selben Tab erhalten. Alle fünf Ausgaben sind in derselben Offline-Datei enthalten. Für die Regeln im Programmcode gelten in allen Sprachen dieselben Variablennamen. Die Werkstatt erklärt sie in der gewählten Sprache.
 
 Fedlex-Links öffnen die für den zitierten Erlass verfügbare Sprachfassung. Bei weiteren Artikeln von Behörden öffnet das Labor nach Möglichkeit die entsprechende Sprachfassung. Ein Sprachkürzel weist auf Quellen in einer anderen Sprache hin. Rechercheaufträge behalten die Suchwörter aus der Originalquelle bei.
 
@@ -30,32 +32,32 @@ Fedlex-Links öffnen die für den zitierten Erlass verfügbare Sprachfassung. Be
 
 | Tür | Thema | Eine Frage aus dem Kalender |
 | --- | --- | --- |
-| [1](https://citizenlab.ch/#tuer-1) | Pausenplatz | Wann soll unser Platz schliessen? |
-| [2](https://citizenlab.ch/#tuer-2) | Stimmalter | Ab welchem Geburtstag zählt die Stimme? |
-| [3](https://citizenlab.ch/#tuer-3) | Geldstrafe | Soll die Geldstrafe vom Lohn abhängen? |
-| [4](https://citizenlab.ch/#tuer-4) | Protest | Wie lange soll die Kundgebung den Platz nutzen? |
-| [5](https://citizenlab.ch/#tuer-5) | Teamfoto | Wer soll jeder Nutzung zustimmen? |
-| [6](https://citizenlab.ch/#tuer-6) | Haltestelle | Wer wartet am längsten auf einen stufenfreien Bus? |
-| [7](https://citizenlab.ch/#tuer-7) | Ferienjob | Wie lang soll eine Ferienschicht dauern? |
-| [8](https://citizenlab.ch/#tuer-8) | Einbürgerung | Was darf die Gemeinde den Nachbarn erzählen? |
-| [9](https://citizenlab.ch/#tuer-9) | Restwasser | Wie viel Bachwasser soll Strom erzeugen? |
-| [10](https://citizenlab.ch/#tuer-10) | Quartierbudget | Wie viel für Schatten, wie viel fürs Reparieren? |
-| [11](https://citizenlab.ch/#tuer-11) | Wasserqualität | Was zeigt uns eine trübe Wasserprobe? |
-| [12](https://citizenlab.ch/#tuer-12) | Lehrstellenfilter | Soll jemand die Auswahl des Computers prüfen? |
-| [13](https://citizenlab.ch/#tuer-13) | Fundsache | Wie viel soll auf dem Fundzettel stehen? |
-| [14](https://citizenlab.ch/#tuer-14) | Waldbeeren | Wer bekommt nach uns noch Beeren? |
-| [15](https://citizenlab.ch/#tuer-15) | Museumssprachen | Wer versteht den Museumsführer? |
-| [16](https://citizenlab.ch/#tuer-16) | Petition | Wie teilst du die Zeit im Rat auf? |
-| [17](https://citizenlab.ch/#tuer-17) | Schaufensterlicht | Wie lange soll das Licht im Laden brennen? |
-| [18](https://citizenlab.ch/#tuer-18) | Elektrosammlung | Für wie viele alte Geräte lohnt sich die Fahrt? |
-| [19](https://citizenlab.ch/#tuer-19) | Bibliothekscomic | Wie lange soll das nächste Kind auf das Buch warten? |
-| [20](https://citizenlab.ch/#tuer-20) | Vorratsregal | Wer wählt, welcher Reis mit nach Hause kommt? |
-| [21](https://citizenlab.ch/#tuer-21) | Veloplätze im Zug | Wie viele Veloplätze sollen buchbar sein? |
-| [22](https://citizenlab.ch/#tuer-22) | Klassenausflug | Wie lange soll die Klasse auf das Busgeld warten? |
-| [23](https://citizenlab.ch/#tuer-23) | Strassenschild | Wessen Geschichte bekommt einen Platz auf der Karte? |
-| [24](https://citizenlab.ch/#tuer-24) | Offener Tisch | Welche Plätze heissen neue Gäste willkommen? |
+| [1](https://citizenlab.ch/#tuer-1) | Pausenplatz | Wie lange darf Mia abends noch Basketball spielen? |
+| [2](https://citizenlab.ch/#tuer-2) | Stimmalter | Ab welchem Alter soll man über Fragen für die ganze Schweiz abstimmen dürfen? |
+| [3](https://citizenlab.ch/#tuer-3) | Geldstrafe | Sollen beide zur Strafe gleich viele Franken zahlen? |
+| [4](https://citizenlab.ch/#tuer-4) | Protest | Wie lange darf die Gruppe auf dem Markt ihre Schilder zeigen? |
+| [5](https://citizenlab.ch/#tuer-5) | Teamfoto | Wer soll unser Teamfoto sehen dürfen? |
+| [6](https://citizenlab.ch/#tuer-6) | Haltestelle | Welche Bushaltestelle soll zuerst einen Einstieg ohne Stufe bekommen? |
+| [7](https://citizenlab.ch/#tuer-7) | Ferienjob | Wie lange soll Noas Arbeitstag im Obstladen dauern? |
+| [8](https://citizenlab.ch/#tuer-8) | Einbürgerung | Was darf das Dorf über eine abgelehnte Einbürgerung erfahren? |
+| [9](https://citizenlab.ch/#tuer-9) | Restwasser | Wie viel Wasser soll für die Fische im Bach bleiben? |
+| [10](https://citizenlab.ch/#tuer-10) | Quartierbudget | Wie viel bekommt der Schattenplatz, wie viel die Werkstatt? |
+| [11](https://citizenlab.ch/#tuer-11) | Wasserqualität | Wann soll die Gemeinde sagen, was sie über den braunen Bach weiss? |
+| [12](https://citizenlab.ch/#tuer-12) | Lehrstellenfilter | Wie viele Bewerbungen soll ein Mensch vor der Absage noch einmal lesen? |
+| [13](https://citizenlab.ch/#tuer-13) | Fundsache | Wie viel verrätst du über die gefundenen Schlüssel? |
+| [14](https://citizenlab.ch/#tuer-14) | Waldbeeren | Wie viele Beeren lassen wir am Strauch? |
+| [15](https://citizenlab.ch/#tuer-15) | Museumssprachen | Mehr Dinge erklären oder mehr Sprachen anbieten? |
+| [16](https://citizenlab.ch/#tuer-16) | Petition | Wie teilen wir die Redezeit vor dem Gemeinderat? |
+| [17](https://citizenlab.ch/#tuer-17) | Schaufensterlicht | Wie lange soll das Schaufenster nach Ladenschluss leuchten? |
+| [18](https://citizenlab.ch/#tuer-18) | Elektrosammlung | Wann soll der Wagen die alten Geräte abholen? |
+| [19](https://citizenlab.ch/#tuer-19) | Bibliothekscomic | Darf Mila den Comic noch zu Ende lesen? |
+| [20](https://citizenlab.ch/#tuer-20) | Vorratsregal | Welche Packung Reis würdest du zuerst anbieten? |
+| [21](https://citizenlab.ch/#tuer-21) | Veloplätze im Zug | Wie viele Velohaken soll man vor der Zugfahrt buchen können? |
+| [22](https://citizenlab.ch/#tuer-22) | Klassenausflug | Jetzt das Ortsmuseum buchen oder noch auf das Busgeld warten? |
+| [23](https://citizenlab.ch/#tuer-23) | Strassenschild | An wen oder was soll der Name der neuen Gasse erinnern? |
+| [24](https://citizenlab.ch/#tuer-24) | Offener Tisch | Welche Plätze bietest du den beiden Gästen beim Suppenessen an? |
 
-Ein geteilter Link führt nach der Wahl von Alter und Gemeinde zum Kalender. Dort ist die gewünschte Tür markiert. Ihr könnt sie ab ihrem Datum öffnen. Mit **Zum Kalender** findest du alle Themen wieder. Im Menü kannst du Alter, Gemeinde und Sprache wechseln. Angefangene Antworten findest du im selben Tab wieder.
+Ein geteilter Türlink öffnet die verfügbare Kurzgeschichte. Liegt ihr Datum noch in der Zukunft, zeigt der Kalender die gewünschte Tür. Über **Zum Kalender** kommst du zur Übersicht zurück. Geteilte Links enthalten nur die Sprache und gegebenenfalls die Türnummer. Angefangene Antworten im Demokratielabor bleiben im selben Tab erhalten.
 
 Unter **Was zeigen die Quellen?** führen die Quellenangaben direkt zum Gesetz, Urteil, politischen Entscheid oder Abstimmungsergebnis. **Selbst weiterforschen** bietet zwei Aufgaben zum gewählten Fall und Links zu den drei Schweizer Quellensammlungen. Die Regelwerkstatt enthält ausserdem zwei Aufgaben über Trainingsdaten und die Prüfung von Sprachmodellen. [Rechercheaufträge und Originalquellen für alle 24 Fälle](data/RECHERCHE.md)
 
@@ -71,7 +73,7 @@ OpenAI verarbeitet den Ton und rechnet die Nutzung über das verwendete API-Proj
 
 ## Eine Lektion durchführen
 
-- **10 Minuten einzeln.** Wähle Alter und Gemeinde. Lies den Fall und lege deine erste Regel fest. Verschiebe den Regler oder bestätige den Startwert. Bei Fällen mit mehreren Antworten wählst du selbst eine aus.
+- **10 Minuten einzeln.** Öffne einen Fall im Demokratielabor. Lies die Geschichte und lege deine erste Regel fest. Verschiebe den Regler oder bestätige den Startwert. Bei Fällen mit mehreren Antworten wählst du selbst eine aus.
 - **15 Minuten zu dritt.** Zieht die Rollen, begründet eure Regeln und besprecht die Gegenfrage. Regler und Auswahlfelder lassen sich jederzeit ändern.
 - **20 Minuten in der Klasse.** Vergleicht die Argumente mit einer Originalquelle zum Fall. Das kann ein Gesetz, ein Urteil, eine Abstimmung oder die Erläuterung einer Behörde sein. Druckt das Arbeitsblatt mit eurer Begründung und dem aktuellen Vorschlag aus.
 
@@ -79,17 +81,17 @@ Bis 12 Jahre erscheint zuerst eine kurze Rechtsauskunft. Weitere Belege lassen s
 
 Im Quellenschritt kann jede Person unter **Meine Frage zum Fall** eine Alltagssituation betrachten und eine eigene Frage festhalten. Wer das Feld leer lässt, kann gleich weiterlesen. Eine eingegebene Frage erscheint auf dem persönlichen Arbeitsblatt.
 
-Im Menü erreichst du jeden Abschnitt direkt. Am Ende eines Falls gelangst du zum nächsten oder zur Fallbibliothek. Im Klassensatz auf Papier könnt ihr Teil 3 zunächst nach hinten falten und nach der eigenen Entscheidung aufschlagen.
+Im Menü erreichst du jeden Abschnitt direkt. Am Ende eines Falls kannst du dein Arbeitsblatt drucken oder ein weiteres Thema aus der Fallbibliothek wählen. Im Klassensatz auf Papier könnt ihr Teil 3 zunächst nach hinten falten und nach der eigenen Entscheidung aufschlagen.
 
 Notizen bleiben im Sitzungsspeicher dieses Browser-Tabs. Jeder Fall behält seine eigenen Einträge. Der Browser kann Tabs bei einer Sitzungswiederherstellung wiederherstellen. Das Labor führt keine gemeinsame Klassendatenbank. Lokales Diktat und Vorlesen erscheinen nur mit verfügbarer Unterstützung für die gewählte Sprache auf dem Gerät. Für externe Quellenlinks ist Internetzugang nötig.
 
-Über das Menü öffnest du den Klassensatz für deine Sprache und Altersstufe. Jeder Satz enthält 24 A4-Blätter. Die Beispielprofile für Basel sind 5, 8, 11, 14 und 17 Jahre sowie Erwachsene. Die Druckfunktion im Fall übernimmt dein Profil und deine eigenen Einträge.
+Ein einzelnes Arbeitsblatt kannst du drucken, sobald du den Fall im Labor öffnest. Ab dem 24. Dezember 2026 kannst du im Menü auch den ganzen Satz für deine Sprache und Altersstufe herunterladen. Jeder Satz enthält 24 A4-Blätter. Es gibt Sätze für 4 bis 7, 8 bis 9, 10 bis 12, 13 bis 15 und 16 bis 18 Jahre sowie für Erwachsene. Die Druckfunktion im Fall übernimmt dein Profil und deine eigenen Einträge.
 
 Die 30 PDF-Sätze lassen sich mit `python3 tools/worksheets.py` aus der gebauten HTML-Datei erzeugen. Dazu werden Playwright mit Chromium und pypdf benötigt.
 
-## Im Gedankenexperiment urteilen
+## Zwei Situationen besprechen
 
-Unter **Rollentausch** öffnet ihr das Gedankenexperiment. Haltet in Situation A einen Grundsatz fest. Deckt Situation B auf, formuliert den stärksten Einwand und erklärt, ob ihr eure Regel beibehaltet, ändert oder eine Tatsache klären müsst. Das Arbeitsblatt übernimmt eure Überlegungen. Die 24 Fallpaare sind für dieses Labor verfasst. Die Unterrichtsmethode greift den Wechsel zwischen konkretem Urteil und begründendem Prinzip auf, den Michael Sandel in *Justice* beschreibt. [Harvard-Kurs](https://sandel.scholars.harvard.edu/justice), [Kapitel 1, S. 27–29](https://courses.edx.org/c4x/HarvardX/ER22x/asset/Chapter_1_-_Doing_the_Right_Thing__21-30_.pdf).
+Unter **Rollentausch** findet ihr **Zwei Situationen besprechen**. Lest die beiden kurzen Szenen und besprecht die Frage darunter. Eine Gruppe kann zum Beispiel erklären, warum eine veränderte Tatsache für ihren Entscheid wichtig ist. Die 24 Fallpaare sind für dieses Labor verfasst. Die Unterrichtsmethode greift den Wechsel zwischen konkretem Urteil und begründendem Prinzip auf, den Michael Sandel in *Justice* beschreibt. [Harvard-Kurs](https://sandel.scholars.harvard.edu/justice), [Kapitel 1, S. 27–29](https://courses.edx.org/c4x/HarvardX/ER22x/asset/Chapter_1_-_Doing_the_Right_Thing__21-30_.pdf).
 
 ## Eine eigene Regel-App bauen
 
@@ -118,7 +120,7 @@ Die Standardadresse ist `http://127.0.0.1:8080/`. Ein anderer Port ist mit `make
 curl 'http://127.0.0.1:8080/api/state?bfs=2701&age=11&dossier=0&lang=fr'
 ```
 
-`GET /api/municipalities` liefert das Register. `GET /api/state` gibt den gewählten Fall, den altersgerechten Text und die Gemeindedaten aus. Für die optionale Auswahl `lang` gelten `de`, `fr`, `it`, `rm` und `en`. Ohne Angabe wird Deutsch verwendet. In den elf anderen Dossiers bleiben die Felder für diese Abstimmungszahlen leer. Nur das Stimmalter-Dossier zeigt Ergebnisse der genau bezeichneten eidgenössischen Abstimmung von 1991. Zum Abgleich der Daten siehe [Quellen und Zuordnung](data/SOURCES.md).
+`GET /api/municipalities` liefert das Register. `GET /api/state` gibt den gewählten Fall, den altersgerechten Text und die Gemeindedaten aus. Für die optionale Auswahl `lang` gelten `de`, `fr`, `it`, `rm` und `en`. Ohne Angabe wird Deutsch verwendet. Nur das Stimmalter-Dossier zeigt Ergebnisse der genau bezeichneten eidgenössischen Abstimmung von 1991. Zum Abgleich der Daten siehe [Quellen und Zuordnung](data/SOURCES.md).
 
 Der Server verwendet `kqueue` auf macOS und `epoll` auf Linux. Er verarbeitet Teilanfragen und Teilausgaben, prüft das mmap-Abbild beim Start und liest Gemeinden über einen direkten BFS-Index. Drei begrenzte libcurl-Arbeiter bearbeiten Sprachanfragen ausserhalb der Ereignisschleife. `make test` prüft auch die Schlüsselübergabe gegen einen lokalen Testdienst mit fiktiven Schlüsseln.
 
@@ -127,10 +129,12 @@ Alte mmap-Abbilder lassen sich aus den Quelldaten mit `make all` neu bauen. Der 
 
 ## Öffentlicher Betrieb und Lizenzen
 
-GitHub Pages veröffentlicht auf citizenlab.ch einen Kalender mit Titel, Bildern und Altersstufen. Die Webausgabe bezieht jeden Fall einzeln vom Cloudflare Worker, der das Öffnungsdatum nach Schweizer Zeit prüft. Ein verstelltes Gerätedatum schaltet auf der Website keine Tür frei. Für die eigenständige Offline-Datei gilt die Uhr des Geräts. Für den gesponserten Sprachzugang verwendet der Cloudflare Worker das Secret `SPONSOR_OPENAI_API_KEY`. Ohne dieses Secret bleibt der Zugang geschlossen. Die Durable-Object-Klasse `SponsoredVoiceLedger` reserviert vor jeder Verarbeitung den konservativ berechneten Höchstpreis des Gesprächszugs. Auch nach einer ungewissen Anbieterantwort bleibt die Reservierung im Tageszähler. Die Obergrenze betrifft die vom Sponsorzugang ausgelösten OpenAI-Aufrufe. Preise, Modelle und Eingabegrenzen sind gemeinsam in `cloud/sponsor.mjs` dokumentiert. Die zweite Route für eigene Schlüssel stellt eine kurzlebige Berechtigung für ein Live-Gespräch aus.
+GitHub Pages veröffentlicht den Kalender auf citizenlab.ch. Der Cloudflare Worker liefert den Stand der Freigabe über `GET /api/calendar/status`. Unter `GET /api/calendar/cases/N?lang=de` erscheint die Kurzgeschichte der Tür N ab ihrem Datum nach Schweizer Zeit. Unter `GET /api/lab/cases/N?lang=de` sind die 24 vertiefenden Unterrichtsfälle als öffentliche Daten abrufbar. Der Kalender zeigt den Zugang zum Labor nach dem ersten abgeschlossenen Kurzbesuch.
 
-Mit `node --test tests/worker.mjs tests/sponsor.mjs` lassen sich Zugang, Kontingente und Anbieterfehler mit Testdaten prüfen. Wrangler verwendet die Konfiguration `cloud/wrangler.jsonc`. In der selbst betriebenen Ausgabe kann ein anderer Betreiber seinen eigenen Projektschlüssel als Cloudflare-Secret einrichten.
+Für den gesponserten Sprachzugang verwendet der Cloudflare Worker das Secret `SPONSOR_OPENAI_API_KEY`. Ohne dieses Secret bleibt der Zugang geschlossen. Die Durable-Object-Klasse `SponsoredVoiceLedger` reserviert vor jeder Verarbeitung den konservativ berechneten Höchstpreis des Gesprächszugs. Auch nach einer ungewissen Anbieterantwort bleibt die Reservierung im Tageszähler. Die Obergrenze betrifft die vom Sponsorzugang ausgelösten OpenAI-Aufrufe. Preise, Modelle und Eingabegrenzen sind gemeinsam in `cloud/sponsor.mjs` dokumentiert. Die zweite Route für eigene Schlüssel stellt eine kurzlebige Berechtigung für ein Live-Gespräch aus.
 
-Für die optionale Prüfung im Browser werden Playwright für Python, dessen Chromium und pypdf benötigt. `python3 tests/classroom.py` prüft alle 24 Gedankenexperimente, die drei Vorhersagen pro Fall, die exportierten Apps und die vollständigen A4-Blätter. `python3 tests/learner_flows.py` prüft die Tastaturnavigation, eigene Prüffälle und die Sicherheitsrichtlinien der Downloads. `python3 tests/languages.py` prüft Browser-Sprachauswahl, Sprachwechsel, Notizen und Quellen in der Offline-Datei und auf dem lokalen Server. `python3 tests/advent.py` prüft die Kalendernavigation, die Türfragen nach Alter, die lokale Tagesanzeige sowie den mündlichen und den erwachsenen Lernweg.
+Mit `node --test tests/calendar.mjs tests/worker.mjs tests/sponsor.mjs` lassen sich Zugang, Kontingente und Anbieterfehler mit Testdaten prüfen. Wrangler verwendet die Konfiguration `cloud/wrangler.jsonc`. In der selbst betriebenen Ausgabe kann ein anderer Betreiber seinen eigenen Projektschlüssel als Cloudflare-Secret einrichten.
+
+Für die optionale Prüfung im Browser werden Playwright für Python, dessen Chromium und pypdf benötigt. `python3 tests/classroom.py` prüft alle 24 Gedankenexperimente, die drei Vorhersagen pro Fall, die exportierten Apps und die vollständigen A4-Blätter. `python3 tests/learner_flows.py` prüft die Tastaturnavigation, eigene Prüffälle und die Sicherheitsrichtlinien der Downloads. `python3 tests/languages.py` prüft Browser-Sprachauswahl, Sprachwechsel, Notizen und Quellen in der Offline-Datei und auf dem lokalen Server. `python3 tests/advent.py` prüft die Kalendernavigation, die 24 dreiteiligen Kurzbesuche, die Freigabe um Mitternacht und die altersgerechten Lernwege im Demokratielabor.
 
 Der Programmcode steht unter der [MIT-Lizenz](LICENSE). Die für GERECHT? verfassten Unterrichtstexte in allen fünf Sprachen, Arbeitsblätter und Illustrationen dürfen unter [CC BY 4.0](LICENSES/CC-BY-4.0.txt) verwendet und bearbeitet werden. Als Quellenangabe eignet sich **GERECHT? Schweizer Demokratielabor, Jonas Hertner und Mitwirkende, citizenlab.ch**. Bearbeitungen bitte kennzeichnen. Die mitgelieferten Schriften behalten die SIL Open Font License. Für die Daten und verlinkten Werke gelten ihre jeweiligen Bedingungen. [Herkunft, Bearbeitungen und Quellen](data/SOURCES.md).

@@ -6,7 +6,8 @@ LDFLAGS += -fuse-ld=lld
 endif
 PORT ?= 8080
 LOCALES := data/advent-audiences.json data/advent-illustrations.json tools/audiences.py $(wildcard ui/locales/*.json) data/fedlex-languages.json data/source-editions.json tools/editions.py tools/localize_ui.py
-UI := $(LOCALES) ui/bootstrap.js ui/brands.json ui/index.template.html ui/style.css ui/app.js ui/navigation.js ui/calendar.js ui/family.js ui/advent-village.webp ui/advent-stories.webp ui/voice.js ui/sponsored-voice.js ui/rule-language.js ui/workshop.js ui/thought.js ui/workshop.css ui/student.css ui/advent-first.webp ui/fonts/hedvig-letters-serif.woff2 ui/fonts/dm-sans.woff2 $(wildcard ui/fonts/*-OFL.txt)
+DOORS := data/advent-rulings.json data/advent-details.json data/advent-briefs.json data/advent-voices.json tools/door_editions.py
+UI := $(LOCALES) $(DOORS) ui/bootstrap.js ui/brands.json ui/index.template.html ui/style.css ui/app.js ui/sharing.js ui/sharing.css ui/navigation.js ui/calendar.js ui/visit-navigation.js ui/door.js ui/door.css ui/family.js ui/advent-portrait.webp ui/advent-village.webp ui/advent-stories.webp ui/voice.js ui/sponsored-voice.js ui/rule-language.js ui/workshop.js ui/thought.js ui/workshop.css ui/student.css ui/advent-first.webp ui/fonts/hedvig-letters-serif.woff2 ui/fonts/dm-sans.woff2 $(wildcard ui/fonts/*-OFL.txt)
 SERVER := src/server.c src/reactor.c src/realtime.c
 .PHONY: all clean run test test-server macos-release
 all: build/gerecht build/gerecht.mmap data/RECHERCHE.md cloud/titles.json cloud/debate.json cloud/calendar-cases.json
@@ -48,5 +49,5 @@ macos-release: all
 	codesign --force --sign - macos/gerecht
 	cp build/gerecht.mmap macos/gerecht.mmap
 
-cloud/calendar-cases.json: $(LOCALES) data/labor.json tools/bundle.py
+cloud/calendar-cases.json: $(LOCALES) $(DOORS) data/labor.json tools/bundle.py
 	python3 tools/bundle.py calendar

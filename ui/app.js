@@ -18,9 +18,9 @@ let directory = new Map(entries.map((r) => [r[0], r]));
 const url = new URL(location.href);
 const validAge = n => Number.isInteger(n) && n >= 4 && n <= 19;
 // Earlier editions stored the current profile and all case notes together.
-let welcomeAccepted = saved.welcomeAccepted === true ||
+const previousProfile = saved.welcomeAccepted === true ||
   (validAge(saved.age) && directory.has(saved.bfs) && Array.isArray(saved.notes));
-let welcomeShowing = !welcomeAccepted || url.hash === "#willkommen";
+let welcomeShowing = true, doorShowing = false, doorStep = 0;
 let calendarShowing = false;
 function initial(name, fallback, valid) {
   const supplied = url.searchParams.get(name);
@@ -34,6 +34,13 @@ const pick = {
   age: initial("age", 11, validAge),
   dossier: initial("dossier", 0, (n) => n >= 0 && n < corpus.dossiers.length),
 };
+// A numeric municipality is required by the native data lookup even on a place-free visit.
+const linkedBfs = Number(url.searchParams.get("bfs"));
+const fileProfile = location.protocol === "file:" ? history.state?.gerecht : null;
+let placeChosen = typeof fileProfile?.placeChosen === "boolean" ? fileProfile.placeChosen :
+  directory.has(linkedBfs) || (saved.bfs === pick.bfs &&
+    (saved.placeChosen === true || (saved.placeChosen === undefined && previousProfile)));
+let placeEdited = false;
 // The four bands match the reading versions of the case. Only the prompts
 // change when pupils try a different age. Their answers stay in their own words.
 function readingTier(age) {
@@ -51,18 +58,6 @@ const learnerPrompts = {
     uiText("Lest die kurze Erklärung zum Recht. Nennt eine Stelle, die für eure Regel wichtig ist. Passt eure Regel dazu?"),
     uiText("Was gilt rechtlich, und worüber wird politisch gestritten? Sucht in den verlinkten Quellen je eine Stelle, die eure Antwort stützt."),
     uiText("Wer hat was entschieden, und für wen gilt es? Prüft an der Originalquelle, welche Schlüsse sich auf euren Fall übertragen lassen."),
-  ],
-  principle: [
-    uiText("Was soll in A passieren? Warum findest du das gerecht?"),
-    uiText("Wie entscheidest du in A? Gib einen Grund für deine Wahl."),
-    uiText("Welche Regel würdest du in A anwenden? Welcher Grund spricht dafür?"),
-    uiText("Wie entscheidest du in A? Nenne den Grundsatz, den du auch in vergleichbaren Fällen anwenden würdest."),
-  ],
-  objection: [
-    uiText("Was würde jemand sagen, der anders denkt als du? Nenne den besten Grund dieser Person."),
-    uiText("Welchen guten Grund könnte jemand gegen deine erste Entscheidung nennen?"),
-    uiText("Wer könnte in B widersprechen? Formuliere den stärksten Grund dieser Person."),
-    uiText("Welcher Einwand wäre aus Sicht einer betroffenen Person am stärksten? Prüfe, ob die Änderung in B ihm mehr Gewicht gibt."),
   ],
   program: [
     uiText("Wähle eine Regel. Ändere eine Zahl. Was antwortet die andere Regel mit denselben Zahlen?"),
@@ -82,8 +77,6 @@ function learnerPrompt(task) {
     const adultPrompts = {
       argument: uiText("Welche Regel würdest du beschliessen? Wer trägt die Kosten, wenn deine Annahme falsch ist?"),
       evidence: uiText("Welche Aussage kannst du an der Quelle prüfen? Welche zusätzliche Information könnte deinen Entscheid ändern?"),
-      principle: uiText("Formuliere eine Regel, die auch für eine Person gilt, deren Anliegen dich weniger überzeugt."),
-      objection: uiText("Nenne den stärksten Einwand einer betroffenen Person. Unter welcher Bedingung würdest du ihr recht geben?"),
       program: uiText("Teste zwei Regeln mit demselben Grenzfall. Wer erhält ein anderes Ergebnis? Welche wichtige Information fehlt im Modell?"),
       groupDecision: uiText("Halte den Entscheid, den stärksten Einwand und einen konkreten Anlass für eine spätere Überprüfung fest."),
     };
@@ -105,18 +98,22 @@ const notes = corpus.dossiers.map((d, i) => {
     // A previously opened edition did not track visits independently of work.
     visited: s.visited === true || (s.visited === undefined && (s.touched === true ||
       s.submitted === true || Boolean(s.argument || s.ownQuestion || s.program) ||
-      [0, 1].includes(s.role) || (typeof s.stage === "string" && s.stage !== "fall") ||
-      (welcomeAccepted && saved.dossier === i))),
+      [0, 1, 2].includes(s.role) || (typeof s.stage === "string" && s.stage !== "fall") ||
+      (previousProfile && saved.dossier === i))),
+    completed: s.visited === true && s.completed === true,
+    doorStep: [0, 1, 2].includes(s.doorStep) ? s.doorStep : 0,
+    doorReached: [0, 1, 2].includes(s.doorReached) ? s.doorReached : 0,
     stage: typeof s.stage === "string" ? s.stage : "fall",
     value: inRange(s.value) ? s.value : d.slider_default,
     first:
       inRange(s.first) && (s.touched || s.value !== d.slider_default)
         ? s.first
         : null,
-    role: [0, 1].includes(s.role) ? s.role : null,
+    role: [0, 1, 2].includes(s.role) ? s.role : null,
     ownQuestion: typeof s.ownQuestion === "string" ? s.ownQuestion.slice(0, 120) : "",
     argument: typeof s.argument === "string" ? s.argument.slice(0, 360) : "",
-    thought: restoreThought(s.thought),
+    // Preserve earlier written comparisons in an existing tab when other work is saved.
+    ...(s.thought && typeof s.thought === "object" && !Array.isArray(s.thought) ? {thought: s.thought} : {}),
     ownTest: d.workshop ? restoreOwnTest(d.workshop, s.ownTest) : (
       Array.isArray(s.ownTest?.values) && s.ownTest.values.length <= 12 && s.ownTest.values.every(Number.isFinite) &&
       typeof s.ownTest.expected === "boolean" ? {values:[...s.ownTest.values], expected:s.ownTest.expected} : null),
@@ -139,11 +136,11 @@ const publicEdition =
   ["citizenlab.ch", "www.citizenlab.ch"].includes(location.host);
 const publicVoiceURL =
   "https://citizenlab-voice.jonashertner.workers.dev/api/realtime/session";
+let lastDoor = Number.isInteger(saved.lastDoor) && notes[saved.lastDoor] ? saved.lastDoor : pick.dossier;
 const note = () => notes[pick.dossier];
 function save() {
-  if (!welcomeAccepted) return;
   try {
-    sessionStorage.setItem(SESSION, JSON.stringify({ ...pick, notes, welcomeAccepted: true }));
+    sessionStorage.setItem(SESSION, JSON.stringify({ ...pick, placeChosen, lastDoor, notes, welcomeAccepted: true }));
   } catch {
     /* The current page still works. */
   }
@@ -341,12 +338,18 @@ illustrationViewer.onclose = () => {
   illustrationBackdropPress = false;
   if (!illustrationViewer.open) $("illustration-square").replaceChildren();
 };
+function labAvailable() {
+  return notes.some((n, i) => n.completed && canOpenDoor(i));
+}
 function buildLibrary() {
-  const count = releasedDoors(), key = pick.age + "/" + count;
+  const allowed = labAvailable();
+  for (const control of document.querySelectorAll("[data-lab-entry]")) control.hidden = !allowed;
+  if (!allowed && $("library").open) $("library").close();
+  const count = allowed ? corpus.dossiers.length : 0, key = pick.age + "/" + count;
   if ($("case-list").dataset.profile === key) return;
   $("case-list").dataset.profile = key;
-  text("library-guide", count ? uiText("Wähle einen offenen Fall. Triff eine Entscheidung, höre eine andere Sicht und prüfe deinen ersten Gedanken.")
-    : uiText("Ab dem 1. Dezember kannst du hier die offenen Fälle vergleichen. Wähle dann einen Fall und erprobe deine Idee."));
+  text("library-guide", count ? uiText("Wähle einen Fall, den du untersuchen möchtest.")
+    : uiText("Der erste Fall öffnet am 1. Dezember."));
   const cards = corpus.dossiers.slice(0, count).map((d, i) => {
     const button = document.createElement("button");
     button.type = "button";
@@ -364,17 +367,22 @@ function buildLibrary() {
     copy.append(label, title);
     button.append(thumbnail, copy);
     button.onclick = () => {
+      if (!labAvailable()) return;
       $("library").close();
-      selectCase(i, true);
+      openLabCase(i);
     };
     return button;
   });
   $("case-list").replaceChildren(...cards);
 }
-$("library-open").onclick = () => {
+function openLibrary() {
+  if (!labAvailable()) return;
+  $("lab-age").value = String(pick.age);
   buildLibrary();
-  $("library").showModal();
-};
+  text("library-guide", uiText("Wähle einen Fall, den du untersuchen möchtest."));
+  if (!$("library").open) $("library").showModal();
+}
+$("library-open").onclick = openLibrary;
 function agePreview() {
   const a = ageInfo(Number($("age").value));
   text("age-name", a.headline);
@@ -401,15 +409,16 @@ function resolvePlace(value) {
 }
 function readProfile(place, age) {
   const row = resolvePlace(place.value), years = Number(age.value);
-  place.setCustomValidity(row ? "" : uiText("Wähle eine Gemeinde aus der Liste. Ihr Kantonskürzel steht in Klammern. Du kannst auch ihre Gemeindenummer (BFS) eingeben."));
+  const invalidPlace = Boolean(place.value.trim()) && !row;
+  place.setCustomValidity(!invalidPlace ? "" : uiText("Wähle eine Gemeinde aus der Liste. Ihr Kantonskürzel steht in Klammern. Du kannst auch ihre Gemeindenummer (BFS) eingeben."));
   age.setCustomValidity(validAge(years) ? "" : uiText("Wähle ein Alter oder «Erwachsen»."));
-  const invalid = !row ? place : !validAge(years) ? age : null;
+  const invalid = invalidPlace ? place : !validAge(years) ? age : null;
   if (invalid) {
     invalid.focus();
     invalid.reportValidity();
     return null;
   }
-  return { bfs: row[0], age: years };
+  return { bfs: row?.[0] ?? pick.bfs, age: years, placeChosen: Boolean(row) };
 }
 function fillPlaces() {
   const items = entries
@@ -425,12 +434,14 @@ function fillPlaces() {
 function renderVote(m) {
   const chart = $("vote-chart");
   chart.replaceChildren();
+  $("vote-place").hidden = pick.dossier !== 1;
   if (pick.dossier !== 1) return;
-  for (const [name, p] of [
+  const results = [
     [m.name, m.muni_yes],
     [uiText(`Kanton ${m.canton}`), m.canton_yes],
     [uiText("Schweiz"), m.ch_yes],
-  ]) {
+  ];
+  for (const [name, p] of placeChosen ? results : results.slice(2)) {
     if (p === null || p === undefined) {
       const hint = document.createElement("p");
       hint.className = "vnote";
@@ -454,10 +465,9 @@ function renderVote(m) {
 function setProposal(value) {
   note().touched = true;
   note().value = value;
-  if (note().role !== null || note().submitted || note().thought.revealed)
+  if (note().role !== null || note().submitted)
     note().first ??= value;
   renderRule();
-  showThoughtNote();
   renderReply();
   sheet();
   save();
@@ -554,7 +564,7 @@ function question() {
   );
   if (clues[0].test(n.argument)) return d.prompts[0];
   if (clues[1].test(n.argument)) return d.prompts[1];
-  if (n.role !== null) return d.roles[1 - n.role].question;
+  if (n.role !== null) return d.roles[(n.role + 1) % d.roles.length].question;
   const edge = d.edge_questions || d.prompts;
   if (!ownAlternative(n) && n.touched && n.value === d.slider_min) return edge[0];
   if (!ownAlternative(n) && n.touched && n.value === d.slider_max) return edge[1];
@@ -572,12 +582,13 @@ function renderReply() {
   $("read-aloud").hidden = !shown || !localVoice();
 }
 function sheet() {
-  if (!active || welcomeShowing || !canOpenDoor(pick.dossier)) return;
+  if (!active || welcomeShowing || !canUseLabCase(pick.dossier)) return;
   const { municipality: m, dossier: d, age_status: a } = active,
     n = note();
   text(
     "p-meta",
-    uiText(`Tür ${String(pick.dossier + 1).padStart(2, "0")} · ${m.name} (${m.canton}) · ${ageCaption(a.age)}`),
+    placeChosen ? uiText(`Tür ${String(pick.dossier + 1).padStart(2, "0")} · ${m.name} (${m.canton}) · ${ageCaption(a.age)}`)
+      : uiText(`Tür ${String(pick.dossier + 1).padStart(2, "0")} · ${ageCaption(a.age)}`),
   );
   text("p-title", doorTitle(d));
   text("p-verdict", learnerPrompt("groupDecision"));
@@ -611,7 +622,6 @@ function sheet() {
   text("p-question", n.ownQuestion.trim()
     ? uiText(`Meine Frage · ${n.ownQuestion.trim()}`)
     : n.submitted ? question() : d.prompts[2]);
-  printThought(n.thought);
   text("p-law", pick.age <= 12 ? d.law_simple : d.feynman);
   if (n.alternative?.trim()) text("p-rule", n.alternative.trim());
   const young = pick.age < 8;
@@ -634,7 +644,6 @@ function sheet() {
     text("p-role", uiText("Wer würde sich darüber freuen? Wer wünscht sich vielleicht etwas anderes?"));
     text("p-argument", "");
     text("p-question", uiText("Erzähl, was dir dabei wichtig ist. Du kannst auch zeigen."));
-    $("p-counter").hidden = true;
     text("p-verdict", familyResult(d, n) || uiText("Welche Idee möchtest du mitnehmen?"));
   }
   const lawSource = d.sources[d.law_refs[0]];
@@ -686,7 +695,7 @@ function render() {
   buildLibrary();
   for (const [i, b] of [...$("case-list").children].entries())
     b.setAttribute("aria-pressed", String(i === pick.dossier));
-  text("identity", `${m.name} · ${ageCaption(pick.age)}`);
+  text("identity", placeChosen ? `${m.name} · ${ageCaption(pick.age)}` : ageCaption(pick.age));
   document.documentElement.dataset.audience = pick.age < 8 ? "together" : pick.age === 19 ? "adult" : "school";
   text("folio", uiText(`Dossier ${id} / ${corpus.dossiers.length}`));
   text("current-case", pick.age < 8 ? uiText(`Tür ${pick.dossier + 1} von 24`) : d.short);
@@ -713,7 +722,6 @@ function render() {
   if ($("own-question").value !== n.ownQuestion) $("own-question").value = n.ownQuestion;
   renderRule();
   renderRole();
-  showThoughtNote();
   renderReply();
   text("public-title", d.public_title);
   text("public-text", d.public_text);
@@ -764,11 +772,10 @@ function render() {
 }
 async function change(rewrite = true) {
   if (welcomeShowing) return;
-  if (!canOpenDoor(pick.dossier) || !corpus.dossiers[pick.dossier].stories) {
+  if (!canUseLabCase(pick.dossier) || !corpus.dossiers[pick.dossier].stories) {
     requestCalendarDoor(pick.dossier);
     return;
   }
-  note().visited = true;
   const current = ++revision;
   pendingState?.abort();
   pendingState = new AbortController();
@@ -828,30 +835,38 @@ $("read-aloud").onclick = () => {
 window.speechSynthesis?.addEventListener("voiceschanged", () => {
   if (active) renderReply();
 });
-$("profile-open").onclick = () => {
+function openProfile() {
   fillPlaces();
   $("place").setCustomValidity("");
-  $("place").value = placeName(directory.get(pick.bfs));
+  $("place").value = placeChosen ? placeName(directory.get(pick.bfs)) : "";
   $("age").value = pick.age;
   $("age-note").open = false;
   agePreview();
   $("profile").showModal();
+}
+$("profile-open").onclick = openProfile;
+$("vote-place").onclick = () => {
+  openProfile();
+  $("place").focus();
 };
 for (let a = 4; a <= 19; a++) {
   const o = document.createElement("option");
   o.value = a;
   o.textContent = a === 19 ? uiText("Erwachsen") : uiText(`${a} Jahre`);
-  $("welcome-age").append(o.cloneNode(true));
+  $("lab-age").append(o.cloneNode(true));
   $("age").append(o);
 }
 $("age").onchange = agePreview;
-for (const field of ["place", "age", "welcome-place", "welcome-age"])
+for (const field of ["place", "age"])
   $(field).addEventListener("input", () => $(field).setCustomValidity(""));
 $("profile-form").onsubmit = (e) => {
   e.preventDefault();
   const profile = readProfile($("place"), $("age"));
   if (!profile) return;
-  Object.assign(pick, profile);
+  pick.age = profile.age;
+  pick.bfs = profile.bfs;
+  placeChosen = profile.placeChosen;
+  placeEdited = true;
   $("profile").close();
   change();
 };
@@ -860,10 +875,7 @@ $("slider").oninput = () => setProposal(Number($("slider").value));
 $("role-button").onclick = () => {
   const n = note();
   if (n.touched) n.first ??= n.value;
-  n.role =
-    n.role === null
-      ? crypto.getRandomValues(new Uint8Array(1))[0] % 2
-      : 1 - n.role;
+  n.role = n.role === null ? 0 : (n.role + 1) % active.dossier.roles.length;
   renderRule();
   renderRole();
   renderReply();
@@ -907,11 +919,11 @@ for (const b of document.querySelectorAll("[data-close]"))
   };
 for (const id of ["print-top", "print-bottom"])
   $(id).onclick = () => {
-    if (welcomeShowing || !active || !canOpenDoor(pick.dossier)) return;
+    if (welcomeShowing || !active || !canUseLabCase(pick.dossier)) return;
     if ($("navigation").open) $("navigation").close();
     sheet();
     window.print();
   };
 window.addEventListener("beforeprint", () => {
-  if (!welcomeShowing && active && canOpenDoor(pick.dossier)) sheet();
+  if (!welcomeShowing && active && canUseLabCase(pick.dossier)) sheet();
 });

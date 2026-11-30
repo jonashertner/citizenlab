@@ -3,7 +3,7 @@ const familyStages = ["fall", "regel", "wechsel", "abschluss"];
 const familyActions = {
   fall: uiText("Geschichte"),
   regel: uiText("Eine Idee wählen"),
-  wechsel: uiText("Die andere Idee hören"),
+  wechsel: uiText("Eine andere Idee"),
   coach: uiText("Darüber sprechen"),
   abschluss: uiText("Noch einmal wählen"),
 };
@@ -138,6 +138,6 @@ window.speechSynthesis?.addEventListener("voiceschanged", () => {
   if (active && pick.age <= 7 && !welcomeShowing) $("family-listen").hidden = !localVoice() || !("SpeechSynthesisUtterance" in window);
 });
 $("family-print").onclick = () => {
-  if (welcomeShowing || !active || !canOpenDoor(pick.dossier)) return;
+  if (welcomeShowing || !active || !canUseLabCase(pick.dossier)) return;
   sheet(); window.print();
 };

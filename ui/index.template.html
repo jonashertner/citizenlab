@@ -4,6 +4,16 @@
     <meta charset="utf-8" />
     <!--__POLICY__-->
     <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="24 Fragen aus dem Alltag. Ein Adventskalender für Kinder und Erwachsene in fünf Sprachen." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Citizenlab" />
+    <meta property="og:title" content="GERECHT? · Adventskalender 2026" />
+    <meta property="og:description" content="24 Fragen aus dem Alltag. Ein Adventskalender für Kinder und Erwachsene in fünf Sprachen." />
+    <meta property="og:image" content="https://citizenlab.ch/kalender.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Kinder auf einer Brücke in einem verschneiten Schweizer Dorf" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="color-scheme" content="light" />
     <meta name="referrer" content="no-referrer" />
     <title>GERECHT? | Schweizer Demokratielabor</title>
@@ -33,59 +43,93 @@
       </div>
     </header>
     <main id="calendar" class="calendar wrap" aria-labelledby="calendar-title" hidden>
-      <div id="kalender" class="calendar-hero">
-        <div class="calendar-heading">
-          <p class="calendar-eyebrow"><span>Adventskalender</span><span>1.–24. Dezember 2026</span></p>
-          <h1 id="calendar-title" tabindex="-1">Was wäre gerecht?</h1>
-          <p class="calendar-lede">Hinter jeder Tür wartet eine Frage aus dem Alltag. Welche macht dich neugierig?</p>
-        </div>
+      <div id="kalender" class="calendar-stage">
         <div class="calendar-village" role="img" aria-label="Eine verschneite Schweizer Ortschaft im Abendlicht"></div>
-      </div>
-      <section class="calendar-collection" aria-labelledby="doors-title">
-        <div class="calendar-collection-head">
-          <div><h2 id="doors-title">Die 24 Türen</h2>
-            <p id="calendar-guide" role="status"></p>
-            <p id="calendar-offline" hidden>Offline bestimmt die Uhr dieses Geräts, welche Türen in der Zeitzone Zürich schon offen sind.</p>
-            <p id="calendar-request" role="status" hidden></p>
+        <div class="calendar-heading">
+          <div class="calendar-heading-copy">
+            <p class="calendar-eyebrow"><span>Adventskalender</span><span>1.–24. Dezember 2026</span></p>
+            <h1 id="calendar-title" tabindex="-1">Was wäre gerecht?</h1>
+            <div class="calendar-notices">
+              <p id="calendar-guide" role="status"></p>
+              <p id="calendar-request" role="status" hidden></p>
+            </div>
           </div>
-          <div class="calendar-links">
-            <button id="calendar-profile" class="calendar-profile" type="button"><span>Alter und Ort ändern</span><small id="calendar-profile-value"></small></button>
+          <div id="calendar-preview" aria-hidden="true" hidden>
+            <p id="calendar-preview-meta"></p>
+            <p id="calendar-preview-title"></p>
+          </div>
+        </div>
+        <section class="calendar-collection" aria-labelledby="doors-title">
+          <div class="calendar-collection-head">
+            <h2 id="doors-title">Die 24 Türen</h2>
             <a id="calendar-today" class="action" href="#kalender" hidden></a>
-            <button class="outline" id="calendar-lab" type="button" aria-haspopup="dialog" aria-controls="library">Zum Demokratielabor</button>
             <button class="outline" id="calendar-retry" type="button" hidden>Erneut versuchen</button>
             <button class="outline" id="calendar-resume" type="button" hidden></button>
+            <button id="calendar-questions" type="button" aria-controls="calendar-doors" aria-pressed="false">Fragen anzeigen</button>
           </div>
+          <ol id="calendar-doors" class="calendar-doors"></ol>
+        </section>
+        <div class="calendar-links">
+          <button class="outline" id="calendar-lab" data-lab-entry hidden type="button" aria-haspopup="dialog" aria-controls="library">Zum Demokratielabor</button>
+          <button id="calendar-share" class="outline" type="button" aria-haspopup="dialog" aria-controls="share-panel">Kalender teilen</button>
         </div>
-        <ol id="calendar-doors" class="calendar-doors"></ol>
-      </section>
+      </div>
     </main>
-    <main id="welcome" class="wrap welcome" aria-labelledby="welcome-title">
-      <div id="willkommen" class="welcome-grid">
-        <div class="welcome-intro">
-          <p class="calendar-eyebrow"><span>Adventskalender</span><span>1.–24. Dezember 2026</span></p>
-          <h1 id="welcome-title" tabindex="-1">Für welches Alter?</h1>
-          <p id="welcome-guide">Wähle ein Alter für dich oder deine Gruppe. Danach wählst du eine Gemeinde.</p>
-          <div class="welcome-village" role="img" aria-label="Eine verschneite Schweizer Ortschaft im Abendlicht"></div>
+    <main id="door-visit" class="short-door" aria-labelledby="door-visit-title" hidden>
+      <div class="wrap short-door-inner">
+        <header class="short-door-bar">
+          <a class="door-calendar-link" id="door-calendar-top" href="#kalender">Zum Kalender</a>
+          <p class="short-door-context"><span id="door-day"></span><span id="door-subject"></span></p>
+          <button type="button" class="door-share-link" data-short-door-share aria-haspopup="dialog" aria-controls="share-panel">Tür teilen</button>
+        </header>
+        <div class="short-door-progress">
+          <span id="door-step-caption"></span><progress id="door-step-progress" max="3" value="1" aria-hidden="true"></progress>
         </div>
-        <form id="welcome-form" class="welcome-form" novalidate aria-labelledby="welcome-title">
-          <p class="welcome-door" id="welcome-door" hidden></p>
-          <div class="welcome-fields">
-            <div id="welcome-age-step">
-              <label for="welcome-age">Alter</label>
-              <select id="welcome-age" name="age" required><option value="">Alter wählen</option></select>
-            </div>
-            <div id="welcome-place-step" hidden>
-              <label for="welcome-place">Gemeinde</label>
-              <input id="welcome-place" name="place" type="search" list="places" required autocomplete="off" placeholder="z. B. Basel (BS)" />
-            </div>
+        <section id="door-opening" class="short-door-opening">
+          <div class="short-door-opening-copy">
+            <h1 id="door-visit-title" tabindex="-1"></h1>
+            <p id="door-story"></p>
+            <div id="door-opening-action"></div>
           </div>
-          <p id="welcome-link-note" hidden>Vorgaben aus dem Link kannst du ändern.</p>
-          <div class="welcome-actions">
-            <button class="text-btn" id="welcome-previous" type="button" hidden>Zurück</button>
-            <button id="welcome-start" class="action" type="submit"><span id="welcome-start-label">Weiter</span><span class="arrow" aria-hidden="true"></span></button>
+          <div id="door-image" class="short-door-art" role="img"></div>
+        </section>
+        <section id="door-perspectives" class="short-door-perspectives" hidden>
+          <h1 id="door-voices-title" tabindex="-1">Drei verschiedene Sichtweisen</h1>
+          <p class="short-door-intro">Die drei Rollen sind erfunden.</p>
+          <ul id="door-voices" class="short-door-voices"></ul>
+          <p class="short-door-discussion" id="door-discussion"></p>
+        </section>
+        <section id="door-grounding" class="short-door-grounding" hidden>
+          <h1 id="door-law-title" tabindex="-1">Was gilt?</h1>
+          <div class="short-door-grounding-grid">
+            <div class="short-door-law-copy">
+              <p id="door-law"></p>
+              <div id="door-ruling" class="short-door-ruling" hidden>
+                <h2>Ein Gerichtsentscheid</h2>
+                <p id="door-ruling-summary"></p>
+                <div id="door-ruling-link"></div>
+              </div>
+              <details id="door-sources" class="short-door-sources">
+                <summary>Originalquellen ansehen</summary>
+                <ul id="door-source-list"></ul>
+              </details>
+            </div>
+            <details id="door-flap" class="short-door-flap">
+              <summary><span class="door-flap-window" aria-hidden="true"><span id="door-flap-art" class="short-door-art"></span><span class="door-flap-paper"></span></span><span>Schau genau</span></summary>
+              <p id="door-observation"></p>
+            </details>
           </div>
-          <a class="calendar-back" id="calendar-back" href="#kalender" hidden>Zum Kalender</a>
-        </form>
+        </section>
+        <footer id="door-actions" class="short-door-actions">
+          <button type="button" id="door-prev" class="door-secondary" hidden>Zurück</button>
+          <p id="door-finished" role="status" hidden>Tür abgeschlossen.</p>
+          <div id="door-forward" class="short-door-forward">
+            <button type="button" id="door-continue-calendar" class="door-secondary" hidden>Zurück zum Kalender</button>
+            <button type="button" id="door-next" class="door-primary"></button>
+            <button type="button" id="door-complete" class="door-primary" hidden>Tür abschliessen</button>
+            <button type="button" id="door-lab" class="door-primary" hidden>Zum Demokratielabor</button>
+          </div>
+        </footer>
       </div>
     </main>
     <datalist id="places"></datalist>
@@ -100,7 +144,7 @@
           <button
             type="button"
             class="library-open"
-            id="library-open"
+            id="library-open" data-lab-entry hidden
             aria-haspopup="dialog"
             aria-controls="library"
           >
@@ -108,20 +152,20 @@
               <path
                 d="M3.5 4.5h4v15h-4zm6.5 0h4v15h-4zm6.5 1 3.5-1 3.1 14.7-3.5.8z"
               /></svg
-            >Alle 24 Fälle
+            >Offene Fälle
           </button>
         </div>
         <button
           class="context"
           id="profile-open"
-          title="Gemeinde und Alter im Planspiel wählen"
+          title="Lernprofil"
           type="button"
           aria-haspopup="dialog"
         >
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M12 21s7-7.2 7-12a7 7 0 1 0-14 0c0 4.8 7 12 7 12z" />
             <circle cx="12" cy="9" r="2.2" /></svg
-          ><span class="profile-label">Alter und Ort wählen</span><span id="identity">Basel · 11 Jahre</span
+          ><span class="profile-label">Lernprofil</span><span id="identity"></span
           ><span class="chevron" aria-hidden="true"></span>
         </button>
       </nav>
@@ -147,6 +191,7 @@
               <a id="journey-extra" class="text-btn" href="#werkstatt" hidden>Regelwerkstatt</a>
               <a id="journey-next" class="action" href="#regel"><span id="journey-next-label">Meine Regel setzen</span><span class="arrow" aria-hidden="true"></span></a>
             </nav>
+            <button class="share-day" id="cover-share" type="button" aria-haspopup="dialog" aria-controls="share-panel">Tür teilen</button>
           </div>
         </div>
         <figure>
@@ -224,13 +269,9 @@
             id="thought-open"
             aria-haspopup="dialog"
           >
-            <span>Gedankenexperiment öffnen</span
+            <span>Zwei Situationen besprechen</span
             ><span class="arrow" aria-hidden="true"></span>
           </button>
-          <p id="thought-note" hidden></p>
-          <a id="thought-jump" class="text-btn" href="#regel" hidden
-            >Meinen Vorschlag überdenken</a
-          >
         </div>
         <div class="family-panel" data-family-only hidden>
           <h2>Was könnte jemand anders sagen?</h2>
@@ -318,6 +359,7 @@
             <h3 id="public-title"></h3>
             <p id="public-text"></p>
             <div id="vote-chart"></div>
+            <button id="vote-place" class="text-btn" type="button" aria-haspopup="dialog" aria-controls="profile" hidden>Mit einer Gemeinde vergleichen</button>
             <div id="public-source" class="sourcelink" hidden></div>
           </article>
           <article id="politics-card">
@@ -408,7 +450,7 @@
         <div class="finish-actions" data-older-only>
           <a class="outline" id="finish-edit-rule" href="#regel">Regel überdenken</a>
           <a id="finish-edit-reason" class="text-btn" href="#coach" hidden>Begründung bearbeiten</a>
-          <button class="action" id="print-bottom" type="button">
+          <button class="outline" id="print-bottom" type="button">
             Arbeitsblatt drucken
           </button>
         </div>
@@ -417,23 +459,20 @@
           <p>Du kannst bei deiner Idee bleiben, eine andere wählen oder jemanden fragen.</p>
           <fieldset class="family-choices" id="family-final" aria-labelledby="family-final-title"></fieldset>
           <p class="family-first" id="family-final-result" role="status" hidden></p>
-          <button type="button" class="action" id="family-print">Arbeitsblatt drucken</button>
+          <button type="button" class="outline" id="family-print">Arbeitsblatt drucken</button>
         </div>
       </section>
       <div id="stage-actions"></div>
-      <nav id="case-end" class="case-end" hidden aria-label="Nächsten Fall wählen">
+      <nav id="case-end" class="case-end" hidden aria-label="Navigation">
         <button
           type="button"
-          id="end-library"
+          id="end-library" data-lab-entry hidden
           class="outline"
           aria-haspopup="dialog"
         >
-          Alle 24 Fälle
+          Zum Demokratielabor
         </button>
-        <button type="button" id="end-next">
-          <span>Nächster Fall</span><strong id="end-next-name"></strong
-          ><span class="arrow" aria-hidden="true"></span>
-        </button>
+        <a class="outline" href="#kalender">Zum Kalender</a>
       </nav>
       <footer>
         <b>GERECHT?</b><span>Schweizer Demokratielabor</span
@@ -446,13 +485,25 @@
         >
       </footer>
     </main>
-    <footer class="site-credit wrap"><span>Gemacht mit</span><span class="credit-heart" role="img" aria-label="Liebe">&lt;3</span><span>von</span><a href="https://lerngesellschaft.ch/" rel="noopener noreferrer">lerngesellschaft.ch</a></footer>
+    <footer class="site-credit wrap"><span class="credit-signature"><span>Gemacht mit</span><svg class="credit-heart" role="img" aria-label="Liebe" focusable="false" viewBox="0 0 24 24"><path d="M12 20.1 3.9 12A5.2 5.2 0 0 1 11.3 4.7l.7.8.7-.8a5.2 5.2 0 0 1 7.4 7.3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" /></svg><span>von</span><a href="https://lerngesellschaft.ch/" rel="noopener noreferrer">lerngesellschaft.ch</a></span><span class="credit-feedback"><span>Feedback</span> <a href="mailto:info@lernbus.ch">info@lernbus.ch</a></span></footer>
     <dialog id="illustration-viewer" aria-labelledby="illustration-heading">
       <div class="illustration-toolbar">
         <h2 id="illustration-heading"></h2>
         <button class="close" type="button" data-close="illustration-viewer" aria-label="Illustration schliessen" autofocus>×</button>
       </div>
       <div id="illustration-square" role="img"></div>
+    </dialog>
+    <dialog id="share-panel" aria-labelledby="share-heading">
+      <div class="dialog-head">
+        <h2 id="share-heading">Link teilen</h2>
+        <button class="close" type="button" data-close="share-panel" aria-label="Schliessen">×</button>
+      </div>
+      <label for="share-url">Öffentlicher Link</label>
+      <div class="share-fields">
+        <input id="share-url" type="url" readonly dir="ltr" spellcheck="false" />
+        <button id="share-copy" class="action" type="button">Link kopieren</button>
+      </div>
+      <p id="share-status" role="status"></p>
     </dialog>
     <dialog id="navigation" aria-labelledby="nav-title">
       <div class="dialog-head">
@@ -480,10 +531,11 @@
         </nav>
         <div class="nav-tools">
           <a href="#kalender" id="welcome-open">Adventskalender</a>
-          <button type="button" data-nav-tool="library-open">
+          <button type="button" data-nav-tool="library-open" data-lab-entry hidden>
             Fallbibliothek
           </button>
           <button type="button" data-nav-tool="profile-open">Lernprofil</button>
+          <button type="button" id="menu-share" aria-haspopup="dialog" aria-controls="share-panel">Tür teilen</button>
           <button type="button" id="print-top">Arbeitsblatt drucken</button>
           <button type="button" id="voice-top" data-nav-tool="voice-open" data-live-debate hidden>Sokratisches Streitgespräch</button>
           <a
@@ -501,66 +553,26 @@
       <div class="dialog-head">
         <div>
           <span class="smallcap" id="thought-case"></span>
-          <h2 id="thought-title">Hält deine Regel stand?</h2>
+          <h2 id="thought-title">Zwei Situationen</h2>
         </div>
         <button
           type="button"
           data-close="thought"
           class="close"
-          aria-label="Gedankenexperiment schliessen"
+          aria-label="Gesprächskarte schliessen"
         >
           ×
         </button>
       </div>
       <div class="work-scroll">
         <p id="thought-shared"></p>
-        <p class="work-proposal" id="thought-proposal"></p>
-        <a class="text-btn" href="#regel" id="thought-choose" hidden>Meinen Vorschlag wählen</a>
-        <div class="thought-pair" id="thought-pair">
-          <article>
-            <span class="smallcap">Situation A</span>
-            <p id="thought-a"></p>
-          </article>
-          <article id="variation" hidden>
-            <span class="smallcap">Situation B</span>
-            <p id="thought-b"></p>
-          </article>
+        <div class="thought-pair">
+          <section aria-labelledby="scene-a-label"><h3 id="scene-a-label">Situation A</h3><p id="thought-a"></p></section>
+          <section aria-labelledby="scene-b-label"><h3 id="scene-b-label">Situation B</h3><p id="thought-b"></p></section>
         </div>
-        <form id="thought-form" novalidate>
-          <label for="principle" id="principle-label"></label
-          ><textarea id="principle" maxlength="150" rows="2" required></textarea
-          ><button type="button" class="action" id="reveal">
-            Situation B aufdecken <span class="arrow" aria-hidden="true"></span>
-          </button>
-          <div id="reconsider" hidden>
-            <h3 id="thought-question"></h3>
-            <label for="counter" id="counter-label"></label
-            ><textarea
-              id="counter"
-              maxlength="150"
-              rows="2"
-              placeholder="Jemand mit einer anderen Sicht könnte sagen, dass …"
-            ></textarea>
-            <fieldset>
-              <legend>Wie entscheidest du jetzt?</legend>
-              <div class="judgment">
-                <label
-                  ><input type="radio" name="judgment" value="keep" />In B bleibe ich bei meinem Entscheid</label
-                ><label
-                  ><input type="radio" name="judgment" value="revise" />In B entscheide ich anders</label
-                ><label
-                  ><input type="radio" name="judgment" value="open" />Mir fehlt
-                  eine Tatsache</label
-                >
-              </div>
-            </fieldset>
-            <label for="reason" id="reason-label"></label
-            ><textarea id="reason" maxlength="150" rows="2"></textarea
-            ><button type="submit" class="action">
-              Im Arbeitsblatt festhalten
-            </button>
-          </div>
-        </form>
+        <section class="thought-prompt" aria-labelledby="thought-prompt-label">
+          <h3 id="thought-prompt-label">Sprecht darüber</h3><p id="thought-question"></p>
+        </section>
         <a
           class="thought-link"
           href="https://sandel.scholars.harvard.edu/justice"
@@ -719,7 +731,8 @@
           ×
         </button>
       </div>
-      <p id="library-guide"></p>
+      <label class="lab-reading" for="lab-age"><span>Lesealter im Labor</span><select id="lab-age"></select></label>
+      <p id="library-guide" role="status"></p>
       <div
         id="case-list"
         class="case-list"
@@ -740,10 +753,10 @@
             ×
           </button>
         </div>
-        <p class="hint">Wähle eine Gemeinde und ein Alter für das Planspiel. Das Alter bestimmt, welche Texte und Aufgaben du siehst.</p>
+        <p class="hint">Das Alter bestimmt, welche Texte du siehst. Mit einer Gemeinde kannst du im Fall zum Stimmalter die Abstimmungszahlen vergleichen.</p>
         <label for="age">Alter im Planspiel</label><select id="age"></select>
-        <label for="place">Gemeinde</label>
-        <input id="place" type="search" list="places" autocomplete="off" required placeholder="Gemeinde oder BFS-Nummer" />
+        <label for="place">Gemeinde (freiwillig)</label>
+        <input id="place" type="search" list="places" autocomplete="off" placeholder="Gemeinde oder BFS-Nummer" />
         <button type="submit" class="action">Profil übernehmen</button>
         <details class="age-note" id="age-note">
           <summary id="age-name"></summary>
@@ -850,7 +863,6 @@
         <p id="p-role"></p>
         <p id="p-argument"></p>
         <p id="p-question"></p>
-        <p id="p-counter" hidden></p>
         <div class="lines twice"></div>
       </section>
       <section>

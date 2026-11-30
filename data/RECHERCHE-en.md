@@ -125,7 +125,7 @@ Who sees the team photo?
 ### Original sources
 
 - [Fedlex · Art. 28 ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/en#art_28)
-- [Fedlex · Art. 19c ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/en#art_19c)
+- [Fedlex · Art. 19c ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/en#art_19_c)
 - [FDPIC · Data protection in clubs and associations](https://www.edoeb.admin.ch/en/data-protection-in-clubs-and-associations)
 - [FDPIC · Handling photos](https://www.edoeb.admin.ch/en/photos-and-privacy)
 

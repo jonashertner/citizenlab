@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 import tempfile
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 from pypdf import PdfReader
 from pupil_navigation import classroom_page, enter_door, start_lesson, choose_case, open_stage
 
@@ -50,10 +50,14 @@ def run(browser, tmp):
         page.locator('#inquiry > summary').click()
         open_stage(page, 'wechsel')
         assert not page.locator('#role-text').is_visible()
-        page.locator('#role-button').click()
-        role_name = page.locator('#role-name').inner_text()
-        role = next(role for role in case['roles'] if role['name'] == role_name)
-        assert page.locator('#role-body').inner_text() == role['body'] + ' ' + role['question']
+        assert len(case['roles']) == 3
+        for role in case['roles']:
+            page.locator('#role-button').click()
+            expect(page.locator('#role-name')).to_have_text(role['name'])
+            expect(page.locator('#role-body')).to_have_text(role['body'] + ' ' + role['question'])
+        if index == 0:
+            page.reload()
+            expect(page.locator('#role-name')).to_have_text(case['roles'][2]['name'])
         open_stage(page, 'coach')
         argument = ('Unsere Regel berücksichtigt auch die Menschen im Quartier. ' * 8)[:360]
         for invalid in ('', ' ?! '):
@@ -66,31 +70,19 @@ def run(browser, tmp):
         group_prompt = page.locator('#p-verdict').text_content()
         open_stage(page, 'wechsel')
         page.locator('#thought-open').click()
-        assert page.locator('#variation').is_hidden()
-        page.locator('#reveal').click()
-        assert page.locator('#variation').is_hidden()
-        page.locator('#principle').fill('?')
-        page.locator('#reveal').click()
-        assert not page.locator('#variation').is_visible()
-        page.locator('#principle').fill(('Unsere Regel soll für alle Beteiligten gelten. ' * 4)[:150])
-        page.locator('#reveal').click()
-        assert page.locator('#thought-b').inner_text() == case['thought']['b']
-        page.locator('#counter').fill(('Ein berechtigter Einwand betrifft Menschen, die weniger Möglichkeiten haben. ' * 3)[:150])
-        page.get_by_role('radio', name='Mir fehlt eine Tatsache').check()
-        reason = ('Ich möchte zuerst wissen, wie die Betroffenen die Lage beschreiben. ' * 3)[:150]
-        page.locator('#reason').fill('?')
-        page.locator('#thought-form button[type=submit]').click()
-        assert page.locator('#reason').evaluate("e => e === document.activeElement && !!e.validationMessage")
-        page.locator('#reason').fill(reason)
-        page.locator('#thought-form button[type=submit]').click()
+        for part in ('shared', 'a', 'b', 'question'):
+            assert page.locator('#thought-' + part).is_visible()
+            assert page.locator('#thought-' + part).inner_text() == case['thought'][part]
+        assert not page.locator('#thought :is(input,textarea,form,select)').count()
+        page.keyboard.press('Escape')
+        assert page.locator('#thought-open').evaluate('e => e === document.activeElement')
         assert page.locator('#p-verdict').text_content() == group_prompt
-        assert 'Mir fehlt eine Tatsache' in page.locator('#thought-note').inner_text()
         pdf = tmp/f'reflection-{index}.pdf'
         page.pdf(path=pdf, print_background=True, prefer_css_page_size=True)
         pages = PdfReader(pdf).pages
         assert len(pages) == 1, (case['slug'], 'A4 pages',len(pages))
         output = pages[0].extract_text()
-        assert 'Ein berechtigter Einwand' in output and page.locator('.print-foot').text_content().strip() in output
+        assert 'Unsere Regel berücksichtigt' in output and page.locator('.print-foot').text_content().strip() in output
         assert 'Woran können wir erkennen' in output and page.locator('#p-question').text_content().endswith(own_question)
         uris = {a.get_object().get('/A', {}).get('/URI') for a in pages[0].get('/Annots', [])}
         task = case['research'][0]
@@ -180,7 +172,7 @@ def run(browser, tmp):
         page.keyboard.press('Escape')
         open_stage(page, 'wechsel')
         page.locator('#thought-open').click()
-        assert page.locator('#reason').input_value() == reason
+        assert page.locator('#thought-question').inner_text() == case['thought']['question']
         page.keyboard.press('Escape')
     # The closing-hour boundary changes with one character in real JavaScript.
     choose_case(page, 0)
@@ -205,4 +197,4 @@ if __name__ == '__main__':
         finally:
             browser.close()
     total = len(json.loads((ROOT/'data/labor.json').read_text())['dossiers'])
-    print(f'Passed {total} thought experiments, {3 * total} predictions, {total} offline apps, saved drafts and {total} full A4 worksheets.')
+    print(f'Passed {total} spoken comparisons, {3 * total} predictions, {total} offline apps, saved drafts and {total} full A4 worksheets.')

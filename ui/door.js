@@ -1,0 +1,89 @@
+const shortDoorPanels = ["door-opening", "door-perspectives", "door-grounding"];
+const shortDoorHeadings = ["door-visit-title", "door-voices-title", "door-law-title"];
+let shortDoorIndex = -1, shortDoorStep = -1;
+function publicDoorSource(source) {
+  if (!source || typeof source.label !== "string" || !source.label.trim()) return false;
+  try { return new URL(source.url).protocol === "https:"; } catch { return false; }
+}
+
+function renderDoorVisit(index, step, focus = false) {
+  const d = corpus.dossiers[index];
+  if (!d || !Number.isInteger(step) || step < 0 || step > 2) return;
+  const changed = index !== shortDoorIndex;
+  shortDoorIndex = index;
+  shortDoorStep = step;
+
+  if (changed) {
+    text("door-visit-title", d.door_question || d.title);
+    text("door-story", d.quick_opening || "");
+    text("door-day", uiText(`Tür ${index + 1} von 24`));
+    text("door-subject", d.short);
+    artwork($("door-image"), index);
+    $("door-image").setAttribute("aria-label", d.image_alt);
+    artwork($("door-flap-art"), index);
+    const voices = d.door_voices || [];
+    $("door-voices").replaceChildren(...voices.map(speaker => {
+      const card = document.createElement("li");
+      card.append(makeElement("h2", speaker.name), makeElement("p", speaker.line));
+      return card;
+    }));
+    text("door-discussion", uiText("Wähle eine Person. Was möchtest du sie fragen?"));
+    text("door-law", d.door_law || d.law_simple || "");
+    const ruling = publicDoorSource(d.door_ruling) ? d.door_ruling : null;
+    $("door-ruling").hidden = !ruling;
+    text("door-ruling-summary", ruling?.summary || "");
+    $("door-ruling-summary").hidden = !ruling?.summary;
+    $("door-ruling-link").replaceChildren(...(ruling ? [link(ruling)] : []));
+    const sources = d.door_sources || (d.law_refs || []).map(i => d.sources[i]);
+    const seen = new Set(ruling ? [ruling.url] : []);
+    const originals = sources.filter(source => {
+      if (!publicDoorSource(source) || seen.has(source.url)) return false;
+      seen.add(source.url);
+      return true;
+    });
+    $("door-source-list").replaceChildren(...sourceLinks(originals));
+    $("door-sources").hidden = !originals.length;
+    $("door-sources").open = false;
+    text("door-observation", d.door_detail || "");
+    $("door-flap").hidden = !d.door_detail;
+    $("door-flap").open = false;
+  }
+
+  shortDoorPanels.forEach((id, i) => { $(id).hidden = i !== step; });
+  $("door-visit").setAttribute("aria-labelledby", shortDoorHeadings[step]);
+  text("door-step-caption", uiText(`Schritt ${step + 1} von ${3}`));
+  $("door-step-progress").value = step + 1;
+  $("door-prev").hidden = step === 0;
+  const final = step === 2, done = notes[index].completed;
+  const next = $("door-next");
+  const nextHome = step === 0 ? $("door-opening-action") : $("door-forward");
+  if (next.parentElement !== nextHome) nextHome.insertBefore(next, step === 0 ? null : $("door-complete"));
+  $("door-actions").hidden = step === 0;
+  next.hidden = final;
+  if (!final) text("door-next", step === 0 ? uiText("Drei verschiedene Sichtweisen") : uiText("Was gilt?"));
+  $("door-continue-calendar").hidden = !final;
+  $("door-complete").hidden = !final || done;
+  $("door-finished").hidden = !final || !done;
+  $("door-lab").hidden = !final || !done;
+  if (focus) {
+    window.scrollTo({top:0, behavior:"instant"});
+    $(shortDoorHeadings[step]).focus({preventScroll:true});
+  }
+}
+$("door-prev").addEventListener("click", () => { goDoorStep(shortDoorStep - 1); });
+$("door-next").addEventListener("click", () => { goDoorStep(shortDoorStep + 1); });
+$("door-calendar-top").addEventListener("click", event => { event.preventDefault(); visitCalendar(); });
+$("door-continue-calendar").addEventListener("click", () => { visitCalendar(); });
+$("door-complete").addEventListener("click", () => finishDoorVisit());
+$("door-lab").addEventListener("click", () => openFullLab());
+
+let doorPrintState = null;
+window.addEventListener("beforeprint", () => {
+  if ($("door-visit").hidden || doorPrintState) return;
+  doorPrintState = [$("door-sources"), $("door-flap")].filter(detail => !detail.hidden && !detail.open);
+  for (const detail of doorPrintState) detail.open = true;
+});
+window.addEventListener("afterprint", () => {
+  for (const detail of doorPrintState || []) detail.open = false;
+  doorPrintState = null;
+});

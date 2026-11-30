@@ -7,6 +7,7 @@ from urllib.parse import urlsplit
 
 from playwright.sync_api import expect, sync_playwright
 
+from calendar_fixtures import worker_cases
 from pupil_navigation import choose_case, start_lesson
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,18 +34,21 @@ def check_visualisation(browser, url, lang, viewport, hosted):
         picture_path = ROOT/'public/illustrations/pausenplatz.webp'
         page.on('request', lambda request: events.append(request.url) if '/illustrations/' in request.url else None)
         if hosted:
-            cases=json.loads((ROOT/'cloud/calendar-cases.json').read_text())[lang]
+            cases=worker_cases(lang)
             def calendar_fixture(route):
                 path=urlsplit(route.request.url).path
                 if path.endswith('/status'):
                     payload={'openDoors':24,'today':0,'phase':'complete','preview':False,'now':1798200000000,'nextUnlockAt':None}
                 else:
-                    payload=cases[int(path.rsplit('/',1)[1])-1]
+                    payload=cases[path.split('/')[2]][int(path.rsplit('/',1)[1])-1]
                 route.fulfill(json=payload,headers={'Access-Control-Allow-Origin':ORIGIN})
-            page.route('https://citizenlab-voice.jonashertner.workers.dev/api/calendar/**',calendar_fixture)
+            page.route('https://citizenlab-voice.jonashertner.workers.dev/api/**',calendar_fixture)
             def fixture(route):
                 if route.request.resource_type == 'document':
                     route.fulfill(path=str(ROOT/'build/site/index.html'),content_type='text/html')
+                elif urlsplit(route.request.url).path.startswith('/assets/'):
+                    name = Path(urlsplit(route.request.url).path).name
+                    route.fulfill(path=str(ROOT/'build/site/assets'/name))
                 elif route.request.url == ORIGIN+'/illustrations/pausenplatz.webp':
                     route.fulfill(path=str(picture_path),content_type='image/webp',headers={'Cache-Control':'no-store'})
                 else:
@@ -93,7 +97,17 @@ def check_visualisation(browser, url, lang, viewport, hosted):
             expect(page.locator('#illustration-square img')).to_have_count(0)
             assert events[-1].endswith('/illustrations/stimmrecht16.webp')
         square=page.locator('#illustration-square')
-        assert square.evaluate('e=>getComputedStyle(e).backgroundImage.startsWith(\'url("data:image/webp;\')')
+        fallback = square.evaluate('e => getComputedStyle(e).backgroundImage')
+        if hosted:
+            assert ORIGIN + '/assets/advent-first.' in fallback, fallback[:120]
+            assert square.evaluate('''async element => {
+                const image = new Image();
+                image.src = getComputedStyle(element).backgroundImage.slice(5, -2);
+                await image.decode();
+                return image.naturalWidth > 100 && image.naturalHeight > 100;
+            }''')
+        else:
+            assert 'data:image/webp;' in fallback, fallback[:120]
         square.click()
         expect(dialog).to_be_visible()
         page.mouse.click(2,2)

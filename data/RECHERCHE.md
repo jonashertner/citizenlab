@@ -125,7 +125,7 @@ Wer sieht das Teamfoto?
 ### Originalquellen
 
 - [Fedlex · Art. 28 ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_28)
-- [Fedlex · Art. 19c ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_19c)
+- [Fedlex · Art. 19c ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_19_c)
 - [EDÖB · Datenschutz in Vereinen](https://www.edoeb.admin.ch/de/datenschutz-in-vereinen)
 - [EDÖB · Umgang mit Fotos](https://www.edoeb.admin.ch/de/umgang-mit-fotos)
 

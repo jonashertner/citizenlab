@@ -25,28 +25,37 @@ document.title = editionTemplate.dataset.title;
 document.body.prepend(editionTemplate.content.cloneNode(true));
 const editionCorpus = { ...editionBooks.editions[editionLanguage], municipalities: editionBooks.municipalities };
 const pendingCases = new Map();
-async function ensureCalendarCase(index) {
+const loadedCases = new Set();
+async function loadEditionCase(section, index) {
   const item = editionCorpus.dossiers[index];
   if (!item) return false;
-  if (item.stories) return true;
-  if (!editionBooks.hosted) return false;
-  if (pendingCases.has(index)) return pendingCases.get(index);
+  const classroom = section === "lab";
+  const ready = record => classroom ? Array.isArray(record.stories) && Boolean(record.workshop)
+    : typeof record.quick_opening === "string" && Boolean(record.quick_opening) && Boolean(record.door_question) &&
+      Array.isArray(record.door_voices) && record.door_voices.length === 3 && Boolean(record.door_law) && Array.isArray(record.door_sources);
+  if (!editionBooks.hosted) return ready(item);
+  const key = section + "/" + index;
+  if (loadedCases.has(key)) return true;
+  if (pendingCases.has(key)) return pendingCases.get(key);
   const pending = (async () => {
     try {
-      const url = "https://citizenlab-voice.jonashertner.workers.dev/api/calendar/cases/" + (index + 1) + "?lang=" + editionLanguage;
-      const response = await fetch(url, {cache: "no-store", credentials: "omit", signal: AbortSignal.timeout(12000)});
+      const url = "https://citizenlab-voice.jonashertner.workers.dev/api/" + section + "/cases/" + (index + 1) + "?lang=" + editionLanguage;
+      const response = await fetch(url, {cache:"no-store", credentials:"omit", redirect:"error", referrerPolicy:"no-referrer", signal:AbortSignal.timeout(12000)});
       if (!response.ok) return false;
-      const lesson = await response.json();
-      if (lesson.slug !== item.slug || !Array.isArray(lesson.stories) || !lesson.workshop) return false;
-      Object.assign(item, lesson);
-      notes[index].ownTest = restoreOwnTest(item.workshop, notes[index].ownTest);
+      const record = await response.json();
+      if (record.slug !== item.slug || !ready(record)) return false;
+      Object.assign(item, record);
+      if (classroom) notes[index].ownTest = restoreOwnTest(item.workshop, notes[index].ownTest);
+      loadedCases.add(key);
       return true;
     } catch { return false; }
-    finally { pendingCases.delete(index); }
   })();
-  pendingCases.set(index, pending);
-  return pending;
+  pendingCases.set(key, pending);
+  try { return await pending; }
+  finally { pendingCases.delete(key); }
 }
+function ensureLabCase(index) { return loadEditionCase("lab", index); }
+function ensureCalendarCase(index) { return loadEditionCase("calendar", index); }
 function editionText(index, ...values) {
   return editionBooks.messages[editionLanguage][index].replace(/\{(\d+)\}/g, (_, n) => String(values[n]));
 }
@@ -60,11 +69,11 @@ function switchEdition(event) {
     address.hash = requestedTarget || "#kalender";
     if (requestedDoor !== null) address.searchParams.set("dossier", requestedDoor);
     else address.searchParams.delete("dossier");
-  } else if (welcomeShowing) saveWelcomeDraft();
-  if (welcomeAccepted && !calendarShowing) {
+  }
+  if (!calendarShowing) {
     address.searchParams.set("dossier", pick.dossier);
     for (const key of ["age", "bfs"])
-      if (address.searchParams.has(key) && Number(address.searchParams.get(key)) !== pick[key])
+      if (address.searchParams.has(key) && (Number(address.searchParams.get(key)) !== pick[key] || (key === "bfs" && !placeChosen)))
         address.searchParams.delete(key);
   }
   if (!welcomeShowing && event.target.id === "menu-language") {

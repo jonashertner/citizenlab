@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 from audiences import attach_audiences, reading_versions
 from editions import editions, translated_interface
+from door_editions import door_editions
 
 ROOT = Path(__file__).resolve().parents[1]
 UI = ROOT / 'ui'
@@ -118,8 +119,15 @@ def voice_titles(content):
     (ROOT/'cloud'/'titles.json').write_text(json.dumps(titles, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
 
 
-def asset(file, mime):
-    return 'data:'+mime+';base64,'+base64.b64encode((UI / file).read_bytes()).decode('ascii')
+def asset(file, mime, directory=None):
+    source = UI / file
+    data = source.read_bytes()
+    if directory is None:
+        return 'data:' + mime + ';base64,' + base64.b64encode(data).decode('ascii')
+    digest = hashlib.sha256(data).hexdigest()[:20]
+    name = f'{source.stem}.{digest}{source.suffix}'
+    (directory / name).write_bytes(data)
+    return f'assets/{name}'
 
 
 def research_guide(content, lang, labels):
@@ -168,16 +176,28 @@ def guides(content):
 def browser(content, hosted=False):
     with (DATA/'municipalities.csv').open(encoding='utf-8', newline='') as src:
         municipalities = [[int(r['bfs_id']), r['name'], r['canton'], r['lang'], *[int(r[k] or 0) for k in ('yes','valid','canton_yes','canton_valid')]] for r in csv.DictReader(src)]
-    css=((UI/'style.css').read_text()+'\n'+(UI/'workshop.css').read_text())
-    css=css.replace('__SERIF__',asset('fonts/hedvig-letters-serif.woff2','font/woff2')).replace('__SANS__',asset('fonts/dm-sans.woff2','font/woff2'))
-    css=css.replace('__ADVENT_FIRST__',asset('advent-first.webp','image/webp'))
-    css=css.replace('__ADVENT_VILLAGE__',asset('advent-village.webp','image/webp')).replace('__ADVENT_STORIES__',asset('advent-stories.webp','image/webp'))
-    js='\n'.join((UI/name).read_text() for name in ('app.js','rule-language.js','workshop.js','thought.js','navigation.js','calendar.js','family.js','sponsored-voice.js','voice.js'))
+    target = BUILD/'site' if hosted else ROOT/'public'
+    target.mkdir(parents=True, exist_ok=True)
+    directory = target/'assets' if hosted else None
+    if directory is not None:
+        directory.mkdir(exist_ok=True)
+    css = '\n'.join((UI/name).read_text() for name in ('style.css', 'workshop.css', 'sharing.css', 'door.css'))
+    assets = {
+        '__SERIF__': ('fonts/hedvig-letters-serif.woff2', 'font/woff2'),
+        '__SANS__': ('fonts/dm-sans.woff2', 'font/woff2'),
+        '__ADVENT_FIRST__': ('advent-first.webp', 'image/webp'),
+        '__ADVENT_STORIES__': ('advent-stories.webp', 'image/webp'),
+        '__ADVENT_VILLAGE__': ('advent-village.webp', 'image/webp'),
+        '__ADVENT_PORTRAIT__': ('advent-portrait.webp', 'image/webp'),
+    }
+    for token, (file, mime) in assets.items():
+        css = css.replace(token, asset(file, mime, directory))
+    js='\n'.join((UI/name).read_text() for name in ('app.js','rule-language.js','workshop.js','thought.js','navigation.js','calendar.js','visit-navigation.js','door.js','family.js','sharing.js','sponsored-voice.js','voice.js'))
     template, js, messages = translated_interface((UI/'index.template.html').read_text(), js)
     js = (UI/'bootstrap.js').read_text() + '\n' + js
-    books = editions(content)
+    books = door_editions(editions(content))
     if hosted:
-        keys = ('slug','short','title','door_titles','image_alt','category','slider_min','slider_max','slider_default','step')
+        keys = ('slug','short','title','door_titles','door_question','image_alt','category','slider_min','slider_max','slider_default','step')
         for book in books.values():
             book['dossiers'] = [{k:d[k] for k in keys if k in d} for d in book['dossiers']]
     data=compact(dict(editions=books, municipalities=municipalities, messages=messages, hosted=hosted)).replace('<','\\u003c')
@@ -189,18 +209,17 @@ def browser(content, hosted=False):
         digest = hashlib.sha256(source.encode()).digest()
         return "'sha256-" + base64.b64encode(digest).decode() + "'"
 
+    font_sources = "'self'" if hosted else 'data:'
     policy = (f"default-src 'none'; script-src {source_hash('script')}; style-src {source_hash('style')}; "
-              "script-src-attr 'none'; style-src-attr 'none'; img-src 'self' data:; font-src data:; media-src blob: mediastream:; "
-              "connect-src 'self' https://api.openai.com/v1/realtime/calls https://citizenlab-voice.jonashertner.workers.dev/api/realtime/session https://citizenlab-voice.jonashertner.workers.dev/api/sponsored/ https://citizenlab-voice.jonashertner.workers.dev/api/calendar/; "
+              f"script-src-attr 'none'; style-src-attr 'none'; img-src 'self' data:; font-src {font_sources}; media-src blob: mediastream:; "
+              "connect-src 'self' https://api.openai.com/v1/realtime/calls https://citizenlab-voice.jonashertner.workers.dev/api/realtime/session https://citizenlab-voice.jonashertner.workers.dev/api/sponsored/ https://citizenlab-voice.jonashertner.workers.dev/api/calendar/ https://citizenlab-voice.jonashertner.workers.dev/api/lab/cases/; "
               "worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'")
     html=html.replace('<!--__POLICY__-->', '<meta http-equiv="Content-Security-Policy" content="'+policy+'">')
-    target = BUILD/'site' if hosted else ROOT/'public'
-    target.mkdir(parents=True, exist_ok=True)
     (target/'index.html').write_text(html,encoding='utf-8')
 
 
 def calendar_export(content):
-    books = editions(content)
+    books = door_editions(editions(content))
     payload = {lang: book['dossiers'] for lang, book in books.items()}
     (ROOT/'cloud'/'calendar-cases.json').write_text(compact(payload)+'\n',encoding='utf-8')
 
@@ -210,6 +229,9 @@ def hosted_site(content):
     browser(content, hosted=True)
     target = BUILD/'site'
     copytree(ROOT/'public'/'illustrations',target/'illustrations',dirs_exist_ok=True)
+    copyfile(ROOT/'public'/'kalender.jpg',target/'kalender.jpg')
+    from share_pages import write_share_pages
+    write_share_pages(target, editions(content))
     # GitHub Pages has no path routing. Preserve legacy PDF bookmarks through the dated download endpoint.
     copyfile(ROOT/'ui'/'not-found.html',target/'404.html')
     for name in ['CNAME','.nojekyll']:

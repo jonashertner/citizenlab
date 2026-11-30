@@ -125,7 +125,7 @@ Qui peut voir la photo d’équipe ?
 ### Sources originales
 
 - [Fedlex · Art. 28 CC](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/fr#art_28)
-- [Fedlex · Art. 19c CC](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/fr#art_19c)
+- [Fedlex · Art. 19c CC](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/fr#art_19_c)
 - [PFPDT · Protection des données dans les associations](https://www.edoeb.admin.ch/fr/protection-des-donnees-dans-les-associations)
 - [PFPDT · Utilisation de photos](https://www.edoeb.admin.ch/fr/prendre-et-publier-des-photos)
 

@@ -55,8 +55,17 @@ def run(browser, url, native):
     original = p.locator('#argument').input_value()
     open_stage(p, 'wechsel')
     p.locator('#thought-open').click()
-    p.locator('#principle').fill('A principle in my own words.')
+    assert p.locator('#thought input, #thought textarea, #thought form').count() == 0
     p.keyboard.press('Escape')
+    # An earlier release saved written comparisons in this tab. Personal work survives the change.
+    p.evaluate("""() => {
+        const saved = JSON.parse(sessionStorage.getItem(SESSION));
+        saved.notes[2].thought = {principle:'Archived comparison',counter:'Old objection',
+          reason:'Old reason',choice:'revise',revealed:true,complete:true};
+        sessionStorage.setItem(SESSION, JSON.stringify(saved));
+    }""")
+    p.reload()
+    enter_door(p, 3)
     open_stage(p, 'quellen')
     for lang in ['fr','rm','en','it','de']:
         switch_language(p, lang)
@@ -83,7 +92,11 @@ def run(browser, url, native):
         assert p.locator('#story').inner_text() == p.evaluate('corpus.dossiers[2].stories[2]')
         open_stage(p, 'wechsel')
         p.locator('#thought-open').click()
-        assert p.locator('#principle').input_value() == 'A principle in my own words.'
+        assert p.locator('#thought-question').inner_text() == p.evaluate('corpus.dossiers[2].thought.question')
+        assert p.locator('#thought-b').is_visible() and p.locator('#thought form').count() == 0
+        assert 'Archived comparison' not in p.locator('#thought').inner_text()
+        assert 'Archived comparison' not in p.locator('.print-sheet').text_content()
+        assert p.evaluate('note().thought.principle') == 'Archived comparison'
         p.keyboard.press('Escape')
         open_stage(p, 'quellen')
         legal = p.locator('#law-source a[href*="fedlex"]').first
@@ -95,8 +108,8 @@ def run(browser, url, native):
         assert p.url.endswith('#quellen')
     p.locator('#nav-open').click()
     p.locator('#menu-language').select_option('it')
-    enter_door(p, 3)
     p.locator('html[lang="it-CH"]').wait_for(state='attached')
+    enter_door(p, 3)
     assert p.url.endswith('#quellen') and p.locator('#argument').input_value() == original
     switch_language(p, 'de')
     p.locator('html[lang="de-CH"]').wait_for(state='attached')
@@ -115,9 +128,9 @@ def run(browser, url, native):
             first = classroom_page(fresh)
             first.goto(url)
             assert first.locator('#edition-language').input_value() == expected, regional
-            assert first.locator('#welcome-age').is_visible() and first.locator('#welcome-place').is_hidden()
+            assert first.locator('#calendar').is_visible() and first.locator('#lab-age').is_hidden()
             first.reload()
-            assert first.locator('#welcome-age').is_visible() and first.locator('#welcome-place').is_hidden()
+            assert first.locator('#calendar').is_visible() and first.locator('#lab-age').is_hidden()
             assert first.locator('#edition-language').input_value() == expected, regional
 
 

@@ -3,7 +3,7 @@ const stagePanels = new Map([...document.querySelectorAll("main > [data-stage]")
 const chapters = [...document.querySelectorAll(".chapter-menu a")].map(link => ({link, label:link.textContent}));
 const stageActions = {
   regel: uiText("Meine Regel setzen"),
-  wechsel: uiText("Eine Person kennenlernen"),
+  wechsel: uiText("Drei verschiedene Sichtweisen"),
   coach: uiText("Begründung schreiben"),
   quellen: uiText("Quellen lesen"),
   abschluss: uiText("Meinen Entscheid prüfen"),
@@ -22,82 +22,20 @@ function stageTarget(hash) {
 function currentStage() {
   return stagePanels.has(note().stage) ? note().stage : "fall";
 }
-const welcomeDraftKey = SESSION + "-welcome";
 const lessonSkipLabel = $("skip-link").textContent;
-let welcomeReturnHash = "";
-let welcomePlaceEdited = false;
-let welcomePhase = "age", welcomeHasPreset = false;
-function welcomeIntent() {
-  const here = new URL(location.href);
-  const presets = welcomeAccepted ? [] : [here.searchParams.get("bfs"), here.searchParams.get("age")];
-  return [here.pathname, pick.dossier, ...presets, here.hash].join("|");
-}
-function saveWelcomeDraft() {
-  try {
-    sessionStorage.setItem(welcomeDraftKey, JSON.stringify({
-      intent: welcomeIntent(), place: $("welcome-place").value, age: $("welcome-age").value,
-      placeEdited: welcomePlaceEdited, target: welcomeReturnHash, phase: welcomePhase,
-    }));
-  } catch { /* The open form also works without session storage. */ }
-}
 function setLandingView(view) {
   calendarShowing = view === "calendar";
+  doorShowing = view === "door";
   welcomeShowing = view !== "lesson";
   document.documentElement.dataset.view = view;
   $("calendar").hidden = !calendarShowing;
-  $("welcome").hidden = view !== "welcome";
+  $("door-visit").hidden = !doorShowing;
   $("main").hidden = welcomeShowing;
   $("mast-menu").hidden = welcomeShowing;
-  $("skip-link").href = calendarShowing ? "#kalender" : welcomeShowing ? "#willkommen" : "#main";
-  $("skip-link").textContent = calendarShowing ? uiText("Adventskalender") : welcomeShowing ? $("welcome-title").textContent : lessonSkipLabel;
+  $("skip-link").href = calendarShowing ? "#kalender" : doorShowing ? "#door-visit-title" : "#main";
+  $("skip-link").textContent = welcomeShowing ? uiText("Zum Inhalt") : lessonSkipLabel;
   $("brand-link").setAttribute("aria-label", editionBrand + " · " + uiText("Adventskalender"));
-  if (welcomeShowing) document.title = editionBrand + " | " + uiText("Adventskalender");
-}
-function setWelcomePhase(phase, focus = false) {
-  const place = phase === "place" && validAge(Number($("welcome-age").value));
-  welcomePhase = place ? "place" : "age";
-  $("welcome").dataset.phase = welcomePhase;
-  $("welcome-age-step").hidden = place;
-  $("welcome-place-step").hidden = !place;
-  $("welcome-previous").hidden = !place;
-  $("calendar-back").hidden = !welcomeAccepted;
-  $("welcome-link-note").hidden = !welcomeHasPreset;
-  const forCase = requestedDoor !== null;
-  $("welcome-door").hidden = !place || !forCase;
-  if (place && forCase) {
-    const title = doorTitle(corpus.dossiers[requestedDoor], Number($("welcome-age").value));
-    text("welcome-door", uiText(`Tür ${requestedDoor + 1} · ${title}`));
-  }
-  text("welcome-title", place ? uiText("Welchen Ort wählst du?") : uiText("Für welches Alter?"));
-  text("skip-link", $("welcome-title").textContent);
-  text("welcome-guide", place ? uiText("Dein Fall kann in jeder Schweizer Gemeinde spielen.") : uiText("Wähle ein Alter für dich oder deine Gruppe. Danach wählst du eine Gemeinde."));
-  text("welcome-start-label", !place ? uiText("Weiter") : uiText("Kalender öffnen"));
-  if (focus) {
-    window.scrollTo({top:0, behavior:"instant"});
-    $("welcome-title").focus({preventScroll:true});
-  }
-}
-function prepareWelcome(target, phase) {
-  setLandingView("welcome");
-  fillPlaces();
-  const params = new URL(location.href).searchParams;
-  const linkedAge = Number(params.get("age")), linkedPlace = directory.get(Number(params.get("bfs")));
-  let draft;
-  try {
-    const data = JSON.parse(sessionStorage.getItem(welcomeDraftKey));
-    if (data?.intent === welcomeIntent()) draft = data;
-  } catch { /* No draft for this link. */ }
-  welcomePlaceEdited = draft?.placeEdited === true;
-  const validTarget = hash => hash === "#kalender" || hash === "#main" || stageTarget(hash);
-  welcomeReturnHash = target || (validTarget(draft?.target) ? draft.target : "") ||
-    (requestedTarget || "#kalender");
-  const row = welcomeAccepted ? directory.get(pick.bfs) : linkedPlace;
-  $("welcome-place").value = draft?.place ?? (row ? placeName(row) : "");
-  $("welcome-age").value = draft?.age ?? (welcomeAccepted ? pick.age : validAge(linkedAge) ? linkedAge : "");
-  welcomeHasPreset = !welcomeAccepted && Boolean(linkedPlace || validAge(linkedAge));
-  $("welcome-place").setCustomValidity("");
-  $("welcome-age").setCustomValidity("");
-  setWelcomePhase(phase || history.state?.welcomeStep || draft?.phase || "age");
+  if (calendarShowing) document.title = editionBrand + " | " + uiText("Adventskalender");
 }
 function stopLessonActivity() {
   closeJourneyDialogs();
@@ -106,40 +44,6 @@ function stopLessonActivity() {
   window.speechSynthesis?.cancel();
   pendingState?.abort();
   ++revision;
-}
-function visitWelcome() {
-  ++opening;
-  if (!welcomeShowing || calendarShowing) {
-    const target = calendarShowing ? "#kalender" : (location.hash === "#main" || stageTarget(location.hash) ? location.hash : "#" + currentStage());
-    if (!calendarShowing) stopLessonActivity();
-    writeLocation(true, "#willkommen");
-    prepareWelcome(target, "age");
-    saveWelcomeDraft();
-  }
-  window.scrollTo({top: 0, behavior: "instant"});
-  $("welcome-title").focus({preventScroll: true});
-}
-function startWelcome(event) {
-  event.preventDefault();
-  if (welcomePhase === "age") {
-    const field = $("welcome-age");
-    if (!validAge(Number(field.value))) {
-      field.setCustomValidity(uiText("Wähle ein Alter oder «Erwachsen»."));
-      field.focus(); field.reportValidity();
-      return;
-    }
-    try { history.pushState({...history.state, welcomeStep:"place"}, ""); } catch {}
-    setWelcomePhase("place", true);
-    saveWelcomeDraft();
-    return;
-  }
-  const profile = readProfile($("welcome-place"), $("welcome-age"));
-  if (!profile) return;
-  Object.assign(pick, profile);
-  welcomeAccepted = true;
-  try { sessionStorage.removeItem(welcomeDraftKey); } catch {}
-  save();
-  showCalendar(true);
 }
 function renderJourney() {
   const stage = currentStage();
@@ -191,9 +95,6 @@ function renderJourney() {
 }
 function renderNavigation(dossier, folio) {
   text("nav-case", uiText(`Dossier ${folio} · ${doorTitle(dossier)}`));
-  const next = canOpenDoor(pick.dossier + 1) ? corpus.dossiers[pick.dossier + 1] : null;
-  $("end-next").hidden = !next;
-  text("end-next-name", next?.short ?? "");
   document.title = uiText(`${dossier.short} | GERECHT? Schweizer Demokratielabor`);
   renderJourney();
 }
@@ -209,13 +110,13 @@ function writeLocation(push = false, hash) {
     if (editionLanguage !== "de") address.searchParams.set("lang", editionLanguage);
     // Retain an explicitly shared profile until the pupil chooses a different one.
     for (const key of ["age", "bfs"])
-      if (welcomeAccepted && address.searchParams.has(key) && Number(address.searchParams.get(key)) !== pick[key])
+      if (address.searchParams.has(key) && (Number(address.searchParams.get(key)) !== pick[key] || (key === "bfs" && !placeChosen)))
         address.searchParams.delete(key);
   }
   if (hash !== undefined) address.hash = hash;
   else if (push || (address.hash !== "#main" && (address.hash || stage !== "fall") && stageTarget(address.hash)?.panel.id !== stage))
     address.hash = stage;
-  const state = { ...history.state, routeSession, calendarTarget:requestedDoor, calendarStage:requestedTarget, welcomeStep:null, gerecht: { ...pick, stage } };
+  const state = { ...history.state, routeSession, pendingLabRoute, calendarTarget:requestedDoor, calendarStage:requestedTarget, gerecht: { ...pick, stage, placeChosen } };
   const method = push ? "pushState" : "replaceState";
   try {
     history[method](state, "", address.href);
@@ -251,7 +152,7 @@ function closeJourneyDialogs() {
 }
 function navigateTo(hash) {
   const route = stageTarget(hash);
-  if (!route || welcomeShowing || !canOpenDoor(pick.dossier)) return;
+  if (!route || welcomeShowing || !canUseLabCase(pick.dossier)) return;
   closeJourneyDialogs();
   if (currentStage() !== route.panel.id) {
     stopDictation();
@@ -263,52 +164,47 @@ function navigateTo(hash) {
   if (location.hash !== hash) writeLocation(true, hash);
   focusStage(route.target);
 }
-function selectCase(index) { return openDoor(index); }
 function restoreJourney() {
-  ++opening;
-  const hash = location.hash, previous = history.state?.gerecht;
-  const route = stageTarget(hash);
-  if (!welcomeAccepted || hash === "#willkommen") {
-    if (!welcomeShowing) stopLessonActivity();
+  const hash = location.hash;
+  if (stageTarget(hash) && labAvailable()) {
     captureDoorIntent();
-    prepareWelcome(undefined, history.state?.welcomeStep || "age");
-    return;
-  }
-  const trusted = history.state?.routeSession === routeSession && previous && route &&
-    directory.has(previous.bfs) && validAge(previous.age) && canOpenDoor(previous.dossier);
-  if (!trusted) {
-    if (!welcomeShowing) stopLessonActivity();
+    const record = history.state?.gerecht;
+    const index = history.state?.routeSession === routeSession && record ? record.dossier : requestedDoor ?? pick.dossier;
+    openLabCase(index, true, hash);
+  } else {
     captureDoorIntent();
-    showCalendar(true);
-    return;
+    const index = linkedDoor(hash);
+    if (index !== null && canOpenDoor(index)) openDoor(index, true, hash);
+    else { stopLessonActivity(); showCalendar(true); }
   }
-  Object.assign(pick, {age:previous.age, bfs:previous.bfs});
-  openDoor(previous.dossier, true, hash);
 }
 function setupNavigation() {
+  const original = location.hash;
   captureDoorIntent();
+  const index = requestedDoor;
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
-  if (welcomeAccepted && location.hash !== "#willkommen") showCalendar();
-  else prepareWelcome();
-  $("calendar-lab").onclick = () => { buildLibrary(); $("library").showModal(); };
+  setLandingView("calendar");
+  renderCalendar();
+  calendarReady.then(() => {
+    if (location.hash !== original || !calendarShowing) return;
+    if (stageTarget(original) && labAvailable()) openLabCase(index ?? pick.dossier, true, original);
+    else if (linkedDoor(original) !== null && canOpenDoor(index)) openDoor(index, true, original);
+    else showCalendar();
+  });
+  $("calendar-lab").onclick = openFullLab;
+  $("lab-age").onchange = () => {
+    const value = Number($("lab-age").value);
+    if (!validAge(value) || !labAvailable()) return;
+    pick.age = value;
+    save();
+    buildLibrary();
+    if (!welcomeShowing) change(false);
+  };
   $("calendar-retry").onclick = async () => {
     await refreshCalendarPolicy();
     if (doorLoadError && canOpenDoor(requestedDoor)) openDoor(requestedDoor);
   };
-  $("calendar-resume").onclick = () => openDoor(pick.dossier);
-  $("calendar-profile").onclick = visitWelcome;
-  $("welcome-previous").onclick = () => {
-    if (history.state?.welcomeStep === "place") history.back();
-    else { setWelcomePhase("age", true); saveWelcomeDraft(); }
-  };
-  document.addEventListener("visibilitychange", () => {
-    if (calendarShowing && !document.hidden) renderCalendar();
-  });
-  $("welcome-form").addEventListener("input", event => {
-    if (event.target.id === "welcome-place") welcomePlaceEdited = true;
-    saveWelcomeDraft();
-  });
-  $("welcome-form").addEventListener("submit", startWelcome);
+  $("calendar-resume").onclick = () => openDoor(lastDoor);
   const mast = document.querySelector(".mast");
   const resize = () => document.documentElement.style.setProperty("--mast-height", Math.ceil(mast.getBoundingClientRect().height) + "px");
   resize();
@@ -330,8 +226,8 @@ function setupNavigation() {
     if (link.hash === "#kalender") { event.preventDefault(); visitCalendar(); return; }
     const door = linkedDoor(link.hash);
     if (door !== null) { event.preventDefault(); openDoor(door); return; }
-    if (link.hash === "#willkommen") { event.preventDefault(); visitWelcome(); return; }
-    if (link.hash === "#main") { event.preventDefault(); if (!welcomeShowing && canOpenDoor(pick.dossier)) focusStage(); return; }
+    if (link.hash === "#door-visit-title" && doorShowing) { event.preventDefault(); $(shortDoorHeadings[doorStep]).focus(); return; }
+    if (link.hash === "#main") { event.preventDefault(); if (!welcomeShowing && canUseLabCase(pick.dossier)) focusStage(); return; }
     if (!stageTarget(link.hash)) return;
     event.preventDefault();
     navigateTo(link.hash);
@@ -342,24 +238,10 @@ function setupNavigation() {
       $("nav-open").focus({preventScroll: true});
       $(button.dataset.navTool).click();
     };
-  $("end-library").onclick = () => $("library-open").click();
-  $("end-next").onclick = () => selectCase(pick.dossier + 1, true);
+  $("end-library").onclick = openLibrary;
   window.addEventListener("popstate", restoreJourney);
-  window.addEventListener("hashchange", () => {
-    if (welcomeShowing) return; // popstate already handled the pending destination.
-    if (stageTarget(location.hash)?.panel.id !== currentStage() || !history.state?.gerecht)
-      restoreJourney();
-  });
   window.addEventListener("pageshow", event => {
-    if (welcomeShowing) {
-      if (event.persisted && !welcomeAccepted) {
-        try {
-          if (JSON.parse(sessionStorage.getItem(SESSION))?.welcomeAccepted) { location.reload(); return; }
-        } catch {}
-      }
-      window.scrollTo({top: 0, behavior: "instant"});
-      return;
-    }
+    if (welcomeShowing) return;
     const linked = stageTarget(location.hash);
     const openingStage = currentStage();
     requestAnimationFrame(() => {

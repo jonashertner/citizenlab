@@ -1,0 +1,31 @@
+@media screen {
+  #cover-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+  }
+  #cover-actions .journey-controls { width: auto; }
+  .share-day {
+    min-height: 44px;
+    padding: 5px 2px;
+    background: none;
+    border: 0;
+    color: var(--pine);
+    font: 600 .88rem/1.4 var(--sans);
+    text-decoration: underline;
+    text-underline-offset: .22em;
+  }
+  #share-panel { width: min(30rem, calc(100% - 2rem)); }
+  #share-panel label { display: block; margin-bottom: .4rem; }
+  .share-fields {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: .55rem;
+  }
+  .share-fields input { flex: 1 1 12rem; width: 100%; min-width: 0; }
+  .share-fields .action { margin: 0; min-height: 44px; }
+  #share-status { margin: .8rem 0 0; min-height: 1.4em; font: 550 .88rem/1.4 var(--sans); }
+}
+@media print { .share-day, #share-panel { display: none !important; } }

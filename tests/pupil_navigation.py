@@ -15,23 +15,51 @@ def classroom_page(context, *, advance_clock=False):
     return page
 
 
-def enter_door(page, door):
-    expect(page.locator('#calendar')).to_be_visible()
-    expect(page.locator('#main')).to_be_hidden()
-    page.locator(f'#calendar-doors a[data-door="{door}"]').click()
+def finish_short_door(page):
+    expect(page.locator('#door-visit')).to_be_visible()
+    for _ in range(2):
+        if page.locator('#door-next').is_visible():
+            page.locator('#door-next').click()
+    if page.locator('#door-complete').is_visible():
+        page.locator('#door-complete').click()
+        expect(page.locator('#door-lab')).to_be_focused()
+    expect(page.locator('#door-lab')).to_be_visible()
+
+
+def open_catalogue(page, door=1):
+    if page.locator('#library').is_visible():
+        return
+    if page.locator('#main').is_visible():
+        page.locator('#brand-link').click()
+    if not page.locator('#door-visit').is_visible():
+        expect(page.locator('#calendar')).to_be_visible()
+        if page.locator('#calendar-lab').is_visible():
+            page.locator('#calendar-lab').click()
+        else:
+            opened = page.locator(f'#calendar-doors a[data-door="{door}"]')
+            (opened if opened.count() else page.locator('#calendar-doors a').first).click()
+            expect(page.locator('#door-visit')).to_be_visible()
+    if page.locator('#door-visit').is_visible():
+        finish_short_door(page)
+        page.locator('#door-lab').click()
+    expect(page.locator('#library')).to_be_visible()
+    expect(page.locator('.case-card')).to_have_count(24)
+
+
+def enter_door(page, door, age=None):
+    """Reach a detailed case via the public door and the optional lab age selector."""
+    page.evaluate('calendarReady')
+    if age is None and page.locator('#main').is_visible() and page.evaluate('pick.dossier') == door - 1:
+        return
+    open_catalogue(page,door)
+    if age is not None:
+        page.locator('#lab-age').select_option(str(age))
+    page.locator('.case-card').nth(door - 1).click()
     expect(page.locator('#main')).to_be_visible()
 
 
-def start_lesson(page, age, municipality='2701', door=1):
-    expect(page.locator('#welcome')).to_be_visible()
-    if page.locator('#welcome-place').is_visible():
-        page.locator('#welcome-previous').click()
-    page.locator('#welcome-age').select_option(str(age))
-    page.locator('#welcome-start').click()
-    page.locator('#welcome-place').fill(municipality)
-    page.locator('#welcome-start').click()
-    enter_door(page, door)
-    expect(page.locator('#welcome')).not_to_be_visible()
+def start_lesson(page, age, door=1):
+    enter_door(page,door,age)
 
 
 def open_stage(page, stage):
@@ -50,8 +78,9 @@ def open_tool(page, tool):
 
 
 def choose_case(page, index):
-    open_tool(page, 'library-open')
-    page.locator('.case-card').nth(index).click()
+    if not page.locator('#calendar').is_visible():
+        page.locator('#brand-link').click()
+    enter_door(page,index+1)
 
 
 def switch_language(page, language):
@@ -61,5 +90,7 @@ def switch_language(page, language):
         page.locator('#nav-open').click()
         chooser = page.locator('#menu-language')
     chooser.select_option(language)
+    edition_tag = 'en' if language == 'en' else language + '-CH'
+    expect(page.locator('html')).to_have_attribute('lang', edition_tag)
     if door is not None:
         enter_door(page, door)

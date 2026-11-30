@@ -86,6 +86,11 @@
           "name": "Alla finestra aperta",
           "body": "Metti a letto un bambino. Anche durante partite brevi senti il pallone ogni volta che colpisce il tabellone.",
           "question": "Che cosa dovrebbe cambiare perché tu possa lasciare la finestra aperta?"
+        },
+        {
+          "name": "Con la chiave del cancello",
+          "body": "La sera chiudi tu il cancello del campetto. Un gruppo sta arrivando adesso, un altro gioca già da tanto.",
+          "question": "Quando diresti ai bambini l’orario di chiusura, così possono organizzare la loro partita?"
         }
       ],
       "prompts": [
@@ -175,10 +180,10 @@
         }
       },
       "thought": {
-        "shared": "All’orario di chiusura che hai scelto, sei bambini giocano sul piazzale della scuola. Il rumore, i compagni di gioco e il vicinato restano uguali.",
-        "a": "A dieci minuti a piedi c’è un secondo campo pubblico libero.",
-        "b": "Il secondo campo è chiuso per lavori.",
-        "question": "Terresti lo stesso orario di chiusura se i bambini non avessero un altro campo dove giocare? Per quale motivo?"
+        "shared": "La sera i bambini giocano a palla nel cortile della scuola. Qualcuno che abita lì vicino vuole dormire.",
+        "a": "A dieci minuti a piedi c’è un altro campo dove i bambini possono continuare a giocare.",
+        "b": "L’altro campo è chiuso per lavori. Oggi i bambini possono giocare solo nel cortile della scuola.",
+        "question": "A che ora faresti finire la partita nei due casi? Perché?"
       },
       "research": [
         {
@@ -224,6 +229,11 @@
           "name": "Per la prima volta alle urne",
           "body": "Voti per la prima volta. Apprezzi un limite d’età chiaro e noti quanto le persone si preparino in modi diversi.",
           "question": "Come puoi capire se un limite d’età è equo?"
+        },
+        {
+          "name": "Al tavolo con l’elenco",
+          "body": "Al seggio mostri alle persone dove possono votare. Arrivano insieme due ragazzi che hanno un giorno di differenza d’età.",
+          "question": "Come spieghi a tutti e due come fai a sapere chi può votare questa domenica?"
         }
       ],
       "prompts": [
@@ -318,10 +328,10 @@
         }
       },
       "thought": {
-        "shared": "Una ragazza svizzera di 16 anni vorrebbe partecipare a una votazione federale. Decidi se, secondo la tua regola, avrebbe diritto di voto.",
-        "a": "La decisione varrebbe per un anno.",
-        "b": "La stessa decisione varrebbe per trent’anni.",
-        "question": "Cambieresti il limite d’età se la decisione valesse per trent’anni? Per quale motivo?"
+        "shared": "Una ragazza di 16 anni vuole votare in una votazione federale svizzera.",
+        "a": "Si vota su una regola che dovrebbe valere per un anno.",
+        "b": "La stessa regola dovrebbe valere per trent’anni.",
+        "question": "Per te conta quanto tempo durerà la regola? La ragazza dovrebbe poter votare?"
       },
       "research": [
         {
@@ -352,9 +362,9 @@
       "slider_label": "Quanto faresti pagare ogni 100 franchi di stipendio mensile? Il 5 % vuol dire 5 franchi su 100. Se preferisci che entrambi paghino la stessa somma in franchi, spiega perché nella tua risposta scritta.",
       "stories": [
         "Due adulti hanno rovinato apposta una bici ciascuno. Le bici erano di altre persone. Il tribunale giudica ugualmente grave la loro colpa. Per punire questo reato li condanna a pagare del denaro allo Stato. Si chiama pena pecuniaria. Ogni mese uno guadagna quattro volte lo stipendio dell’altro. Nel gioco, quanto faresti pagare a ciascuno su ogni 100 franchi di stipendio?",
-        "Due adulti hanno danneggiato di proposito due biciclette altrui, una ciascuno. In entrambi i casi il danno è grave e intenzionale. Il tribunale li condanna a una pena pecuniaria per danneggiamento. La loro colpa è uguale. Uno guadagna 2 000 franchi al mese, l’altro 8 000. Nella simulazione, quale parte dello stipendio mensile dovrebbe pagare ciascuno?",
-        "Due adulti hanno danneggiato di proposito due biciclette altrui, una ciascuno. In entrambi i casi il danno è grave e intenzionale. Il tribunale li condanna a una pena pecuniaria per danneggiamento. La colpa è ugualmente grave. Uno guadagna 2 000 franchi al mese, l’altro 8 000. Pagare la stessa somma costerebbe al primo una quota maggiore dello stipendio. Nel modello, quale parte dello stipendio mensile sceglieresti come pena?",
-        "Due adulti hanno danneggiato intenzionalmente due biciclette altrui, una ciascuno. In entrambi i casi il danno è grave e intenzionale. Il tribunale li condanna per danneggiamento a pene pecuniarie. Giudica ugualmente grave la loro colpa e fissa lo stesso numero di aliquote giornaliere. Uno guadagna 2 000 franchi al mese, l’altro 8 000. Nel modello, quale quota dello stipendio mensile sceglieresti per l’intera pena? A quali condizioni la stessa quota peserebbe davvero allo stesso modo su entrambi?"
+        "Due adulti hanno danneggiato di proposito due biciclette altrui, una ciascuno. Entrambi volevano causare un danno grave. Ora tutte e due le bici sono gravemente danneggiate. Il tribunale li condanna a una pena pecuniaria per danneggiamento. La loro colpa è uguale. Uno guadagna 2 000 franchi al mese, l’altro 8 000. Nella simulazione, quale parte dello stipendio mensile dovrebbe pagare ciascuno?",
+        "Due adulti hanno danneggiato di proposito due biciclette altrui, una ciascuno. Entrambi volevano causare un danno grave. Ora tutte e due le bici sono gravemente danneggiate. Il tribunale li condanna a una pena pecuniaria per danneggiamento. La colpa è ugualmente grave. Uno guadagna 2 000 franchi al mese, l’altro 8 000. Pagare la stessa somma costerebbe al primo una quota maggiore dello stipendio. Nel modello, quale parte dello stipendio mensile sceglieresti come pena?",
+        "Due adulti hanno danneggiato di proposito due biciclette altrui, una ciascuno. Entrambi volevano causare un danno grave. Ora tutte e due le bici sono gravemente danneggiate. Il tribunale li condanna per danneggiamento a pene pecuniarie. Giudica ugualmente grave la loro colpa e fissa lo stesso numero di aliquote giornaliere. Uno guadagna 2 000 franchi al mese, l’altro 8 000. Nel modello, quale quota dello stipendio mensile sceglieresti per l’intera pena? A quali condizioni la stessa quota peserebbe davvero allo stesso modo su entrambi?"
       ],
       "roles": [
         {
@@ -366,6 +376,11 @@
           "name": "Con un budget più ampio",
           "body": "Guadagni quattro volte più dell’altra persona e sostieni dei familiari.",
           "question": "Quali spese dovrebbe conoscere qualcuno prima di giudicare la tua situazione?"
+        },
+        {
+          "name": "Con la bici rotta",
+          "body": "Qualcuno ti ha danneggiato la bici. I soldi della pena pecuniaria vanno allo Stato. La tua bici deve ancora essere riparata.",
+          "question": "Quando le due pene sono decise, cosa vorresti sapere sulla riparazione?"
         }
       ],
       "prompts": [
@@ -461,10 +476,10 @@
         }
       },
       "thought": {
-        "shared": "In entrambe le situazioni la persona ha danneggiato apposta la stessa bici. La gravità della colpa e lo stipendio mensile rimangono uguali. Tu valuti l’importo della pena.",
-        "a": "Dopo aver pagato l’affitto, la persona deve ancora coprire le proprie spese.",
-        "b": "Dopo aver pagato l’affitto, la persona deve ancora coprire le proprie spese e quelle di un bambino.",
-        "question": "Pagare la stessa somma pesa allo stesso modo nelle due storie? Che cosa cambia per la tua regola?"
+        "shared": "Una persona ha danneggiato apposta la bici di qualcun altro. Il tribunale la condanna a pagare una pena in denaro. Lo stipendio e l’affitto sono uguali nei due casi.",
+        "a": "La persona vive da sola e paga solo le proprie spese.",
+        "b": "La persona deve mantenere anche un figlio.",
+        "question": "Il tribunale dovrebbe far pagare la stessa somma nei due casi? Perché?"
       },
       "research": [
         {
@@ -514,6 +529,11 @@
           "name": "Alla bancarella",
           "body": "Hai scaricato la verdura di buon mattino. Una manifestazione porta gente sulla piazza e può rendere più difficile l’accesso alla tua bancarella.",
           "question": "Dove bisognerebbe lasciare libero un passaggio perché i clienti possano raggiungere la tua bancarella durante la manifestazione?"
+        },
+        {
+          "name": "Con il passeggino",
+          "body": "Vuoi comprare la verdura e guardare i cartelli sulla strada per la scuola. Con il passeggino passi a fatica da un varco stretto.",
+          "question": "Dove ti serve un passaggio libero per poter fare tutte e due le cose?"
         }
       ],
       "prompts": [
@@ -602,10 +622,10 @@
         }
       },
       "thought": {
-        "shared": "Un gruppo vuole manifestare pacificamente sabato in piazza del mercato. Nelle due situazioni il numero dei partecipanti e la durata richiesta sono uguali.",
-        "a": "Le bancarelle possono spostarsi sulla piazza vicina, frequentata altrettanto.",
-        "b": "La piazza vicina è chiusa per un cantiere.",
-        "question": "Se le bancarelle non possono spostarsi, lasceresti manifestare il gruppo per lo stesso tempo? Spiega perché."
+        "shared": "Un gruppo vuole manifestare sabato nella piazza del mercato. Quel giorno in piazza c’è anche il mercato.",
+        "a": "Le bancarelle possono spostarsi nella piazza accanto. Ci vanno altrettante persone a fare la spesa.",
+        "b": "La piazza accanto è chiusa per lavori. Le bancarelle non possono trasferirsi lì.",
+        "question": "Quanto tempo daresti al gruppo nella piazza del mercato? Che cosa cambierebbe per chi lavora al mercato?"
       },
       "research": [
         {
@@ -653,9 +673,14 @@
           "question": "Che cosa chiederesti alla società sportiva prima di dirle dove può mostrare la foto?"
         },
         {
-          "name": "Al giornalino della società",
-          "body": "Vuoi mostrare ai soci e alle famiglie che cosa ha ottenuto la squadra. Una persona non vuole comparire nella foto.",
-          "question": "Come racconti il torneo se qualcuno si oppone alla pubblicazione?"
+          "name": "Per il giornalino della società sportiva",
+          "body": "Scrivi del torneo per il giornalino della società sportiva. Lea è nella foto di squadra. Ti dice: «Non voglio che la mia foto esca sul giornalino».",
+          "question": "Che cosa potresti raccontare o mostrare alle famiglie sul torneo senza usare una foto di Lea?"
+        },
+        {
+          "name": "Dietro la macchina fotografica",
+          "body": "Fai le foto del torneo. Alcuni vogliono una foto per la famiglia, altri solo per la squadra.",
+          "question": "Cosa chiedi ai bambini prima di fare una foto per le famiglie?"
         }
       ],
       "prompts": [
@@ -744,10 +769,10 @@
         }
       },
       "thought": {
-        "shared": "Tutte le persone nella foto dicono sì alla foto nella chat chiusa della squadra. L’allenatrice vuole mostrare proprio questa foto sul sito web della società.",
-        "a": "Tutti sono d’accordo anche con la pubblicazione su questo sito web.",
-        "b": "Una persona è d’accordo solo con la chat della squadra.",
-        "question": "Quanto peso ha un solo no, quando tutta la società vorrebbe mostrare la foto?"
+        "shared": "L’allenatrice vorrebbe mettere la foto di squadra sul sito della società sportiva. Per ora la foto si vede solo nella chat privata della squadra.",
+        "a": "Tutte le persone nella foto hanno detto di sì anche al sito.",
+        "b": "Una persona ha detto di sì solo alla chat della squadra.",
+        "question": "Che cosa consiglieresti all’allenatrice nei due casi?"
       },
       "research": [
         {
@@ -761,7 +786,7 @@
           "first_step": "Cercate «Recht am eigenen Bild» (diritto alla propria immagine). Chi voleva mostrare una foto e chi si vedeva nella foto?"
         }
       ],
-      "law_simple": "Spiega a ogni persona nella foto dove la società sportiva vuole mostrarla, a chi e per quale motivo. Si può dire sì alla chat della squadra e no al sito. Se un bambino non è ancora in grado di capire le conseguenze di questo uso, devono decidere per lui gli adulti che lo rappresentano.",
+      "law_simple": "La società sportiva spiega ai bambini chi vedrà la foto. Un bambino può dire di sì alla chat di squadra e di no al sito. Se capisce le conseguenze, la sua decisione conta. Secondo l’Incaricato federale della protezione dei dati, prima di pubblicare la foto la società deve ottenere anche il consenso dei genitori o di chi rappresenta legalmente il bambino.",
       "edge_questions": [
         "Che cosa cambia per la squadra se qualcuno inoltra la foto fuori dalla cerchia prevista?",
         "Quale possibilità resta a un bambino che non vuole essere riconoscibile in questa cerchia?"
@@ -801,6 +826,11 @@
           "name": "Verso la terapia",
           "body": "Vai all’ospedale ogni settimana. La fermata accessibile più vicina è più lontana di quanto tu riesca a camminare con il deambulatore.",
           "question": "Come arrivi al tuo appuntamento finché i lavori non sono finiti?"
+        },
+        {
+          "name": "A casa nel quartiere",
+          "body": "La fermata vicino a casa tua ha un gradino alto. La fermata senza gradino più vicina è lontana, e quella strada la fai ogni giorno.",
+          "question": "Cosa dovrebbe sapere la squadra dei lavori sul tuo tragitto, prima di scegliere la prima fermata da sistemare?"
         }
       ],
       "prompts": [
@@ -884,10 +914,10 @@
         }
       },
       "thought": {
-        "shared": "Immagina che alla fermata dell’ospedale i lavori debbano ancora iniziare. Nelle due situazioni ci sono altrettanti passeggeri e i lavori cominciano alla stessa data.",
-        "a": "Fino ai lavori, all’ospedale c’è un bus sostitutivo affidabile senza prenotazione.",
-        "b": "Lo stesso bus sostitutivo deve essere prenotato un giorno prima.",
-        "question": "Se devi prenotare il giorno prima, quale viaggio potresti ancora fare? Quale diventerebbe difficile?"
+        "shared": "Alla fermata dell’ospedale chi usa una sedia a rotelle non riesce ancora a salire sull’autobus. Fino ai lavori c’è un autobus sostitutivo.",
+        "a": "Chi ne ha bisogno può prenderlo senza prenotare.",
+        "b": "Per prenderlo bisogna prenotare il giorno prima.",
+        "question": "Che cosa succede se una persona scopre solo oggi di dover andare in ospedale?"
       },
       "research": [
         {
@@ -931,8 +961,13 @@
         },
         {
           "name": "Al bancone",
-          "body": "Organizzi i turni e noti che la persona più giovane, nel tardo pomeriggio, fa più fatica a concentrarsi.",
-          "question": "Come puoi cambiare il piano senza tagliare fuori Noa dal prossimo turno?"
+          "body": "Organizzi il lavoro nel negozio di frutta. Noa ha 14 anni. Nel tardo pomeriggio per Noa diventa difficile concentrarsi.",
+          "question": "Che orario proporresti a Noa per il giorno dopo?"
+        },
+        {
+          "name": "Appuntamento dopo il lavoro",
+          "body": "Vuoi andare al lago con Noa dopo il lavoro. Sai che Noa mette via i soldi per una bici.",
+          "question": "Come potresti metterti d’accordo con Noa, se ogni giorno finisce di lavorare a un’ora diversa?"
         }
       ],
       "prompts": [
@@ -1015,10 +1050,10 @@
         }
       },
       "thought": {
-        "shared": "Noa ha 14 anni e lavora dal fruttivendolo durante le vacanze. Nelle due storie il negozio propone lo stesso compito, lo stesso numero di ore e la stessa paga oraria.",
-        "a": "Noa mette da parte il salario per comprarsi una bici.",
-        "b": "La famiglia di Noa ha bisogno del salario per la prossima spesa alimentare.",
-        "question": "Se la famiglia di Noa avesse bisogno di quei soldi, proporresti un altro orario entro i limiti permessi? Per chi cambierebbe qualcosa con la tua scelta?"
+        "shared": "Noa ha 14 anni e durante le vacanze lavora in un negozio di frutta. Nei due casi fa lo stesso lavoro e riceve la stessa paga.",
+        "a": "Noa mette da parte i soldi per una bici.",
+        "b": "Alla famiglia di Noa servono i soldi per fare la spesa.",
+        "question": "Noa dovrebbe poter lavorare lo stesso numero di ore nei due casi? Perché?"
       },
       "research": [
         {
@@ -1065,13 +1100,18 @@
       "roles": [
         {
           "name": "Con la lettera di decisione",
-          "body": "Leggi la lettera per capire perché il Comune ha detto di no. Poi deciderai se chiedere che la decisione venga riesaminata. In paese alcune persone conoscono già la tua storia.",
-          "question": "Quale dettaglio deve davvero comparire solo nella tua lettera?"
+          "body": "Il Comune ha respinto la tua domanda di diventare svizzera o svizzero. Ti ha scritto una lettera per spiegarti perché. Alcune persone in paese conoscono la tua storia.",
+          "question": "Come può il Comune spiegare la decisione al paese senza far capire che si tratta di te?"
         },
         {
-          "name": "Prima della propria domanda",
-          "body": "Vorresti diventare svizzero o svizzera anche tu. Vuoi capire di che cosa tiene conto il Comune quando una persona glielo chiede.",
-          "question": "Che cosa vorresti sapere per preparare la tua domanda? Di quali dettagli sull’altra persona potresti fare a meno?"
+          "name": "Vorresti diventare svizzera o svizzero",
+          "body": "Stai pensando di presentare una domanda. Vorresti sapere di che cosa tiene conto il Comune quando decide.",
+          "question": "Come potrebbe spiegarti le sue regole senza raccontare la vita di un’altra persona?"
+        },
+        {
+          "name": "In cancelleria comunale",
+          "body": "Spieghi al paese come decide il Comune. Un esempio senza nomi parla di un mestiere che in paese fa una persona sola.",
+          "question": "Come potresti cambiare l’esempio, in modo che spieghi la decisione e nessuno riconosca la persona?"
         }
       ],
       "prompts": [
@@ -1159,10 +1199,10 @@
         }
       },
       "thought": {
-        "shared": "La persona ha già ricevuto una lettera che spiega il rifiuto. Il Comune vorrebbe raccontare il caso agli abitanti senza fare il suo nome.",
-        "a": "In un Comune grande, la breve descrizione potrebbe corrispondere a venti persone.",
-        "b": "In un piccolo paese, la stessa descrizione corrisponde a una sola persona.",
-        "question": "In quale situazione si potrebbe indovinare il nome della persona? Come potrebbe il Comune spiegare il modo in cui decide proteggendo la vita privata delle persone?"
+        "shared": "Il comune ha deciso se concedere la cittadinanza a una persona. Vuole spiegare la decisione agli abitanti senza scrivere il nome della persona.",
+        "a": "In paese ci sono venti persone che corrispondono alla descrizione.",
+        "b": "In paese solo una persona corrisponde alla stessa descrizione.",
+        "question": "Che cosa potrebbe spiegare il comune senza far capire di chi si tratta?"
       },
       "research": [
         {
@@ -1211,6 +1251,11 @@
           "name": "Nella centrale",
           "body": "Pianifichi la produzione di corrente per la valle. L’acqua che alla presa resta nel ruscello non passa da questa turbina.",
           "question": "Se lasciassi più acqua nel ruscello, che cosa accadrebbe alla quantità di elettricità che questa turbina potrebbe produrre?"
+        },
+        {
+          "name": "Con l’asta di misura",
+          "body": "Misuri il ruscello sempre nello stesso punto, anche nei giorni d’estate secchi. Oggi arriva più acqua che in certi altri giorni.",
+          "question": "Quali misurazioni porteresti, quando discutete insieme una regola che deve valere per più anni?"
         }
       ],
       "prompts": [
@@ -1303,10 +1348,10 @@
         }
       },
       "thought": {
-        "shared": "Nelle due storie arriva la stessa quantità d’acqua e la valle ha bisogno della stessa quantità di elettricità. Tu decidi quanta acqua lasciare nel ruscello.",
-        "a": "Più a valle del punto in cui l’acqua viene deviata verso la turbina, sul fondo del ruscello c’è della ghiaia. Oggi in quella ghiaia non ci sono uova di pesce.",
-        "b": "Oggi in quella stessa ghiaia ci sono uova di pesce.",
-        "question": "Che cosa cambieresti nella tua proposta? Che cosa vorresti osservare nel corso di un anno?"
+        "shared": "Una centrale preleva acqua da un torrente. Dovete decidere quanta acqua lasciare nel torrente.",
+        "a": "Nella ghiaia poco più a valle non ci sono uova di pesce.",
+        "b": "Nello stesso punto ci sono uova di pesce nella ghiaia.",
+        "question": "Che cosa vorresti sapere sulle uova prima di decidere?"
       },
       "research": [
         {
@@ -1344,13 +1389,18 @@
       "roles": [
         {
           "name": "Sulla panchina rovente",
-          "body": "D’estate dopo la scuola ti incontri con gli amici all’aperto. In piazza c’è poca ombra. Per sedervi ai tavolini di un bar dovreste comprare qualcosa.",
-          "question": "Con la somma che hai previsto per il posto all’ombra, che cosa cambierebbe per te e per i tuoi amici?"
+          "body": "D’estate, dopo la scuola, ti ritrovi in piazza con gli amici. C’è poca ombra. Per sedervi al bar dovreste comprare qualcosa.",
+          "question": "Che cosa cambierebbe per voi se il quartiere pagasse per creare un posto all’ombra?"
         },
         {
           "name": "Al banco da lavoro",
           "body": "Nel quartiere aiuti a rimettere in funzione apparecchi guasti. Per un laboratorio aperto vi servono attrezzi e un locale a un prezzo accessibile.",
           "question": "Con i soldi che restano per il laboratorio, quali riparazioni potreste offrire nel quartiere?"
+        },
+        {
+          "name": "Alla cassa del quartiere",
+          "body": "Fai gli acquisti per tutti e due i gruppi. Non sai ancora quanto costano il tendone per fare ombra e gli attrezzi.",
+          "question": "Quali prezzi vuoi scoprire prima di promettere soldi ai due gruppi?"
         }
       ],
       "prompts": [
@@ -1430,10 +1480,10 @@
         }
       },
       "thought": {
-        "shared": "Nelle due storie il posto all’ombra riceve esattamente lo stesso numero di voti. Il quartiere ha a disposizione 20 000 franchi in entrambi i casi.",
-        "a": "Le persone anziane che vivono nella casa per anziani del quartiere hanno potuto votare.",
-        "b": "Per errore le persone della stessa casa per anziani non hanno ricevuto la scheda di voto.",
-        "question": "Daresti lo stesso peso al risultato se una parte del quartiere non avesse potuto votare? A chi dovrebbe spiegare la sua decisione il Comune?"
+        "shared": "Il quartiere vota su come dividere 20 000 franchi tra due progetti. Il conteggio dei voti dà lo stesso risultato nei due casi.",
+        "a": "Anche le persone che abitano nella casa per anziani hanno potuto votare.",
+        "b": "Per un errore, le persone che abitano nella casa per anziani non hanno ricevuto la scheda di voto.",
+        "question": "Il risultato dovrebbe valere in entrambi i casi? Che cosa diresti alle persone della casa per anziani?"
       },
       "research": [
         {
@@ -1479,6 +1529,11 @@
           "name": "Alla stazione di misurazione",
           "body": "Confronti campioni d’acqua per il servizio specializzato. Conosci il luogo e l’ora della prima misurazione. Per dare una spiegazione ti mancano altre osservazioni.",
           "question": "Che cosa puoi già dire oggi e quale affermazione richiede più prove?"
+        },
+        {
+          "name": "Più a monte lungo il ruscello",
+          "body": "Abiti a monte del punto di misura. Puoi andare a guardare l’acqua al tuo ponte alla stessa ora.",
+          "question": "Cosa dovresti aggiungere a quello che hai visto, perché gli esperti possano confrontare i due punti?"
         }
       ],
       "prompts": [
@@ -1569,10 +1624,10 @@
         }
       },
       "thought": {
-        "shared": "Vicino al ponte si misura quanto è torbida l’acqua. L’unità si chiama NTU. Più alto è il numero, meno si vede attraverso l’acqua. Dopo la stessa pioggia al ponte si misurano 30 NTU in entrambe le storie. Nello stesso momento si misura l’acqua anche più in alto lungo il ruscello. I valori sono inventati per l’esercizio.",
-        "a": "Più in alto, prima che l’acqua arrivi al ponte, si misurano anche lì 30 NTU.",
-        "b": "Nello stesso punto più in alto lungo il ruscello si misurano solo 5 NTU.",
-        "question": "Con 30 NTU al ponte, che cosa diresti agli abitanti nella situazione A? E nella situazione B? Che cosa non puoi ancora sapere da queste due misurazioni?"
+        "shared": "Dopo la pioggia una squadra misura quanto è torbida l’acqua del fiume. Fa due misurazioni nello stesso momento, al ponte e più a monte.",
+        "a": "L’acqua è torbida allo stesso modo nei due punti.",
+        "b": "Al ponte l’acqua è torbida. Più a monte è molto più limpida.",
+        "question": "Che cosa sai grazie alle misurazioni? Che cosa resta da scoprire?"
       },
       "research": [
         {
@@ -1611,13 +1666,18 @@
       "roles": [
         {
           "name": "Con una prova di lavoro",
-          "body": "Hai riparato una ruota con le tue mani e hai allegato una foto. Nel modulo non c’era un campo per questo. Vuoi sapere chi guarda il tuo lavoro.",
-          "question": "Se nessuno ti dice che un programma ha selezionato le candidature, come potresti segnalare che ha trascurato una parte del tuo lavoro?"
+          "body": "Cerchi un posto di apprendistato. Insieme alla candidatura hai mandato la foto di una ruota di bici che hai riparato. Il programma legge solo il modulo e non vede la foto.",
+          "question": "Che cosa diresti della foto all’officina per chiedere che una persona guardi di nuovo la tua candidatura?"
         },
         {
           "name": "Nell’officina per biciclette",
-          "body": "Formi apprendisti e puoi modificare una risposta negativa. Ogni verifica ti richiede tempo. Vuoi vedere anche capacità che nel modulo non compaiono.",
-          "question": "Che cosa dovresti guardare davvero durante una verifica perché possa cambiare qualcosa?"
+          "body": "Formi gli apprendisti nell’officina di biciclette. Il programma propone di respingere una candidatura. Puoi comunque invitare la persona a un colloquio. Ha allegato una foto di una riparazione.",
+          "question": "Che cosa vorresti sapere della riparazione prima di decidere se invitarla?"
+        },
+        {
+          "name": "Al lavoro sul modulo",
+          "body": "Prepari il modulo per il posto di apprendistato. Alla candidatura è allegata la foto di una riparazione. Il programma riesce a leggere solo i campi del modulo.",
+          "question": "Cosa chiederesti nel modulo, perché qualcuno possa descrivere una riparazione fatta da sé?"
         }
       ],
       "prompts": [
@@ -1706,10 +1766,10 @@
         }
       },
       "thought": {
-        "shared": "La formatrice riceve una candidatura. In entrambe le situazioni legge gli stessi documenti prima che venga inviata la risposta. Nota un lavoro ben fatto, allegato alla candidatura, e vorrebbe invitare la persona a un colloquio.",
-        "a": "Può modificare la risposta negativa proposta dal programma.",
-        "b": "Può solo confermare la risposta negativa proposta.",
-        "question": "La formatrice ha letto la candidatura in entrambe le situazioni. In quale delle due può davvero decidere? Che cosa dovrebbe permetterle di fare l’officina dopo aver letto la candidatura?"
+        "shared": "Un computer propone di respingere una candidatura. La formatrice la legge e trova buono l’esempio di lavoro che la persona ha inviato.",
+        "a": "La formatrice può invitare la persona a un colloquio.",
+        "b": "La formatrice può soltanto confermare il rifiuto.",
+        "question": "Chi decide nei due casi se la persona avrà una possibilità?"
       },
       "research": [
         {
@@ -1744,7 +1804,7 @@
       "unit": " caratteristiche",
       "read_aloud": "Qualcuno trova un mazzo di chiavi con un ciondolo colorato. Allo sportello si prepara un avviso per restituire le chiavi. Che cosa scrivi? Chi viene a prenderle dovrà ancora saper descrivere un dettaglio.",
       "stories": [
-        "Sul sentiero pedonale c’era un mazzo di chiavi. Adesso è all’ufficio oggetti smarriti. Quattro cose saltano all’occhio. Tante informazioni sull’avviso aiutano a riconoscerlo. Un dettaglio che manca, la persona giusta potrà dirlo più tardi da sola. Quante delle quattro cose vanno sull’avviso?",
+        "Qualcuno ha trovato un mazzo di chiavi sul sentiero. L’ufficio oggetti smarriti prepara un avviso. Quattro dettagli aiutano a riconoscere il mazzo, per esempio il numero di chiavi e il colore del ciondolo. Chi viene a ritirarlo deve poter descrivere un dettaglio che manca nell’avviso. Quanti dei quattro dettagli scriveresti?",
         "L’ufficio oggetti smarriti conosce quattro dettagli di un mazzo di chiavi. Non indica alcun indirizzo. Più dettagli riporta l’avviso, più è facile riconoscere le proprie chiavi. Quanti dei quattro dettagli pubblicheresti? Che cosa potrebbe ancora chiedere l’ufficio a chi viene a ritirare le chiavi?",
         "Un avviso con poche indicazioni forse raggiunge molte persone che cercano un altro mazzo di chiavi. Troppe indicazioni rendono troppo facile descrivere semplicemente l’oggetto trovato. Scegli, tra quattro caratteristiche, quante metterne nel testo pubblico. Motiva che cosa deve restare per la verifica.",
         "L’ufficio oggetti smarriti prepara un avviso senza nome, indirizzo o foto. Si può scegliere tra quattro caratteristiche ben distinguibili. Come soppeseresti l’informazione in più per chi cerca rispetto alla perdita di elementi di riconoscimento indipendenti?"
@@ -1760,6 +1820,11 @@
           "name": "Allo sportello",
           "body": "Due persone si presentano lo stesso giorno. Entrambe hanno letto l’avviso.",
           "question": "Quale domanda puoi ancora fare, la cui risposta non si trova sull’avviso?"
+        },
+        {
+          "name": "Sul sentiero",
+          "body": "Hai portato il mazzo di chiavi all’ufficio oggetti smarriti e sai esattamente dov’era. Sull’avviso c’è ancora posto per un’indicazione.",
+          "question": "Cosa racconteresti all’ufficio oggetti smarriti sul posto dove l’hai trovato, e cosa di questo dovrebbe finire sul foglietto?"
         }
       ],
       "prompts": [
@@ -1842,10 +1907,10 @@
         "reflection": "Quando le due regole permettono avvisi diversi? Che cos’altro ti aiuterebbe al momento della restituzione?"
       },
       "thought": {
-        "shared": "Lo stesso mazzo di chiavi si trova nello stesso ufficio. L’avviso indica le stesse caratteristiche.",
-        "a": "Si presenta una sola persona.",
-        "b": "Si presentano due persone e conoscono tutte le indicazioni pubblicate.",
-        "question": "Quale domanda in più faresti adesso?"
+        "shared": "Qualcuno ha consegnato un mazzo di chiavi all’ufficio oggetti smarriti. Un avviso descrive le chiavi.",
+        "a": "Una persona si presenta e descrive il mazzo di chiavi proprio come nell’avviso.",
+        "b": "Si presentano due persone. Entrambe sanno ripetere i dettagli dell’avviso.",
+        "question": "Che cosa chiederesti prima di consegnare le chiavi?"
       },
       "research": [
         {
@@ -1872,13 +1937,13 @@
       "title": "Quante ne lasciamo sul cespuglio?",
       "caption": "Un cespuglio con bacche mature, una piccola tazza e il sentiero verso il gruppo successivo.",
       "image_alt": "Una bambina raccoglie bacche in un bicchiere. Sul sentiero nel bosco si avvicinano altre persone.",
-      "slider_label": "Quante delle otto piccole tazze di bacche dovrebbe lasciare almeno il vostro gruppo sul cespuglio?",
+      "slider_label": "Quante tazze si dovrebbero poter riempire come minimo con le bacche che lasciate sul cespuglio?",
       "unit": " tazze",
       "read_aloud": "Sul cespuglio ci sono tante bacche. Il vostro gruppo ne vuole un po' per la merenda. Più tardi passeranno altre persone. Come potete prenderne adesso e lasciarne un po' anche a loro?",
       "stories": [
-        "Immagina che sul cespuglio crescano otto piccole tazze piene di bacche mature. Il vostro gruppo ha voglia di assaggiarne un po'. Più tardi passeranno altri. Quante tazze dovrebbero restare almeno sul cespuglio?",
-        "Durante il gioco il vostro gruppo scopre un cespuglio con otto tazze piene di bacche. Passano di lì anche altri gruppi e degli animali. Scegliete quanto lasciare almeno sul cespuglio. Chi può dire la sua oggi su questa decisione?",
-        "Nel modello i cespugli portano otto tazze di bacche mature. Il primo gruppo stabilisce da sé quanto lasciarne per gli animali e per i gruppi successivi. Che cosa parla a favore di una riserva fissa, anche se non sapete quanti arriveranno dopo di voi?",
+        "Su questo cespuglio ci sono abbastanza bacche mature da riempire otto tazzine. Il vostro gruppo vorrebbe mangiarne un po’. Più tardi passeranno altre persone. Quante tazzine di bacche volete lasciare come minimo per chi arriva dopo?",
+        "Il vostro gruppo trova un cespuglio con abbastanza bacche da riempire otto tazze. Passano di lì anche altri gruppi e degli animali. Scegliete quanto lasciare almeno sul cespuglio. Chi può dire la sua oggi su questa decisione?",
+        "Sui cespugli ci sono abbastanza bacche mature da riempire otto tazze. Il primo gruppo stabilisce da sé quanto lasciarne per gli animali e per i gruppi successivi. Che cosa parla a favore di una riserva fissa, anche se non sapete quanti arriveranno dopo di voi?",
         "Il gruppo introduce una riserva volontaria per un luogo di raccolta. Conosce la quantità disponibile oggi, ma sa poco degli altri gruppi e degli animali. Quale osservazione renderebbe discutibile un numero fisso per la prossima visita?"
       ],
       "adult_angle": "Confronta una riserva fissa con una regola che cresce con la quantità disponibile. In caso di cattivo raccolto, chi sopporta il rischio dell’una e dell’altra regola, e come potresti tenere conto degli interessi dei visitatori successivi e degli animali?",
@@ -1892,6 +1957,11 @@
           "name": "Nel pomeriggio",
           "body": "Arrivi più tardi allo stesso cespuglio. Non eri con il primo gruppo.",
           "question": "Che cosa dovrebbe considerare il primo gruppo pensando alla tua visita?"
+        },
+        {
+          "name": "Con il binocolo",
+          "body": "Vieni spesso al cespuglio a guardare gli uccelli. Anche loro mangiano le bacche mature. Non sai quanti ne arriveranno domani.",
+          "question": "Cosa mostreresti al gruppo prima di cominciare a raccogliere?"
         }
       ],
       "prompts": [
@@ -1974,10 +2044,10 @@
         "reflection": "Quando una riserva fissa non permette affatto di raccogliere? Quale regola si adatta meglio a un raccolto scarso?"
       },
       "thought": {
-        "shared": "Oggi sul cespuglio ci sono otto tazze di bacche. Il vostro gruppo arriva per primo.",
-        "a": "Sapete che nel pomeriggio arriverà un altro gruppo.",
-        "b": "Sapete che nel pomeriggio arriveranno altri tre gruppi.",
-        "question": "Adesso lasceresti di più sul cespuglio? Che cosa resta incerto in entrambi i casi?"
+        "shared": "Su un cespuglio ci sono abbastanza bacche mature per riempire otto tazze. Il vostro gruppo arriva per primo.",
+        "a": "Nel pomeriggio verrà un altro gruppo a raccogliere le bacche.",
+        "b": "Nel pomeriggio verranno altri tre gruppi a raccoglierle.",
+        "question": "Quante bacche lascereste sul cespuglio per gli altri? Perché?"
       },
       "research": [
         {
@@ -1991,7 +2061,7 @@
           "task": "Confronta due accessi allo stesso bosco. Che cosa rivela la carta sui sentieri e che cosa invece non ti dice sulla quantità di bacche?"
         }
       ],
-      "argument_fact": "Su otto tazze ne restano cinque sul cespuglio, se il gruppo ne raccoglie tre.",
+      "argument_fact": "Con tutte le bacche mature si possono riempire otto tazze. Se ne riempite tre, le bacche rimaste bastano per altre cinque.",
       "look_closer": "Lungo il sentiero le bacche da una parte sono mature, dall’altra ancora verdi. Quali conteresti nel conteggio di oggi?",
       "display_title": [
         "Quante ne lasciamo",
@@ -2008,7 +2078,7 @@
       "unit": " lingue",
       "read_aloud": "Davanti alla vecchia valigia del museo è appesa una cuffia. Il museo può spiegare più oggetti oppure registrare la stessa storia in più lingue. Tu da cosa cominceresti?",
       "stories": [
-        "Un museo può registrare dodici brevi testi audio. La storia della valigia in due lingue richiede due registrazioni. È meglio ascoltare tanti oggetti in una lingua o meno oggetti in più lingue? Scegli in quante lingue risuona lo stesso percorso.",
+        "Il museo può fare dodici registrazioni. Davanti a una vecchia valigia, una voce racconta che cosa portavano in viaggio le persone un tempo. Per raccontarlo in tedesco e in francese servono due registrazioni. Con dodici si possono quindi presentare sei oggetti in due lingue o dodici oggetti in una lingua. Quante delle quattro lingue nazionali sceglieresti per la visita?",
         "I soldi bastano per dodici registrazioni. In due lingue si possono spiegare sei oggetti, in quattro lingue tre oggetti. In quante lingue sarà disponibile lo stesso percorso? A chi è utile la tua scelta?",
         "Il museo vuole offrire un percorso in più lingue nazionali. Sono possibili dodici registrazioni. Ogni nuova versione linguistica occupa un posto nel piano. Tra quante lingue dovrebbero poter scegliere visitatrici e visitatori per l’intero percorso?",
         "Per la prima edizione sono disponibili dodici registrazioni, tutte dallo stesso costo. Un modello offre lo stesso contenuto in ogni lingua nazionale scelta. Un altro traduce prima l’introduzione e approfondisce singoli oggetti in una sola lingua. Quale forma di accesso vuoi rendere possibile in via prioritaria?"
@@ -2017,13 +2087,18 @@
       "roles": [
         {
           "name": "Alla prima visita",
-          "body": "Davanti alla vetrina c’è una vecchia valigia. Capisci la lingua della registrazione meglio del testo scritto.",
-          "question": "Quale spiegazione vuoi assolutamente sentire?"
+          "body": "Al museo vedi una vecchia valigia. Il cartello accanto è in una lingua che stai ancora imparando. Con le cuffie potresti ascoltare la storia nella tua lingua.",
+          "question": "Che cosa ti piacerebbe scoprire sulla valigia ascoltando la registrazione?"
         },
         {
           "name": "In studio di registrazione",
           "body": "Puoi registrare dodici brevi testi. Per ogni versione linguistica in più ti serve un posto.",
           "question": "Come potresti rendere possibile una prima visita in più lingue?"
+        },
+        {
+          "name": "Davanti al prossimo oggetto",
+          "body": "Capisci la registrazione sulla valigia. Al prossimo oggetto rimetti le cuffie, ma lì non c’è ancora niente da ascoltare.",
+          "question": "Come potresti scoprire qualcosa di più su questo oggetto se non c’è una registrazione?"
         }
       ],
       "prompts": [
@@ -2106,10 +2181,10 @@
         "reflection": "Entrambi i piani possono stare nel budget. Con quale piano la stessa persona capisce anche l’ultima tappa?"
       },
       "thought": {
-        "shared": "Sono possibili dodici registrazioni. La valigia è la prima tappa. I gruppi di visitatori sono ugualmente numerosi.",
-        "a": "Tutti possono leggere il testo accanto alla valigia nella lingua disponibile.",
-        "b": "Un gruppo non capisce né il testo né la registrazione nella lingua disponibile.",
-        "question": "Quale posto nel piano di registrazione offriresti a questo gruppo? Perché?"
+        "shared": "Il museo può registrare dodici spiegazioni da ascoltare. Tra gli oggetti esposti c’è una vecchia valigia.",
+        "a": "Tutti i gruppi capiscono la lingua del testo accanto alla valigia.",
+        "b": "Un gruppo non capisce né il testo accanto alla valigia né la registrazione già disponibile.",
+        "question": "Quale delle dodici registrazioni dedicheresti a questo gruppo? Perché?"
       },
       "research": [
         {
@@ -2141,7 +2216,7 @@
       "stories": [
         "Tutte le lettere con desideri per il Comune vengono lette. Oggi restano 24 minuti perché i gruppi possano anche raccontare il loro desiderio. Quanti minuti riceve ogni gruppo? Chi oggi non riesce a parlare aspetta il prossimo incontro.",
         "Il Consiglio ha ricevuto tutte le richieste scritte. Per un colloquio facoltativo restano 24 minuti. Con quattro minuti ciascuno ci stanno sei gruppi, con otto ce ne stanno tre. Quanto tempo dovrebbe avere ogni gruppo?",
-        "In un’audizione facoltativa ogni gruppo presenta la sua richiesta scritta. Sono a disposizione 24 minuti. Scegli tempi di parola uguali per tutti. Che cosa perdi se tutti parlano solo brevemente o se oggi tocca solo a pochi gruppi?",
+        "Tutti i gruppi hanno presentato la richiesta per iscritto. Alcuni potranno anche illustrarla a voce oggi. Sono a disposizione 24 minuti. Scegli tempi di parola uguali per tutti. Che cosa perdi se tutti parlano solo brevemente o se oggi tocca solo a pochi gruppi?",
         "Il Consiglio prende conoscenza di ogni petizione. In più sperimenta un’audizione con 24 minuti in tutto e interventi di uguale durata. Un tempo di parola uguale può rendere giustizia a richieste che hanno bisogno di spiegazioni molto diverse?"
       ],
       "adult_angle": "Elabora una procedura motivata per un tempo di parola orale limitato. Confronta il tempo di parola uguale con una breve sintesi preparata con un aiuto e seguita da domande. Come verifichi se la selezione svantaggia sistematicamente i gruppi poco organizzati?",
@@ -2155,6 +2230,11 @@
           "name": "In fondo alla fila",
           "body": "Il tuo gruppo ha consegnato una lettera. Prima di voi aspettano ancora altri gruppi.",
           "question": "Che cosa dovrebbe succedere oggi perché la vostra richiesta venga ascoltata?"
+        },
+        {
+          "name": "Con l’orologio",
+          "body": "Tu guidi l’incontro e hai 24 minuti. Alcuni gruppi devono spiegare la loro piantina, ad altri basta una frase.",
+          "question": "Cosa dici a chi aspetta, prima che cominci il primo gruppo?"
         }
       ],
       "prompts": [
@@ -2237,10 +2317,10 @@
         "reflection": "La richiesta di chi diventa più comprensibile se sono possibili domande di chiarimento? Chi magari aspetta più a lungo?"
       },
       "thought": {
-        "shared": "I gruppi hanno lo stesso tempo di parola. Un gruppo vorrebbe un passaggio sicuro sul ruscello. Il Consiglio ha già la sua lettera.",
-        "a": "Il gruppo può spiegare la sua proposta con un’unica piantina ben leggibile.",
-        "b": "La piantina da sola non basta. Il gruppo deve descrivere due percorsi possibili.",
-        "question": "Per il secondo gruppo cambieresti la regola del tempo o offriresti un altro aiuto?"
+        "shared": "Un gruppo chiede un passaggio sicuro sul torrente. In consiglio comunale tutti i gruppi hanno lo stesso tempo per parlare.",
+        "a": "Al gruppo basta una sola piantina per spiegare la sua proposta.",
+        "b": "Una piantina non basta. Il gruppo deve spiegare due possibili percorsi.",
+        "question": "Daresti più tempo al gruppo? Che altro potrebbe aiutarlo?"
       },
       "research": [
         {
@@ -2271,7 +2351,7 @@
       "read_aloud": "Il negozio chiude. Di sera a qualcuno piace guardare gli animaletti fatti a mano in vetrina. Di fronte, qualcuno vorrebbe dormire al buio. La vetrina deve spegnersi subito o restare accesa ancora un pochino?",
       "stories": [
         "Il negozio chiude alle otto di sera. In vetrina ci sono animaletti fatti a mano. Ad alcuni piace guardarli tornando a casa. Di fronte, la luce entra in una camera da letto. Il marciapiede ha un lampione tutto suo. Per quanto tempo la vetrina dovrebbe restare illuminata?",
-        "La luce della vetrina serve solo per guardare. Il marciapiede resta illuminato anche senza di lei. Il negozio chiude alle 20. Per quante ore, dopo la chiusura, il negozio dovrebbe poter tenere accesa la vetrina?",
+        "Il negozio illumina la vetrina per far vedere gli oggetti esposti anche di sera. Il marciapiede ha una lampada separata. Il negozio chiude alle 20. Per quante ore, dopo la chiusura, il negozio dovrebbe poter tenere accesa la vetrina?",
         "Il negozio chiude alle 20. Tornando a casa, la gente dà un’occhiata alla vetrina. Di fronte, alcune persone si lamentano della luce in camera da letto. Quale durata dopo la chiusura proveresti per prima? Dove verificheresti quanta luce arriva?",
         "Per un accordo volontario sulla vetrina si può scegliere tra zero e quattro ore dopo la chiusura. L’illuminazione del marciapiede è indipendente. Quando ha senso un orario fisso e quando sarebbero l’orientamento o la schermatura l’intervento più efficace?"
       ],
@@ -2286,6 +2366,11 @@
           "name": "Nella camera di fronte",
           "body": "Dal letto vedi la vetrina illuminata. Il lampione del marciapiede ha un interruttore separato.",
           "question": "Che cosa dovrebbe cambiare nella tua camera?"
+        },
+        {
+          "name": "Sistemando la vetrina",
+          "body": "Metti gli animaletti fatti a mano in vetrina e orienti la lampada. Di fronte c’è una camera da letto, e il marciapiede ha già il suo lampione.",
+          "question": "Cosa potresti provare dopo la chiusura del negozio per vedere dove arriva la luce?"
         }
       ],
       "prompts": [
@@ -2367,10 +2452,10 @@
         "reflection": "Se la luce si accende solo quando qualcuno è davanti alla vetrina, chi può vedere da lontano che cosa c’è esposto?"
       },
       "thought": {
-        "shared": "La vetrina resta illuminata con la stessa intensità e per lo stesso tempo. Il marciapiede ha un’illuminazione propria.",
-        "a": "La luce entra direttamente nella camera da letto di fronte.",
-        "b": "Un paraluce tiene la luce lontana dalla camera da letto. La vetrina si vede ancora bene.",
-        "question": "Manterresti lo stesso orario di spegnimento? L’esperienza di chi cambia?"
+        "shared": "La sera la vetrina di un negozio è illuminata. Il marciapiede ha già i suoi lampioni.",
+        "a": "La luce della vetrina entra nella camera da letto di fronte.",
+        "b": "Uno schermo tiene al buio la camera da letto. La vetrina si vede ancora bene.",
+        "question": "A che ora spegneresti la luce della vetrina? Che cosa conta per te?"
       },
       "research": [
         {
@@ -2417,6 +2502,11 @@
           "name": "Al volante",
           "body": "Tu ritiri gli apparecchi. Per ogni viaggio devi fare lo stesso giro, anche con il furgone quasi vuoto.",
           "question": "Quando partiresti anche se sono stati prenotati pochi apparecchi?"
+        },
+        {
+          "name": "Al punto di raccolta",
+          "body": "Ricevi gli apparecchi dal furgone della raccolta. Per un carico grande devi preparare più spazio che per una radio sola.",
+          "question": "Prima del prossimo giro, cosa vorresti sapere dalla squadra che va a ritirare gli apparecchi?"
         }
       ],
       "prompts": [
@@ -2498,10 +2588,10 @@
         "reflection": "Quale regola potrebbe far aspettare molto a lungo se le prenotazioni sono poche? Di quali dati avresti bisogno per confrontare i viaggi?"
       },
       "thought": {
-        "shared": "Quattro apparecchi sono prenotati da due settimane. Nel furgone c’è posto per tutti.",
-        "a": "Le economie domestiche possono anche consegnare gli apparecchi nel solito modo.",
-        "b": "Nessuna di queste economie domestiche può portare da sé gli apparecchi al punto di restituzione.",
-        "question": "Il furgone deve arrivare altrettanto presto in entrambe le situazioni? Che cosa dovresti sapere per deciderlo?"
+        "shared": "Quattro famiglie aspettano da due settimane il ritiro dei loro vecchi apparecchi. Sul furgone c’è posto per tutti gli apparecchi.",
+        "a": "Le famiglie potrebbero consegnare gli apparecchi facendo il loro solito tragitto.",
+        "b": "Nessuna delle famiglie può portare gli apparecchi al punto di raccolta.",
+        "question": "Quanto presto dovrebbe arrivare il furgone? Che cosa chiederesti alle famiglie?"
       },
       "research": [
         {
@@ -2552,6 +2642,11 @@
           "name": "Con il tagliando di ritiro",
           "body": "Hai riservato il fumetto per leggerlo in treno. Il tuo viaggio comincia presto.",
           "question": "Quale impegno ti serve da parte della biblioteca?"
+        },
+        {
+          "name": "Al banco dei prestiti",
+          "body": "Hai detto a Noa quando il fumetto sarà pronto. Adesso Mila ti chiede se può ancora leggere la fine. C’è una sola copia.",
+          "question": "Cosa puoi promettere oggi a Mila e a Noa che riesci anche a mantenere?"
         }
       ],
       "prompts": [
@@ -2633,10 +2728,10 @@
         "reflection": "Che cosa cambia un secondo esemplare nel tuo motivo per un termine fisso?"
       },
       "thought": {
-        "shared": "A Mila servono ancora tre giorni. Noa ha riservato proprio questo fumetto.",
-        "a": "Sullo scaffale non c'è un secondo esemplare.",
-        "b": "Un secondo esemplare è pronto per Noa.",
-        "question": "La tua regola darebbe a Mila lo stesso tempo in entrambi i casi? Perché?"
+        "shared": "Mila vorrebbe tenere il fumetto per altri tre giorni. Noa ha prenotato lo stesso fumetto in biblioteca.",
+        "a": "Mila ha l’unica copia.",
+        "b": "In biblioteca c’è una seconda copia pronta per Noa.",
+        "question": "Lasceresti a Mila il fumetto per lo stesso numero di giorni nei due casi?"
       },
       "research": [
         {
@@ -2670,12 +2765,12 @@
         "Tre giorni prima",
         "Sette giorni prima"
       ],
-      "read_aloud": "Qui ci sono due confezioni chiuse di riso. Una dovrebbe finire presto in pentola. L'altra può restare più a lungo nell'armadio. Mostri prima la prima confezione o chiedi prima quando la persona vuole cucinare?",
+      "read_aloud": "Qui ci sono due pacchi di riso chiusi. Sui pacchi ci sono due date diverse. Il riso è ancora buono in tutti e due. Mostri prima il pacco con la data più vicina o chiedi alla persona quando vuole cucinare?",
       "stories": [
-        "Nel negozio di quartiere si può prendere del riso gratis. Due confezioni chiuse sono state controllate. Su una, la data «da consumarsi preferibilmente entro» è più vicina. Quando proporresti per prima quella confezione: sette giorni prima, tre giorni prima o un giorno prima? Ognuno resta libero di scegliere.",
-        "Un punto di distribuzione vuole evitare che il riso resti sullo scaffale. Alcune persone fanno scorta per domani, altre per più avanti. Entrambe le confezioni sono controllate e non hanno ancora raggiunto il termine minimo di conservazione. Quando dovrebbe il gruppo offrire per prima quella con la data più vicina?",
+        "Nel negozio di quartiere il riso è gratis. Su ogni pacco c’è scritto «da consumarsi preferibilmente entro», seguito da una data. Il riso può essere ancora buono anche dopo. Due pacchi sono stati controllati e il riso è buono in entrambi. Uno ha una data più vicina. Quando cominceresti a offrirlo per primo? Sette giorni, tre giorni o un giorno prima di quella data? Chi prende il riso può sempre scegliere.",
+        "Un punto di distribuzione vuole evitare che il riso resti sullo scaffale. Alcune persone fanno scorta per domani, altre per più avanti. Entrambe le confezioni sono controllate e non hanno ancora raggiunto il termine minimo di conservazione. Da quando il gruppo dovrebbe offrire per prima la confezione con la data più vicina?",
         "Chi vede per prima la confezione con la data più vicina forse la prende. Questo può ridurre gli sprechi. Chi vuole conservare a lungo ha un buon motivo per scegliere l'altra. Da quando dovrebbe il gruppo cambiare l'ordine e come resta visibile la scelta?",
-        "Il gruppo propone un momento fisso a partire dal quale offrire per prime le scorte con la data più vicina. Le confezioni buttate si possono contare. Come capiresti se alcune persone volevano un'altra confezione ma non osavano chiederla?"
+        "Il gruppo si chiede a partire da quando offrire per prime le scorte con il termine minimo di conservazione più vicino. Le confezioni buttate si possono contare. Come capiresti se alcune persone volevano un'altra confezione ma non osavano chiederla?"
       ],
       "adult_angle": "Una prova riduce il numero di confezioni smaltite sul posto. Come verificheresti se nel complesso si butta meno riso o se una parte dello spreco si sposta nelle economie domestiche? Come si può verificare la libertà di scelta senza fare un interrogatorio a chi viene?",
       "roles": [
@@ -2685,9 +2780,14 @@
           "question": "Come rendi visibili entrambe le confezioni?"
         },
         {
-          "name": "Alla spesa",
-          "body": "Vuoi cucinare solo la settimana prossima. Conosci appena il gruppo.",
-          "question": "Da cosa capisci che puoi prendere anche l'altra confezione?"
+          "name": "Davanti allo scaffale del riso",
+          "body": "Prendi del riso per la prossima settimana. Chi distribuisce il cibo ti offre per primo il pacco con la data più vicina. Il riso in entrambi i pacchi è ancora buono. Conosci appena chi te lo offre.",
+          "question": "Che cosa potrebbe dirti per farti capire che puoi scegliere anche il pacco con la data più lontana?"
+        },
+        {
+          "name": "Per il pasto di oggi",
+          "body": "Oggi cucini il riso per diverse persone e ti servirà tutto il pacco. La prossima persona forse cucinerà solo fra una settimana.",
+          "question": "Cosa ti può chiedere il team prima di offrirti uno dei due pacchi buoni?"
         }
       ],
       "prompts": [
@@ -2703,8 +2803,8 @@
       "norm_primary": "OID · art. 13 e allegato 8",
       "norm_second": "Ordinanza sulle informazioni sulle derrate alimentari",
       "docket": "OID · art. 13 e allegato 8",
-      "feynman": "L’ordinanza sulle informazioni concernenti le derrate alimentari (OID, RS 817.022.16) distingue tra termine minimo di conservazione e data di scadenza. L'USAV spiega a quali condizioni le derrate alimentari controllate per sicurezza e qualità possono essere distribuite anche dopo il termine minimo di conservazione. Dopo la data di scadenza la distribuzione non è ammessa. Qui si parla solo di confezioni chiuse, già controllate, prima del termine minimo di conservazione.",
-      "erwaegung": "L’ordinanza sulle informazioni concernenti le derrate alimentari (OID, RS 817.022.16) distingue tra termine minimo di conservazione e data di scadenza. L'USAV spiega a quali condizioni le derrate alimentari controllate per sicurezza e qualità possono essere distribuite anche dopo il termine minimo di conservazione. Dopo la data di scadenza la distribuzione non è ammessa. Qui si parla solo di confezioni chiuse, già controllate, prima del termine minimo di conservazione.",
+      "feynman": "L’ordinanza sulle informazioni concernenti le derrate alimentari (OID, RS 817.022.16) distingue tra termine minimo di conservazione e data di scadenza. L'USAV spiega a quali condizioni le derrate alimentari controllate per sicurezza e qualità possono essere distribuite anche dopo il termine minimo di conservazione. Dopo la data di scadenza la distribuzione non è ammessa. In questo esercizio le confezioni sono chiuse e sono già state controllate. Il termine minimo di conservazione è oggi o più avanti.",
+      "erwaegung": "L’ordinanza sulle informazioni concernenti le derrate alimentari (OID, RS 817.022.16) distingue tra termine minimo di conservazione e data di scadenza. L'USAV spiega a quali condizioni le derrate alimentari controllate per sicurezza e qualità possono essere distribuite anche dopo il termine minimo di conservazione. Dopo la data di scadenza la distribuzione non è ammessa. In questo esercizio le confezioni sono chiuse e sono già state controllate. Il termine minimo di conservazione è oggi o più avanti.",
       "public_label": "In discussione",
       "public_title": "Come resta aperta la scelta?",
       "public_text": "Metti due confezioni una accanto all'altra. Prova una frase con cui offrire per prima quella con la data più vicina lasciando comunque libera la scelta.",
@@ -2769,10 +2869,10 @@
         "reflection": "Che cosa dovrebbe fare il gruppo se qualcuno non vuole dire quando cucinerà?"
       },
       "thought": {
-        "shared": "Le confezioni controllate sono le stesse. Il termine minimo di conservazione più vicino è fra tre giorni.",
-        "a": "La persona vuole cucinare il riso domani.",
-        "b": "La persona vuole fare scorta per il mese prossimo.",
-        "question": "Il gruppo dovrebbe offrire le confezioni allo stesso modo in entrambi i casi?"
+        "shared": "Al banco dove si distribuisce il cibo ci sono due pacchi di riso controllati. Il riso è buono in entrambi. Su un pacco la data dopo «da consumarsi preferibilmente entro» è più vicina.",
+        "a": "La persona al banco vuole cucinare il riso domani.",
+        "b": "Vuole conservare il riso per il mese prossimo.",
+        "question": "Quale pacco le offriresti per primo? Che cosa le chiederesti?"
       },
       "research": [
         {
@@ -2824,6 +2924,11 @@
           "name": "All'ultimo momento",
           "body": "Solo oggi sai se il tuo viaggio è possibile. In stazione vedi dei ganci liberi.",
           "question": "Quando dovrebbe offrirti un posto la ferrovia?"
+        },
+        {
+          "name": "Nel personale del treno",
+          "body": "Aiuti la gente a salire in stazione. Una persona senza prenotazione indica un gancio vuoto. Il posto è già prenotato.",
+          "question": "Cosa si dovrebbe poter vedere sui sei ganci, perché chi viaggia sappia quali sono liberi?"
         }
       ],
       "prompts": [
@@ -2905,10 +3010,10 @@
         "reflection": "Che cosa prometti a cinque persone con la bici se oggi solo una di loro può prenotare?"
       },
       "thought": {
-        "shared": "Un treno ha sei ganci. Quattro persone vogliono prenotare in anticipo un posto bici ciascuna.",
-        "a": "Il prossimo treno parte fra dieci minuti.",
-        "b": "Il prossimo treno parte solo fra due ore.",
-        "question": "Di chi cambia il rischio a seconda dell'attesa fino al prossimo treno? Cambi la tua ripartizione?"
+        "shared": "Sul treno ci sono sei posti per le bici. Quattro persone vorrebbero prenotare un posto ciascuna prima del viaggio.",
+        "a": "Chi non trova posto per la bici può prendere il treno successivo dieci minuti dopo.",
+        "b": "Il treno successivo passa solo due ore dopo.",
+        "question": "Quanti posti lasceresti a chi arriva senza prenotazione? Perché?"
       },
       "research": [
         {
@@ -2945,22 +3050,27 @@
       ],
       "read_aloud": "La classe può andare al museo del paese. Tutti possono venire. Più lontano c'è un vero telaio antico da guardare. Per il bus mancano ancora dei soldi. Prenoti la gita in paese o aspetti la risposta per i soldi?",
       "stories": [
-        "Tutta la classe deve conoscere un telaio. La visita al museo del paese è già pagata. Nell'altro museo la classe può vedere una tessitrice al lavoro. Per il viaggio mancano 300 franchi. Quanto tempo deve aspettare la classe la risposta sui soldi?",
+        "Al museo del paese la classe può vedere delle stoffe. Quella gita è già pagata. In un museo più lontano una tessitrice mostra come intreccia i fili sul telaio per fare la stoffa. Per il viaggio mancano 300 franchi. Il Comune sta decidendo se dare i soldi. Prenoteresti subito il museo del paese o aspetteresti la risposta del Comune?",
         "Al museo del paese la classe può esaminare dei tessuti. Nel museo più lontano può osservare una tessitrice al telaio. La gita vicina è finanziata. Il Comune sta valutando un contributo di 300 franchi per il viaggio più lungo. Quando smetteresti di aspettare?",
-        "Entrambe le visite fanno parte dell'insegnamento obbligatorio e partecipano tutti. Il museo del paese si può prenotare. La visita al telaio in funzione costa 300 franchi in più per il viaggio. La risposta sul contributo è ancora aperta. Per quanto tempo l'occasione di imparare qualcosa in più vale l'attesa?",
+        "Qualunque sia il museo scelto, la visita fa parte delle lezioni obbligatorie e vi partecipa tutta la classe. Il museo del paese si può prenotare. La visita al telaio in funzione costa 300 franchi in più per il viaggio. La risposta sul contributo è ancora aperta. Per quanto tempo l'occasione di imparare qualcosa in più vale l'attesa?",
         "L'insegnante può preparare subito con la classe la visita vicina. Una prenotazione più tardiva lascia meno tempo per questa preparazione. Per la visita alla tessitrice mancano ancora 300 franchi di fondi pubblici. Quando decideresti e che cosa dovresti garantire per entrambe le strade?"
       ],
       "adult_angle": "Le due visite raggiungono l'obiettivo di apprendimento in modi diversi. Quali prove del valore didattico aggiuntivo giustificano l'attesa? Verifica anche chi si fa carico del lavoro in più se la scuola pianifica in modo vincolante solo poco prima della data.",
       "roles": [
         {
-          "name": "Con il museo del paese",
-          "body": "La visita guidata è pagata. Chi prenota presto ha più tempo per preparare domande proprie sui tessuti.",
-          "question": "Che cosa imparerebbe particolarmente bene la classe con questa visita?"
+          "name": "Al museo del paese",
+          "body": "Guidi le classi che visitano il museo del paese. Questa visita è già pagata. Se la classe prenota adesso, avrà tempo per preparare le domande sui tessuti.",
+          "question": "Che cosa potresti mostrare ai bambini su un tessuto che in foto si vede poco?"
         },
         {
-          "name": "Con la tessitrice",
-          "body": "La classe potrebbe vedere come dai singoli fili nasce un tessuto. I soldi per il viaggio mancano ancora.",
-          "question": "Per quanto tempo puoi tenere libera la data per la classe?"
+          "name": "Al telaio",
+          "body": "Sei la tessitrice dell’altro museo. Vuoi mostrare alla classe come dai fili nasce un tessuto. La scuola non sa ancora se potrà pagare il bus.",
+          "question": "Entro quando devi sapere se la classe verrà, per preparare la dimostrazione al telaio?"
+        },
+        {
+          "name": "In classe",
+          "body": "Raccogli le domande della tua classe per la visita. Per il museo del paese puoi già organizzarti. Non si sa ancora se arriveranno i soldi per il viaggio più lungo.",
+          "question": "Quale domanda vuoi preparare già adesso, da poter fare in tutti e due i musei?"
         }
       ],
       "prompts": [
@@ -3042,10 +3152,10 @@
         "reflection": "Se il contributo arriva il giorno dopo la prenotazione, la decisione del giorno prima era per questo sbagliata?"
       },
       "thought": {
-        "shared": "La visita vicina è pagata. Per quella più lontana servono 300 franchi in più. Il museo del paese tiene libera la data ancora per tre settimane.",
-        "a": "Qualcuno spera che il Comune darà 300 franchi.",
-        "b": "Il Comune ha promesso per iscritto i 300 franchi.",
-        "question": "Quale motivo per aspettare viene meno nella seconda situazione?"
+        "shared": "La classe può già prenotare il museo locale. Per l’altro museo mancano 300 franchi. Il museo locale tiene libera la data per altre tre settimane.",
+        "a": "La classe spera in un aiuto del comune, ma non ha ancora ricevuto una risposta.",
+        "b": "Il comune ha confermato per iscritto che pagherà i 300 franchi.",
+        "question": "Prenotereste subito o aspettereste? Che cosa sapete nel secondo caso che non sapevate nel primo?"
       },
       "research": [
         {
@@ -3096,6 +3206,11 @@
           "name": "Con la lettera",
           "body": "Una vecchia lettera racconta della levatrice del paese. Molte persone non conoscono il suo lavoro.",
           "question": "Che cosa dimostra la lettera, e per che cosa cerchi una seconda prova?"
+        },
+        {
+          "name": "Con la borsa della posta",
+          "body": "Porti le lettere in paese. Un nome nuovo deve distinguersi bene dai nomi dei vicoli vicini.",
+          "question": "Cosa controlleresti sulla pianta del paese prima che facciano il cartello?"
         }
       ],
       "prompts": [
@@ -3177,10 +3292,10 @@
         "reflection": "Quando sarebbe troppo severo ammettere un solo tipo di nome già nella lista di selezione?"
       },
       "thought": {
-        "shared": "La mappa e la lettera raccontano le stesse storie. Tutti e due i nomi si adattano al paese.",
-        "a": "Nessuno dei due nomi suona come un altro indirizzo.",
-        "b": "Il nome del prato proposto suona quasi come quello di una via già esistente.",
-        "question": "Che cosa verificheresti in più prima della decisione?"
+        "shared": "Il paese cerca un nome per una strada. Ci sono documenti storici a favore di entrambe le proposte.",
+        "a": "Entrambi i nomi si distinguono bene da quelli delle strade già esistenti.",
+        "b": "Uno dei due suona quasi come il nome di un vicolo del paese.",
+        "question": "Chi potrebbe confondere i due indirizzi? Che peso daresti a questo rischio nella tua scelta?"
       },
       "research": [
         {
@@ -3215,8 +3330,8 @@
       ],
       "read_aloud": "Due bambini arrivano insieme a mangiare la minestra. Vicini vicini si sentono bene. A ogni tavolo c'è anche qualcuno che vorrebbe conoscere un bambino nuovo. Metti tutte e due le sedie a un tavolo o una per tavolo?",
       "stories": [
-        "Al pasto nella casa comunale vengono tenute libere due sedie. Due nuovi ospiti arrivano insieme. Seduti vicini, conoscono già qualcuno. A due tavoli diversi potrebbero conoscere vicini di posto diversi. Come proporresti loro le sedie, per cominciare?",
-        "Un quartiere mangia insieme la minestra. A due tavoli siedono persone a cui piace conoscere nuovi vicini. Due nuovi ospiti arrivano in coppia e all'inizio vorrebbero restare insieme. Come dovrebbe il team offrire le sedie libere senza scegliere al posto degli ospiti?",
+        "Per il pasto nella casa comunale il gruppo tiene libere due sedie. Due nuovi ospiti arrivano insieme. Seduti vicini, conoscono già qualcuno. A due tavoli diversi potrebbero conoscere vicini di posto diversi. Come proporresti loro le sedie, per cominciare?",
+        "Un quartiere mangia insieme la minestra. A due tavoli siedono persone a cui piace conoscere nuovi vicini. Due nuovi ospiti arrivano insieme e all’inizio vorrebbero restare vicini. Come dovrebbe il team offrire le sedie libere senza scegliere al posto degli ospiti?",
         "Il Comune organizza un pasto aperto a tutti. Arrivare insieme può rendere più facile il primo passo. Un posto a ogni tavolo può far nascere nuove conversazioni. Si tratta della prima proposta. Chi lo desidera può chiedere un altro posto. Che cosa sceglieresti come principio?",
         "Il team vuole favorire gli incontri tra vicini. Allo stesso tempo, una persona di fiducia deve poter rendere più facile la prima visita. Nessuno deve essere costretto a spiegare un motivo personale per un desiderio sul posto a sedere. Quale disposizione dei posti proporresti per prima e da che cosa capiresti che non va bene?"
       ],
@@ -3231,6 +3346,11 @@
           "name": "Già al tavolo",
           "body": "Vieni spesso. Oggi ti piacerebbe conoscere una persona che non ha mai mangiato qui.",
           "question": "Come puoi invitarla lasciandole la scelta?"
+        },
+        {
+          "name": "Con la pentola della minestra",
+          "body": "Servi la minestra e puoi ancora spostare una sedia. I due nuovi ospiti sono arrivati insieme. Non sai ancora come vogliono sedersi.",
+          "question": "Come chiederesti ai due ospiti se preferiscono sedersi insieme o a due tavoli diversi?"
         }
       ],
       "prompts": [
@@ -3314,10 +3434,10 @@
         "reflection": "Quando la seconda regola indica due sedie libere anche se la sistemazione promessa non è possibile?"
       },
       "thought": {
-        "shared": "Due nuovi ospiti arrivano insieme. Due sedie sono libere. Tutti gli altri posti restano occupati.",
-        "a": "Le sedie sono una accanto all'altra allo stesso tavolo.",
-        "b": "A ogni tavolo c'è una sola sedia libera.",
-        "question": "Che cosa vorresti chiedere agli ospiti prima di mostrare loro i posti?"
+        "shared": "Due nuovi ospiti arrivano insieme per mangiare. Restano due sedie libere.",
+        "a": "Le sedie libere sono una accanto all’altra.",
+        "b": "Le due sedie libere sono a due tavoli diversi.",
+        "question": "Che cosa vorresti chiedere agli ospiti prima di mostrare loro dove possono sedersi?"
       },
       "research": [
         {

@@ -23,15 +23,46 @@ def no_overflow(page, width):
     assert not geometry and page.evaluate('document.documentElement.scrollWidth <= innerWidth'), (width, geometry)
 
 
+def short_visits(browser, url, language, age):
+    with browser.new_context(locale=language, offline=True,reduced_motion='reduce') as context:
+        page=classroom_page(context)
+        page.goto(url + f'?lang={language}&age={age}')
+        expect(page.locator('#calendar')).to_be_visible()
+        cases=page.evaluate('corpus.dossiers')
+        assert len(cases)==24
+        assert page.locator('#calendar-doors .door-name').all_text_contents()==[c['door_question'] for c in cases]
+        for i,case in enumerate(cases):
+            page.locator(f'#calendar-doors [data-door="{i+1}"]').click()
+            expect(page.locator('#door-visit-title')).to_have_text(case['door_question'])
+            expect(page.locator('#door-story')).to_have_text(case['quick_opening'])
+            expect(page.locator('#lab-age')).to_be_hidden()
+            expect(page.locator('#main')).to_be_hidden()
+            page.locator('#door-next').click()
+            speakers=page.locator('#door-voices li')
+            expect(speakers).to_have_count(3)
+            for n,person in enumerate(case['door_voices']):
+                expect(speakers.nth(n)).to_contain_text(person['line'])
+            page.locator('#door-next').click()
+            expect(page.locator('#door-law')).to_have_text(case['door_law'])
+            page.locator('#door-flap > summary').click()
+            expect(page.locator('#door-observation')).to_have_text(case['door_detail'])
+            expect(page.locator('#door-next')).to_be_hidden()
+            expect(page.locator('#end-next')).to_be_hidden()
+            page.locator('#door-complete').click()
+            expect(page.locator('#door-lab')).to_be_focused()
+            page.locator('#door-continue-calendar').click()
+            expect(page.locator(f'#calendar-doors [data-door="{i+1}"]')).to_have_class(re.compile('is-complete'))
+
+
 def family_journey(browser, url, width, language, native):
     with browser.new_context(locale=language, viewport={'width':width,'height':820},
                              reduced_motion='reduce', offline=not native) as context:
         page = classroom_page(context)
         errors = []
         page.on('pageerror', lambda err: errors.append(str(err)))
-        page.goto(url + '?lang=' + language + '#tuer-24')
-        expect(page.locator('#welcome-age')).to_be_visible()
-        expect(page.locator('#welcome-place')).to_be_hidden()
+        page.goto(url + '?lang=' + language)
+        expect(page.locator('#calendar')).to_be_visible()
+        expect(page.locator('#lab-age')).to_be_hidden()
         start_lesson(page, 5, door=24)
         expect(page.locator('#story')).to_have_text(page.evaluate('corpus.dossiers[23].read_aloud'))
         no_overflow(page, width)
@@ -50,19 +81,22 @@ def family_journey(browser, url, width, language, native):
         expect(page.locator('#family-final-result')).to_contain_text(ideas[1])
         expect(page.locator('#p-rule')).to_have_text(ideas[0])
         expect(page.locator('#p-verdict')).to_have_text(ideas[1])
+        expect(page.locator('#end-library')).to_be_visible()
+        expect(page.locator('#end-next')).to_be_hidden()
         page.reload()
-        enter_door(page, 24)
+        expect(page.locator('#family-final')).to_be_visible()
         expect(page.locator('#family-final input[value="1"]')).to_be_checked()
         page.locator('#brand-link').click()
         cards = page.locator('#calendar-doors a')
         expect(cards).to_have_count(24)
-        expected_titles = page.evaluate('corpus.dossiers.map(d => d.door_titles[0])')
+        expected_titles = page.evaluate('corpus.dossiers.map(d => d.door_question)')
         assert cards.locator('.door-name').all_text_contents() == expected_titles
         assert cards.evaluate_all("xs => xs.map(x => x.hash)") == [f'#tuer-{i}' for i in range(1,25)]
         assert cards.evaluate_all('xs => xs.every(x => x.getAttribute("aria-label").trim() && x.querySelector(".door-name").textContent.trim())')
         expect(cards.nth(23)).to_have_class(re.compile('is-opened'))
+        expect(cards.nth(23)).to_have_class(re.compile('is-complete'))
         no_overflow(page, width)
-        page.locator('#calendar-resume').click()
+        enter_door(page,24)
         expect(page.locator('#family-final-result')).to_contain_text(ideas[1])
         page.go_back()
         expect(page.locator('#calendar')).to_be_visible()
@@ -72,7 +106,7 @@ def family_journey(browser, url, width, language, native):
         switch_language(page, 'en' if language != 'en' else 'fr')
         expect(cards).to_have_count(24)
         for index in (0,12,23):
-            cards.nth(index).click()
+            enter_door(page,index+1)
             if index == 23:
                 translated = page.evaluate('corpus.dossiers[23].early_choices[1]')
                 expect(page.locator('#family-final-result')).to_contain_text(translated)
@@ -86,21 +120,17 @@ def adult_journey(browser, url, native):
     with browser.new_context(locale='en-GB', offline=not native, reduced_motion='reduce') as context:
         page = classroom_page(context)
         page.goto(url + '?lang=en')
-        page.locator('#welcome-age').select_option('19')
-        page.locator('#welcome-start').click()
-        page.locator('#welcome-place').fill('Basel (BS)')
-        page.locator('#welcome-start').click()
         expect(page.locator('#calendar')).to_be_visible()
         expect(page.locator('#calendar-resume')).to_be_hidden()
         cards = page.locator('#calendar-doors a')
         # Traverse every public door and verify its actual case and adult question.
         for i in range(24):
-            cards.nth(i).click()
+            enter_door(page,i+1,19 if i==0 else None)
             expected = page.evaluate(f'corpus.dossiers[{i}].stories[3] + " " + corpus.dossiers[{i}].adult_angle')
             expect(page.locator('#story')).to_have_text(expected)
             expect(page.locator('#title')).to_have_text(page.evaluate(f'corpus.dossiers[{i}].door_titles[5]'))
             page.locator('#brand-link').click()
-        cards.nth(23).click()
+        enter_door(page,24)
         page.locator('#journey-next').click()
         page.locator('#alternative-rule > summary').click()
         alternative = 'Offer both seating plans and let the two guests decide.'
@@ -116,12 +146,7 @@ def adult_journey(browser, url, native):
         expect(page.locator('#finish-choice')).to_have_text(alternative)
         expect(page.locator('#p-rule')).to_have_text(alternative)
         page.locator('#brand-link').click()
-        page.locator('#calendar-profile').click()
-        page.locator('#welcome-age').select_option('4')
-        page.locator('#welcome-start').click()
-        page.locator('#welcome-start').click()
-        expect(page.locator('#calendar')).to_be_visible()
-        cards.nth(23).click()
+        enter_door(page,24,4)
         expect(page.locator('#family-final')).to_be_visible()
         expect(page.locator('#family-final input:checked')).to_have_count(0)
 
@@ -129,10 +154,9 @@ def adult_journey(browser, url, native):
 def calendar_clock(browser, url):
     with browser.new_context(timezone_id='America/Los_Angeles') as context:
         page = context.new_page()
-        page.clock.install(time=datetime(2026,12,23,22,59,58,tzinfo=timezone.utc))
+        page.clock.install(time=datetime(2026,12,23,22,58,tzinfo=timezone.utc))
+        page.clock.pause_at(datetime(2026,12,23,22,59,58,tzinfo=timezone.utc))
         page.goto(url + '?lang=en&age=9&bfs=2701')
-        page.locator('#welcome-start').click()
-        page.locator('#welcome-start').click()
         today = page.locator('#calendar-today')
         expect(today).to_have_attribute('href','#tuer-23')
         page.clock.fast_forward(4000)
@@ -150,6 +174,8 @@ if __name__ == '__main__':
         try:
             standalone = (ROOT/'public/index.html').as_uri()
             calendar_clock(browser, standalone)
+            for lang,age in zip(("de","fr","it","rm","en"),(4,8,11,17,19)):
+                short_visits(browser, standalone, lang, age)
             with server(ROOT/'build/gerecht') as port:
                 for url, native in ((f'http://127.0.0.1:{port}/',True),(standalone,False)):
                     for width, language in ((320,'rm'),(768,'fr'),(1440,'de')):

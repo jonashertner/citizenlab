@@ -58,7 +58,7 @@ $("dictate").onclick = () => {
   }
 };
 function voiceEligible() {
-  return Number.isInteger(pick.age) && pick.age >= 16 && pick.age <= 18;
+  return Number.isInteger(pick.age) && pick.age >= 16 && pick.age <= 18 && canOpenDoor(pick.dossier);
 }
 function showVoiceTools() {
   for (const control of document.querySelectorAll("[data-live-debate]"))
@@ -296,18 +296,24 @@ async function init() {
       )
     )
       return;
-    const linked = Number(url.searchParams.get("bfs"));
-    const newLinkedPlace = !directory.has(linked);
+    const previouslyLinked = directory.has(linkedBfs);
     entries = rows;
     directory = new Map(rows.map((row) => [row[0], row]));
+    let changed = false;
     if (!directory.has(pick.bfs)) {
       pick.bfs = entries[0][0];
-      if (!welcomeShowing && canOpenDoor(pick.dossier)) change();
+      placeChosen = false;
+      changed = true;
     }
-    if (welcomeShowing || $("profile").open) fillPlaces();
-    if (newLinkedPlace && directory.has(linked) && !welcomeAccepted && !welcomePlaceEdited) {
-      $("welcome-place").value = placeName(directory.get(linked));
-      $("welcome-link-note").hidden = false;
+    if (!previouslyLinked && directory.has(linkedBfs) && !placeEdited) {
+      pick.bfs = linkedBfs;
+      placeChosen = true;
+      changed = true;
+    }
+    if ($("profile").open) fillPlaces();
+    if (changed) {
+      save();
+      if (!welcomeShowing && canUseLabCase(pick.dossier)) change();
     }
   } catch {
     /* The bundled register remains available. */

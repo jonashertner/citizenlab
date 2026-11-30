@@ -125,7 +125,7 @@ Tgi vesa la foto da l'equipa?
 ### Funtaunas originalas
 
 - [Fedlex · art. 28 ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_28)
-- [Fedlex · art. 19c ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_19c)
+- [Fedlex · art. 19c ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_19_c)
 - [IFPDT · Protecziun da datas en uniuns](https://www.edoeb.admin.ch/de/datenschutz-in-vereinen)
 - [IFPDT · Co tractar fotos](https://www.edoeb.admin.ch/de/umgang-mit-fotos)
 

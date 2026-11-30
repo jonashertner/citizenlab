@@ -245,14 +245,12 @@
   color: var(--muted);
   font-variant-numeric: tabular-nums;
 }
-.trial-options,
-.judgment {
+.trial-options {
   display: flex;
   flex-wrap: wrap;
   gap: 7px;
 }
-.trial-options label,
-.judgment label {
+.trial-options label {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -264,16 +262,14 @@
   border-radius: 2px;
   cursor: pointer;
 }
-.trial-options input,
-.judgment input {
+.trial-options input {
   width: 16px !important;
   height: 16px;
   margin: 0 !important;
   padding: 0 !important;
   accent-color: var(--red);
 }
-.trial-options label:has(:checked),
-.judgment label:has(:checked) {
+.trial-options label:has(:checked) {
   border-color: var(--blue);
   background: #e7eaf0;
 }
@@ -300,27 +296,25 @@
   border: 1px solid var(--line);
   margin: 9px 0 13px;
 }
-.thought-pair article {
+.thought-pair section {
   background: #f1efe5;
-  padding: 13px 15px;
+  padding: 14px 16px;
+}
+.thought-pair h3, .thought-prompt h3 {
+  margin: 0;
+  color: var(--pine);
+  font: 650 14px/1.35 var(--sans);
 }
 .thought-pair p {
-  margin: 5px 0 0;
+  margin: 6px 0 0;
 }
-.thought-pair .smallcap {
-  color: var(--blue);
-}
-#thought-form textarea {
-  width: 100%;
-  resize: vertical;
-  margin: 4px 0 14px;
-  min-height: 63px;
-}
-#thought-form fieldset {
-  min-width: 0;
-  margin: 0 0 14px;
-  border: 0;
-  padding: 0;
+.thought-prompt { margin: 20px 0 14px; }
+#thought-question {
+  margin: 6px 0 0;
+  color: var(--pine);
+  font: 400 clamp(21px, 2.6vw, 27px)/1.22 var(--serif);
+  letter-spacing: -.025em;
+  overflow-wrap: anywhere;
 }
 .thought-link {
   font: 12px/1.4 var(--sans);
@@ -352,7 +346,7 @@
   .thought-pair {
     grid-template-columns: minmax(0, 1fr);
   }
-  .thought-pair article {
+  .thought-pair section {
     padding: 10px 12px;
   }
   .work-export {
@@ -367,36 +361,7 @@
     font-size: 15px;
   }
 }
-.thought-pair.single {
-  grid-template-columns: minmax(0, 1fr);
-}
-#thought-note {
-  color: var(--blue);
-  font-size: 14px;
-  margin: 6px 0 0;
-}
-#thought-jump {
-  display: inline-flex;
-  align-items: center;
-  min-height: 40px;
-}
-#thought-question {
-  font: 400 clamp(21px, 2.5vw, 26px) / 1.2 var(--serif);
-  letter-spacing: -0.028em;
-  margin: 0 0 17px;
-}
-@media print {
-  .print-sheet.with-thought .lines.twice {
-    height: 10mm;
-  }
-  .print-sheet.with-thought .lines {
-    height: 10mm;
-  }
-  .print-sheet.with-thought #p-counter,
-  .print-sheet.with-thought #p-verdict {
-    font-size: 9.2pt;
-  }
-}
+
 @media screen and (max-width: 350px) {
   dialog {
     max-width: calc(100vw - 16px);

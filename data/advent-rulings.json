@@ -1,0 +1,37 @@
+{
+  "pausenplatz": {
+    "de": "Das Bundesgericht wollte auch wissen, ob die Regeln für den Luzerner Pausenplatz die Nachbarschaft ausreichend schützen.",
+    "fr": "Le Tribunal fédéral voulait aussi savoir si le règlement de la cour d’école de Lucerne protégeait suffisamment le voisinage.",
+    "it": "Il Tribunale federale voleva sapere anche se le regole del cortile scolastico di Lucerna proteggevano abbastanza i vicini.",
+    "rm": "Il Tribunal federal vuleva era savair sche las reglas per la plazza da pausa a Lucerna protegian avunda il vischinadi.",
+    "en": "The Federal Supreme Court also wanted to know whether the rules for the Lucerne school playground gave neighbours enough protection."
+  },
+  "bussen": {
+    "de": "Muss die verurteilte Person für ihre Kinder aufkommen? Auch das zählt, wenn das Gericht den Betrag für einen Tag festlegt.",
+    "fr": "La personne condamnée doit-elle subvenir aux besoins de ses enfants ? Cela compte aussi pour fixer le montant d’un jour-amende.",
+    "it": "La persona condannata deve mantenere i propri figli? Anche questo conta per stabilire il valore di una singola aliquota giornaliera.",
+    "rm": "Sto la persuna sentenziada procurar per il mantegniment da ses uffants? Era quai quinta per fixar l’import d’ina taxa per di.",
+    "en": "Does the person have children to support? That also matters when the court sets the amount of one daily fine."
+  },
+  "versammlung": {
+    "de": "In Brunnen wollte eine Gruppe am Nationalfeiertag demonstrieren. Das Gericht hielt die Absage für diesen Tag für zulässig. Es sah eine konkrete Gefahr, dass Menschen bei Zusammenstössen verletzt würden.",
+    "fr": "À Brunnen, un groupe voulait manifester le jour de la fête nationale. Le tribunal a admis le refus pour ce jour-là, car des affrontements risquaient réellement de faire des blessés.",
+    "it": "A Brunnen un gruppo voleva manifestare il giorno della festa nazionale. Il tribunale ha ritenuto ammissibile il rifiuto per quel giorno. C’era un rischio concreto che qualcuno si ferisse in eventuali scontri.",
+    "rm": "A Brunnen vuleva ina gruppa demonstrar il di da la festa naziunala. Il tribunal ha considerà il refus per quel di sco admissibel. I deva in privel concret che persunas vegnian blessadas tar confruntaziuns.",
+    "en": "In Brunnen, a group wanted to demonstrate on Swiss National Day. The court upheld the refusal for that day because there was a real risk that clashes would injure people."
+  },
+  "einbuergerung": {
+    "de": "In Zürich wollte eine Initiative über einzelne Einbürgerungen an der Urne abstimmen lassen. Das Gericht erklärte, warum das scheiterte. Wer nur die Nein-Stimmen zählt, erfährt den Grund für die Ablehnung nicht.",
+    "fr": "À Zurich, une initiative voulait soumettre les demandes de naturalisation au vote à bulletin secret. Le tribunal a expliqué pourquoi cela posait problème. Compter les « non » ne dit pas pourquoi une demande a été refusée.",
+    "it": "A Zurigo un’iniziativa voleva sottoporre le singole domande di naturalizzazione al voto alle urne. Il tribunale ha spiegato il problema. Contare i «no» non dice perché una domanda è stata respinta.",
+    "rm": "A Turitg vuleva in’iniziativa laschar votar a l’urna davart singulas natiralisaziuns. Il tribunal ha explitgà il problem. Sch’ins quinta mo las vuschs negativas, na san ins betg pertge ch’ina dumonda è vegnida refusada.",
+    "en": "In Zurich, an initiative proposed secret ballots on individual citizenship applications. The court explained the problem. Counting the no votes gives an applicant no reason for the refusal."
+  },
+  "schulausflug": {
+    "de": "Der Kanton Thurgau wollte Beiträge für obligatorische Ausflüge und Lager erlauben. Das Bundesgericht hob die Vorschrift auf. Für Mahlzeiten darf die Schule verlangen, was die Familie zu Hause spart.",
+    "fr": "Le canton de Thurgovie voulait permettre de facturer les sorties et camps obligatoires. Le Tribunal fédéral a annulé la règle. Pour les repas, l’école peut demander ce que la famille économise à la maison.",
+    "it": "Il Canton Turgovia voleva permettere di chiedere contributi per gite e campi obbligatori. Il Tribunale federale ha annullato la norma. Per i pasti si può chiedere quanto la famiglia risparmia a casa.",
+    "rm": "Il chantun Turgovia vuleva permetter contribuziuns per excursiuns e champs obligatorics. Il Tribunal federal ha abolì la regla. Per ils pasti po la scola dumandar quai che la famiglia spargna a chasa.",
+    "en": "The canton of Thurgau wanted schools to be able to charge for compulsory trips and camps. The Federal Supreme Court struck down the rule. For meals, schools may charge what families save at home."
+  }
+}

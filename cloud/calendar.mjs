@@ -1,6 +1,22 @@
 import books from "./calendar-cases.json" with {type:"json"};
 import { calendarStatus } from "./calendar-clock.mjs";
 
+// Catalogue metadata is shared. The door narrative and its editorial source selection
+// are released by date, while the public classroom API serves all in-depth topics.
+const sharedFields = ["slug", "short", "category", "title", "door_titles", "image_alt", "caption", "look_closer"];
+const calendarFields = [...sharedFields, "door_question", "quick_opening", "door_voices", "door_detail", "door_law", "door_ruling", "door_sources"];
+const classroomFields = [...sharedFields,
+  "stories", "read_aloud", "adult_angle", "early_choices", "roles", "prompts", "thought", "workshop", "research",
+  "slider_label", "slider_min", "slider_max", "slider_default", "step", "unit", "format", "options",
+  "sources", "public_ref", "law_refs", "law_simple", "docket", "norm_primary", "norm_second", "feynman",
+  "public_title", "public_text", "parl_title", "parl_pro", "parl_con", "politics", "politics_label", "law_type",
+  "public_label", "argument_fact", "lit", "ocl_url", "olc_url", "court_value", "erwaegung", "temporal_status",
+  "display_title", "keywords", "edge_questions", "export_slug",
+];
+function caseFields(record, fields) {
+  return Object.fromEntries(fields.filter(field => Object.hasOwn(record, field)).map(field => [field, record[field]]));
+}
+
 const packMessages = {
   de: ["Der Klassensatz enthält alle 24 Türen und öffnet sich am 24. Dezember 2026.", "Zum Kalender"],
   fr: ["Ce dossier contient les 24 fiches et sera disponible le 24 décembre 2026.", "Retour au calendrier"],
@@ -15,7 +31,8 @@ export function calendarRequest(request, now = Date.now()) {
     "Strict-Transport-Security":"max-age=31536000", "Referrer-Policy":"no-referrer",
     "X-Content-Type-Options":"nosniff", "Access-Control-Allow-Origin":"*"
   };
-  const reply = (body, status = 200) => Response.json(body, {status, headers:h});
+  const reply = (body, status = 200) => request.method === "HEAD"
+    ? new Response(null, {status, headers:h}) : Response.json(body, {status, headers:h});
   if (url.protocol !== "https:") return reply({error:"https"},400);
   if (request.method !== "GET" && request.method !== "HEAD") return reply({error:"method"},405);
   const state = calendarStatus(now);
@@ -32,13 +49,13 @@ export function calendarRequest(request, now = Date.now()) {
       return reply({error:"pack_locked", opensAt:"2026-12-24T00:00:00+01:00"},423);
     }
     // The immutable release contains the reviewed PDFs. Resolve only the fixed, allowlisted file.
-    return new Response(null,{status:302,headers:{...h,Location:"https://raw.githubusercontent.com/jonashertner/citizenlab/v2.0.0/public/"+pdf[1]}});
+    return new Response(null,{status:302,headers:{...h,Location:"https://raw.githubusercontent.com/jonashertner/citizenlab/v2.1.0/public/"+pdf[1]}});
   }
-  const found = /^\/api\/calendar\/cases\/([1-9]|1\d|2[0-4])$/.exec(url.pathname);
+  const found = /^\/api\/(calendar|lab)\/cases\/([1-9]|1\d|2[0-4])$/.exec(url.pathname);
   if (!found) return reply({error:"not_found"},404);
-  const day = Number(found[1]);
-  if (day > state.openDoors) return reply({error:"door_locked",day},423);
+  const calendar = found[1] === "calendar", day = Number(found[2]);
+  if (calendar && day > state.openDoors) return reply({error:"door_locked",day},423);
   const lang = url.searchParams.get("lang") || "de";
   if (!Object.hasOwn(books,lang)) return reply({error:"language"},400);
-  return reply(books[lang][day-1]);
+  return reply(caseFields(books[lang][day-1], calendar ? calendarFields : classroomFields));
 }
