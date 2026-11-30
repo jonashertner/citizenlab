@@ -22,7 +22,7 @@ Du kannst auch `public/index.html` direkt öffnen. Fallauswahl, Lernprofil, Roll
 | Rumantsch Grischun | [GIST?](https://citizenlab.ch/?lang=rm) | [8–9](public/arbeitsblaetter-rm-8-9.pdf) · [10–12](public/arbeitsblaetter-rm.pdf) · [13–15](public/arbeitsblaetter-rm-13-15.pdf) · [16–18](public/arbeitsblaetter-rm-16-18.pdf) | [Funtaunas](data/RECHERCHE-rm.md) |
 | English | [FAIR?](https://citizenlab.ch/?lang=en) | [8–9](public/arbeitsblaetter-en-8-9.pdf) · [10–12](public/arbeitsblaetter-en.pdf) · [13–15](public/arbeitsblaetter-en-13-15.pdf) · [16–18](public/arbeitsblaetter-en-16-18.pdf) | [Sources](data/RECHERCHE-en.md) |
 
-Beim ersten Besuch öffnet sich das Labor nach Möglichkeit in der Browsersprache. Wähle eine andere Sprache oben beim Lernprofil oder im Menü. Der Fall, dein Entwurf und deine Notizen bleiben beim Wechsel im selben Tab erhalten. Alle fünf Ausgaben sind in derselben Offline-Datei enthalten. Für die Regeln im Programmcode gelten in allen Sprachen dieselben Variablennamen. Die Werkstatt erklärt sie in der gewählten Sprache.
+Beim ersten Besuch öffnet sich das Labor nach Möglichkeit in der Browsersprache. Wähle eine andere Sprache oben auf der Seite oder im Menü. Der Fall, dein Entwurf und deine Notizen bleiben beim Wechsel im selben Tab erhalten. Alle fünf Ausgaben sind in derselben Offline-Datei enthalten. Für die Regeln im Programmcode gelten in allen Sprachen dieselben Variablennamen. Die Werkstatt erklärt sie in der gewählten Sprache.
 
 Fedlex-Links öffnen die für den zitierten Erlass verfügbare Sprachfassung. Auch acht Artikel von Bundesbehörden öffnen nach Möglichkeit in der gewählten Sprache. Ein Sprachkürzel am Quellenlink weist auf eine andere Sprache hin. Rechercheaufträge behalten die Suchwörter aus der Originalquelle bei.
 
@@ -43,9 +43,9 @@ Fedlex-Links öffnen die für den zitierten Erlass verfügbare Sprachfassung. Au
 | Wasserqualität | Was verrät die trübe Probe? |
 | Lehrstellenfilter | Wer liest die Bewerbung? |
 
-Öffne **Alle 12 Fälle**, um eine Frage zu wählen. Mit den Pfeilen neben dem Fallnamen blätterst du durch die Sammlung.
+Öffne **Alle 12 Fälle**, um eine Frage zu wählen. Auf der Startseite des Falls kannst du Alter und Ort wählen. Lies die Geschichte und setze deine erste Regel. Danach lernst du eine andere Sicht kennen, begründest deinen Entscheid, liest die Quellen und vergleichst eure Überlegungen. Jeder Schritt hat eine eigene Seite. Im Menü kannst du jederzeit einen anderen Schritt öffnen.
 
-Unter **Was sagt die Schweiz?** führen die Quellenangaben direkt zum Gesetz, Urteil, politischen Entscheid oder Abstimmungsergebnis. **Selbst weiterforschen** bietet zwei Aufgaben zum gewählten Fall und Links zu den drei Schweizer Quellensammlungen. Die Regelwerkstatt enthält ausserdem zwei Aufgaben über Trainingsdaten und die Prüfung von Sprachmodellen. [Rechercheaufträge und Originalquellen für alle zwölf Fälle](data/RECHERCHE.md)
+Unter **Was zeigen die Quellen?** führen die Quellenangaben direkt zum Gesetz, Urteil, politischen Entscheid oder Abstimmungsergebnis. **Selbst weiterforschen** bietet zwei Aufgaben zum gewählten Fall und Links zu den drei Schweizer Quellensammlungen. Die Regelwerkstatt enthält ausserdem zwei Aufgaben über Trainingsdaten und die Prüfung von Sprachmodellen. [Rechercheaufträge und Originalquellen für alle zwölf Fälle](data/RECHERCHE.md)
 
 ## Sokratisches Streitgespräch für die Altersstufe 16–18
 
@@ -64,7 +64,7 @@ OpenAI verarbeitet den Ton und rechnet die Nutzung über das verwendete API-Proj
 
 Bis 12 Jahre erscheint zuerst eine kurze Rechtsauskunft. Weitere Belege lassen sich öffnen. Die schriftliche Gegenfrage kommt aus einem Vorrat zum Fall. Nach dem Absenden erscheint ein überprüfbarer Sachverhalt. Ob die Begründung überzeugt, besprecht ihr miteinander. Wählt einen Rechercheauftrag und lest die Quelle gemeinsam. Ältere Klassen können die längere Fassung, beide Recherchewege und die Daten selbst vergleichen. Gedankenexperiment und Regelwerkstatt eignen sich auch für eine zweite Lektion. Lasst die Kinder aus den erfundenen Rollen sprechen. Niemand muss eigene Erfahrungen oder Familienverhältnisse offenlegen.
 
-Vor den Quellen kann jede Person unter **Meine Frage zum Fall** eine Alltagssituation betrachten und eine eigene Frage festhalten. Wer das Feld leer lässt, kann gleich weiterlesen. Eine eingegebene Frage erscheint auf dem persönlichen Arbeitsblatt.
+Im Quellenschritt kann jede Person unter **Meine Frage zum Fall** eine Alltagssituation betrachten und eine eigene Frage festhalten. Wer das Feld leer lässt, kann gleich weiterlesen. Eine eingegebene Frage erscheint auf dem persönlichen Arbeitsblatt.
 
 Im Menü erreichst du jeden Abschnitt direkt. Am Ende eines Falls gelangst du zum nächsten oder zur Fallbibliothek. Im Klassensatz auf Papier könnt ihr Teil 3 zunächst nach hinten falten und nach der eigenen Entscheidung aufschlagen.
 
@@ -81,8 +81,8 @@ Unter **Rollentausch** öffnet ihr das Gedankenexperiment. Haltet in Situation A
 ## Eine eigene Regel-App bauen
 
 1. Öffnet die **Regelwerkstatt**. Wählt eine der zwei Vorlagen. Probiert sie mit erfundenen Zahlen aus. Im Ergebnis seht ihr auch den Rechenweg. Zum Beispiel zeigt die Wasser-App, wie viele Liter pro Sekunde nach der Abzweigung im Bach bleiben. Öffnet den Code und ändert eine Zahl oder einen Rechenschritt. Eine benannte Zwischenrechnung könnt ihr in der nächsten Zeile wiederverwenden.
-2. Sagt unter **Gegenprobe** für drei Situationen voraus, wie der Code entscheidet. Vergleicht eure Vorhersagen mit den Ergebnissen.
-3. Öffnet **Eigener Prüffall**. Gebt eigene Zahlen ein oder sucht ein Beispiel, bei dem zwei Regeln verschieden entscheiden. Legt zuerst fest, welche Antwort ihr gerecht findet. Speichert den Prüffall und vergleicht euren Entscheid mit beiden Regeln.
+2. Sagt unter **Antworten vorhersagen** für drei Situationen voraus, wie der Code entscheidet. Vergleicht eure Vorhersagen mit den Ergebnissen.
+3. Wählt **Eigenes Beispiel testen**. Gebt eigene Zahlen ein oder sucht ein Beispiel, bei dem zwei Regeln verschieden entscheiden. Legt zuerst fest, welche Antwort ihr gerecht findet. Speichert den Prüffall und vergleicht euren Entscheid mit beiden Regeln.
 4. Ändert den Code. Öffnet denselben Prüffall erneut. Wessen Situation hat sich durch eure Änderung verbessert? Welche wichtigen Tatsachen fehlen der App?
 5. Ladet die Mini-App herunter, um eine Vorlage oder eure geänderte Regel an eine andere Gruppe zum Ausprobieren zu geben. Die Datei enthält den lesbaren JavaScript-Code, die Beispielzahlen und auf Wunsch euren gespeicherten Prüffall. Die nächste Gruppe kann ein Beispiel zum Vergleich festhalten. Sie ändert dann eine Eingabe, etwa den Monatslohn, und sieht beide Rechenwege nebeneinander.
 

@@ -123,7 +123,6 @@ $("voice-open").onclick = () => {
   $("voice").showModal();
   $("voice").scrollTop = 0;
 };
-$("voice-top").onclick = () => $("voice-open").click();
 $("voice").addEventListener("cancel", () => stopVoice());
 $("voice").addEventListener("close", () => {
   stopVoice();

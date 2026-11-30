@@ -31,6 +31,7 @@ function workshopView(view) {
     $(section).hidden = id !== view;
     $(id + "-view").setAttribute("aria-pressed", String(id === view));
   }
+  $("workshop").querySelector(".work-scroll").scrollTop = 0;
   if (view === "test")
     $("trials").querySelector("input")?.focus({ preventScroll: true });
   if (view === "own") {
@@ -43,7 +44,7 @@ function resetPredictions() {
   for (const r of $("trials").querySelectorAll("input")) r.checked = false;
   for (const r of $("trials").querySelectorAll(".trial-verdict"))
     r.textContent = "";
-  $("work-reflection").hidden = true;
+  $("work-reflection").hidden = $("continue-own").hidden = true;
   text("trial-status", "");
 }
 const formatStepValue = new Intl.NumberFormat(uiLocale, {maximumSignificantDigits: 15});
@@ -160,7 +161,7 @@ function buildTrials(w) {
           for (const el of $("trials").querySelectorAll(".trial-verdict"))
             el.textContent = "";
           text("trial-status", "");
-          $("work-reflection").hidden = true;
+          $("work-reflection").hidden = $("continue-own").hidden = true;
         };
         label.append(radio, yesNo(value));
         options.append(label);
@@ -232,7 +233,7 @@ $("work-open").onclick = () => {
 };
 $("work-code").oninput = () => editProgram($("work-code").value);
 $("edit-view").onclick = () => workshopView("edit");
-$("own-view").onclick = () => workshopView("own");
+$("own-view").onclick = $("continue-own").onclick = () => workshopView("own");
 $("revise-rule").onclick = () => {
   workshopView("edit");
   $("code-editor").open = true;
@@ -265,7 +266,7 @@ $("run-trials").onclick = () => {
       ? uiText("Alle drei Antworten stimmen mit deinen Vorhersagen überein.")
       : agreements === 2 ? uiText("Bei einer Situation antwortet die App anders als vorausgesagt.") : uiText(`Bei ${3 - agreements} Situationen antwortet die App anders als vorausgesagt.`),
   );
-  $("work-reflection").hidden = false;
+  $("work-reflection").hidden = $("continue-own").hidden = false;
 };
 function readValues(id) {
   return [...$(id).querySelectorAll("input")].map(

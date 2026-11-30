@@ -19,48 +19,26 @@
     <a class="skip" href="#main">Zum Fall springen</a>
     <header class="mast">
       <div class="wrap mast-in">
-        <a class="brand" href="#main" aria-label="Gerecht? Zum aktuellen Fall"
+        <a class="brand" href="#fall" aria-label="Gerecht? Zum aktuellen Fall"
           ><span class="mark" aria-hidden="true"><i></i><i></i></span
           ><b>__BRAND_STEM__<span>__BRAND_PUNCT__</span></b></a
         ><span class="brand-desc">Schweizer<br />Demokratielabor</span>
+        <!--__LANG_PICKER__-->
         <nav aria-label="Hauptnavigation" class="topnav">
-          <button
-            type="button"
-            id="nav-open"
-            aria-haspopup="dialog"
-            aria-controls="navigation"
-            aria-label="Menü öffnen"
-          >
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M3 6h18M3 12h13M3 18h18" /></svg
-            >Menü</button
-          ><a href="#quellen">Quellen</a><a href="#werkstatt">Werkstatt</a
-          ><button
-            type="button"
-            id="voice-top" data-live-debate hidden
-            aria-haspopup="dialog"
-            aria-label="Sokratisches Streitgespräch öffnen"
-          >
-            <svg aria-hidden="true" viewBox="0 0 24 24">
-              <rect x="9" y="3" width="6" height="12" rx="3" />
-              <path d="M5 11a7 7 0 0 0 14 0M12 18v3m-3 0h6" /></svg
-            ><span>Debatte</span>
+          <button type="button" id="nav-open" aria-haspopup="dialog" aria-controls="navigation" aria-label="Menü öffnen">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h13M3 18h18" /></svg>
+            Menü
           </button>
         </nav>
-        <button
-          type="button"
-          class="paper-btn"
-          id="print-top"
-          aria-label="Arbeitsblatt drucken"
-        >
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7zM16 11h1" /></svg
-          ><span>Arbeitsblatt</span>
-        </button>
       </div>
     </header>
     <main id="main" class="wrap">
-      <nav class="casebar" aria-label="Fall wählen">
+      <div class="journey-context" id="journey-context">
+        <span id="current-case"></span>
+        <span id="journey-count"></span>
+        <progress id="journey-progress" max="6" value="1" aria-hidden="true"></progress>
+      </div>
+      <nav id="cover-context" class="casebar" aria-label="Fall wählen">
         <div class="catalog-nav">
           <button
             type="button"
@@ -75,18 +53,6 @@
               /></svg
             >Alle 12 Fälle
           </button>
-          <div class="case-stepper" aria-label="Fälle durchblättern">
-            <button type="button" id="prev-case" aria-label="Vorheriger Fall">
-              <svg viewBox="0 0 20 20" aria-hidden="true">
-                <path d="m12.5 4.5-5.5 5.5 5.5 5.5" />
-              </svg></button
-            ><span id="current-case" aria-live="polite"></span
-            ><button type="button" id="next-case" aria-label="Nächster Fall">
-              <svg viewBox="0 0 20 20" aria-hidden="true">
-                <path d="m7.5 4.5 5.5 5.5-5.5 5.5" />
-              </svg>
-            </button>
-          </div>
         </div>
         <button
           class="context"
@@ -98,12 +64,11 @@
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M12 21s7-7.2 7-12a7 7 0 1 0-14 0c0 4.8 7 12 7 12z" />
             <circle cx="12" cy="9" r="2.2" /></svg
-          ><span id="identity">Basel · 11 Jahre</span
+          ><span class="profile-label">Alter und Ort wählen</span><span id="identity">Basel · 11 Jahre</span
           ><span class="chevron" aria-hidden="true"></span>
         </button>
-        <!--__LANG_PICKER__-->
       </nav>
-      <section id="fall" class="cover" aria-labelledby="title">
+      <section data-stage id="fall" class="cover" aria-labelledby="title">
         <div class="intro">
           <div class="kicker">
             <span class="redline"></span><span id="folio">Dossier 01 / 12</span
@@ -115,10 +80,13 @@
           <p class="fiction-note">
             Die Geschichte und die Rollen sind erfunden. In den Quellen liest du, was in der Schweiz tatsächlich entschieden wurde.
           </p>
-          <a class="action" href="#regel"
-            >Meine Regel setzen
-            <span class="arrow down" aria-hidden="true"></span
-          ></a>
+          <div id="cover-actions">
+            <nav id="journey-controls" class="journey-controls" aria-label="Lernweg">
+              <a id="journey-back" class="outline" href="#fall" hidden>Zurück</a>
+              <a id="journey-extra" class="text-btn" href="#werkstatt" hidden>Regelwerkstatt</a>
+              <a id="journey-next" class="action" href="#regel"><span id="journey-next-label">Meine Regel setzen</span><span class="arrow" aria-hidden="true"></span></a>
+            </nav>
+          </div>
         </div>
         <figure>
           <div id="scene" class="scene" role="img">
@@ -129,9 +97,8 @@
           </figcaption>
         </figure>
       </section>
-      <section id="regel" class="chapter">
+      <section data-stage id="regel" hidden class="chapter">
         <div class="chapter-head">
-          <span class="num">01</span>
           <div>
             <h2>Deine Regel</h2>
             <p id="rule-guide"></p>
@@ -159,21 +126,18 @@
           <p id="model-result" class="model" hidden></p>
         </div>
       </section>
-      <section id="wechsel" class="chapter">
+      <section data-stage id="wechsel" hidden class="chapter">
         <div class="chapter-head">
-          <span class="num">02</span>
           <div>
             <h2>Rollentausch</h2>
-            <p>Lies die Rolle. Was ändert deine Regel für diese Person?</p>
+            <p>Zieh eine Rolle. Was würde sich für diese Person ändern, wenn deine Regel gilt?</p>
           </div>
         </div>
         <div class="perspectives">
           <div class="role-box">
-            <div id="role-text" aria-live="polite">
-              <h3 id="role-name">Zieh eine Rolle.</h3>
-              <p id="role-body">
-                Du lernst eine Person kennen, die mit deiner Regel leben würde.
-              </p>
+            <div id="role-text" aria-live="polite" hidden>
+              <h3 id="role-name"></h3>
+              <p id="role-body"></p>
             </div>
             <button type="button" class="outline" id="role-button">
               Rolle ziehen
@@ -194,9 +158,8 @@
           >
         </div>
       </section>
-      <section id="coach" class="chapter">
+      <section data-stage id="coach" hidden class="chapter">
         <div class="chapter-head">
-          <span class="num">03</span>
           <div>
             <h2>Dein Argument</h2>
             <p id="argument-guide"></p>
@@ -240,9 +203,8 @@
           <p id="local-status" role="status"></p>
         </div>
       </section>
-      <section id="quellen" class="evidence">
+      <section data-stage id="quellen" hidden class="evidence">
         <div class="evidence-head">
-          <span class="num">04</span>
           <div>
             <h2>Was zeigen die Quellen?</h2>
             <p id="source-guide"></p>
@@ -317,9 +279,8 @@
           </div>
         </details>
       </section>
-      <section id="werkstatt" class="chapter">
+      <section data-stage id="werkstatt" hidden class="chapter">
         <div class="chapter-head">
-          <span class="num">05</span>
           <div>
             <h2>Deine Regel als App</h2>
             <p>
@@ -342,19 +303,25 @@
           </button>
         </div>
       </section>
-      <section id="abschluss" class="finish">
+      <section data-stage id="abschluss" hidden class="finish">
         <div>
-          <h2>Bleibst du bei deiner Regel?</h2>
+          <h2 id="finish-title">Entscheid und Arbeitsblatt</h2>
+          <dl id="finish-recap" class="finish-recap" hidden>
+            <div id="finish-choice-row" hidden><dt id="finish-choice-label"></dt><dd id="finish-choice"></dd></div>
+            <div id="finish-reason-row" hidden><dt>Meine Begründung</dt><dd id="finish-reason"></dd></div>
+          </dl>
           <p id="comparison"></p>
         </div>
         <div class="finish-actions">
-          <a class="outline" href="#regel">Regel überdenken</a
-          ><button class="action" id="print-bottom" type="button">
+          <a class="outline" id="finish-edit-rule" href="#regel">Regel überdenken</a>
+          <a id="finish-edit-reason" class="text-btn" href="#coach" hidden>Begründung bearbeiten</a>
+          <button class="action" id="print-bottom" type="button">
             Arbeitsblatt drucken
           </button>
         </div>
       </section>
-      <nav class="case-end" aria-label="Nächsten Fall wählen">
+      <div id="stage-actions"></div>
+      <nav id="case-end" class="case-end" hidden aria-label="Nächsten Fall wählen">
         <button
           type="button"
           id="end-library"
@@ -408,7 +375,8 @@
             Fallbibliothek
           </button>
           <button type="button" data-nav-tool="profile-open">Lernprofil</button>
-          <button type="button" data-nav-tool="voice-top" data-live-debate hidden>Sokratisches Streitgespräch</button>
+          <button type="button" id="print-top">Arbeitsblatt drucken</button>
+          <button type="button" id="voice-top" data-nav-tool="voice-open" data-live-debate hidden>Sokratisches Streitgespräch</button>
           <a
             id="worksheet-pack"
             href="https://citizenlab.ch/arbeitsblaetter.pdf"
@@ -511,18 +479,18 @@
       </div>
       <div class="work-scroll">
         <h3 id="work-question"></h3>
-        <p id="work-context"></p>
-        <p class="work-proposal" id="work-proposal"></p>
         <div class="work-switch" role="group" aria-label="Ansicht wählen">
           <button id="edit-view" type="button" aria-pressed="true">
-            Programmieren</button
+            Regel ausprobieren</button
           ><button id="test-view" type="button" aria-pressed="false">
-            Vorhersagen</button
+            Antworten vorhersagen</button
           ><button id="own-view" type="button" aria-pressed="false">
-            Eigener Prüffall
+            Eigenes Beispiel testen
           </button>
         </div>
         <section id="work-edit">
+          <p id="work-context"></p>
+          <p class="work-proposal" id="work-proposal"></p>
           <p class="work-hint" id="work-guide"></p>
           <div id="work-seeds" class="work-seeds"></div>
           <details id="code-editor">
@@ -583,6 +551,7 @@
           </button>
           <p id="trial-status" role="status"></p>
           <p id="work-reflection" hidden></p>
+          <button class="action" id="continue-own" type="button" hidden>Eigenes Beispiel testen <span class="arrow" aria-hidden="true"></span></button>
         </section>
         <section id="work-own" hidden>
           <h4 tabindex="-1">Dein eigener Prüffall</h4>

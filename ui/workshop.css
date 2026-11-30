@@ -508,3 +508,28 @@ footer a {
   font-variant-numeric: tabular-nums;
   font-weight: 650;
 }
+
+@media screen {
+  .work-switch {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(4px, 1.1vw, 12px);
+  }
+  .work-switch button {
+    min-width: 0;
+    margin: 0 0 -1px;
+    padding: 8px 2px;
+    min-height: 46px;
+    white-space: normal;
+    overflow-wrap: break-word;
+    hyphens: auto;
+    text-align: start;
+    line-height: 1.3;
+  }
+  #work-edit #work-context {
+    max-width: 64ch;
+    font: 450 15px/1.5 var(--sans);
+  }
+  #continue-own { min-height: 44px; margin-top: 10px; }
+  .work-seeds button { min-height: 44px; }
+}

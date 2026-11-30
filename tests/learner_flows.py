@@ -9,11 +9,13 @@ import tempfile
 from playwright.sync_api import expect, sync_playwright
 
 from smoke import server
+from pupil_navigation import choose_case, open_stage, open_tool
 
 ROOT = Path(__file__).resolve().parents[1]
 BOOK = json.loads((ROOT / 'data/labor.json').read_text())
 CASES = BOOK['dossiers']
-CHAPTERS = ['fall', 'regel', 'wechsel', 'coach', 'quellen', 'werkstatt', 'abschluss']
+STEPS = ['fall', 'regel', 'wechsel', 'coach', 'quellen', 'abschluss']
+CHAPTERS = [*STEPS[:-1], 'werkstatt', STEPS[-1]]
 
 
 def check_policy(page, offline_export=False):
@@ -39,20 +41,51 @@ def check_policy(page, offline_export=False):
             assert {'noopener', 'noreferrer'} <= set(a.get_attribute('rel').split())
 
 
+def current_stage(page, name):
+    panels = page.locator('[data-stage]:visible')
+    expect(panels).to_have_count(1)
+    expect(panels).to_have_attribute('id', name)
+
+
 def navigation(browser, base):
     context = browser.new_context(locale='de-CH', reduced_motion='reduce', viewport={'width': 1280, 'height': 840})
     page = context.new_page()
     for index, case in enumerate(CASES):
-        page.goto(f'{base}/?dossier={index}&age=13')
+        page.goto(f'{base}/?dossier={index}&age=13#fall')
+        current_stage(page, 'fall')
         page.wait_for_selector('#mode:text("Lokaler C11-Server")')
         assert page.locator('#title').text_content() == case['title']
         assert page.locator('#story').inner_text() == case['stories'][2]
         assert page.locator('#current-case').inner_text() == case['short']
-    page.goto(f'{base}/?dossier=2')
+    page.goto(f'{base}/?dossier=2#fall')
     assert 'bfs=' not in page.url and 'age=' not in page.url
+    for width in (320, 1440):
+        page.set_viewport_size({'width': width, 'height': 844})
+        page.goto(f'{base}/?dossier=2#fall')
+        expect(page.locator('#journey-back')).not_to_be_visible()
+        for number, chapter in enumerate(STEPS, start=1):
+            current_stage(page, chapter)
+            expect(page.locator('#journey-count')).to_be_visible()
+            assert page.locator('#journey-progress').evaluate('el => el.value') == number
+            assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (width, chapter)
+            if chapter == 'quellen':
+                page.locator('#journey-extra').click()
+                current_stage(page, 'werkstatt')
+                assert not page.locator('#journey-progress').is_visible()
+                page.locator('#journey-back').click()
+                current_stage(page, 'quellen')
+            if chapter != 'abschluss':
+                expect(page.locator('#journey-next')).to_be_enabled()
+                page.locator('#journey-next').click()
+                assert page.evaluate("document.activeElement.matches('h1,h2')"), (width, number)
+        expect(page.locator('#journey-next')).not_to_be_visible()
+        expect(page.locator('#finish-recap')).not_to_be_visible()
+        page.go_back()
+        current_stage(page, 'quellen')
+        page.go_forward()
+        current_stage(page, 'abschluss')
     for chapter in CHAPTERS:
-        page.locator('#nav-open').click()
-        page.locator(f'.chapter-menu a[href="#{chapter}"]').click()
+        open_stage(page, chapter)
         assert page.url.endswith('#' + chapter)
         assert page.evaluate("document.activeElement.matches('h1,h2')")
         top, mast = page.evaluate("() => [document.activeElement.getBoundingClientRect().top, document.querySelector('.mast').getBoundingClientRect().bottom]")
@@ -68,23 +101,56 @@ def navigation(browser, base):
         card_columns = page.locator('.case-card').evaluate_all('els => new Set(els.map(e => e.offsetLeft)).size')
         assert card_columns == columns, (width, card_columns)
         page.keyboard.press('Escape')
+    open_stage(page, 'coach')
+    skip = page.locator('.skip')
+    skip.focus()
+    skip.press('Enter')
+    expect(page.locator('#coach h2')).to_be_focused()
     page.locator('#argument').fill('Beide wurden wegen Sachbeschädigung verurteilt.')
+    page.reload()
+    current_stage(page, 'coach')
+    assert 'Sachbeschädigung' in page.locator('#argument').input_value()
+    open_stage(page, 'abschluss')
+    expect(page.locator('#finish-reason')).to_have_text('Beide wurden wegen Sachbeschädigung verurteilt.')
+    expect(page.locator('#finish-choice-row')).not_to_be_visible()
+    page.locator('#finish-edit-reason').click()
+    current_stage(page, 'coach')
+    expect(page.locator('#argument')).to_have_value('Beide wurden wegen Sachbeschädigung verurteilt.')
+    open_stage(page, 'abschluss')
     page.locator('#end-next').click()
-    assert page.locator('#current-case').inner_text() == 'Protest'
+    current_stage(page, 'fall')
+    assert page.locator('#current-case').text_content() == 'Protest'
     page.go_back()
-    assert page.locator('#current-case').inner_text() == 'Geldstrafe'
+    current_stage(page, 'abschluss')
+    assert page.locator('#current-case').text_content() == 'Geldstrafe'
     assert 'Sachbeschädigung' in page.locator('#argument').input_value()
     page.go_forward()
-    assert page.locator('#current-case').inner_text() == 'Protest'
-    assert not page.locator('#voice-top').is_visible()
-    page.locator('#profile-open').click()
+    current_stage(page, 'fall')
+    assert page.locator('#current-case').text_content() == 'Protest'
+    open_stage(page, 'quellen')
+    open_tool(page, 'profile-open')
+    page.locator('#age-note > summary').click()
+    expect(page.locator('#age-note')).to_have_attribute('open', '')
     page.locator('#age').select_option('16')
     page.locator('#profile-form button[type="submit"]').click()
+    current_stage(page, 'quellen')
     for tool, dialog in [('library-open','library'), ('profile-open','profile'), ('voice-top','voice')]:
-        page.locator('#nav-open').click()
-        page.locator(f'[data-nav-tool="{tool}"]').click()
-        assert page.locator(f'#{dialog}').is_visible()
+        open_tool(page, tool)
+        expect(page.locator(f'#{dialog}')).to_be_visible()
         page.keyboard.press('Escape')
+        expect(page.locator('#nav-open')).to_be_focused()
+    choose_case(page, 2)
+    current_stage(page, 'abschluss')
+    page.goto(f'{base}/?dossier=2#fall')
+    current_stage(page, 'fall')
+    open_stage(page, 'werkstatt')
+    page.locator('#journey-next').click()
+    current_stage(page, 'abschluss')
+    # A teacher may share the actual activity, including a question inside a disclosure.
+    page.goto(f'{base}/?dossier=10&age=10#own-question')
+    current_stage(page, 'quellen')
+    expect(page.locator('#inquiry')).to_have_attribute('open', '')
+    expect(page.locator('#own-question')).to_be_focused()
     context.close()
 
 
@@ -128,12 +194,12 @@ def student_programs(browser, tmp):
     }""")
     assert not program_errors, program_errors
     for i, case in enumerate(CASES):
-        page.locator('#library-open').click()
-        page.locator('.case-card').nth(i).click()
+        choose_case(page, i)
         assert all(role['body'] in page.locator('#p-role').text_content() for role in case['roles'])
         group_prompt = page.locator('#p-verdict').text_content()
         if case['format'] == 'options':
             assert not page.locator('#choice-options :checked').count()
+        open_stage(page, 'wechsel')
         page.locator('#role-button').click()
         page.locator('#thought-open').click()
         assert 'A und B vergleichen' in page.locator('#thought-proposal').inner_text()
@@ -144,6 +210,7 @@ def student_programs(browser, tmp):
         if case['format'] != 'options':
             page.locator('#use-default').click()
             assert 'Mein Vorschlag lautet' in page.locator('#p-rule').text_content()
+        open_stage(page, 'werkstatt')
         page.locator('#work-open').click()
         # Every supported proposal yields three different, admissible test situations.
         errors = page.evaluate('''() => {
@@ -190,6 +257,7 @@ def student_programs(browser, tmp):
         assert page.locator('.rule-comparison dd').all_text_contents() == [observed[0], observed[2], observed[1]]
         page.keyboard.press('Escape')
         page.reload()
+        open_stage(page, 'werkstatt')
         page.locator('#work-open').click()
         page.locator('#own-view').click()
         assert page.locator('#own-inputs input').evaluate_all('els => els.map(e => e.valueAsNumber)') == values
@@ -226,8 +294,8 @@ def student_programs(browser, tmp):
         page.keyboard.press('Escape')
         assert page.locator('#p-verdict').text_content() == group_prompt
     # A changed upstream calculation also changes what its downstream value means.
-    page.locator('#library-open').click()
-    page.locator('.case-card').nth(8).click()
+    choose_case(page, 8)
+    open_stage(page, 'werkstatt')
     page.locator('#work-open').click()
     page.locator('#work-seeds button').first.click()
     page.locator('#code-editor > summary').click()

@@ -83,6 +83,7 @@ const notes = corpus.dossiers.map((d, i) => {
     n <= d.slider_max &&
     (n - d.slider_min) % (d.step || 1) === 0;
   return {
+    stage: typeof s.stage === "string" ? s.stage : "fall",
     value: inRange(s.value) ? s.value : d.slider_default,
     first:
       inRange(s.first) && (s.touched || s.value !== d.slider_default)
@@ -151,6 +152,11 @@ const percentFormat = new Intl.NumberFormat(uiLocale, { minimumFractionDigits: 1
 const francs = {
   format: (value) => numberFormat.format(value).replace(/[’']/g, " "),
 };
+function proposalQuestion(dossier) {
+  return dossier.format === "percent"
+    ? uiText("Welchen Anteil ihres Monatslohns sollen beide als Geldstrafe zahlen?")
+    : dossier.slider_label;
+}
 function proposalCaption(n = note()) {
   return (
     (n.touched ? uiText("Dein Vorschlag · ") : uiText("Startwert zum Ausprobieren · ")) +
@@ -285,15 +291,6 @@ function artwork(element, index) {
   );
   element.style.setProperty("--y", position < columns ? "0%" : "100%");
 }
-function selectCase(index, focusTitle = false) {
-  if (index < 0 || index >= corpus.dossiers.length) return;
-  if (index !== pick.dossier) {
-    pick.dossier = index;
-    change("push");
-  }
-  if (focusTitle) $("title").focus({ preventScroll: true });
-  window.scrollTo({ top: 0, behavior: "instant" });
-}
 function buildLibrary() {
   const cards = corpus.dossiers.map((d, i) => {
     const button = document.createElement("button");
@@ -322,8 +319,6 @@ function buildLibrary() {
 $("library-open").onclick = () => {
   $("library").showModal();
 };
-$("prev-case").onclick = () => selectCase(pick.dossier - 1);
-$("next-case").onclick = () => selectCase(pick.dossier + 1);
 function agePreview() {
   const a = ageInfo(Number($("age").value));
   text("age-name", a.headline);
@@ -430,6 +425,7 @@ function renderRule() {
   const choice = d.format === "options";
   text("rule-guide", n.touched
     ? uiText("Dein Vorschlag ist gewählt. Überlege, was er für die Personen im Fall bedeutet.")
+    : d.format === "percent" ? uiText("Bei 5 % zahlt jede Person 5 Franken Strafe pro 100 Franken Monatslohn. Sollen beide denselben Betrag in Franken zahlen? Diesen Vorschlag kannst du später in deiner Begründung erklären.")
     : choice ? uiText("Wähle eine der Möglichkeiten. Danach ziehst du eine Rolle.")
     : uiText("Stelle den Regler auf deinen Vorschlag. Passt der Startwert bereits, kannst du ihn mit der Taste darunter wählen."));
   $("use-default").hidden = choice || n.touched;
@@ -446,7 +442,7 @@ function renderRule() {
       "--fill",
       `${(100 * (n.value - d.slider_min)) / (d.slider_max - d.slider_min)}%`,
     );
-    text("slider-label", d.slider_label);
+    text("slider-label", proposalQuestion(d));
     const parts = unit(n.value).split(" ");
     const suffix = document.createElement("small");
     suffix.textContent = parts.length > 1 ? " " + parts.slice(1).join(" ") : "";
@@ -469,28 +465,15 @@ function renderRule() {
     result = uiText(`An fünf Arbeitstagen sind das ${n.value * 5} Stunden.`);
   $("model-result").hidden = !result;
   text("model-result", result);
-  let reflection;
-  if (!n.touched) {
-    reflection = uiText("Besprecht, welche Regel ihr wählen würdet. Schreibt eure Gründe in Teil 3 des Arbeitsblatts. Ihr könnt auch festhalten, wo ihr uneinig seid.");
-  } else if (n.first === null) {
-    reflection = uiText(`Du hast ${unit(n.value)} gewählt. Bleibst du dabei? Haltet eure Gründe in Teil 3 des Arbeitsblatts fest.`);
-  } else if (n.first === n.value) {
-    reflection = uiText(`Dein Vorschlag lautet weiterhin ${unit(n.value)}. Was spricht dafür oder dagegen? Haltet eure Gründe in Teil 3 des Arbeitsblatts fest.`);
-  } else {
-    reflection = uiText(`Zuerst hast du ${unit(n.first)} gewählt, jetzt ${unit(n.value)}. Was hat dich umgestimmt? Haltet eure Gründe in Teil 3 des Arbeitsblatts fest.`);
-  }
-  text("comparison", reflection);
+  text("comparison", n.touched ? learnerPrompt("groupDecision") :
+    uiText("Besprecht, welche Regel ihr wählen würdet. Schreibt eure Gründe in Teil 3 des Arbeitsblatts. Ihr könnt auch festhalten, wo ihr uneinig seid."));
 }
 function renderRole() {
   const idx = note().role,
     r = idx === null ? null : active.dossier.roles[idx];
-  text("role-name", r ? r.name : uiText("Zieh eine Rolle."));
-  text(
-    "role-body",
-    r
-      ? `${r.body} ${r.question}`
-      : uiText("Du lernst eine erfundene Person kennen, die mit deiner Regel leben würde."),
-  );
+  $("role-text").hidden = !r;
+  text("role-name", r ? r.name : "");
+  text("role-body", r ? `${r.body} ${r.question}` : "");
   text("role-button", r ? uiText("Rolle wechseln") : uiText("Rolle ziehen"));
 }
 const argumentClues = corpus.dossiers.map((d) =>
@@ -607,8 +590,6 @@ function render() {
   text("folio", uiText(`Dossier ${id} / ${corpus.dossiers.length}`));
   text("current-case", d.short);
   renderNavigation(d, id);
-  $("prev-case").disabled = pick.dossier === 0;
-  $("next-case").disabled = pick.dossier === corpus.dossiers.length - 1;
   text("category", d.category);
   text("work-invite-question", d.workshop.question);
   showWorksheetPack();
@@ -827,6 +808,7 @@ for (const b of document.querySelectorAll("[data-close]"))
   };
 for (const id of ["print-top", "print-bottom"])
   $(id).onclick = () => {
+    if ($("navigation").open) $("navigation").close();
     sheet();
     window.print();
   };

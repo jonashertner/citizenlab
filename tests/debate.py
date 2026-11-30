@@ -5,6 +5,7 @@ from urllib.parse import parse_qs, urlsplit
 
 from playwright.sync_api import expect, sync_playwright
 from smoke import server
+from pupil_navigation import open_stage
 
 ROOT = Path(__file__).resolve().parents[1]
 FAKE_AUDIO = """() => {
@@ -50,17 +51,25 @@ def run(browser, base):
             for age in (8,15,16,17,18):
                 page.goto(f'{base}/?lang={lang}&dossier=2&age={age}')
                 page.wait_for_function('online')
-                assert page.locator('[data-live-debate]').count()==3
-                assert page.locator('#voice-top').is_visible()==(age>=16)
-                page.locator('#voice-open').evaluate('(button) => button.click()')
-                assert page.locator('#voice').is_visible()==(age>=16)
-                assert page.evaluate('calls.microphones')==0
-                if age<16:continue
+                open_stage(page, 'coach')
+                assert page.locator('#voice-open').is_visible() == (age >= 16)
+                page.locator('#nav-open').click()
+                assert page.locator('#voice-top').is_visible() == (age >= 16)
+                page.keyboard.press('Escape')
+                assert page.evaluate('calls.microphones') == 0
+                if age < 16:
+                    assert not page.locator('#voice').is_visible()
+                    continue
+                page.locator('#voice-open').click()
+                expect(page.locator('#voice')).to_be_visible()
                 assert page.locator('#voice .debate-steps li').count()==3
                 assert page.locator('#voice-consent').is_visible()
                 assert page.locator('#api-key').get_attribute('type')=='password'
                 page.keyboard.press('Escape')
-        for ending in ('stop','close','timeout','disconnect','profile'):
+        for ending in ('stop','close','timeout','disconnect','back','profile'):
+            if ending == 'back':
+                open_stage(page, 'quellen')
+                open_stage(page, 'coach')
             page.locator('#voice-open').click()
             page.locator('#api-key').fill('fixture-speaker')
             page.locator('#voice-start').click()
@@ -87,12 +96,19 @@ def run(browser, base):
                 page.evaluate("() => { fixturePeer.connectionState = 'disconnected'; fixturePeer.onconnectionstatechange(); }")
                 expect(page.locator('#voice-state')).to_contain_text('microphone is off')
                 page.keyboard.press('Escape')
+            elif ending == 'back':
+                page.go_back()
+                expect(page.locator('#quellen')).to_be_visible()
+                expect(page.locator('#voice')).to_be_hidden()
+                open_stage(page, 'coach')
             else:
                 page.evaluate("() => { pick.age = 15; return change(); }")
-                assert not page.locator('#voice-top').is_visible()
+                expect(page.locator('#voice')).to_be_hidden()
+                expect(page.locator('#voice-open')).to_be_hidden()
             assert page.evaluate("calls.stopped === calls.microphones && calls.closed === calls.connections")
         page.goto(f'{base}/?lang=en&age=17&dossier=2')
         page.wait_for_function('online')
+        open_stage(page, 'coach')
         page.evaluate("""() => {
           const audio = navigator.mediaDevices.getUserMedia;
           navigator.mediaDevices.getUserMedia = () => new Promise(resolve => {

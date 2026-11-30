@@ -6,13 +6,9 @@ import tempfile
 
 from playwright.sync_api import sync_playwright
 from pypdf import PdfReader
+from pupil_navigation import choose_case, open_stage
 
 ROOT = Path(__file__).resolve().parents[1]
-
-
-def choose(page, index):
-    page.locator('#library-open').click()
-    page.locator('.case-card').nth(index).click()
 
 
 def run(browser, tmp):
@@ -28,7 +24,8 @@ def run(browser, tmp):
     catalogs = [c['url'] for c in book['collections'].values()]
     assert page.locator('#collection-list a').evaluate_all('(links) => links.map(a => a.href)') == catalogs
     for index, case in enumerate(cases):
-        choose(page, index)
+        choose_case(page, index)
+        open_stage(page, 'quellen')
         assert page.locator('#law-card').is_visible() and not page.locator('#public-card').is_visible()
         page.locator('#more-evidence > summary').click()
         assert page.locator('#public-card').is_visible() and page.locator('#politics-card').is_visible()
@@ -50,7 +47,13 @@ def run(browser, tmp):
         page.locator('#inquiry > summary').click()
         page.locator('#own-question').fill(own_question)
         page.locator('#inquiry > summary').click()
+        open_stage(page, 'wechsel')
+        assert not page.locator('#role-text').is_visible()
         page.locator('#role-button').click()
+        role_name = page.locator('#role-name').inner_text()
+        role = next(role for role in case['roles'] if role['name'] == role_name)
+        assert page.locator('#role-body').inner_text() == role['body'] + ' ' + role['question']
+        open_stage(page, 'coach')
         argument = ('Unsere Regel berücksichtigt auch die Menschen im Quartier. ' * 8)[:360]
         for invalid in ('', ' ?! '):
             page.locator('#argument').fill(invalid)
@@ -60,6 +63,7 @@ def run(browser, tmp):
         page.locator('#argument').fill(argument)
         page.locator('#argument-form button[type=submit]').click()
         group_prompt = page.locator('#p-verdict').text_content()
+        open_stage(page, 'wechsel')
         page.locator('#thought-open').click()
         assert page.locator('#variation').is_hidden()
         page.locator('#reveal').click()
@@ -90,6 +94,7 @@ def run(browser, tmp):
         uris = {a.get_object().get('/A', {}).get('/URI') for a in pages[0].get('/Annots', [])}
         task = case['research'][0]
         assert {original, task.get('url', book['portals'][task['portal']]['url'])} <= uris
+        open_stage(page, 'werkstatt')
         page.locator('#work-open').click()
         page.locator('#ai-sources summary').click()
         assert page.locator('#ai-research-list h4 a').count() == 2
@@ -98,8 +103,15 @@ def run(browser, tmp):
         editor = page.locator('#work-code')
         assert not editor.is_visible()
         assert all(button.is_visible() for button in page.locator('#work-seeds button').all())
+        assert page.locator('#work-context').is_visible() and page.locator('#work-proposal').is_visible()
         assert page.locator('#work-inputs input').first.is_visible() and page.locator('#start-trials').is_visible()
         page.locator('#code-editor > summary').click()
+        help_toggle = page.locator('.work-help > summary')
+        help_toggle.focus()
+        help_toggle.press('Enter')
+        assert page.locator('#work-variables').is_visible()
+        help_toggle.press('Enter')
+        assert not page.locator('#work-variables').is_visible()
         assert editor.input_value() == case['workshop']['seeds'][0]['code']
         assert page.locator('#work-steps dd').count() >= 1
         editor.fill('8 <= 100 / 0')
@@ -121,6 +133,8 @@ def run(browser, tmp):
         initial = page.locator('#work-answer').inner_text()
         assert initial in ('Ja', 'Nein')
         page.locator('#start-trials').click()
+        assert not page.locator('#work-context').is_visible() and not page.locator('#work-proposal').is_visible()
+        assert not page.locator('#continue-own').is_visible()
         page.locator('#run-trials').click()
         assert 'Wähle für jede Situation Ja oder Nein.' in page.locator('#trial-status').inner_text()
         trials = page.locator('#trials fieldset')
@@ -130,6 +144,13 @@ def run(browser, tmp):
         page.locator('#run-trials').click()
         assert page.locator('#work-reflection').inner_text() == case['workshop']['reflection']
         assert all('Die App sagt' in t.inner_text() for t in page.locator('.trial-verdict').all())
+        page.locator('#continue-own').click()
+        assert page.locator('#own-inputs input').first.is_visible()
+        page.locator('#test-view').click()
+        trials.first.get_by_role('radio', name='Nein').check()
+        assert not page.locator('#continue-own').is_visible()
+        page.locator('#run-trials').click()
+        assert page.locator('#continue-own').is_visible()
         with page.expect_download() as download:
             page.locator('#export-app').click()
         file = tmp/download.value.suggested_filename
@@ -147,17 +168,21 @@ def run(browser, tmp):
         app.close()
         page.locator('#workshop [data-close]').click()
         page.reload()
+        open_stage(page, 'quellen')
         page.locator('#inquiry > summary').click()
         assert page.locator('#own-question').input_value() == own_question
         page.locator('#inquiry > summary').click()
+        open_stage(page, 'werkstatt')
         page.locator('#work-open').click()
         assert page.locator('#work-code').input_value() == modified
         page.keyboard.press('Escape')
+        open_stage(page, 'wechsel')
         page.locator('#thought-open').click()
         assert page.locator('#reason').input_value() == reason
         page.keyboard.press('Escape')
     # The closing-hour boundary changes with one character in real JavaScript.
-    choose(page, 0)
+    choose_case(page, 0)
+    open_stage(page, 'werkstatt')
     page.locator('#work-open').click()
     page.locator('#work-inputs input').fill('20')
     page.locator('#code-editor > summary').click()
