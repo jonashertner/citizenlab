@@ -56,6 +56,12 @@ def public_journey(browser, html, case):
         expect(page.locator('.case-card')).to_have_count(0)
         page.keyboard.press('Escape')
         assert not fetched
+        page.evaluate("location.hash='#tuer-19'")
+        expect(page.locator('[data-door="19"]')).to_have_class(re.compile('is-requested'))
+        page.locator('#calendar-lab').focus()
+        page.evaluate("refreshCalendarPolicy()")
+        expect(page.locator('[data-door="19"]')).to_have_class(re.compile('is-requested'))
+        expect(page.locator('#calendar-lab')).to_be_focused()
         page.emulate_media(media='print')
         expect(page.locator('.print-sheet')).to_be_hidden()
         expect(page.locator('#calendar')).to_be_visible()

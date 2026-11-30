@@ -2,7 +2,7 @@
 <html lang="de-CH">
   <head>
     <meta charset="utf-8" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ZJM7msGXDH03zOKW8zXA1CihOWQGEDoiA01Z1E/XEGE='; style-src 'sha256-ILX8WZiqzCwSoRqs0LZxImE/spa6FSNSPcZC0vBZAQI='; script-src-attr 'none'; style-src-attr 'none'; img-src 'self' data:; font-src data:; media-src blob: mediastream:; connect-src 'self' https://api.openai.com/v1/realtime/calls https://citizenlab-voice.jonashertner.workers.dev/api/realtime/session https://citizenlab-voice.jonashertner.workers.dev/api/sponsored/ https://citizenlab-voice.jonashertner.workers.dev/api/calendar/; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-wlVuQjNHrAyEGb7CKckbngMI3cC/F2/x08itqVKxZOA='; style-src 'sha256-ILX8WZiqzCwSoRqs0LZxImE/spa6FSNSPcZC0vBZAQI='; script-src-attr 'none'; style-src-attr 'none'; img-src 'self' data:; font-src data:; media-src blob: mediastream:; connect-src 'self' https://api.openai.com/v1/realtime/calls https://citizenlab-voice.jonashertner.workers.dev/api/realtime/session https://citizenlab-voice.jonashertner.workers.dev/api/sponsored/ https://citizenlab-voice.jonashertner.workers.dev/api/calendar/; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="color-scheme" content="light" />
     <meta name="referrer" content="no-referrer" />
@@ -10902,9 +10902,10 @@ function validRelease(state) {
   return phase === "advent" && !state.preview && state.today === openDoors;
 }
 function updateReleaseViews() {
-  if (!welcomeShowing && !canOpenDoor(pick.dossier)) {
+  if (calendarShowing) renderCalendar();
+  else if (!welcomeShowing && !canOpenDoor(pick.dossier)) {
     requestCalendarDoor(pick.dossier);
-  } else if (calendarShowing) renderCalendar();
+  }
   else if (!welcomeShowing && active) renderNavigation(active.dossier, String(pick.dossier + 1).padStart(2, "0"));
   buildLibrary();
   showWorksheetPack();

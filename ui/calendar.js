@@ -47,9 +47,10 @@ function validRelease(state) {
   return phase === "advent" && !state.preview && state.today === openDoors;
 }
 function updateReleaseViews() {
-  if (!welcomeShowing && !canOpenDoor(pick.dossier)) {
+  if (calendarShowing) renderCalendar();
+  else if (!welcomeShowing && !canOpenDoor(pick.dossier)) {
     requestCalendarDoor(pick.dossier);
-  } else if (calendarShowing) renderCalendar();
+  }
   else if (!welcomeShowing && active) renderNavigation(active.dossier, String(pick.dossier + 1).padStart(2, "0"));
   buildLibrary();
   showWorksheetPack();
