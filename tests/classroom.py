@@ -6,7 +6,7 @@ import tempfile
 
 from playwright.sync_api import sync_playwright
 from pypdf import PdfReader
-from pupil_navigation import choose_case, open_stage
+from pupil_navigation import start_lesson, choose_case, open_stage
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -18,6 +18,7 @@ def run(browser, tmp):
     page.on('pageerror', lambda err: errors.append(str(err)))
     page.on('request', lambda req: remote.append(req.url) if req.url.startswith('http') else None)
     page.goto((ROOT/'public/index.html').as_uri())
+    start_lesson(page,11)
     page.evaluate('document.fonts.ready')
     book = json.loads((ROOT/'data/labor.json').read_text())
     cases = book['dossiers']

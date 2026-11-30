@@ -16,6 +16,11 @@ try {
 let entries = corpus.municipalities;
 let directory = new Map(entries.map((r) => [r[0], r]));
 const url = new URL(location.href);
+const validAge = n => Number.isInteger(n) && n >= 8 && n <= 18;
+// Earlier editions stored the current profile and all case notes together.
+let welcomeAccepted = saved.welcomeAccepted === true ||
+  (validAge(saved.age) && directory.has(saved.bfs) && Array.isArray(saved.notes));
+let welcomeShowing = !welcomeAccepted || url.hash === "#willkommen";
 function initial(name, fallback, valid) {
   const supplied = url.searchParams.get(name);
   const fileState =
@@ -25,7 +30,7 @@ function initial(name, fallback, valid) {
 }
 const pick = {
   bfs: initial("bfs", 2701, (n) => directory.has(n)),
-  age: initial("age", 11, (n) => n >= 8 && n <= 18),
+  age: initial("age", 11, validAge),
   dossier: initial("dossier", 0, (n) => n >= 0 && n < corpus.dossiers.length),
 };
 // The four bands match the reading versions of the case. Only the prompts
@@ -115,8 +120,9 @@ const publicVoiceURL =
   "https://citizenlab-voice.jonashertner.workers.dev/api/realtime/session";
 const note = () => notes[pick.dossier];
 function save() {
+  if (!welcomeAccepted) return;
   try {
-    sessionStorage.setItem(SESSION, JSON.stringify({ ...pick, notes }));
+    sessionStorage.setItem(SESSION, JSON.stringify({ ...pick, notes, welcomeAccepted: true }));
   } catch {
     /* The current page still works. */
   }
@@ -340,6 +346,18 @@ function resolvePlace(value) {
   if (full) return full;
   const short = entries.filter((r) => norm(r[1]) === wanted);
   return short.length === 1 ? short[0] : null;
+}
+function readProfile(place, age) {
+  const row = resolvePlace(place.value), years = Number(age.value);
+  place.setCustomValidity(row ? "" : uiText("Wähle eine Gemeinde aus der Liste. Ihr Kantonskürzel steht in Klammern. Du kannst auch ihre Gemeindenummer (BFS) eingeben."));
+  age.setCustomValidity(validAge(years) ? "" : uiText("Wähle ein Alter von 8 bis 18 Jahren."));
+  const invalid = !row ? place : !validAge(years) ? age : null;
+  if (invalid) {
+    invalid.focus();
+    invalid.reportValidity();
+    return null;
+  }
+  return { bfs: row[0], age: years };
 }
 function fillPlaces() {
   const items = entries
@@ -665,6 +683,7 @@ function render() {
   sheet();
 }
 async function change(rewrite = true) {
+  if (welcomeShowing) return;
   const current = ++revision;
   pendingState?.abort();
   pendingState = new AbortController();
@@ -737,22 +756,17 @@ for (let a = 8; a <= 18; a++) {
   const o = document.createElement("option");
   o.value = a;
   o.textContent = uiText(`${a} Jahre`);
+  $("welcome-age").append(o.cloneNode(true));
   $("age").append(o);
 }
 $("age").onchange = agePreview;
-$("place").oninput = () => $("place").setCustomValidity("");
+for (const field of ["place", "age", "welcome-place", "welcome-age"])
+  $(field).addEventListener("input", () => $(field).setCustomValidity(""));
 $("profile-form").onsubmit = (e) => {
   e.preventDefault();
-  const r = resolvePlace($("place").value);
-  if (!r) {
-    $("place").setCustomValidity(
-      uiText("Wähle eine Gemeinde aus der Liste. Ihr Kantonskürzel steht in Klammern. Du kannst auch ihre Gemeindenummer (BFS) eingeben."),
-    );
-    $("place").reportValidity();
-    return;
-  }
-  pick.bfs = r[0];
-  pick.age = Number($("age").value);
+  const profile = readProfile($("place"), $("age"));
+  if (!profile) return;
+  Object.assign(pick, profile);
   $("profile").close();
   change();
 };
@@ -813,5 +827,5 @@ for (const id of ["print-top", "print-bottom"])
     window.print();
   };
 window.addEventListener("beforeprint", () => {
-  if (active) sheet();
+  if (!welcomeShowing && active) sheet();
 });

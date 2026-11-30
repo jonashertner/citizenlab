@@ -51,6 +51,9 @@ def build_pack(browser, lang, level):
     with browser.new_context(offline=True, reduced_motion='reduce', viewport={'width': 1280, 'height': 900}) as context:
         page = context.new_page()
         page.goto((PUBLIC / 'index.html').as_uri() + f'?lang={lang}&age={age}&bfs=2701')
+        # The URL prefills the blank pack's profile. Enter through the pupil's start control.
+        page.locator('#welcome-start').click()
+        page.locator('#main').wait_for()
         page.locator('#p-story').wait_for(state='attached')
         page.evaluate('document.fonts.ready')
         if page.locator('#edition-language').input_value() != lang:

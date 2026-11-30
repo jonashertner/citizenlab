@@ -33,8 +33,14 @@ function switchEdition(event) {
   try { localStorage.setItem("gerecht-language", lang); } catch {}
   const address = new URL(location.href);
   address.searchParams.set("lang", lang);
-  address.searchParams.set("dossier", pick.dossier);
-  if (event.target.id === "menu-language") {
+  if (welcomeShowing) saveWelcomeDraft();
+  if (welcomeAccepted) {
+    address.searchParams.set("dossier", pick.dossier);
+    for (const key of ["age", "bfs"])
+      if (address.searchParams.has(key) && Number(address.searchParams.get(key)) !== pick[key])
+        address.searchParams.delete(key);
+  }
+  if (!welcomeShowing && event.target.id === "menu-language") {
     const chapter = document.querySelector(".chapter-menu a[aria-current]");
     if (chapter) address.hash = chapter.hash;
   }

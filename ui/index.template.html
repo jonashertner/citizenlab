@@ -16,15 +16,15 @@
     </style>
   </head>
   <body>
-    <a class="skip" href="#main">Zum Fall springen</a>
+    <a id="skip-link" class="skip" href="#main">Zum Fall springen</a>
     <header class="mast">
       <div class="wrap mast-in">
-        <a class="brand" href="#fall" aria-label="Gerecht? Zum aktuellen Fall"
+        <a id="brand-link" class="brand" href="#fall" aria-label="Gerecht? Zum aktuellen Fall"
           ><span class="mark" aria-hidden="true"><i></i><i></i></span
           ><b>__BRAND_STEM__<span>__BRAND_PUNCT__</span></b></a
         ><span class="brand-desc">Schweizer<br />Demokratielabor</span>
         <!--__LANG_PICKER__-->
-        <nav aria-label="Hauptnavigation" class="topnav">
+        <nav id="mast-menu" aria-label="Hauptnavigation" class="topnav" hidden>
           <button type="button" id="nav-open" aria-haspopup="dialog" aria-controls="navigation" aria-label="Menü öffnen">
             <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h13M3 18h18" /></svg>
             Menü
@@ -32,7 +32,33 @@
         </nav>
       </div>
     </header>
-    <main id="main" class="wrap">
+    <main id="welcome" class="wrap welcome" aria-labelledby="welcome-title">
+      <div id="willkommen" class="welcome-grid">
+        <div class="welcome-intro">
+          <h1 id="welcome-title" tabindex="-1">Was findest du gerecht?</h1>
+          <p class="welcome-dilemma">Am Abend wollen Kinder auf dem Pausenplatz spielen. Die Nachbarn möchten schlafen. Wann soll der Platz schliessen?</p>
+          <p class="welcome-purpose">Das ist einer von zwölf Fällen. Du schlägst eine Regel vor, lernst eine andere Sicht kennen und liest, was in der Schweiz wirklich entschieden wurde.</p>
+        </div>
+        <form id="welcome-form" class="welcome-form" novalidate aria-labelledby="welcome-form-title">
+          <h2 id="welcome-form-title">Ort und Alter</h2>
+          <p id="welcome-guide">Du kannst jede Schweizer Gemeinde wählen. Das Alter bestimmt, welche Texte und Fragen du liest.</p>
+          <div class="welcome-fields">
+            <div>
+              <label for="welcome-place">Gemeinde</label>
+              <input id="welcome-place" name="place" type="search" list="places" required autocomplete="off" placeholder="z. B. Basel (BS)" />
+            </div>
+            <div>
+              <label for="welcome-age">Alter</label>
+              <select id="welcome-age" name="age" required><option value="">Alter wählen</option></select>
+            </div>
+          </div>
+          <p id="welcome-link-note" hidden>Vorgaben aus dem Link kannst du ändern.</p>
+          <button id="welcome-start" class="action" type="submit">Fall öffnen <span class="arrow" aria-hidden="true"></span></button>
+        </form>
+      </div>
+    </main>
+    <datalist id="places"></datalist>
+    <main id="main" class="wrap" hidden>
       <div class="journey-context" id="journey-context">
         <span id="current-case"></span>
         <span id="journey-count"></span>
@@ -371,6 +397,7 @@
           ><a href="#abschluss">Entscheid und Arbeitsblatt</a>
         </nav>
         <div class="nav-tools">
+          <a href="#willkommen" id="welcome-open">Einführung</a>
           <button type="button" data-nav-tool="library-open">
             Fallbibliothek
           </button>
@@ -619,7 +646,7 @@
       ></div>
     </dialog>
     <dialog id="profile" aria-labelledby="profile-title">
-      <form id="profile-form">
+      <form id="profile-form" novalidate>
         <div class="dialog-head">
           <h2 id="profile-title">Dein Lernprofil</h2>
           <button
@@ -640,8 +667,7 @@
           autocomplete="off"
           required
           placeholder="Gemeinde oder BFS-Nummer"
-        /><datalist id="places"></datalist
-        ><label for="age">Alter im Planspiel</label
+        /><label for="age">Alter im Planspiel</label
         ><select id="age"></select>
         <button type="submit" class="action">Profil übernehmen</button>
         <details class="age-note" id="age-note">

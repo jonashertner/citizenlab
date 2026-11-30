@@ -2,6 +2,15 @@
 from playwright.sync_api import expect
 
 
+def start_lesson(page, age, municipality='2701'):
+    expect(page.locator('#welcome')).to_be_visible()
+    page.locator('#welcome-age').select_option(str(age))
+    page.locator('#welcome-place').fill(municipality)
+    page.locator('#welcome-start').click()
+    expect(page.locator('#main')).to_be_visible()
+    expect(page.locator('#welcome')).not_to_be_visible()
+
+
 def open_stage(page, stage):
     page.locator('#nav-open').click()
     page.locator(f'.chapter-menu a[href="#{stage}"]').click()

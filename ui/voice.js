@@ -292,17 +292,19 @@ async function init() {
       )
     )
       return;
+    const linked = Number(url.searchParams.get("bfs"));
+    const newLinkedPlace = !directory.has(linked);
     entries = rows;
     directory = new Map(rows.map((row) => [row[0], row]));
-    const linked = Number(url.searchParams.get("bfs"));
-    if (linked && directory.has(linked) && linked !== pick.bfs) {
-      pick.bfs = linked;
-      change(false);
-    } else if (!directory.has(pick.bfs)) {
+    if (!directory.has(pick.bfs)) {
       pick.bfs = entries[0][0];
       change();
     }
-    if ($("profile").open) fillPlaces();
+    if (welcomeShowing || $("profile").open) fillPlaces();
+    if (newLinkedPlace && directory.has(linked) && !welcomeAccepted && !welcomePlaceEdited) {
+      $("welcome-place").value = placeName(directory.get(linked));
+      $("welcome-link-note").hidden = false;
+    }
   } catch {
     /* The bundled register remains available. */
   }

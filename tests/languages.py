@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 from smoke import server
-from pupil_navigation import open_stage, switch_language
+from pupil_navigation import start_lesson, open_stage, switch_language
 
 ROOT = Path(__file__).resolve().parents[1]
 BRANDS = json.loads((ROOT/'ui/brands.json').read_text())
@@ -20,6 +20,7 @@ def monetary_penalty(browser, url, native):
         with browser.new_context(locale=locale, offline=not native, reduced_motion='reduce') as fresh:
             page = fresh.new_page()
             page.goto(url + f'?lang={lang}&dossier=2&age=8#regel')
+            start_lesson(page,8)
             question = page.locator('#slider-label').inner_text()
             assert question.endswith('?') and '100' not in question, (lang, question)
             if lang == 'en':
@@ -48,6 +49,7 @@ def run(browser, url, native):
     errors = []
     p.on('pageerror', lambda e:errors.append(str(e)))
     p.goto(url+'?dossier=2&age=14&bfs=2701')
+    start_lesson(p,14)
     open_stage(p, 'coach')
     p.locator('#argument').fill('Ma règle 3 · Mes arguments')
     original = p.locator('#argument').input_value()
@@ -111,7 +113,9 @@ def run(browser, url, native):
             first = fresh.new_page()
             first.goto(url)
             assert first.locator('#edition-language').input_value() == expected, regional
+            assert first.locator('#welcome').is_visible()
             first.reload()
+            assert first.locator('#welcome').is_visible()
             assert first.locator('#edition-language').input_value() == expected, regional
 
 

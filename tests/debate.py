@@ -1,11 +1,12 @@
 """Verify the 16–18 debate entry, credential exchange and microphone lifecycle with simulated audio."""
+import json
 import os
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
 from playwright.sync_api import expect, sync_playwright
 from smoke import server
-from pupil_navigation import open_stage
+from pupil_navigation import start_lesson, open_stage
 
 ROOT = Path(__file__).resolve().parents[1]
 FAKE_AUDIO = """() => {
@@ -48,9 +49,14 @@ def run(browser, base):
         page.route('**/api/realtime/session*', service)
         page.route('https://api.openai.com/v1/realtime/calls', provider)
         for lang in ('de','fr','it','rm','en'):
+            local = 'Lokaler C11-Server'
+            if lang != 'de':
+                local = json.loads((ROOT/f'ui/locales/interface-{lang}.json').read_text())[local]
             for age in (8,15,16,17,18):
                 page.goto(f'{base}/?lang={lang}&dossier=2&age={age}')
-                page.wait_for_function('online')
+                if lang == 'de' and age == 8:
+                    start_lesson(page,8)
+                expect(page.locator('#mode')).to_have_text(local)
                 open_stage(page, 'coach')
                 assert page.locator('#voice-open').is_visible() == (age >= 16)
                 page.locator('#nav-open').click()
@@ -107,7 +113,7 @@ def run(browser, base):
                 expect(page.locator('#voice-open')).to_be_hidden()
             assert page.evaluate("calls.stopped === calls.microphones && calls.closed === calls.connections")
         page.goto(f'{base}/?lang=en&age=17&dossier=2')
-        page.wait_for_function('online')
+        expect(page.locator('#mode')).to_have_text('Local C11 server')
         open_stage(page, 'coach')
         page.evaluate("""() => {
           const audio = navigator.mediaDevices.getUserMedia;

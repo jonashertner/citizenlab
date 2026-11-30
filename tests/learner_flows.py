@@ -9,7 +9,7 @@ import tempfile
 from playwright.sync_api import expect, sync_playwright
 
 from smoke import server
-from pupil_navigation import choose_case, open_stage, open_tool
+from pupil_navigation import start_lesson, choose_case, open_stage, open_tool
 
 ROOT = Path(__file__).resolve().parents[1]
 BOOK = json.loads((ROOT / 'data/labor.json').read_text())
@@ -52,6 +52,8 @@ def navigation(browser, base):
     page = context.new_page()
     for index, case in enumerate(CASES):
         page.goto(f'{base}/?dossier={index}&age=13#fall')
+        if index == 0:
+            start_lesson(page,13)
         current_stage(page, 'fall')
         page.wait_for_selector('#mode:text("Lokaler C11-Server")')
         assert page.locator('#title').text_content() == case['title']
@@ -161,6 +163,7 @@ def student_programs(browser, tmp):
     context.add_init_script("window.violations = []; document.addEventListener('securitypolicyviolation', e => violations.push([e.effectiveDirective, e.blockedURI, e.lineNumber]));")
     page = context.new_page()
     page.goto((ROOT / 'public/index.html').as_uri())
+    start_lesson(page,11)
     check_policy(page)
     program_errors = page.evaluate("""() => {
       const names = new Map([["lohn", 20000], ["betrag", 1000]]);

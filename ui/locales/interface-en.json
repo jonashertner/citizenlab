@@ -91,7 +91,7 @@
   "Öffnet sich offline, auch auf einem anderen Gerät.": "Opens offline, even on another device.",
   "Wie prüft man eine KI?": "How do you test an AI?",
   "Dein Lernprofil": "Your learning profile",
-  "Gemeinde": "Municipality (city, town or village)",
+  "Gemeinde": "Town or municipality",
   "Alter im Planspiel": "Age in the simulation",
   "Profil übernehmen": "Use this profile",
   "Webausgabe": "web edition",
@@ -352,5 +352,17 @@
   "Meinen Entscheid prüfen": "Review my decision",
   "Zieh eine Rolle. Was würde sich für diese Person ändern, wenn deine Regel gilt?": "Draw a role. What would change for this person if your rule were used?",
   "Welchen Anteil ihres Monatslohns sollen beide als Geldstrafe zahlen?": "What share of each person’s monthly pay should go towards the criminal penalty?",
-  "Bei 5 % zahlt jede Person 5 Franken Strafe pro 100 Franken Monatslohn. Sollen beide denselben Betrag in Franken zahlen? Diesen Vorschlag kannst du später in deiner Begründung erklären.": "At 5%, each person pays a penalty of 5 francs for every 100 francs they earn in a month. Would you ask both to pay the same amount in francs? You can explain that idea when you write your reason."
+  "Bei 5 % zahlt jede Person 5 Franken Strafe pro 100 Franken Monatslohn. Sollen beide denselben Betrag in Franken zahlen? Diesen Vorschlag kannst du später in deiner Begründung erklären.": "At 5%, each person pays a penalty of 5 francs for every 100 francs they earn in a month. Would you ask both to pay the same amount in francs? You can explain that idea when you write your reason.",
+  "Was findest du gerecht?": "What seems fair to you?",
+  "Am Abend wollen Kinder auf dem Pausenplatz spielen. Die Nachbarn möchten schlafen. Wann soll der Platz schliessen?": "Some children want to play in the schoolyard in the evening. The neighbours want to sleep. What time should the schoolyard close?",
+  "Das ist einer von zwölf Fällen. Du schlägst eine Regel vor, lernst eine andere Sicht kennen und liest, was in der Schweiz wirklich entschieden wurde.": "This is one of twelve cases. You suggest a rule, see it from someone else’s point of view and read about real decisions made in Switzerland.",
+  "Du kannst jede Schweizer Gemeinde wählen. Das Alter bestimmt, welche Texte und Fragen du liest.": "You can choose any Swiss town or municipality. The age you choose sets which stories and questions you’ll read.",
+  "z. B. Basel (BS)": "e.g. Basel (BS)",
+  "Alter wählen": "Choose an age",
+  "Vorgaben aus dem Link kannst du ändern.": "You can change the choices suggested by this link.",
+  "Fall öffnen": "Open the case",
+  "Einführung": "Introduction",
+  "Wähle ein Alter von 8 bis 18 Jahren.": "Choose an age from 8 to 18.",
+  "Ort und Alter": "Place and age",
+  "Alter": "Age"
 }

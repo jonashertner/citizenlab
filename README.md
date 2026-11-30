@@ -6,7 +6,7 @@ Ein Schweizer Demokratielabor für Schülerinnen und Schüler von 8 bis 18 Jahre
 
 ## Im Browser oder auf dem Mac öffnen
 
-Öffne die Webausgabe im Browser auf einem Computer, Tablet oder Smartphone. Für eine Lektion ohne Internet lade vorher die HTML-Datei oder den passenden PDF-Klassensatz herunter.
+Beim ersten Besuch öffnet sich die Einführung. Nach dem Beispiel zum Pausenplatz wählst du eine Schweizer Gemeinde und ein Alter von 8 bis 18 Jahren. Mit **Fall öffnen** gelangst du zur Geschichte. Wenn dir jemand einen Link zu einer bestimmten Aufgabe gegeben hat, gelangst du direkt zu dieser Aufgabe. Für eine Lektion ohne Internet lade vorher die HTML-Datei oder den passenden PDF-Klassensatz herunter.
 
 Für die Mac-Ausgabe: Entpacke das ZIP und doppelklicke auf **GERECHT starten.command**. Das mitgelieferte Programm für Apple Silicon und Intel startet auf einer freien lokalen Adresse und öffnet den Browser. Solange das Terminalfenster offen ist, läuft das Labor. Mit Ctrl+C beendest du es.
 
@@ -43,7 +43,7 @@ Fedlex-Links öffnen die für den zitierten Erlass verfügbare Sprachfassung. Au
 | Wasserqualität | Was verrät die trübe Probe? |
 | Lehrstellenfilter | Wer liest die Bewerbung? |
 
-Öffne **Alle 12 Fälle**, um eine Frage zu wählen. Auf der Startseite des Falls kannst du Alter und Ort wählen. Lies die Geschichte und setze deine erste Regel. Danach lernst du eine andere Sicht kennen, begründest deinen Entscheid, liest die Quellen und vergleichst eure Überlegungen. Jeder Schritt hat eine eigene Seite. Im Menü kannst du jederzeit einen anderen Schritt öffnen.
+Öffne **Alle 12 Fälle**, um eine Frage zu wählen. Über **Alter und Ort wählen** kannst du dein Profil später ändern. Die **Einführung** ist auch im Menü erreichbar. Lies die Geschichte und setze deine erste Regel. Danach lernst du eine andere Sicht kennen, begründest deinen Entscheid, liest die Quellen und vergleichst eure Überlegungen. Jeder Schritt hat eine eigene Seite. Im Menü kannst du jederzeit einen anderen Schritt öffnen.
 
 Unter **Was zeigen die Quellen?** führen die Quellenangaben direkt zum Gesetz, Urteil, politischen Entscheid oder Abstimmungsergebnis. **Selbst weiterforschen** bietet zwei Aufgaben zum gewählten Fall und Links zu den drei Schweizer Quellensammlungen. Die Regelwerkstatt enthält ausserdem zwei Aufgaben über Trainingsdaten und die Prüfung von Sprachmodellen. [Rechercheaufträge und Originalquellen für alle zwölf Fälle](data/RECHERCHE.md)
 
