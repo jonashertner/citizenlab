@@ -117,6 +117,18 @@ def shared_link(browser, url, native):
         expect(page.locator('#quellen')).to_be_visible()
         expect(page.locator('#own-question')).to_have_value('Was the water already cloudy upstream?')
         assert page.evaluate('[pick.age,pick.bfs,pick.dossier]') == [9,5586,10]
+        page.locator('#nav-open').click()
+        page.locator('#welcome-open').click()
+        page.locator('#welcome-place').fill('Gen')
+        page.locator('#welcome-age').select_option('10')
+        switch_language(page,'it')
+        welcome(page)
+        expect(page.locator('#welcome-place')).to_have_value('Gen')
+        expect(page.locator('#welcome-age')).to_have_value('10')
+        start_lesson(page,10,'6621')
+        expect(page.locator('#quellen')).to_be_visible()
+        expect(page.locator('#own-question')).to_have_value('Was the water already cloudy upstream?')
+        assert page.evaluate('[pick.age,pick.bfs,pick.dossier]') == [10,6621,10]
 
 
 def available_ages(browser, url, native):
@@ -137,10 +149,14 @@ def available_ages(browser, url, native):
             assert page.evaluate('[pick.age,pick.bfs]') == [age,2701]
             page.close()
         page = context.new_page()
-        page.goto(url + '?bfs=3901')
+        page.goto(url + '?bfs=3901#main')
         welcome(page)
         expect(page.locator('#welcome-age')).to_have_value('')
         assert 'Chur' in page.locator('#welcome-place').input_value() or page.locator('#welcome-place').input_value() == '3901'
+        page.locator('#welcome-age').select_option('11')
+        page.locator('#welcome-start').click()
+        expect(page.locator('#fall')).to_be_visible()
+        assert urlparse(page.url).fragment == 'main'
 
 
 def late_register(browser, url):
