@@ -312,6 +312,7 @@ function artwork(element, index) {
   element.dataset.painting = dossier.slug;
   const tile = index % 12;
   element.style.setProperty("--sheet", index < 12 ? "var(--advent-first)" : "var(--advent-stories)");
+  element.style.setProperty("--board-sheet", index < 12 ? "var(--board-first)" : "var(--board-stories)");
   element.style.setProperty("--columns", "400%");
   element.style.setProperty("--rows", "300%");
   element.style.setProperty("--x", `${(tile % 4) * 100 / 3}%`);

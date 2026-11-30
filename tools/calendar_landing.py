@@ -127,7 +127,9 @@ def save_asset(directory, suffix, contents):
 
 def write_landings(site, template, css, program, data, student_css, licences, policy, board_sheets, catalog):
     public = site / 'assets'
-    board_style = ('@media screen { #calendar-doors .door-picture {'
+    board_style = ('@media screen { :root {'
+                   f'--board-first:url({board_sheets["first"]}); --board-stories:url({board_sheets["stories"]});'
+                   '} #calendar-doors .door-picture {'
                    f'--advent-first:url({board_sheets["first"]}); --advent-stories:url({board_sheets["stories"]});'
                    '} }')
     style_url, style_hash = save_asset(public, 'css', '\n'.join((css, STYLE, board_style)))

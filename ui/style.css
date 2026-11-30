@@ -347,7 +347,7 @@ h1 {
   top: 50%;
   aspect-ratio: 1;
   transform: translateY(-50%);
-  background-image: var(--sheet, var(--advent-first));
+  background-image: var(--sheet, var(--advent-first)), var(--board-sheet, none);
   background-size: var(--columns, 200%) var(--rows, 200%);
   background-position: var(--x, 0%) var(--y, 0%);
 }
@@ -3339,11 +3339,23 @@ button.illustration-open:focus-visible { outline: 3px solid #fff; outline-offset
   #calendar .calendar-door:focus-visible {
     z-index:3; outline:3px solid #fff9df; outline-offset:2px; box-shadow:0 0 0 7px #17434c;
   }
-  #calendar .calendar-door[href]:hover { transform:none; }
+  #calendar .calendar-door[href] { transition: transform .22s ease, filter .22s ease; }
+  #calendar .calendar-door[href]:hover { transform: translateY(-3px); filter: drop-shadow(0 6px 12px #102430a8); }
   #calendar:not(.show-questions) .calendar-door.is-inspected:not(:focus-visible) .door-top {
     outline:2px solid #284648; outline-offset:1px; box-shadow:0 0 0 4px #fff8e9;
   }
-  #calendar .calendar-door[href]:hover .door-top { box-shadow:0 0 0 2px #254c50,0 0 0 4px #fff8e9; }
+  #calendar .calendar-door[href]:hover .door-top { box-shadow:0 0 0 2px #254c50,0 0 0 4px #fff8e9,0 0 18px #ffe5a366; }
+  @keyframes calendar-lantern {
+    0%, 100% { box-shadow:0 0 0 2px #9b493a,0 0 0 4px #fff7e9,0 0 14px 2px #ffd98a66; }
+    50% { box-shadow:0 0 0 2px #b05340,0 0 0 4px #fffaf0,0 0 24px 6px #ffd98aa6; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    #calendar .calendar-door[aria-current=date] .door-top { animation: calendar-lantern 3.6s ease-in-out infinite; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #calendar .calendar-door[href] { transition: none; }
+    #calendar .calendar-door[href]:hover { transform: none; }
+  }
   #calendar .door-caption {
     display:none; position:absolute; z-index:2; bottom:calc(100% + 7px); left:50%; transform:translateX(-50%);
     width:max-content; max-width:min(18rem,65vw); margin:0; padding:9px 11px 10px; border-radius:3px;
