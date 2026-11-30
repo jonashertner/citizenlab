@@ -114,14 +114,6 @@ function requestCalendarDoor(index, target = "") {
   if (!welcomeShowing) stopLessonActivity();
   showCalendar(true);
 }
-function dateForDoor(day) {
-  const date = new Date(adventStart + ((day - 1) * dayMs) + dayMs / 2);
-  if (editionLanguage === "rm") return day + " da december";
-  const locale = editionLanguage === "en" ? "en-GB" : uiLocale;
-  const formatted = new Intl.DateTimeFormat(locale, {timeZone:"Europe/Zurich", day:"numeric", month:"long"}).format(date);
-  return (day === 1 && editionLanguage === "fr" ? formatted.replace(/^1\b/, "1er")
-    : day === 1 && editionLanguage === "it" ? formatted.replace(/^1\b/, "1°") : formatted).replace(/ /g, " ");
-}
 const questionControl = $("calendar-questions"), calendarDoors = $("calendar-doors");
 const phoneCalendar = matchMedia("(max-width: 599px), (pointer: coarse) and (max-width: 767px), (pointer: coarse) and (max-width: 1023px) and (max-height: 540px)");
 let questionListRequested = false;
@@ -193,7 +185,6 @@ function doorSignal(kind) {
 
 function renderCalendar() {
   const previousFocus = document.activeElement;
-  const statusKnown = !releaseHosted || Number.isFinite(statusReceivedAt);
   const today = release.today, count = releasedDoors();
   $("calendar-guide").classList.toggle("preview-status", !policyPending && !policyError && release.phase === "preview");
   text("calendar-guide", policyPending ? uiText("Der Kalender lädt.")
@@ -214,7 +205,7 @@ function renderCalendar() {
       link.href = "#tuer-" + day;
       link.textContent = uiText(`Tür ${day} öffnen · ${title}`);
       $("calendar-request").replaceChildren(link);
-    } else text("calendar-request", statusKnown ? uiText(`${label} · Öffnet am ${dateForDoor(day)}.`) : label);
+    } else text("calendar-request", label);
   }
   $("calendar-today").hidden = !today;
   if (today) {
@@ -260,7 +251,6 @@ function renderCalendar() {
     caption.append(name);
     door.append(top, caption);
     const flags = [];
-    if (!available && statusKnown) flags.push(uiText(`Öffnet am ${dateForDoor(day)}`));
     if (index === requestedDoor) door.classList.add("is-requested");
     if (day === today) { door.setAttribute("aria-current", "date"); flags.push(uiText("Heute")); }
     if (available && notes[index].completed) {
