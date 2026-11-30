@@ -181,7 +181,7 @@
   #door-visit :is(.door-source-trail p,#door-reflection) { max-width:none; }
   .short-door-bar { display:block; min-height:0; padding-bottom:5pt; }
   .short-door-context { padding:0; border:0; font-size:10pt; }
-  #door-opening-action, .short-door-bar :is(button,a), .short-door-progress, .short-door-actions, .door-flap-window, .short-door-unlocked { display:none !important; }
+  #door-opening-action, .short-door-bar :is(button,a), .short-door-progress, .short-door-actions, .door-flap-window, .short-door-profile, .short-door-unlocked { display:none !important; }
   #door-visit :is(#door-opening,#door-perspectives,#door-grounding)[hidden] { display:block !important; }
   #door-visit .short-door-opening { display:block; }
   #door-visit #door-image { display:none; }
@@ -222,6 +222,30 @@
 .short-door-young { max-width:65ch; border-top:1px solid var(--door-rule); margin-top:1.5rem; }
 .short-door-young summary { min-height:44px; padding-block:.65em; font:620 .95rem/1.45 var(--sans); cursor:pointer; }
 #door-young-text { margin:.15rem 0 .75rem; }
+.short-door-profile {
+  margin-top:clamp(18px,2.4vw,28px); padding:clamp(16px,2vw,22px);
+  background:#f6f2e8; border:1px solid var(--door-rule); border-radius:3px;
+}
+.short-door-profile-head {
+  display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:8px 18px;
+}
+.short-door-profile h2 { margin:0; font:650 .95rem/1.35 var(--sans); color:var(--door-pine); }
+.short-door-profile-fields {
+  margin-top:12px; display:grid; grid-template-columns:minmax(10.5rem,14rem) minmax(0,1fr); gap:12px 18px;
+}
+.short-door-field { display:grid; gap:5px; min-width:0; }
+.short-door-field label { font:600 .86rem/1.3 var(--sans); color:#35473e; }
+.short-door-field :is(select,input) {
+  width:100%; min-width:0; max-width:100%; min-height:44px; padding:8px 12px;
+  font:450 1rem/1.3 var(--sans); color:var(--door-ink); background:#fffdf8;
+  border:1px solid #c7c1b3; border-radius:2px; box-sizing:border-box;
+}
+.short-door-field :is(select,input):focus-visible { outline:2px solid var(--door-pine); outline-offset:2px; }
+.short-door-profile-status { margin:10px 0 0; font:500 .92rem/1.45 var(--sans); color:var(--door-pine); }
+.profile-actions { display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px; }
+@media screen and (max-width:640px) {
+  .short-door-profile-fields { grid-template-columns:minmax(0,1fr); }
+}
 .short-door-unlocked {
   margin-top:clamp(20px,2.6vw,34px); padding:clamp(18px,2.2vw,26px);
   display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px 28px;

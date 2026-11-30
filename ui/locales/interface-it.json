@@ -510,5 +510,10 @@
   "Ein neues Detail": "Un nuovo dettaglio",
   "Diesen Fall im Demokratielabor vertiefen": "Approfondisci questo caso nel laboratorio di democrazia",
   "Probiere eigene Regeln aus, tausche Rollen, prüfe Originalquellen und drucke ein Arbeitsblatt zu dieser Frage.": "Prova le tue regole, cambia ruolo, verifica le fonti originali e stampa una scheda di lavoro su questa domanda.",
-  "Diesen Fall im Labor öffnen": "Apri questo caso nel laboratorio"
+  "Diesen Fall im Labor öffnen": "Apri questo caso nel laboratorio",
+  "Alter und Gemeinde": "Età e Comune",
+  "Auswahl zurücksetzen": "Ripristina scelta",
+  "Alter und Gemeinde zurückgesetzt.": "Età e Comune ripristinati.",
+  "{0} · 1991 stimmten {1} % für das Stimmrecht ab 18 (Schweiz: {2} %).": "{0} · Nel 1991 il {1} % ha votato sì al diritto di voto a 18 anni (Svizzera: {2} %).",
+  "Ausgewählt: {0} · {1}": "Selezionato: {0} · {1}"
 }

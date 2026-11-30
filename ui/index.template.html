@@ -138,6 +138,23 @@
           <details id="door-young" class="short-door-young" hidden>
             <summary>Mit jüngeren Kindern</summary><p id="door-young-text"></p>
           </details>
+          <section id="door-profile" class="short-door-profile" aria-labelledby="door-profile-title">
+            <div class="short-door-profile-head">
+              <h2 id="door-profile-title">Alter und Gemeinde</h2>
+              <button type="button" id="door-profile-reset" class="door-secondary">Auswahl zurücksetzen</button>
+            </div>
+            <div class="short-door-profile-fields">
+              <div class="short-door-field">
+                <label for="door-age">Alter im Planspiel</label>
+                <select id="door-age"></select>
+              </div>
+              <div class="short-door-field">
+                <label for="door-place">Gemeinde (freiwillig)</label>
+                <input id="door-place" type="search" list="places" autocomplete="off" placeholder="Gemeinde oder BFS-Nummer" />
+              </div>
+            </div>
+            <p id="door-profile-status" class="short-door-profile-status" role="status" hidden></p>
+          </section>
           <section id="door-unlocked" class="short-door-unlocked" aria-labelledby="door-unlocked-title" hidden>
             <div class="short-door-unlocked-copy">
               <h2 id="door-unlocked-title">Diesen Fall im Demokratielabor vertiefen</h2>
@@ -785,7 +802,10 @@
         <label for="age">Alter im Planspiel</label><select id="age"></select>
         <label for="place">Gemeinde (freiwillig)</label>
         <input id="place" type="search" list="places" autocomplete="off" placeholder="Gemeinde oder BFS-Nummer" />
-        <button type="submit" class="action">Profil übernehmen</button>
+        <div class="profile-actions">
+          <button type="submit" class="action">Profil übernehmen</button>
+          <button type="button" id="profile-reset" class="door-secondary">Auswahl zurücksetzen</button>
+        </div>
         <details class="age-note" id="age-note">
           <summary id="age-name"></summary>
           <p id="age-text"></p>

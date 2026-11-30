@@ -29,9 +29,11 @@ function initial(name, fallback, valid) {
   const n = fileState ?? (supplied === null ? saved[name] : Number(supplied));
   return Number.isInteger(n) && valid(n) ? n : fallback;
 }
+const DEFAULT_BFS = 2701;
+const DEFAULT_AGE = 11;
 const pick = {
-  bfs: initial("bfs", 2701, (n) => directory.has(n)),
-  age: initial("age", 11, validAge),
+  bfs: initial("bfs", DEFAULT_BFS, (n) => directory.has(n)),
+  age: initial("age", DEFAULT_AGE, validAge),
   dossier: initial("dossier", 0, (n) => n >= 0 && n < corpus.dossiers.length),
 };
 // A numeric municipality is required by the native data lookup even on a place-free visit.
@@ -870,8 +872,101 @@ for (let a = 4; a <= 19; a++) {
   o.value = a;
   o.textContent = a === 19 ? uiText("Erwachsen") : uiText(`${a} Jahre`);
   $("lab-age").append(o.cloneNode(true));
+  $("door-age").append(o.cloneNode(true));
   $("age").append(o);
 }
+function defaultBfs() {
+  return directory.has(DEFAULT_BFS) ? DEFAULT_BFS : entries[0][0];
+}
+function syncDoorProfile(notice = "", forcePlace = true) {
+  if (!$("places").childElementCount) fillPlaces();
+  $("door-age").value = String(pick.age);
+  const row = placeChosen ? directory.get(pick.bfs) : null;
+  if (forcePlace || document.activeElement !== $("door-place")) {
+    $("door-place").value = row ? placeName(row) : "";
+    $("door-place").setCustomValidity("");
+  }
+  const status = $("door-profile-status");
+  if (notice) {
+    status.textContent = notice;
+    status.hidden = false;
+  } else if (row) {
+    const yes = shortDoorIndex === 1 ? pct(row[4], row[5]) : null;
+    status.textContent = yes !== null
+      ? uiText(`${placeName(row)} · 1991 stimmten ${percentFormat.format(yes)} % für das Stimmrecht ab 18 (Schweiz: ${percentFormat.format(72.7)} %).`)
+      : uiText(`Ausgewählt: ${placeName(row)} · ${ageCaption(pick.age)}`);
+    status.hidden = false;
+  } else {
+    status.textContent = "";
+    status.hidden = true;
+  }
+}
+function commitDoorPlace(strict = false) {
+  const field = $("door-place"), raw = field.value.trim();
+  if (!raw) {
+    field.setCustomValidity("");
+    if (placeChosen) {
+      pick.bfs = defaultBfs();
+      placeChosen = false;
+      placeEdited = true;
+      save();
+      buildLibrary();
+    }
+    syncDoorProfile("", false);
+    return true;
+  }
+  const row = resolvePlace(raw);
+  if (row) {
+    field.setCustomValidity("");
+    pick.bfs = row[0];
+    placeChosen = true;
+    placeEdited = true;
+    save();
+    buildLibrary();
+    syncDoorProfile("", strict);
+    return true;
+  }
+  if (!strict) {
+    field.setCustomValidity("");
+    return true;
+  }
+  field.setCustomValidity(uiText("Wähle eine Gemeinde aus der Liste. Ihr Kantonskürzel steht in Klammern. Du kannst auch ihre Gemeindenummer (BFS) eingeben."));
+  field.focus();
+  field.reportValidity();
+  return false;
+}
+function resetProfile() {
+  pick.age = DEFAULT_AGE;
+  pick.bfs = defaultBfs();
+  placeChosen = false;
+  placeEdited = true;
+  $("lab-age").value = String(pick.age);
+  $("age").value = String(pick.age);
+  $("place").value = "";
+  $("place").setCustomValidity("");
+  $("door-age").value = String(pick.age);
+  $("door-place").value = "";
+  $("door-place").setCustomValidity("");
+  save();
+  buildLibrary();
+  if (doorShowing) syncDoorProfile(uiText("Alter und Gemeinde zurückgesetzt."), true);
+  if ($("profile").open) agePreview();
+  if (!welcomeShowing) change();
+}
+$("door-age").onchange = () => {
+  const value = Number($("door-age").value);
+  if (!validAge(value)) return;
+  pick.age = value;
+  $("lab-age").value = String(pick.age);
+  $("age").value = String(pick.age);
+  save();
+  buildLibrary();
+  syncDoorProfile("", false);
+};
+$("door-place").addEventListener("input", () => commitDoorPlace(false));
+$("door-place").addEventListener("change", () => commitDoorPlace(true));
+$("door-profile-reset").onclick = resetProfile;
+$("profile-reset").onclick = resetProfile;
 $("age").onchange = agePreview;
 for (const field of ["place", "age"])
   $(field).addEventListener("input", () => $(field).setCustomValidity(""));
@@ -884,6 +979,7 @@ $("profile-form").onsubmit = (e) => {
   placeChosen = profile.placeChosen;
   placeEdited = true;
   $("profile").close();
+  syncDoorProfile();
   change();
 };
 $("use-default").onclick = () => setProposal(note().value);

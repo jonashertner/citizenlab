@@ -510,5 +510,10 @@
   "Ein neues Detail": "A new detail",
   "Diesen Fall im Demokratielabor vertiefen": "Explore this case further in the democracy lab",
   "Probiere eigene Regeln aus, tausche Rollen, prüfe Originalquellen und drucke ein Arbeitsblatt zu dieser Frage.": "Test your own rules, switch roles, inspect original sources and print a worksheet for this question.",
-  "Diesen Fall im Labor öffnen": "Open this case in the lab"
+  "Diesen Fall im Labor öffnen": "Open this case in the lab",
+  "Alter und Gemeinde": "Age and municipality",
+  "Auswahl zurücksetzen": "Reset selection",
+  "Alter und Gemeinde zurückgesetzt.": "Age and municipality reset.",
+  "{0} · 1991 stimmten {1} % für das Stimmrecht ab 18 (Schweiz: {2} %).": "{0} · In 1991, {1}% voted yes to lowering the voting age to 18 (Switzerland: {2}%).",
+  "Ausgewählt: {0} · {1}": "Selected: {0} · {1}"
 }

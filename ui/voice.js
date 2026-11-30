@@ -310,9 +310,10 @@ async function init() {
       placeChosen = true;
       changed = true;
     }
-    if ($("profile").open) fillPlaces();
+    if ($("profile").open || doorShowing) fillPlaces();
     if (changed) {
       save();
+      if (doorShowing) syncDoorProfile("", true);
       if (!welcomeShowing && canUseLabCase(pick.dossier)) change();
     }
   } catch {

@@ -510,5 +510,10 @@
   "Ein neues Detail": "Un nouveau détail",
   "Diesen Fall im Demokratielabor vertiefen": "Approfondir ce cas au labo de démocratie",
   "Probiere eigene Regeln aus, tausche Rollen, prüfe Originalquellen und drucke ein Arbeitsblatt zu dieser Frage.": "Teste tes propres règles, change de rôle, vérifie les sources originales et imprime une fiche de travail pour cette question.",
-  "Diesen Fall im Labor öffnen": "Ouvrir ce cas au labo"
+  "Diesen Fall im Labor öffnen": "Ouvrir ce cas au labo",
+  "Alter und Gemeinde": "Âge et commune",
+  "Auswahl zurücksetzen": "Réinitialiser",
+  "Alter und Gemeinde zurückgesetzt.": "Âge et commune réinitialisés.",
+  "{0} · 1991 stimmten {1} % für das Stimmrecht ab 18 (Schweiz: {2} %).": "{0} · En 1991, {1} % ont voté oui au droit de vote dès 18 ans (Suisse : {2} %).",
+  "Ausgewählt: {0} · {1}": "Sélection : {0} · {1}"
 }
