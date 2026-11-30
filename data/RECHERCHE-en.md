@@ -91,7 +91,7 @@ How much should each person pay as a criminal penalty?
 ### Investigate for yourself
 
 - **[How high are day-fines and fines?](https://statistik.admin.ch/de/asset/36532543)** Choose a year in the German table from the Federal Statistical Office (FSO, or BFS in German). Which amounts belong to a single day-fine (Tagessatz) of a monetary penalty, and which belong to a fine (Busse)? Explain the difference. [BFS data portal (Federal Statistical Office)](https://data.bfs.admin.ch/) · [Open data](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - First steps for ages 12 and under · Ask someone who reads German to help you find «Tagessatz» and «Busse» in the table. Point to one amount in each group. Which is just one part of a penalty?
+  - First steps for ages 12 and under · Ask someone who reads German to help you find ‘Tagessatz’ and ‘Busse’ in the table. Point to one amount in each group. Which is just one part of a penalty?
 - **[What's left to live on?](https://opencaselaw.ch/search/?q=Tagessatz+Existenzminimum)** Find a court ruling about day-fines. Which of the person's expenses does the court count when setting the amount? Note whether the ruling also mentions expenses that it does not count. [OpenCaseLaw](https://opencaselaw.ch/) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
   - First steps for ages 12 and under · Choose a ruling together. Which expenses of the person does the court mention?
 
@@ -161,7 +161,7 @@ How long is a working day?
 ### Investigate for yourself
 
 - **[How long may the shift last?](https://www.seco.admin.ch/de/wegleitung-argv-5)** Read the official guidance (Wegleitung, in German) on Art. 11 ArGV 5. Plan a holiday working day for a 14-year-old of compulsory school age, with a start time, a break and a finish time. Show the passage you're relying on. [SECO guidance notes](https://www.seco.admin.ch/de/wegleitungen) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - First steps for ages 12 and under · With an adult, open the guidance (Wegleitung, in German) on Art. 11 ArGV 5. When may Noa's work start and when does it have to end?
+  - First steps for ages 12 and under · With an adult, open the guidance (Wegleitung, in German) on Art. 11 ArGV 5. When may Noa’s work start and when does it have to end?
 - **[Who does a collective employment agreement cover?](https://www.seco.admin.ch/de/gesamtarbeitsvertraege)** Choose a collective employment agreement that has been declared generally binding (allgemeinverbindlicher Gesamtarbeitsvertrag). Read the part that says who it covers. How would you tell whether it covers a holiday helper? Collective employment agreements at SECO · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
   - First steps for ages 12 and under · With an adult, pick a collective employment agreement (Gesamtarbeitsvertrag) from an official list. It sets rules for many workers in one industry. Who does it apply to?
 
@@ -415,8 +415,8 @@ Book today or wait for the money?
 
 ### Investigate for yourself
 
-- **[What did the court decide?](https://opencaselaw.ch/search/?q=2C_206%2F2016)** Find consideration 3.1.3 («E. 3.1.3») in judgment «2C_206/2016». Which costs remain with the school when participation is compulsory? [OpenCaseLaw](https://opencaselaw.ch/) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - First steps for ages 12 and under · Search for «2C_206/2016» with someone. Find the date of the judgment.
+- **[What did the court decide?](https://opencaselaw.ch/search/?q=2C_206%2F2016)** Find consideration 3.1.3 (‘E. 3.1.3’) in judgment ‘2C_206/2016’. Which costs remain with the school when participation is compulsory? [OpenCaseLaw](https://opencaselaw.ch/) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - First steps for ages 12 and under · Search for ‘2C_206/2016’ with someone. Find the date of the judgment.
 - **[What does the Constitution guarantee?](https://www.fedlex.admin.ch/eli/cc/1999/404/en#art_19)** Read Art. 19 Cst. Which question in the case does the article answer? Which question does the school still have to decide for itself? [Fedlex](https://www.fedlex.admin.ch/) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
   - First steps for ages 12 and under · Read Art. 19 with someone. Find the two words that describe the education.
 

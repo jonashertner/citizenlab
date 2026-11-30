@@ -27,6 +27,72 @@
     }
   },
   "subjects": {
+    "pausenplatz": {
+      "de": {
+        "title": "Wie lange darf Mia abends Basketball spielen?",
+        "hook": "Es ist Viertel vor acht. Mia will ein letztes Spiel, nebenan liegt Leo schon im Bett und hört jeden Aufprall. Wann ist Schluss?"
+      },
+      "fr": {
+        "title": "Jusqu’à quelle heure jouer au basket le soir ?",
+        "hook": "Il est huit heures moins le quart. Mia veut finir son match, mais Leo, juste à côté, entend chaque rebond depuis son lit."
+      },
+      "it": {
+        "title": "Fino a che ora giocare a basket la sera?",
+        "hook": "Sono le otto meno un quarto. Mia vuole fare un’ultima partita, mentre Leo, accanto al campetto, sente ogni rimbalzo dal letto."
+      },
+      "rm": {
+        "title": "Quant ditg giugar basketball la saira?",
+        "hook": "Igl è in quart avant las otg. Mia vul finir il gieu, sperasvi auda Leo en letg mintga sbat da la balla."
+      },
+      "en": {
+        "title": "How late can Mia play basketball?",
+        "hook": "It is quarter to eight. Mia wants one last game, while six-year-old Leo hears every bounce from his bed next door."
+      }
+    },
+    "stimmrecht16": {
+      "de": {
+        "title": "Mitstimmen einen Tag vor dem 18. Geburtstag?",
+        "hook": "Am Sonntag stimmt die Schweiz über Jugend-Abos ab, am Montag wird Nina 18. Soll ein einziger Tag über ihre Stimme entscheiden?"
+      },
+      "fr": {
+        "title": "Voter la veille de ses 18 ans ?",
+        "hook": "Dimanche, la Suisse vote sur les abonnements jeunes. Nina aura 18 ans lundi. Un seul jour doit-il l’empêcher de voter ?"
+      },
+      "it": {
+        "title": "Votare il giorno prima dei 18 anni?",
+        "hook": "Domenica la Svizzera vota sugli abbonamenti per i giovani, lunedì Nina compie 18 anni. Un solo giorno può fare la differenza?"
+      },
+      "rm": {
+        "title": "Votar in di avant ils 18 onns?",
+        "hook": "La dumengia vota la Svizra, il glindesdi vegn Nina 18 onns. Duai in sulet di decider sch’ella dastga votar?"
+      },
+      "en": {
+        "title": "Vote the day before turning 18?",
+        "hook": "Switzerland votes on youth train passes on Sunday, and Nina turns 18 on Monday. Should a single day decide?"
+      }
+    },
+    "bussen": {
+      "de": {
+        "title": "Gleiche Tat, gleiche Geldstrafe?",
+        "hook": "Jo und Toni haben beide absichtlich ein Velo beschädigt. Jo verdient 2 000 Franken, Toni 8 000. Sollen beide gleich viel zahlen?"
+      },
+      "fr": {
+        "title": "Même faute, même somme à payer ?",
+        "hook": "Jo gagne 2 000 francs, Toni 8 000. Tous deux ont cassé un vélo volontairement. Quelle peine est vraiment juste ?"
+      },
+      "it": {
+        "title": "Stessa colpa, stessa somma da pagare?",
+        "hook": "Jo guadagna 2 000 franchi e Toni 8 000. Entrambi hanno rotto una bici di proposito. Devono pagare la stessa pena?"
+      },
+      "rm": {
+        "title": "Medema culpa, medem chasti?",
+        "hook": "Jo gudogna 2 000 francs, Toni 8 000. Omadus han rut intenziunadamain in velo. Duain els pajar tuttina bler?"
+      },
+      "en": {
+        "title": "Same wrong, same fine?",
+        "hook": "Jo earns 2,000 francs a month and Toni earns 8,000. Both broke a bike on purpose. Should they pay the same penalty?"
+      }
+    },
     "schulzeitung": {
       "de": {
         "title": "Die Schulleiterin als Schnecke?",
@@ -71,6 +137,94 @@
         "hook": "Two bikes have vanished from school. A camera would film everyone who parks a bike there."
       }
     },
+    "haltestelle": {
+      "de": {
+        "title": "Welche Bushaltestelle wird zuerst stufenlos?",
+        "hook": "Nur eine Haltestelle kann diesen Herbst umgebaut werden: Bahnhof, Spital oder Wohnquartier. Wo fängt das Bauteam an?"
+      },
+      "fr": {
+        "title": "Quel arrêt de bus rendre d’abord sans marche ?",
+        "hook": "Une seule équipe peut aménager un arrêt cet automne : la gare, l’hôpital ou le quartier. Par lequel commencer ?"
+      },
+      "it": {
+        "title": "Quale fermata del bus rifare per prima?",
+        "hook": "Quest’autunno si può sistemare una sola fermata senza gradino: stazione, ospedale o quartiere. Da dove si comincia?"
+      },
+      "rm": {
+        "title": "Tge fermada da bus construir l’emprim senza stgalim?",
+        "hook": "Quest atun datti plaz mo per ina fermada: staziun, ospital u quartier. Nua cumenza l’equipa?"
+      },
+      "en": {
+        "title": "Which bus stop goes step-free first?",
+        "hook": "Only one crew can rebuild one stop this autumn: the busy station, the hospital, or the neighbourhood. Where do they start?"
+      }
+    },
+    "ferienjob": {
+      "de": {
+        "title": "Noch eine Kiste Äpfel oder ab an den See?",
+        "hook": "Noa ist 14, spart im Ferienjob auf ein Velo und hat schon sechs Stunden gearbeitet. Draussen warten die Freunde mit Badetüchern."
+      },
+      "fr": {
+        "title": "Encore une caisse de pommes ou aller au lac ?",
+        "hook": "Noa a 14 ans, économise pour un vélo et travaille depuis six heures. Dehors, ses amis partent se baigner."
+      },
+      "it": {
+        "title": "Un’ultima cassetta di mele o un tuffo al lago?",
+        "hook": "Noa ha 14 anni, risparmia per una bici e lavora già da sei ore. Fuori gli amici passano con gli asciugamani."
+      },
+      "rm": {
+        "title": "Anc ina chista maila u ir al lai?",
+        "hook": "Noa ha 14 onns, spargna per in velo e lavura gia sis uras. Dadora spetgan ils amis cun linzieus da bogn."
+      },
+      "en": {
+        "title": "One more crate of apples, or off to the lake?",
+        "hook": "Noa is 14, saving for a bike, and already six hours into a holiday shift while friends walk past to swim."
+      }
+    },
+    "einbuergerung": {
+      "de": {
+        "title": "Elia möchte das Bürgerrecht: Was erfährt das Dorf?",
+        "hook": "Die Gemeinde lehnt Elias Gesuch ab und schreibt einen persönlichen Brief. Wie bleibt der Entscheid fair und trotzdem privat?"
+      },
+      "fr": {
+        "title": "Naturalisation au village : que peut-on publier ?",
+        "hook": "La commune refuse la demande d’Elia dans une lettre personnelle. Comment montrer qu’elle juge justement sans exposer sa vie privée ?"
+      },
+      "it": {
+        "title": "Naturalizzazione in paese: che cosa si può dire?",
+        "hook": "Il Comune spiega il suo no a Elia in una lettera privata. Come mostrare che decide in modo giusto senza rivelare la sua storia?"
+      },
+      "rm": {
+        "title": "Natiralisaziun en il vitg: tge dastg’ins publitgar?",
+        "hook": "La vischnanca explitgescha il na ad Elia en ina brev privata. Co resta la decisiun transparenta e tuttina privata?"
+      },
+      "en": {
+        "title": "Citizenship in the village: what stays private?",
+        "hook": "The council turns down Elia’s citizenship request in a personal letter. How can the village trust the process without reading Elia’s private story?"
+      }
+    },
+    "restwasser": {
+      "de": {
+        "title": "Strom fürs Dorf oder Wasser für die Fische?",
+        "hook": "500 Liter pro Sekunde fliessen den Bergbach hinab. Das Kraftwerk braucht Wasser für Strom, die Forellen brauchen tiefe Becken."
+      },
+      "fr": {
+        "title": "Électricité ou poissons dans le ruisseau ?",
+        "hook": "500 litres par seconde arrivent au barrage. La centrale éclaire 80 maisons, mais les truites ont besoin d’eau pour remonter le courant."
+      },
+      "it": {
+        "title": "Corrente per il paese o acqua per i pesci?",
+        "hook": "500 litri al secondo scorrono nel ruscello di montagna. Quanta acqua va alla centrale e quanta deve restare alle trote?"
+      },
+      "rm": {
+        "title": "Electricitad u aua per ils peschs?",
+        "hook": "500 liters per secunda curran tras l’aual da muntogna. Quant’aua va en l’ovra e quant’aua dovran las litgivas?"
+      },
+      "en": {
+        "title": "Power for the village or water for the fish?",
+        "hook": "500 litres a second rush down a Swiss mountain stream. How do you split it between clean power and wild trout?"
+      }
+    },
     "schulzirkus": {
       "de": {
         "title": "Ein Bäckereischild im Schulzirkus?",
@@ -91,6 +245,94 @@
       "en": {
         "title": "A bakery sign at the school circus?",
         "hook": "The baker will pay for a circus tent if she can put her bakery’s name above the stage. Would you take her offer?"
+      }
+    },
+    "wasserqualitaet": {
+      "de": {
+        "title": "Brauner Dorfbach: Heute warnen oder abwarten?",
+        "hook": "Nach dem Regen färbt sich der Bach braun, und Kinder spielen am Ufer. Das Labor antwortet erst morgen. Was sagt die Gemeinde heute?"
+      },
+      "fr": {
+        "title": "Ruisseau brun : prévenir ou attendre demain ?",
+        "hook": "Des enfants jouent au bord du ruisseau soudain brun, mais le laboratoire ne répondra que demain. Que doit faire la commune ?"
+      },
+      "it": {
+        "title": "Ruscello marrone: avvisare oggi o attendere?",
+        "hook": "L’acqua del ruscello si fa marrone dove giocano i bambini, ma le analisi arrivano domani. Che cosa dovrebbe dire il Comune oggi?"
+      },
+      "rm": {
+        "title": "Aual brin: avertir oz u spetgar il labor?",
+        "hook": "Suenter la plievgia vegn l’aual brin, ma il labor respunda pir damaun. Tge duai la vischnanca dir oz al vitg?"
+      },
+      "en": {
+        "title": "Brown stream: warn today or wait for the lab?",
+        "hook": "Children play beside the suddenly brown village stream, while lab results arrive tomorrow. What should the council say today?"
+      }
+    },
+    "lehrstellenfilter": {
+      "de": {
+        "title": "Computer sortiert Miras Lehrstelle aus: Wer prüft nach?",
+        "hook": "Mira schickt ein Foto eines selbst geflickten Velorads mit. Das Auswahlprogramm liest nur Schulnoten und sortiert zehn Briefe aus."
+      },
+      "fr": {
+        "title": "Un ordinateur écarte Mira : un humain doit-il relire ?",
+        "hook": "Mira a réparé une roue de vélo de ses mains, mais le logiciel de tri n’a lu que ses notes scolaires et a ignoré sa photo."
+      },
+      "it": {
+        "title": "Un computer scarta Mira: chi ricontrolla?",
+        "hook": "Mira ha riparato una ruota di bici da sola, ma il programma ha guardato solo i voti scolastici e non ha aperto la sua foto."
+      },
+      "rm": {
+        "title": "In computer zavra ora Mira: tgi controllescha?",
+        "hook": "Mira trametta ina fotografia d’ina roda reparada sez, ma il program legia mo las notas da scola ed ignorescha il maletg."
+      },
+      "en": {
+        "title": "A computer rejected Mira’s apprenticeship: should a human check?",
+        "hook": "Mira sent a photo of a bike wheel she mended by hand, but the screening software only checked school grades."
+      }
+    },
+    "fundsache": {
+      "de": {
+        "title": "Schlüssel mit rotem Fuchs: Was kommt auf den Fundzettel?",
+        "hook": "Schreibst du zu wenig, erkennt Enya ihren Schlüssel nicht. Schreibst du zu viel, kann ihn jede fremde Person abholen."
+      },
+      "fr": {
+        "title": "Clé au renard rouge : quels indices afficher ?",
+        "hook": "Trop peu de détails, et Enya ne la reconnaît pas. Trop de détails, et n’importe qui peut venir la prendre."
+      },
+      "it": {
+        "title": "Chiave con la volpe rossa: che cosa mettere sull’avviso?",
+        "hook": "Scrivi troppo poco e Enya non la riconosce. Scrivi troppo e chiunque potrebbe fingere che sia sua."
+      },
+      "rm": {
+        "title": "Clav cun vulp cotschna: tge scriver sin il cedel?",
+        "hook": "Scrivas ti memia pauc, na la renconuscha Enya betg. Scrivas ti memia bler, la po mintga persuna estra prender."
+      },
+      "en": {
+        "title": "Key with a red fox: what goes on the notice?",
+        "hook": "Say too little and Enya walks past. Say too much and any stranger could walk in and claim her key."
+      }
+    },
+    "waldbeeren": {
+      "de": {
+        "title": "Acht Becher Brombeeren: Wie viele lassen wir hängen?",
+        "hook": "Sechs hungrige Wanderkinder stehen vor einem wilden Brombeerstrauch. Später kommen andere vorbei, und oben wartet ein Vogel."
+      },
+      "fr": {
+        "title": "Huit tasses de mûres : combien en laisser ?",
+        "hook": "Six enfants affamés trouvent un buisson de mûres sauvages. D’autres promeneurs arrivent plus tard, et un oiseau guette au-dessus."
+      },
+      "it": {
+        "title": "Otto tazze di more: quante ne lasciamo?",
+        "hook": "Sei bambini affamati trovano un cespuglio di more selvatiche. Più tardi passano altri escursionisti e un uccello aspetta sopra i rami."
+      },
+      "rm": {
+        "title": "Otg cuppinas muras: quantas laschain nus?",
+        "hook": "Sis uffants cun fom stattan davant ina chaglia da muras. Pli tard passan auters, e sur la chaglia spetga in utschè."
+      },
+      "en": {
+        "title": "Eight cups of wild berries: how many do we leave?",
+        "hook": "Six hungry hikers find a wild blackberry bush by the woods, with other walkers behind them and a bird waiting above."
       }
     },
     "sankt-galler-globus": {
@@ -159,6 +401,50 @@
         "hook": "A path near Castrisch is under water. Would you go around the pond or build a wooden walkway?"
       }
     },
+    "elektrosammlung": {
+      "de": {
+        "title": "Soll der Sammelwagen für nur zwei Geräte fahren?",
+        "hook": "Erst ein Toaster und ein Radio sind angemeldet, doch der Hügel zur Sammelstelle ist für Lena viel zu steil."
+      },
+      "fr": {
+        "title": "Partir en camionnette pour seulement deux appareils ?",
+        "hook": "Seuls un grille-pain et une radio sont inscrits, mais Lena ne peut pas porter son vieux grille-pain en haut de la colline."
+      },
+      "it": {
+        "title": "Il furgone deve partire per soli due apparecchi?",
+        "hook": "Ci sono solo un tostapane e una radio prenotati, ma la salita fino al centro di raccolta è troppo ripida per Lena."
+      },
+      "rm": {
+        "title": "Partir cun il furgun per mo dus apparats?",
+        "hook": "Mo in tostader ed in radio èn annunziads, ma la collina fin al punct da rimnada è memia taissa per Lena."
+      },
+      "en": {
+        "title": "Send the recycling van for just two appliances?",
+        "hook": "Only a toaster and a radio are booked for pick-up, yet Lena cannot carry her toaster up the steep village hill."
+      }
+    },
+    "buecherfrist": {
+      "de": {
+        "title": "Letztes Kapitel oder Zugfahrt: Wer bekommt den Comic?",
+        "hook": "Mila war krank und hat nur noch zwanzig Seiten vor sich. Noa hat das einzige Exemplar für die Zugfahrt morgen reserviert."
+      },
+      "fr": {
+        "title": "Dernier chapitre ou trajet en train : qui a la BD ?",
+        "hook": "Mila n’a plus que vingt pages à lire après avoir été malade, mais Noa a réservé l’unique exemplaire pour son train demain."
+      },
+      "it": {
+        "title": "Ultimo capitolo o viaggio in treno: a chi va il fumetto?",
+        "hook": "A Mila mancano venti pagine dopo una settimana di febbre. Noa ha prenotato l’unica copia per il treno di domani."
+      },
+      "rm": {
+        "title": "Davos chapitel u viadi cun tren: tgi survegn il comic?",
+        "hook": "A Mila mancan mo ventg paginas suenter ina fevra. Noa ha reservà il sulet exemplar per il tren da damaun."
+      },
+      "en": {
+        "title": "Final chapter or train ride: who gets the comic?",
+        "hook": "Mila was ill and has twenty pages left. Noa reserved the library’s only copy for tomorrow’s four-hour train trip."
+      }
+    },
     "torentscheid": {
       "de": {
         "title": "Torentscheid mit Schere, Stein, Papier?",
@@ -179,6 +465,94 @@
       "en": {
         "title": "Rock, paper, scissors for a goal?",
         "hook": "Ava saw the ball cross the line. Ivo saw it on the line. How should the game go on without a referee?"
+      }
+    },
+    "veloplatz": {
+      "de": {
+        "title": "Sechs Velohaken im Zug: buchen oder spontan fahren?",
+        "hook": "Ein sonniger Samstag, sechs Velohaken im Zug. Fiona hat lange geplant, Silvan kommt spontan zum Perron."
+      },
+      "fr": {
+        "title": "Six crochets à vélos dans le train : comment les partager ?",
+        "hook": "Samedi ensoleillé, six places à vélo dans le train. Fiona a réservé sa sortie, Silvan arrive spontanément sur le quai."
+      },
+      "it": {
+        "title": "Sei posti bici sul treno: prenotazione o libertà?",
+        "hook": "Sabato di sole, sei ganci bici sul treno per la montagna. Fiona ha pianificato la gita, Silvan decide all’ultimo."
+      },
+      "rm": {
+        "title": "Sis crutschs da velo en il tren: co als partir?",
+        "hook": "Sonda sulegliva, sis plazs da velo en il tren. Fiona ha planisà baud, Silvan arriva spontan al perrun."
+      },
+      "en": {
+        "title": "Six bike hooks on the train: book ahead or stay spontaneous?",
+        "hook": "Sunny Saturday, six bike spaces on a Swiss mountain train. Fiona planned ahead; Silvan turned up on the platform."
+      }
+    },
+    "schulausflug": {
+      "de": {
+        "title": "Sicheres Dorfmuseum oder auf 300 Franken warten?",
+        "hook": "Für die Fahrt zur Weberin fehlen 300 Franken, und Eltern dürfen bei Pflichtausflügen nichts zahlen. Bucht die Klasse jetzt oder wartet sie?"
+      },
+      "fr": {
+        "title": "Musée sûr au village ou attendre les 300 francs ?",
+        "hook": "Il manque 300 francs de bus pour voir la tisserande, et l’école publique ne peut pas facturer les parents. Que fait la classe ?"
+      },
+      "it": {
+        "title": "Museo sicuro in paese o aspettare i 300 franchi?",
+        "hook": "Mancano 300 franchi di bus per la tessitrice e la scuola non può far pagare i genitori. Prenotare ora o aspettare?"
+      },
+      "rm": {
+        "title": "Museum dal vitg u spetgar 300 francs per il bus?",
+        "hook": "Per il viadi tar la tessadra mancan 300 francs, ed ils geniturs na dastgan betg pajar. Reservar oz u spetgar?"
+      },
+      "en": {
+        "title": "Book the free local museum or wait for 300 francs?",
+        "hook": "The class needs 300 francs for a bus to see a real weaver, and a Swiss state school may not bill parents. Wait or book?"
+      }
+    },
+    "strassenname": {
+      "de": {
+        "title": "Lerchenmatt oder Hanna Bürgi: Wie heisst die neue Gasse?",
+        "hook": "Auf das blaue Strassenschild passt nur ein Name: die alte Wiese oder die Hebamme des Dorfs. Welcher Geschichte gibst du den Platz?"
+      },
+      "fr": {
+        "title": "Nommer la ruelle d’après le pré ou la sage-femme ?",
+        "hook": "Un seul nom tient sur la plaque bleue : l’ancien pré du village ou la sage-femme qui a aidé tant de familles."
+      },
+      "it": {
+        "title": "Il nuovo vicolo: il nome del prato o della levatrice?",
+        "hook": "Sulla targa blu entra un solo nome: lo storico prato del paese oppure la levatrice che ha fatto nascere generazioni di bambini."
+      },
+      "rm": {
+        "title": "Prà u spendrera: tge num survegn la nova vietta?",
+        "hook": "Sin la tabla blaua ha plaz mo in num: il vegl prà dal vitg u la spendrera ch’ha gidà a tantas famiglias."
+      },
+      "en": {
+        "title": "Lark Meadow or Hanna Bürgi: what goes on the street sign?",
+        "hook": "Only one name fits on the new blue village sign: the old meadow from the map, or the midwife who helped deliver generations."
+      }
+    },
+    "offener-tisch": {
+      "de": {
+        "title": "Winterliches Suppenessen: Wo sitzen Lino und Nora?",
+        "hook": "Draussen schneit es, drinnen dampft die Suppe. Lino ist schüchtern, Nora möchte neue Leute kennenlernen. Wie heisst du beide willkommen?"
+      },
+      "fr": {
+        "title": "Repas de soupe d’hiver : comment accueillir Lino et Nora ?",
+        "hook": "La neige tombe dehors, la soupe fume à la bougie. Lino est timide, Nora veut faire des rencontres. Quelle place leur proposer ?"
+      },
+      "it": {
+        "title": "Zuppa d’inverno: come accogliere Lino e Nora?",
+        "hook": "Fuori nevica e dentro la tavola brilla di candele. Lino è timido, Nora vuole conoscere qualcuno di nuovo. Che cosa offri loro?"
+      },
+      "rm": {
+        "title": "Schuppa d’enviern: co beneventar Lino e Nora?",
+        "hook": "Dadora naiva, dadens fima la schuppa. Lino è timid, Nora vul emprender d’enconuscher glieud nova. Tge plaz als porschas ti?"
+      },
+      "en": {
+        "title": "Winter soup table: how do you welcome Lino and Nora?",
+        "hook": "Snow falls outside while soup steams in the candlelight. Lino feels shy; Nora wants to meet someone new. Where do you offer seats?"
       }
     }
   }

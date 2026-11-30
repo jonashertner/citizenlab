@@ -60,7 +60,7 @@ function renderDoorVisit(index, step, focus = false) {
       $("door-explore-link").replaceChildren(...(seen.has(trail.url) ? [] : [link({label:trail.publisher, url:trail.url})]));
       $("door-directory-link").replaceChildren(link(trail.collection));
     }
-    $("door-sources").hidden = !hasReading && !originals.length && !canExplore;
+    $("door-sources").hidden = !hasReading && !originals.length;
     $("door-sources").open = false;
     text("door-observation", d.door_detail || "");
     $("door-flap").hidden = !d.door_detail;

@@ -357,14 +357,14 @@
   },
   "fr": {
     "pausenplatz": {
-      "read_aloud": "Mia veut encore jouer au ballon. Dans son lit, Léo entend chaque rebond. Est-ce que Mia peut faire une dernière partie ?",
+      "read_aloud": "Mia veut encore jouer au ballon. Dans son lit, Leo entend chaque rebond. Est-ce que Mia peut faire une dernière partie ?",
       "adult_angle": "Qui supporte le coût d’une fermeture précoce, et qui celui d’une fermeture tardive ? Propose un essai limité et un constat qui justifierait de l’arrêter.",
       "early_choices": [
         "Permettre une dernière partie",
         "Laisser le calme revenir"
       ],
       "door_titles": [
-        "Encore jouer au ballon ou laisser dormir Léo ?",
+        "Encore jouer au ballon ou laisser dormir Leo ?",
         "À quelle heure fermer le terrain ?",
         "Jusqu’à quelle heure peut-on jouer sous les fenêtres des voisins ?",
         "Quelle heure de fermeture essaierais-tu pendant une semaine ?",
@@ -1537,7 +1537,7 @@
       ]
     },
     "wasserqualitaet": {
-      "read_aloud": "The stream is brown. Nobody knows why yet. People at the bridge ask what happened. Tell them what you see now, or check farther upstream first?",
+      "read_aloud": "The stream is brown. Nobody knows why yet. People at the bridge ask what happened. Tell them what you see now, or check further upstream first?",
       "adult_angle": "An early notice can prevent rumours and start new ones. Define a reporting threshold and write the sentence that separates an observation from a causal hypothesis.",
       "early_choices": [
         "Share what we see now",

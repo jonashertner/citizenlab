@@ -470,7 +470,7 @@
         {
           "label": "How high are day-fines and fines?",
           "task": "Choose a year in the German table from the Federal Statistical Office (FSO, or BFS in German). Which amounts belong to a single day-fine (Tagessatz) of a monetary penalty, and which belong to a fine (Busse)? Explain the difference.",
-          "first_step": "Ask someone who reads German to help you find «Tagessatz» and «Busse» in the table. Point to one amount in each group. Which is just one part of a penalty?"
+          "first_step": "Ask someone who reads German to help you find ‘Tagessatz’ and ‘Busse’ in the table. Point to one amount in each group. Which is just one part of a penalty?"
         },
         {
           "label": "What's left to live on?",
@@ -922,7 +922,7 @@
         "Noa is 14 and sorts fruit at a fruit shop five days a week in the school holidays. Every hour brings in money. In the afternoon, Noa wants to go to the lake with friends. How many hours should Noa work in one day?",
         "Noa is 14 and wants to earn money in the first half of the school holidays. The fruit shop offers light work. Longer shifts mean more pay and less free time. How many hours would you plan for one working day?",
         "Noa is 14 and still at school. A fruit shop offers light work five days a week in the holidays. More hours mean more pay and less time to rest. How many hours a day would you plan for Noa?",
-        "Noa is 14 and still attends compulsory school. The fruit shop needs help sorting fruit in the first half of the holidays. Choose the length of Noa's working day. How would you balance earnings, breaks and time off over the week?"
+        "Noa is 14 and still attends compulsory school. The fruit shop needs help sorting fruit in the first half of the holidays. Choose the length of Noa’s working day. How would you balance earnings, breaks and time off over the week?"
       ],
       "roles": [
         {
@@ -1023,7 +1023,7 @@
         {
           "label": "How long may the shift last?",
           "task": "Read the official guidance (Wegleitung, in German) on Art. 11 ArGV 5. Plan a holiday working day for a 14-year-old of compulsory school age, with a start time, a break and a finish time. Show the passage you're relying on.",
-          "first_step": "With an adult, open the guidance (Wegleitung, in German) on Art. 11 ArGV 5. When may Noa's work start and when does it have to end?"
+          "first_step": "With an adult, open the guidance (Wegleitung, in German) on Art. 11 ArGV 5. When may Noa’s work start and when does it have to end?"
         },
         {
           "label": "Who does a collective employment agreement cover?",
@@ -2368,7 +2368,7 @@
       "politics_label": "In the source",
       "politics": {
         "title": "What did the rangers actually do?",
-        "body": "Look at section 4.2 «Biber» and the photo on printed page 16 of the rangers' report to find what was done at each flooded spot. That is one recorded local result; the choice your class makes is a separate, imagined proposal.",
+        "body": "Look at section 4.2 ‘Biber’ and the photo on printed page 16 of the rangers’ report to find what was done at each flooded spot. That is one recorded local result; the choice your class makes is a separate, imagined proposal.",
         "source": {
           "label": "Rhine Gorge rangers · Report and photo, p. 16"
         }
@@ -2379,7 +2379,7 @@
       "lit": {
         "author": "Rhine Gorge rangers",
         "work": "Report and photo, p. 16",
-        "question": "According to section 4.2 of the rangers' report, what was done at the first flooded spot, and what was done at the second?"
+        "question": "According to section 4.2 of the rangers’ report, what was done at the first flooded spot, and what was done at the second?"
       },
       "sources": [
         {
@@ -3013,10 +3013,10 @@
         "Wait up to two weeks",
         "Wait up to three weeks"
       ],
-      "read_aloud": "The class can go to the museum in the village. Everyone can come along. Farther away, there is a real old loom to look at. But there isn't enough money for the bus yet. Would you book the trip in the village, or wait to hear about the money?",
+      "read_aloud": "The class can go to the museum in the village. Everyone can come along. Further away, there is a real old loom to look at. But there isn’t enough money for the bus yet. Would you book the trip in the village, or wait to hear about the money?",
       "stories": [
         "At the local museum the class can look at cloth. That trip is already paid for. At a museum further away, a weaver shows how she uses a loom to weave threads into cloth. The class needs another 300 francs for the journey. The local council is deciding whether to give the money. Would you book the local museum now or wait for the council’s answer?",
-        "At the local museum, the class can examine fabrics. At the museum farther away, it can watch a weaver at the loom. The nearby trip is funded. The municipality is considering a grant of 300 francs for the longer journey. When would you stop waiting?",
+        "At the local museum, the class can examine fabrics. At the museum further away, it can watch a weaver at the loom. The nearby trip is funded. The municipality is considering a grant of 300 francs for the longer journey. When would you stop waiting?",
         "Whichever museum the class chooses, the visit is part of its compulsory lessons and everyone goes. The local museum can be booked. The visit to the working loom costs 300 francs more in travel. The decision on the grant is still open. How long is the extra learning opportunity worth waiting for?",
         "The teacher can start preparing the nearby visit with the class right away. Booking later leaves less time for this preparation. The visit to the weaver is still 300 francs short in public funding. When would you decide, and what would you need to secure for both options?"
       ],
@@ -3085,7 +3085,7 @@
       ],
       "workshop": {
         "question": "Should the class book the nearby visit now?",
-        "context": "The nearby visit can be booked under both rules. The farther one starts out 300 francs short. Count only money that has been firmly committed. Compare waiting until the deadline with booking the nearby visit straight away as long as money is missing.",
+        "context": "The nearby visit can be booked under both rules. The further one starts out 300 francs short. Count only money that has been firmly committed. Compare waiting until the deadline with booking the nearby visit straight away as long as money is missing.",
         "fields": [
           {
             "label": "Weeks since the request"
@@ -3103,7 +3103,7 @@
           }
         ],
         "step_labels": {
-          "fehlt": "Francs still missing for the farther trip",
+          "fehlt": "Francs still missing for the further trip",
           "restzeit": "Weeks remaining until the chosen deadline"
         },
         "trials": [
@@ -3128,8 +3128,8 @@
       "research": [
         {
           "label": "What did the court decide?",
-          "first_step": "Search for «2C_206/2016» with someone. Find the date of the judgment.",
-          "task": "Find consideration 3.1.3 («E. 3.1.3») in judgment «2C_206/2016». Which costs remain with the school when participation is compulsory?"
+          "first_step": "Search for ‘2C_206/2016’ with someone. Find the date of the judgment.",
+          "task": "Find consideration 3.1.3 (‘E. 3.1.3’) in judgment ‘2C_206/2016’. Which costs remain with the school when participation is compulsory?"
         },
         {
           "label": "What does the Constitution guarantee?",
@@ -3301,7 +3301,7 @@
         "For a meal in the municipal hall, the hosts keep two chairs free. Two new guests arrive together. Side by side, they already know someone at the table. At two different tables, they could meet different neighbours. How would you offer them the chairs first?",
         "There’s one empty chair at each of two tables at the soup lunch. Lino would like to sit beside Nora. Nora would like to meet someone at the other table if someone introduces her. You can move a chair. How would you offer each of them a seat?",
         "The municipality is hosting an open meal. Arriving together can make it easier to join in. A seat at each table can open up new conversations. This is about the first offer. Anyone who wants a different seat may ask for one. What would you make the general rule?",
-        "The team wants to encourage neighbours to meet. At the same time, a familiar person should be able to make a first visit easier. Nobody should have to give a personal reason for wanting a particular seat. Which seating arrangement would you offer first, and how would you notice that it isn't working?"
+        "The team wants to encourage neighbours to meet. At the same time, a familiar person should be able to make a first visit easier. Nobody should have to give a personal reason for wanting a particular seat. Which seating arrangement would you offer first, and how would you notice that it isn’t working?"
       ],
       "adult_angle": "A full room can be a sign of successful encounters or of a lack of alternatives. How would you find out whether guests really have a say in where they sit, including those who never come after being invited?",
       "roles": [

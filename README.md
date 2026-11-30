@@ -33,29 +33,29 @@ Fedlex-Links öffnen die für den zitierten Erlass verfügbare Sprachfassung. Be
 | Tür | Thema | Eine Frage aus dem Kalender |
 | --- | --- | --- |
 | [1](https://citizenlab.ch/s/de/1/) | Pausenplatz | Wie lange darf Mia abends noch Basketball spielen? |
-| [2](https://citizenlab.ch/s/de/2/) | Stimmalter | Soll Nina schon vor ihrem 18. Geburtstag mitstimmen dürfen? |
-| [3](https://citizenlab.ch/s/de/3/) | Geldstrafe | Sollen Jo und Toni die gleiche Geldstrafe zahlen? |
+| [2](https://citizenlab.ch/s/de/2/) | Stimmalter | Soll Nina einen Tag vor ihrem 18. Geburtstag mitstimmen dürfen? |
+| [3](https://citizenlab.ch/s/de/3/) | Geldstrafe | Beide machten ein Velo kaputt: Sollen Jo und Toni gleich viel zahlen? |
 | [4](https://citizenlab.ch/s/de/4/) | Streit um die Schneckenzeichnung | Soll die Schülerzeitung Frau Meier als Schnecke zeigen? |
 | [5](https://citizenlab.ch/s/de/5/) | Kamera beim Veloständer | Soll eine Kamera unseren Veloständer filmen? |
-| [6](https://citizenlab.ch/s/de/6/) | Haltestelle | Wo soll man zuerst ohne Stufe in den Bus kommen? |
-| [7](https://citizenlab.ch/s/de/7/) | Ferienjob | Soll Noa heute noch eine Kiste Äpfel sortieren? |
-| [8](https://citizenlab.ch/s/de/8/) | Einbürgerung | Elia möchte Schweizer werden. Was darf das Dorf erfahren? |
-| [9](https://citizenlab.ch/s/de/9/) | Restwasser | Wie viel Wasser soll für die Fische im Bach bleiben? |
+| [6](https://citizenlab.ch/s/de/6/) | Haltestelle | Bahnhof, Spital oder Quartier: Welche Haltestelle wird zuerst stufenlos? |
+| [7](https://citizenlab.ch/s/de/7/) | Ferienjob | Noch eine Kiste Äpfel fürs Velo, oder mit Freunden an den See? |
+| [8](https://citizenlab.ch/s/de/8/) | Einbürgerung | Elia möchte das Schweizer Bürgerrecht. Was darf das Dorf erfahren? |
+| [9](https://citizenlab.ch/s/de/9/) | Restwasser | Strom fürs Dorf oder Wasser für die Fische: Wie teilen wir den Bach? |
 | [10](https://citizenlab.ch/s/de/10/) | Bäckereischild im Zirkus | Soll der Name der Bäckerei über unserer Zirkusbühne stehen? |
-| [11](https://citizenlab.ch/s/de/11/) | Wasserqualität | Soll die Gemeinde heute vom braunen Bach berichten oder die nächste Messung abwarten? |
-| [12](https://citizenlab.ch/s/de/12/) | Lehrstellenfilter | Wie viele der zehn Briefe soll die Velowerkstatt noch einmal lesen? |
-| [13](https://citizenlab.ch/s/de/13/) | Fundsache | Was schreibst du über die Schlüssel auf den Fundzettel? |
-| [14](https://citizenlab.ch/s/de/14/) | Waldbeeren | Wie viele Beeren lassen wir am Strauch? |
-| [15](https://citizenlab.ch/s/de/15/) | Der St. Galler Globus | Wo soll der alte Globus stehen? |
+| [11](https://citizenlab.ch/s/de/11/) | Wasserqualität | Der Dorfbach ist braun: Heute warnen oder auf die Laborprobe warten? |
+| [12](https://citizenlab.ch/s/de/12/) | Lehrstellenfilter | Ein Computer sortiert Miras Lehrstelle aus: Wer schaut nochmals hin? |
+| [13](https://citizenlab.ch/s/de/13/) | Fundsache | Schlüssel mit rotem Fuchs gefunden: Was darf auf den Fundzettel? |
+| [14](https://citizenlab.ch/s/de/14/) | Waldbeeren | Acht Becher Brombeeren am Waldrand: Wie viele lassen wir hängen? |
+| [15](https://citizenlab.ch/s/de/15/) | Der St. Galler Globus | Vor 300 Jahren mitgenommen: Wohin gehört der St. Galler Globus? |
 | [16](https://citizenlab.ch/s/de/16/) | Spielstrasse am Sonntag | Soll unsere Strasse am Sonntag zum Spielen da sein? |
 | [17](https://citizenlab.ch/s/de/17/) | Überfluteter Biberweg | Der Biberteich reicht bis auf den Wanderweg. Wo gehen wir jetzt durch? |
-| [18](https://citizenlab.ch/s/de/18/) | Elektrosammlung | Soll der Sammelwagen schon für zwei Geräte losfahren? |
-| [19](https://citizenlab.ch/s/de/19/) | Bibliothekscomic | Wann soll Mila den Comic für Noa zurückbringen? |
+| [18](https://citizenlab.ch/s/de/18/) | Elektrosammlung | Nur ein Toaster und ein Radio: Soll der Sammelwagen trotzdem fahren? |
+| [19](https://citizenlab.ch/s/de/19/) | Bibliothekscomic | Letztes Kapitel oder lange Zugfahrt: Wer bekommt heute den Comic? |
 | [20](https://citizenlab.ch/s/de/20/) | Das umstrittene Tor | Soll Schere, Stein, Papier entscheiden, ob das Tor zählt? |
-| [21](https://citizenlab.ch/s/de/21/) | Veloplätze im Zug | Wie viele der sechs Veloplätze soll man vor der Zugfahrt buchen können? |
-| [22](https://citizenlab.ch/s/de/22/) | Klassenausflug | Wie lange soll die Klasse auf das Geld für die Fahrt zur Weberin warten? |
-| [23](https://citizenlab.ch/s/de/23/) | Strassenschild | Soll die neue Gasse an die Wiese oder an die Hebamme erinnern? |
-| [24](https://citizenlab.ch/s/de/24/) | Offener Tisch | Bietest du den beiden Gästen Plätze nebeneinander oder an zwei Tischen an? |
+| [21](https://citizenlab.ch/s/de/21/) | Veloplätze im Zug | Sechs Velohaken im Zug: vorab buchen oder spontan einsteigen? |
+| [22](https://citizenlab.ch/s/de/22/) | Klassenausflug | Gratis ins Dorfmuseum oder auf 300 Franken fürs Weben warten? |
+| [23](https://citizenlab.ch/s/de/23/) | Strassenschild | Wie soll die neue Gasse heissen: nach der Wiese oder der Hebamme? |
+| [24](https://citizenlab.ch/s/de/24/) | Offener Tisch | Winterliches Suppenessen: zusammensitzen oder jemand Neues kennenlernen? |
 
 Ein geteilter Türlink öffnet die verfügbare Kurzgeschichte. Liegt ihr Datum noch in der Zukunft, zeigt der Kalender die gewünschte Tür. Über **Zum Kalender** kommst du zur Übersicht zurück. Geteilte Links enthalten nur die Sprache und gegebenenfalls die Türnummer. Angefangene Antworten im Demokratielabor bleiben im selben Tab erhalten.
 

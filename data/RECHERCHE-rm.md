@@ -68,7 +68,7 @@ Cura quinta tia vusch?
 
 - **[Tgi era il 1991 per la reducziun?](https://swissvotes.ch/vote/369.00)** Avra las recumandaziuns da las partidas (per tudestg «Parolen») davart il project 369. Cumpareglia la recumandaziun d'ina partida cun il resultat d'in chantun. Pos ti dir co ch'ina singula commembra da quella partida ha votà? Pertge? [Swissvotes](https://swissvotes.ch/page/dataset) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per cumenzar, fin a 12 onns · Lascha ta gidar ad avrir la pagina da la votaziun 369. È la proposta vegnida acceptada? Co ha votà tes chantun?
-- **[Existiva tia vischnanca gia da lez temp?](https://www.agvchapp.bfs.admin.ch/de/home)** Tschertga tia vischnanca ils 3 da mars 1991 ed oz. Sche tia vischnanca è sa fusiunada cun in'autra suenter il 1991, tge dovras ti per cumparegliar ils resultats da votaziun da lezza giada cun quels da pli tard? Register da las vischnancas da l'UST · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+- **[Existiva tia vischnanca gia da lez temp?](https://www.agvchapp.bfs.admin.ch/de/home)** Tschertga tia vischnanca ils 3 da mars 1991 ed oz. Sche tia vischnanca è sa fusiunada cun in'autra suenter il 1991, tge dovras ti per cumparegliar ils resultats da votaziun da lezza giada cun quels da pli tard? Register da las vischnancas da l’UST · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per cumenzar, fin a 12 onns · Tschertga tia vischnanca. Existiva ella gia il 1991? Controllescha sch'autras vischnancas èn vegnidas fusiunadas cun ella dapi lura, era sch'il num è restà il medem. Lascha ta gidar.
 
 ## Chasti pecuniar
@@ -90,7 +90,7 @@ Quant aut duai esser il chasti pecuniar?
 
 ### Perscrutaziun per il cas
 
-- **[Quant autas èn las taxas per di e las multas?](https://statistik.admin.ch/de/asset/36532543)** Tscherna in onn en la tabella tudestga da l'UST (Uffizi federal da statistica). Tge imports tutgan tar ina singula taxa per di («Tagessatz») d'in chasti pecuniar, tge imports tar ina multa («Busse»)? Explitga la differenza. [Portal da datas da l'UST](https://data.bfs.admin.ch/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+- **[Quant autas èn las taxas per di e las multas?](https://statistik.admin.ch/de/asset/36532543)** Tscherna in onn en la tabella tudestga da l’UST (Uffizi federal da statistica). Tge imports tutgan tar ina singula taxa per di («Tagessatz») d'in chasti pecuniar, tge imports tar ina multa («Busse»)? Explitga la differenza. [Portal da datas da l’UST](https://data.bfs.admin.ch/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per cumenzar, fin a 12 onns · Tschertga cun insatgi che legia tudestg ils pleds «Tagessatz» e «Busse» en la tabella. Mussa in import da mintga gruppa. Tgenin è mo ina part d'in chasti?
 - **[Tge resta per viver?](https://opencaselaw.ch/search/?q=Tagessatz+Existenzminimum)** Chatta ina sentenzia davart taxas per di. Tge expensas da la persuna resguarda la dretgira per fixar l'import? Guarda sch'ella menziunescha er expensas ch'ella na resguarda betg. [OpenCaseLaw](https://opencaselaw.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per cumenzar, fin a 12 onns · Tschernai ensemen ina sentenzia. Tge expensas da la persuna menziunescha la dretgira?
@@ -449,7 +449,7 @@ Nua stattan las duas sutgas libras?
 
 - **[Tge vul dir egualitad davant la lescha?](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_8)** Legia l'art. 8 al. 1 e l'art. 35 al. 2. Tgi è lià als dretgs fundamentals tar incumbensas statalas? Tge dumonda davart il salid dals giasts resta averta? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per cumenzar, fin a 12 onns · Legia cun insatgi l'emprima frasa da l'art. 8. Per tgi vala ella?
-- **[Quantas persunas abitan sulettas?](https://statistik.admin.ch/de/asset/36841336)** Tschertga en la tabella las chasadas d’ina persuna. Tge intervegns ti da la cifra? Tge pos ti savair mo sche ti dumondas il giast? [Portal da datas da l'UST](https://data.bfs.admin.ch/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+- **[Quantas persunas abitan sulettas?](https://statistik.admin.ch/de/asset/36841336)** Tschertga en la tabella las chasadas d’ina persuna. Tge intervegns ti da la cifra? Tge pos ti savair mo sche ti dumondas il giast? [Portal da datas da l’UST](https://data.bfs.admin.ch/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
 
 ## Models da lingua en il lavuratori da programmar
 

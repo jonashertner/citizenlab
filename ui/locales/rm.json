@@ -473,7 +473,7 @@
       "research": [
         {
           "label": "Quant autas èn las taxas per di e las multas?",
-          "task": "Tscherna in onn en la tabella tudestga da l'UST (Uffizi federal da statistica). Tge imports tutgan tar ina singula taxa per di («Tagessatz») d'in chasti pecuniar, tge imports tar ina multa («Busse»)? Explitga la differenza.",
+          "task": "Tscherna in onn en la tabella tudestga da l’UST (Uffizi federal da statistica). Tge imports tutgan tar ina singula taxa per di («Tagessatz») d'in chasti pecuniar, tge imports tar ina multa («Busse»)? Explitga la differenza.",
           "first_step": "Tschertga cun insatgi che legia tudestg ils pleds «Tagessatz» e «Busse» en la tabella. Mussa in import da mintga gruppa. Tgenin è mo ina part d'in chasti?"
         },
         {
@@ -3459,10 +3459,10 @@
       "label": "Portal da datas Basilea-Citad"
     },
     "gemeinden": {
-      "label": "Register da las vischnancas da l'UST"
+      "label": "Register da las vischnancas da l’UST"
     },
     "bfs": {
-      "label": "Portal da datas da l'UST"
+      "label": "Portal da datas da l’UST"
     },
     "bsrecht": {
       "label": "Collecziun da leschas Basilea-Citad"

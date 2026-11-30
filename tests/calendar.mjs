@@ -31,7 +31,7 @@ test("the short calendar waits for its date while every in-depth lesson is publi
     }
     const illustrated = [4,5,10,15,16,17,20].includes(i);
     assert.equal(Boolean(door.landscape_art), illustrated);
-    for (const field of ["door_young", "door_reflect"]) assert.equal(Boolean(door[field]), illustrated);
+    for (const field of ["door_young", "door_reflect"]) assert.ok(door[field], "missing " + lang + "/" + i + " " + field);
     const trail = door.door_source_trail;
     assert.ok(trail.detail.trim() && trail.question.trim());
     const original = trail.source === "ruling" ? door.door_ruling : door.door_sources[trail.source];

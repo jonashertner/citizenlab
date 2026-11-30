@@ -442,7 +442,7 @@ Où placer les deux chaises libres ?
 ### Sources originales
 
 - [Fedlex · Art. 8 Cst., Égalité](https://www.fedlex.admin.ch/eli/cc/1999/404/fr#art_8)
-- [Tavolata · L'idée des tablées](https://www.tavolata.ch/idee/)
+- [Tavolata · L’idée des tablées](https://www.tavolata.ch/idee/)
 - [Fedlex · Art. 35 Cst., Réalisation des droits fondamentaux](https://www.fedlex.admin.ch/eli/cc/1999/404/fr#art_35)
 
 ### Mène ta propre recherche

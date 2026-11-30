@@ -38,9 +38,9 @@ def door_editions(books):
             indices, activity = DOOR_REFERENCES[slug]
             fields = briefs[lang][slug]
             people = voices[lang][slug]
-            expected = {'door_question', 'quick_opening', 'door_law', 'door_discussion'}
+            expected = {'door_question', 'quick_opening', 'door_law', 'door_discussion', 'door_reflect', 'door_young'}
             if not indices:
-                expected |= {'door_reflect', 'door_young', 'door_sources'}
+                expected |= {'door_sources'}
             if (set(fields) != expected or not all(fields.values())
                     or len(people) != 3 or len({person['name'] for person in people}) != 3
                     or not all(person['line'] for person in people)):

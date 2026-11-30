@@ -36,7 +36,7 @@
 .short-door-progress progress::-webkit-progress-value { background:#536f5e; }
 .short-door-progress progress::-moz-progress-bar { background:#536f5e; }
 .short-door h1 {
-  font:400 clamp(2.35rem,4.9vw,4.3rem)/1.035 var(--serif); letter-spacing:-.047em; max-width:none;
+  font:400 clamp(2.35rem,4.9vw,4.3rem)/1.09 var(--serif); letter-spacing:-.042em; max-width:none;
   color:var(--door-pine); overflow-wrap:break-word; text-wrap:balance; margin:0;
 }
 .short-door :is(a,button,summary):focus-visible {
@@ -98,6 +98,10 @@
 .short-door-sources li a { display:inline-block; padding:6px 0; font:500 .95rem/1.42 var(--sans); }
 .short-door-flap {
   margin:0; padding:12px; background:#f0ead7; color:var(--door-pine); border:1px solid #c9c2a8;
+  transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.short-door-flap:not([open]):hover {
+  transform:translateY(-2px); box-shadow:0 6px 18px #35493a1a; border-color:#9e9270;
 }
 .short-door-flap summary { display:flex; align-items:center; gap:15px; font:400 clamp(1.45rem,2vw,1.9rem)/1.1 var(--serif); }
 .short-door-flap summary::-webkit-details-marker { display:none; }
@@ -146,7 +150,7 @@
   .short-door-voices li { border-top:0; border-inline-start:3px solid var(--voice-rule,#547969); padding:12px 14px; }
   .short-door-voices p { margin-top:3px; font-size:1.15rem; }
   .short-door-grounding-grid { grid-template-columns:minmax(0,1fr); gap:17px; }
-  .short-door-flap { padding:8px 10px; }
+  .short-door-flap { order:-1; padding:8px 10px; }
   .short-door-flap summary { gap:12px; }
   .short-door-actions { margin-top:20px; padding-top:10px; }
 }
@@ -157,16 +161,19 @@
   .short-door-forward { gap:4px 9px; }
   .short-door-actions:has(#door-next[hidden]) .short-door-forward { width:100%; justify-content:space-between; }
 }
-@media (prefers-reduced-motion:reduce) { .door-flap-paper { transition:none; } }
+@media (prefers-reduced-motion:reduce) { .door-flap-paper, .short-door-flap { transition:none; } .short-door-flap:not([open]):hover { transform:none; } }
 .door-source-trail { margin:4px 0 12px; padding:12px 16px; border-inline-start:3px solid #799681; background:#edf1e8; }
 .door-source-trail h2 { margin:0; font:650 1rem/1.4 var(--sans); }
 .door-source-trail p { margin:.45em 0 0; max-width:62ch; font:450 1rem/1.48 var(--sans); }
 #door-trail-question { font-weight:600; }
-#door-explore { padding:0 0 4px; margin:12px 0 0; border-top:1px solid var(--door-rule); }
-#door-explore summary { font:650 1.04rem/1.35 var(--sans); margin:0; }
+#door-explore { padding:10px 14px; margin:16px 0 0; background:#edf2e6; border:1px solid #c3ceb9; border-inline-start:3px solid #547969; }
+#door-explore summary { font:650 1.02rem/1.35 var(--sans); margin:0; min-height:44px; display:flex; align-items:center; gap:10px; cursor:pointer; color:var(--door-pine); list-style:none; }
+#door-explore summary::-webkit-details-marker { display:none; }
+#door-explore summary::after { content:""; flex:0 0 8px; width:8px; height:8px; margin-inline:auto 4px; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:rotate(45deg); }
+#door-explore[open] summary::after { transform:rotate(225deg); }
 #door-explore-action { margin:.45em 0 .2em; font:450 1rem/1.5 var(--sans); }
-#door-explore a { display:inline-block; padding:.6em 0; }
-#door-explore .door-directory { margin:0; font:.87rem/1.4 var(--sans); }
+#door-explore a { display:inline-block; padding:.5em 0; color:#214f4b; text-underline-offset:.2em; overflow-wrap:anywhere; }
+#door-explore .door-directory { margin:0; font:.87rem/1.4 var(--sans); color:#4a5a50; }
 @media print {
   html[data-view=door] body > .print-sheet { display:none !important; }
   html[data-view=door] body > #door-visit:not([hidden]) { display:block !important; width:100%; margin:0; background:white; }
@@ -187,14 +194,14 @@
   .short-door-grounding-grid { display:block; margin-top:4pt; }
   .short-door-flap,.short-door-sources,.short-door-ruling { margin:4pt 0; padding:2pt; }
   .short-door-flap summary,.short-door-sources summary { min-height:0; padding:1pt 0; font:650 9pt/1.2 var(--sans); }
-  .short-door-flap summary::after { display:none; }
+  .short-door-flap summary::after, #door-explore summary::after { display:none; }
   #door-ruling-summary, #door-ruling-link, .short-door-sources li a { font:9pt/1.25 var(--sans); padding:0; }
 }
 
 @media print {
   .door-source-trail { background:none; margin:3pt 0; padding:2pt 6pt; }
   .door-source-trail h2,.door-source-trail p { font:9pt/1.25 var(--sans); margin:1pt 0; }
-  #door-explore { margin:4pt 0 0; padding:4pt 0 0; }
+  #door-explore { margin:4pt 0 0; padding:4pt 0 0; background:none; border:0; border-top:1px solid var(--door-rule); }
   #door-explore summary, #door-explore-action, #door-explore-link, #door-explore .door-directory { margin:1pt 0; font:9pt/1.2 var(--sans); }
   #door-explore a { padding:0; }
 }
