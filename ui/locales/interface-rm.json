@@ -247,7 +247,7 @@
   "Gespräch beendet. Das Mikrofon ist aus. Welchen Einwand möchtest du festhalten?": "Il discurs è terminà. Il microfon è deactivà. Tge objecziun vuls ti nudar?",
   "OpenAI-API-Schlüssel des verwendeten Projekts": "Clav API dad OpenAI dal project utilisà",
   "Vor dem Start": "Avant da cumenzar",
-  "Das Recht, kurz erklärt": "Il dretg en paucs pleds",
+  "Was sagt die Quelle?": "Tge di la funtauna?",
   "Vergleich schliessen": "Serrar la cumparegliaziun",
   "Du sprichst mit einer KI von OpenAI über den ausgewählten Fall. Erkläre deine Regel. Die KI stellt eine Gegenfrage. Deine schriftlichen Notizen bleiben auf deinem Gerät.": "Ti discutas davart il cas tschernì cun in’IA dad OpenAI. Explitga tia regla. L’IA ta fa ina dumonda per metter tia regla a l’emprova. Tias notizias scrittas restan sin tes apparat.",
   "So läuft das Gespräch": "Uschia funcziuna il discurs",
@@ -490,7 +490,7 @@
   "Gemeinde (freiwillig)": "Vischnanca (facultativ)",
   "Das Alter bestimmt, welche Texte du siehst. Mit einer Gemeinde kannst du im Fall zum Stimmalter die Abstimmungszahlen vergleichen.": "La vegliadetgna determinescha tge texts che ti vesas. Sche ti tschernas ina vischnanca, pos ti cumparegliar ils resultats da la votaziun en il cas davart la vegliadetgna da votar.",
   "Feedback": "Resuns",
-  "info@lernbus.ch": "info@lernbus.ch",
+  "info@lerngesellschaft.ch": "info@lerngesellschaft.ch",
   "Drei verschiedene Sichtweisen": "Trais puntgs da vista",
   "Die drei Rollen sind erfunden.": "Questas trais persunas èn inventadas.",
   "Wähle eine Person. Was möchtest du sie fragen?": "Tscherna ina persuna. Tge dumonda vulessas ti far ad ella?",
@@ -502,5 +502,10 @@
   "Zum Inhalt": "Ir al cuntegn",
   "Navigation": "Navigaziun",
   "Lesealter im Labor": "Vegliadetgna da lectura en il labor",
-  "Das Thema konnte nicht geladen werden. Wähle es noch einmal.": "Il tema n’ha betg pudì vegnir chargià. Tscherna el anc ina giada."
+  "Das Thema konnte nicht geladen werden. Wähle es noch einmal.": "Il tema n’ha betg pudì vegnir chargià. Tscherna el anc ina giada.",
+  "Quellen entdecken": "Explorar las funtaunas",
+  "Weitere Quellen": "Ulteriuras funtaunas",
+  "Mit jüngeren Kindern": "Cun uffants pli pitschens",
+  "Ein neues Detail aufdecken": "Scuvra in nov detagl",
+  "Ein neues Detail": "In nov detagl"
 }

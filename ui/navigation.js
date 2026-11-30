@@ -35,7 +35,7 @@ function setLandingView(view) {
   $("skip-link").href = calendarShowing ? "#kalender" : doorShowing ? "#door-visit-title" : "#main";
   $("skip-link").textContent = welcomeShowing ? uiText("Zum Inhalt") : lessonSkipLabel;
   $("brand-link").setAttribute("aria-label", editionBrand + " · " + uiText("Adventskalender"));
-  if (calendarShowing) document.title = editionBrand + " | " + uiText("Adventskalender");
+  if (calendarShowing) document.title = editionTemplate.dataset.calendarTitle || editionBrand + " | " + uiText("Adventskalender");
 }
 function stopLessonActivity() {
   closeJourneyDialogs();
@@ -107,7 +107,8 @@ function writeLocation(push = false, hash) {
       else address.searchParams.delete("dossier");
     }
     else address.searchParams.set("dossier", pick.dossier);
-    if (editionLanguage !== "de") address.searchParams.set("lang", editionLanguage);
+    if (pageLanguage) address.searchParams.delete("lang");
+    else if (editionLanguage !== "de") address.searchParams.set("lang", editionLanguage);
     // Retain an explicitly shared profile until the pupil chooses a different one.
     for (const key of ["age", "bfs"])
       if (address.searchParams.has(key) && (Number(address.searchParams.get(key)) !== pick[key] || (key === "bfs" && !placeChosen)))

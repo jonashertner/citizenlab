@@ -1,0 +1,185 @@
+{
+  "calendar": {
+    "de": {
+      "title": "Was ist gerecht? Der Adventskalender",
+      "hook": "24 Geschichten aus dem Alltag in der Schweiz. Hinter jeder Tür wartet eine Frage, über die Kinder und Erwachsene gemeinsam nachdenken können.",
+      "alt": "Zwei Kinder schauen von einer verschneiten Steinbrücke auf einen Vogel am Wasser. Hinter ihnen fährt ein Tram, am Horizont stehen die Berge."
+    },
+    "fr": {
+      "title": "Qu’est-ce qui est juste ? Le calendrier de l’avent",
+      "hook": "24 histoires de la vie quotidienne en Suisse. Derrière chaque porte, une question à discuter entre enfants et adultes.",
+      "alt": "Deux enfants regardent un oiseau au bord de l’eau depuis un pont de pierre enneigé. Un tram passe derrière eux. Au loin, on voit les montagnes."
+    },
+    "it": {
+      "title": "Che cosa è giusto? Il calendario dell’Avvento",
+      "hook": "24 storie di vita quotidiana in Svizzera. Dietro ogni porta c’è una domanda di cui bambini e adulti possono parlare insieme.",
+      "alt": "Da un ponte di pietra innevato, due bambini guardano un uccello in riva all’acqua. Dietro di loro passa un tram. In lontananza si vedono le montagne."
+    },
+    "rm": {
+      "title": "Tge è gist? Il chalender d’advent",
+      "hook": "24 istorgias dal mintgadi en Svizra. Davos mintga porta datti ina dumonda che uffants e creschids pon discutar ensemen.",
+      "alt": "Dus uffants guardan d’ina punt da crap cuverta da naiv sin in utschè a la riva. Davos els passa in tram. En il lontan ves’ins las muntognas."
+    },
+    "en": {
+      "title": "What’s fair? An Advent calendar",
+      "hook": "24 stories from everyday life in Switzerland. Behind each door is a question children and adults can talk about together.",
+      "alt": "Two children lean over a snowy stone bridge to watch a bird at the water’s edge. A tram passes behind them, with mountains in the distance."
+    }
+  },
+  "subjects": {
+    "schulzeitung": {
+      "de": {
+        "title": "Die Schulleiterin als Schnecke?",
+        "hook": "Die Schaukel ist seit Wochen kaputt. Mira hat eine Idee für die Schülerzeitung. Würdest du ihre Zeichnung drucken?"
+      },
+      "fr": {
+        "title": "La directrice en escargot ?",
+        "hook": "La balançoire est cassée depuis des semaines. Mira a fait un dessin pour le journal de l’école. Le publierais-tu ?"
+      },
+      "it": {
+        "title": "La direttrice come una lumaca?",
+        "hook": "L’altalena è rotta da settimane. Mira ha fatto un disegno per il giornalino della scuola. Tu lo pubblicheresti?"
+      },
+      "rm": {
+        "title": "La directura da scola sco lindorna?",
+        "hook": "La ballabaina è rutta dapi emnas. Mira ha fatg in dissegn per la gasetta da scola. Al publitgassas ti?"
+      },
+      "en": {
+        "title": "The headteacher as a snail?",
+        "hook": "The swing has been broken for weeks. Mira has drawn a cartoon for the school paper. Would you print it?"
+      }
+    },
+    "velokamera": {
+      "de": {
+        "title": "Eine Kamera am Veloständer?",
+        "hook": "Zwei Velos sind vor der Schule verschwunden. Eine Kamera würde alle filmen, die hier ihr Velo abstellen."
+      },
+      "fr": {
+        "title": "Une caméra au parking à vélos ?",
+        "hook": "Deux vélos ont disparu devant l’école. Une caméra filmerait toutes les personnes qui viennent y garer leur vélo."
+      },
+      "it": {
+        "title": "Una telecamera al posteggio delle bici?",
+        "hook": "Davanti alla scuola sono sparite due bici. Una telecamera riprenderebbe tutti quelli che ci parcheggiano la bici."
+      },
+      "rm": {
+        "title": "Ina camera al parcadi da velos?",
+        "hook": "Dus velos èn svanids davant la scola. Ina camera filmass tuts che parcan là lur velo."
+      },
+      "en": {
+        "title": "A camera at the bike racks?",
+        "hook": "Two bikes have vanished from school. A camera would film everyone who parks a bike there."
+      }
+    },
+    "schulzirkus": {
+      "de": {
+        "title": "Ein Bäckereischild im Schulzirkus?",
+        "hook": "Die Bäckerin würde das Zirkuszelt bezahlen. Dafür möchte sie ihren Namen über der Bühne sehen."
+      },
+      "fr": {
+        "title": "Une enseigne au cirque de l’école ?",
+        "hook": "La boulangère paierait la location du chapiteau. En échange, elle aimerait voir le nom de sa boulangerie au-dessus de la scène."
+      },
+      "it": {
+        "title": "Un’insegna al circo della scuola?",
+        "hook": "La panettiera pagherebbe l’affitto del tendone. In cambio vorrebbe il nome della panetteria sopra il palco."
+      },
+      "rm": {
+        "title": "Ina tavla da la furnaria al circus?",
+        "hook": "La furnera pajass il fit da la tenda da circus. Persuenter vul ella pender sur la tribuna ina tavla cun il num da sia furnaria."
+      },
+      "en": {
+        "title": "A bakery sign at the school circus?",
+        "hook": "The baker will pay for a circus tent if she can put her bakery’s name above the stage. Would you take her offer?"
+      }
+    },
+    "sankt-galler-globus": {
+      "de": {
+        "title": "Wer behält den St. Galler Globus?",
+        "hook": "Zürcher Soldaten nahmen den Globus 1712 aus St. Gallen mit. Fast dreihundert Jahre später wollen ihn beide Orte haben."
+      },
+      "fr": {
+        "title": "Qui garde le globe de Saint-Gall ?",
+        "hook": "Des soldats zurichois ont emporté le globe de Saint-Gall en 1712. Près de trois siècles plus tard, les deux villes le veulent."
+      },
+      "it": {
+        "title": "Chi tiene il globo di San Gallo?",
+        "hook": "Nel 1712 alcuni soldati di Zurigo portarono via il globo da San Gallo. Quasi tre secoli dopo, tutte e due le città lo vogliono."
+      },
+      "rm": {
+        "title": "Tgi tegna il globus da Son Gagl?",
+        "hook": "Il 1712 han schuldads da Turitg prendì il globus davent da Son Gagl. Bunamain trais tschientaners pli tard al vulan tuttas duas citads."
+      },
+      "en": {
+        "title": "Who keeps the St Gallen globe?",
+        "hook": "Soldiers from Zurich took the globe from St Gallen in 1712. Nearly three centuries later, both places want it."
+      }
+    },
+    "spielstrasse": {
+      "de": {
+        "title": "Am Sonntag auf der Strasse spielen?",
+        "hook": "Ida will vor dem Haus Rollschuh fahren. Herr Roth muss mit dem Auto bis vor seine Tür kommen. Wie geht beides?"
+      },
+      "fr": {
+        "title": "Et si on jouait dans la rue dimanche ?",
+        "hook": "Ida veut patiner devant chez elle. M. Roth a besoin qu’une voiture le dépose devant sa porte. Comment faire ?"
+      },
+      "it": {
+        "title": "Domenica giochiamo in strada?",
+        "hook": "Ida vuole pattinare davanti a casa. Il signor Roth ha bisogno di arrivare in auto fino al portone. Come si può fare?"
+      },
+      "rm": {
+        "title": "Giugar sin via la dumengia?",
+        "hook": "Ida vul ir cun rullettas davant chasa. Signur Roth sto pudair arrivar cun l’auto fin tar sia porta. Co pon ins far plaz per omadus?"
+      },
+      "en": {
+        "title": "Close the street for Sunday skating?",
+        "hook": "Ida wants to skate outside her home. Mr Roth needs a car to take him right to his door. How could both work?"
+      }
+    },
+    "biberweg": {
+      "de": {
+        "title": "Der Biberteich auf dem Wanderweg",
+        "hook": "Bei Castrisch steht der Weg unter Wasser. Würdest du um den Teich herumgehen oder einen Steg bauen?"
+      },
+      "fr": {
+        "title": "L’étang du castor recouvre le sentier",
+        "hook": "Près de Castrisch, le sentier est sous l’eau. Ferais-tu le tour de l’étang ou construirais-tu une passerelle ?"
+      },
+      "it": {
+        "title": "Lo stagno del castoro copre il sentiero",
+        "hook": "Vicino a Castrisch il sentiero è sott’acqua. Faresti il giro dello stagno o costruiresti una passerella?"
+      },
+      "rm": {
+        "title": "Il puz dal castur sin la senda",
+        "hook": "Sper Castrisch è la senda sut aua. Giessas ti enturn il puz u construissas ti ina punt da lain?"
+      },
+      "en": {
+        "title": "A beaver pond across the path",
+        "hook": "A path near Castrisch is under water. Would you go around the pond or build a wooden walkway?"
+      }
+    },
+    "torentscheid": {
+      "de": {
+        "title": "Torentscheid mit Schere, Stein, Papier?",
+        "hook": "Ava sieht den Ball hinter der Linie, Ivo sieht ihn noch darauf. Wie sollen sie ohne Schiedsrichter weiterspielen?"
+      },
+      "fr": {
+        "title": "Pierre, feuille, ciseaux pour un but ?",
+        "hook": "Ava a vu le ballon franchir la ligne. Ivo l’a vu encore dessus. Sans arbitre, comment reprendre le match ?"
+      },
+      "it": {
+        "title": "Sasso, carta, forbici per un gol?",
+        "hook": "Ava ha visto il pallone oltre la linea. Ivo l’ha visto ancora sulla linea. Senza un arbitro, come si riprende la partita?"
+      },
+      "rm": {
+        "title": "Forsch, crap e palpiri per in gol?",
+        "hook": "Ava ha vis la balla davos la lingia. Ivo l’ha vista sin la lingia. Co pon els cuntinuar a giugar senza arbiter?"
+      },
+      "en": {
+        "title": "Rock, paper, scissors for a goal?",
+        "hook": "Ava saw the ball cross the line. Ivo saw it on the line. How should the game go on without a referee?"
+      }
+    }
+  }
+}

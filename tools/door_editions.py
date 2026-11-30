@@ -5,12 +5,22 @@ from urllib.parse import urlsplit
 
 DATA = Path(__file__).resolve().parents[1] / 'data'
 
-# Links index the common source list so language-specific URLs remain intact.
-SOURCE_INDICES = (
-    (5, 1), (0, 1), (0, 2), (2, 1), (0, 3), (1, 2), (0, 2), (1, 2),
-    (0, 2), (1, 0), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1),
-    (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (1,), (0, 1), (0, 1),
-)
+# Source references and the chosen research activity for each classroom topic.
+# Indices address the translated lists in the same dossier.
+DOOR_REFERENCES = {
+    'pausenplatz': ((5, 1), 0), 'stimmrecht16': ((0, 1), 0),
+    'bussen': ((0, 2), 0), 'schulzeitung': ((), 0),
+    'velokamera': ((), 0), 'haltestelle': ((1, 2), 0),
+    'ferienjob': ((0, 2), 0), 'einbuergerung': ((1, 2), 0),
+    'restwasser': ((0, 2), 0), 'schulzirkus': ((), 0),
+    'wasserqualitaet': ((0, 1), 0), 'lehrstellenfilter': ((0, 1), 1),
+    'fundsache': ((0, 1), 0), 'waldbeeren': ((0, 1), 1),
+    'sankt-galler-globus': ((), 0), 'spielstrasse': ((), 0),
+    'biberweg': ((), 0), 'elektrosammlung': ((0, 1), 1),
+    'buecherfrist': ((0, 1), 0), 'torentscheid': ((), 0),
+    'veloplatz': ((0, 1), 0), 'schulausflug': ((1,), 0),
+    'strassenname': ((0, 1), 1), 'offener-tisch': ((0, 1), 1),
+}
 
 def door_editions(books):
     briefs = json.loads((DATA / 'advent-briefs.json').read_text())
@@ -20,27 +30,36 @@ def door_editions(books):
     for lang, book in books.items():
         cases = book['dossiers']
         slugs = {case['slug'] for case in cases}
-        if set(briefs[lang]) != slugs or set(voices[lang]) != slugs or len(cases) != len(SOURCE_INDICES):
+        if set(briefs[lang]) != slugs or set(voices[lang]) != slugs or set(DOOR_REFERENCES) != slugs:
             raise ValueError(f'Incomplete calendar in {lang}')
-        for case, indices in zip(cases, SOURCE_INDICES):
+        for case in cases:
             slug = case['slug']
+            indices, activity = DOOR_REFERENCES[slug]
             fields = briefs[lang][slug]
             people = voices[lang][slug]
-            if (set(fields) != {'door_question', 'quick_opening', 'door_law'} or not all(fields.values())
+            expected = {'door_question', 'quick_opening', 'door_law', 'door_discussion'}
+            if not indices:
+                expected |= {'door_reflect', 'door_young', 'door_sources'}
+            if (set(fields) != expected or not all(fields.values())
                     or len(people) != 3 or len({person['name'] for person in people}) != 3
                     or not all(person['line'] for person in people)):
                 raise ValueError(f'Incomplete door {lang}/{slug}')
             case.update(fields, door_voices=people, door_detail=details[lang][slug])
+            if indices:
+                case['door_sources'] = [case['sources'][i] for i in indices]
+            if not all(item.get('label') and urlsplit(item['url']).scheme == 'https' for item in case['door_sources']):
+                raise ValueError(f'Invalid original source in {lang}/{slug}')
             if slug in rulings:
-                ruling = next(s for s in case['sources'] if urlsplit(s['url']).hostname in ('www.bger.ch', 'search.bger.ch'))
+                ruling = next(s for s in case['sources'] if urlsplit(s['url']).hostname in ('www.bger.ch', 'search.bger.ch', 'relevancy.bger.ch'))
                 case['door_ruling'] = dict(ruling, summary=rulings[slug][lang])
-            sources = [case['sources'][i] for i in indices]
-            urls = {s['url'] for s in sources}
-            portals = book['portals']
-            for exercise in case['research']:
-                url = exercise.get('url') or portals[exercise['portal']]['url']
-                if url not in urls:
-                    sources.append({'url': url, 'label': exercise['label']})
-                    break
-            case['door_sources'] = sources
+                full_text = next(s for s in case['sources'] if urlsplit(s['url']).hostname == 'mcp.opencaselaw.ch')
+                case['door_sources'].append(full_text)
+            exercise = case['research'][activity]
+            portal = book['portals'][exercise['portal']]
+            collection = book['collections'][portal['catalog']]
+            case['door_explore'] = {
+                'label': exercise['label'], 'url': exercise.get('url') or portal['url'],
+                'action': exercise['first_step'], 'publisher': portal['label'],
+                'collection': {'label': collection['short'], 'url': collection['url']},
+            }
     return books

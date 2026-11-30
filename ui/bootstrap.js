@@ -1,5 +1,8 @@
 // Explicit links take precedence over this browser's saved language preference.
-const editionBooks = JSON.parse(document.getElementById("curriculum").textContent);
+const editionBooks = typeof publishedCalendarData === "undefined"
+  ? JSON.parse(document.getElementById("curriculum").textContent)
+  : publishedCalendarData;
+const pageLanguage = document.documentElement.dataset.calendarLanguage;
 const editionTags = { de: "de-CH", fr: "fr-CH", it: "it-CH", rm: "rm-CH", en: "en" };
 const linkedLanguage = new URL(location.href).searchParams.get("lang");
 let preferredLanguage;
@@ -15,7 +18,7 @@ const browserLanguages = (navigator.languages?.length ? navigator.languages : [n
   .map(tag => (tag || "").toLowerCase().split("-")[0])
   .map(lang => lang === "gsw" ? "de" : lang);
 const supportedLanguage = lang => Object.hasOwn(editionTags, lang);
-const editionLanguage = [linkedLanguage, preferredLanguage, lessonLanguage, ...browserLanguages, "de"]
+const editionLanguage = [pageLanguage, linkedLanguage, preferredLanguage, lessonLanguage, ...browserLanguages, "de"]
   .find(supportedLanguage);
 try { sessionStorage.setItem("gerecht-session-language", editionLanguage); } catch {}
 const editionTemplate = document.getElementById("edition-" + editionLanguage);
@@ -23,6 +26,15 @@ const editionBrand = editionTemplate.dataset.brand;
 document.documentElement.lang = editionTags[editionLanguage];
 document.title = editionTemplate.dataset.title;
 document.body.prepend(editionTemplate.content.cloneNode(true));
+const calendarDiscovery = document.getElementById("calendar-discovery");
+if (calendarDiscovery) {
+  const details = calendarDiscovery.querySelector("details");
+  details.open = false;
+  calendarDiscovery.setAttribute("role","region");
+  calendarDiscovery.removeAttribute("aria-labelledby");
+  calendarDiscovery.setAttribute("aria-label",details.querySelector("summary").textContent);
+  document.querySelector(".site-credit")?.before(calendarDiscovery);
+}
 const editionCorpus = { ...editionBooks.editions[editionLanguage], municipalities: editionBooks.municipalities };
 const pendingCases = new Map();
 const loadedCases = new Set();
@@ -64,7 +76,10 @@ function switchEdition(event) {
   if (!Object.hasOwn(editionTags, lang)) return;
   try { localStorage.setItem("gerecht-language", lang); } catch {}
   const address = new URL(location.href);
-  address.searchParams.set("lang", lang);
+  if (editionBooks.hosted) {
+    address.pathname = "/" + lang + "/";
+    address.searchParams.delete("lang");
+  } else address.searchParams.set("lang", lang);
   if (calendarShowing) {
     address.hash = requestedTarget || "#kalender";
     if (requestedDoor !== null) address.searchParams.set("dossier", requestedDoor);

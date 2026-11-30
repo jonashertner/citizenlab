@@ -247,7 +247,7 @@
   "Gespräch beendet. Das Mikrofon ist aus. Welchen Einwand möchtest du festhalten?": "Debate ended. The microphone is off. Which objection would you like to write down?",
   "OpenAI-API-Schlüssel des verwendeten Projekts": "OpenAI API key for this project",
   "Vor dem Start": "Before you start",
-  "Das Recht, kurz erklärt": "The law in a few words",
+  "Was sagt die Quelle?": "What does the source say?",
   "Vergleich schliessen": "Close the comparison",
   "Du sprichst mit einer KI von OpenAI über den ausgewählten Fall. Erkläre deine Regel. Die KI stellt eine Gegenfrage. Deine schriftlichen Notizen bleiben auf deinem Gerät.": "You’ll speak to an OpenAI model about the case you chose. Explain your rule. The AI will ask a question that puts it to the test. Your written notes stay on your device.",
   "So läuft das Gespräch": "How the debate works",
@@ -490,7 +490,7 @@
   "Gemeinde (freiwillig)": "Municipality (optional)",
   "Das Alter bestimmt, welche Texte du siehst. Mit einer Gemeinde kannst du im Fall zum Stimmalter die Abstimmungszahlen vergleichen.": "Your age sets the reading level. If you choose a municipality, you can compare voting results in the voting-age case.",
   "Feedback": "Feedback",
-  "info@lernbus.ch": "info@lernbus.ch",
+  "info@lerngesellschaft.ch": "info@lerngesellschaft.ch",
   "Drei verschiedene Sichtweisen": "Three perspectives",
   "Die drei Rollen sind erfunden.": "These three people are fictional.",
   "Wähle eine Person. Was möchtest du sie fragen?": "Choose one person. What would you like to ask them?",
@@ -502,5 +502,10 @@
   "Zum Inhalt": "Skip to content",
   "Navigation": "Navigation",
   "Lesealter im Labor": "Reading age in the lab",
-  "Das Thema konnte nicht geladen werden. Wähle es noch einmal.": "This topic could not be loaded. Select it to try again."
+  "Das Thema konnte nicht geladen werden. Wähle es noch einmal.": "This topic could not be loaded. Select it to try again.",
+  "Quellen entdecken": "Explore the sources",
+  "Weitere Quellen": "More sources",
+  "Mit jüngeren Kindern": "With younger children",
+  "Ein neues Detail aufdecken": "Reveal a new detail",
+  "Ein neues Detail": "A new detail"
 }

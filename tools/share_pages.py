@@ -1,66 +1,71 @@
 """Write static social previews from the public subject and illustration of each Advent door."""
 from html import escape
 from pathlib import Path
-from urllib.parse import quote
-
-from editions import BRANDS
+from xml.etree import ElementTree as ET
 
 ORIGIN = 'https://citizenlab.ch'
-# Only general calendar copy belongs in these permanently public pages.
-COPY = {
-    'de': ('de-CH', 'Adventskalender 2026', 'Tür', '24 Fragen aus dem Alltag für Kinder und Erwachsene. Vom 1. bis 24. Dezember öffnet sich jeden Tag eine Tür.', 'Kalender öffnen'),
-    'fr': ('fr-CH', 'Calendrier de l’avent 2026', 'Porte', '24 questions de la vie quotidienne pour les enfants et les adultes. Du 1er au 24 décembre, une porte s’ouvre chaque jour.', 'Ouvrir le calendrier'),
-    'it': ('it-CH', 'Calendario dell’Avvento 2026', 'Porta', '24 domande sulla vita di tutti i giorni per bambini e adulti. Dal 1° al 24 dicembre si apre una porta al giorno.', 'Apri il calendario'),
-    'rm': ('rm-CH', 'Chalender d’advent 2026', 'Porta', '24 dumondas dal mintgadi per uffants e creschids. Dal 1. fin ils 24 da december s’avra mintga di ina porta.', 'Avrir il chalender'),
-    'en': ('en-GB', 'Advent calendar 2026', 'Door', '24 questions from everyday life for children and adults. A door opens each day from 1 to 24 December.', 'Open calendar'),
+EDITIONS = {
+    'de': ('de-CH', 'Kalender öffnen'),
+    'fr': ('fr-CH', 'Ouvrir le calendrier'),
+    'it': ('it-CH', 'Apri il calendario'),
+    'rm': ('rm-CH', 'Avrir il chalender'),
+    'en': ('en-GB', 'Open the calendar'),
 }
 
 
-def write_page(site, language, day, subject, picture, alt):
-    tag, calendar, door, description, action = COPY[language]
-    route = f'/s/{language}/' + (f'{day}/' if day else '')
-    target = f'/?lang={language}#' + (f'tuer-{day}' if day else 'kalender')
-    title = f'{door} {day} · {subject} | {BRANDS[language]}' if day else f'{BRANDS[language]} · {calendar}'
-    image = ORIGIN + '/' + picture
-    locale = tag.replace('-', '_')
+def social_meta(url, language, card):
+    image = ORIGIN + '/' + card.path.lstrip('/')
     og = {
-        'type': 'website', 'site_name': 'Citizenlab', 'locale': locale, 'url': ORIGIN + route,
-        'title': title, 'description': description, 'image': image,
-        'image:type': 'image/webp' if day else 'image/jpeg', 'image:alt': alt,
+        'type': 'website', 'site_name': 'Citizenlab', 'locale': EDITIONS[language][0].replace('-', '_'),
+        'url': url, 'title': card.title, 'description': card.description, 'image': image,
+        'image:type': 'image/jpeg', 'image:width': '1200', 'image:height': '630', 'image:alt': card.alt,
     }
-    if not day:
-        og.update({'image:width': '1200', 'image:height': '630'})
     twitter = {
-        'card': 'summary_large_image', 'title': title, 'description': description,
-        'image': image, 'image:alt': alt,
+        'card': 'summary_large_image', 'title': card.title, 'description': card.description,
+        'image': image, 'image:alt': card.alt,
     }
     tags = [f'<meta property="og:{key}" content="{escape(value, quote=True)}">' for key, value in og.items()]
     tags.extend(f'<meta name="twitter:{key}" content="{escape(value, quote=True)}">' for key, value in twitter.items())
-    meta = '\n'.join(tags)
-    markup = f'''<!doctype html>
+    return '\n'.join(tags)
+
+
+def write_share_pages(site: Path, catalog):
+    """Serve crawler-readable social metadata, then take the visitor to the date-gated calendar."""
+    for language, cards in catalog.items():
+        tag, action = EDITIONS[language]
+        for day, card in cards.items():
+            if not (site / card.path.lstrip('/')).is_file():
+                raise FileNotFoundError(card.path)
+            route = f'/s/{language}/' + (f'{day}/' if day else '')
+            target = f'/{language}/#' + (f'tuer-{day}' if day else 'kalender')
+            meta = social_meta(ORIGIN + route, language, card)
+            markup = f'''<!doctype html>
 <html lang="{tag}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'">
-<title>{escape(title)}</title>
-<meta name="description" content="{escape(description, quote=True)}">
-<link rel="canonical" href="{ORIGIN}{route}">
+<title>{escape(card.title)}</title>
+<meta name="description" content="{escape(card.description, quote=True)}">
+<meta name="robots" content="noindex,follow">
 {meta}
 <meta http-equiv="refresh" content="0; url={escape(target, quote=True)}">
-</head><body><h1>{escape(title)}</h1><p><a href="{escape(target, quote=True)}">{escape(action)}</a></p></body></html>
+</head><body><h1>{escape(card.title)}</h1><p><a href="{escape(target, quote=True)}">{escape(action)}</a></p></body></html>
 '''
-    file = site / route.strip('/') / 'index.html'
-    file.parent.mkdir(parents=True, exist_ok=True)
-    file.write_text(markup, encoding='utf-8')
+            file = site / route.strip('/') / 'index.html'
+            file.parent.mkdir(parents=True, exist_ok=True)
+            file.write_text(markup, encoding='utf-8')
+    write_search_files(site)
 
 
-def write_share_pages(site: Path, books: dict):
-    """Create 5 calendar and 120 numbered previews, independently of the release clock."""
-    for language, book in books.items():
-        write_page(site, language, None, '', 'kalender.jpg', book['calendar_image_alt'])
-        for day, case in enumerate(book['dossiers'], 1):
-            slug = case['slug']
-            path = Path('illustrations', slug + '.webp')
-            if not (site / path).is_file():
-                raise FileNotFoundError(f'Missing social preview image {path}')
-            write_page(site, language, day, case['short'], quote(path.as_posix()), case['image_alt'])
+def write_search_files(site: Path):
+    """List the canonical entry points. Numbered share cards are redirect helpers."""
+    namespace = 'http://www.sitemaps.org/schemas/sitemap/0.9'
+    ET.register_namespace('', namespace)
+    sitemap = ET.Element(f'{{{namespace}}}urlset')
+    # The root is a multilingual language index with its own canonical URL.
+    for path in ['/', *(f'/{language}/' for language in EDITIONS)]:
+        entry = ET.SubElement(sitemap, f'{{{namespace}}}url')
+        ET.SubElement(entry, f'{{{namespace}}}loc').text = ORIGIN + path
+    ET.indent(sitemap, space='  ')
+    ET.ElementTree(sitemap).write(site/'sitemap.xml', encoding='utf-8', xml_declaration=True)
+    (site/'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {ORIGIN}/sitemap.xml\n', encoding='utf-8')

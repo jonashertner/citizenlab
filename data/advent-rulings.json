@@ -13,13 +13,6 @@
     "rm": "Sto la persuna sentenziada procurar per il mantegniment da ses uffants? Era quai quinta per fixar l’import d’ina taxa per di.",
     "en": "Does the person have children to support? That also matters when the court sets the amount of one daily fine."
   },
-  "versammlung": {
-    "de": "In Brunnen wollte eine Gruppe am Nationalfeiertag demonstrieren. Das Gericht hielt die Absage für diesen Tag für zulässig. Es sah eine konkrete Gefahr, dass Menschen bei Zusammenstössen verletzt würden.",
-    "fr": "À Brunnen, un groupe voulait manifester le jour de la fête nationale. Le tribunal a admis le refus pour ce jour-là, car des affrontements risquaient réellement de faire des blessés.",
-    "it": "A Brunnen un gruppo voleva manifestare il giorno della festa nazionale. Il tribunale ha ritenuto ammissibile il rifiuto per quel giorno. C’era un rischio concreto che qualcuno si ferisse in eventuali scontri.",
-    "rm": "A Brunnen vuleva ina gruppa demonstrar il di da la festa naziunala. Il tribunal ha considerà il refus per quel di sco admissibel. I deva in privel concret che persunas vegnian blessadas tar confruntaziuns.",
-    "en": "In Brunnen, a group wanted to demonstrate on Swiss National Day. The court upheld the refusal for that day because there was a real risk that clashes would injure people."
-  },
   "einbuergerung": {
     "de": "In Zürich wollte eine Initiative über einzelne Einbürgerungen an der Urne abstimmen lassen. Das Gericht erklärte, warum das scheiterte. Wer nur die Nein-Stimmen zählt, erfährt den Grund für die Ablehnung nicht.",
     "fr": "À Zurich, une initiative voulait soumettre les demandes de naturalisation au vote à bulletin secret. Le tribunal a expliqué pourquoi cela posait problème. Compter les « non » ne dit pas pourquoi une demande a été refusée.",
@@ -28,10 +21,24 @@
     "en": "In Zurich, an initiative proposed secret ballots on individual citizenship applications. The court explained the problem. Counting the no votes gives an applicant no reason for the refusal."
   },
   "schulausflug": {
-    "de": "Der Kanton Thurgau wollte Beiträge für obligatorische Ausflüge und Lager erlauben. Das Bundesgericht hob die Vorschrift auf. Für Mahlzeiten darf die Schule verlangen, was die Familie zu Hause spart.",
-    "fr": "Le canton de Thurgovie voulait permettre de facturer les sorties et camps obligatoires. Le Tribunal fédéral a annulé la règle. Pour les repas, l’école peut demander ce que la famille économise à la maison.",
-    "it": "Il Canton Turgovia voleva permettere di chiedere contributi per gite e campi obbligatori. Il Tribunale federale ha annullato la norma. Per i pasti si può chiedere quanto la famiglia risparmia a casa.",
-    "rm": "Il chantun Turgovia vuleva permetter contribuziuns per excursiuns e champs obligatorics. Il Tribunal federal ha abolì la regla. Per ils pasti po la scola dumandar quai che la famiglia spargna a chasa.",
-    "en": "The canton of Thurgau wanted schools to be able to charge for compulsory trips and camps. The Federal Supreme Court struck down the rule. For meals, schools may charge what families save at home."
+    "de": "Bei einem Pflichtausflug der öffentlichen Grundschule darf die Schule den Eltern höchstens die eingesparten Kosten für Mahlzeiten berechnen. Die fehlenden 300 Franken für den Bus können in unserer Geschichte also nicht bei den Familien eingezogen werden.",
+    "fr": "Pour une sortie obligatoire à l’école publique de base, l’école peut demander aux parents au plus ce qu’ils économisent sur les repas. Dans notre histoire, elle ne peut donc pas leur réclamer les 300 francs qui manquent pour le bus.",
+    "it": "Per una gita obbligatoria della scuola pubblica di base, la scuola può chiedere ai genitori al massimo quanto risparmiano sui pasti. Nella nostra storia non può quindi chiedere alle famiglie i 300 franchi che mancano per il bus.",
+    "rm": "Per in’excursiun obligatorica da la scola publica da basa po la scola dumandar dals geniturs maximalmain quai ch’els spargnan tar ils pasts. En nossa istorgia na po ella pia betg incassar da las famiglias ils 300 francs che mancan per il bus.",
+    "en": "For a compulsory outing at a public basic school, parents can be charged at most what they save on meals. In our story, the school cannot ask the families to make up the 300 francs missing from the bus fare."
+  },
+  "haltestelle": {
+    "de": "In Wil im Aargau durfte eine Bushaltestelle so umgebaut werden, dass man an einer Tür ohne Stufe einsteigen kann. Das Gericht verglich auch andere Standorte und die Sicht auf die Strasse.",
+    "fr": "À Wil, en Argovie, le tribunal a admis le projet permettant de monter dans le bus sans marche par une porte. Il a aussi examiné les autres emplacements possibles et la visibilité sur la route.",
+    "it": "A Wil, in Argovia, il tribunale ha confermato il progetto che permette di salire sul bus senza gradini da una porta. Ha valutato anche altri punti per la fermata e la visibilità sulla strada.",
+    "rm": "A Wil en l’Argovia ha la dretgira confermà il project per ina fermada nua ch’ins po entrar en il bus senza stgalim tras in isch. Ella ha era examinà auters lieus pussaivels e la vista sin la via.",
+    "en": "In Wil, Aargau, the court upheld plans for a bus stop where people could board through one door without a step. It also considered other sites and how well people could see along the road."
+  },
+  "restwasser": {
+    "de": "Im Goms prüfte das Gericht zwei Bäche für dasselbe Kraftwerk. Die unberührten Kaskaden des Gonerliwassers sollten erhalten bleiben. Beim Gerewasser wog die Stromgewinnung schwerer.",
+    "fr": "Dans la vallée de Conches, le tribunal a examiné deux torrents pour une même centrale. Il fallait préserver les cascades intactes du Gonerliwasser. Pour le Gerewasser, la production d’électricité pesait davantage.",
+    "it": "Nella valle di Goms il tribunale ha esaminato due torrenti per la stessa centrale. Le cascate intatte del Gonerliwasser andavano conservate. Per il Gerewasser ha pesato di più la produzione di elettricità.",
+    "rm": "En il Goms ha la dretgira examinà dus uals per la medema ovra electrica. Las cascadas intactas dal Gonerliwasser duevan restar. Tar il Gerewasser aveva la producziun da current dapli paisa.",
+    "en": "The court looked at two streams for the same power station in the Goms valley. It held that the Gonerliwasser’s unspoilt cascades should be preserved. On the Gerewasser, generating electricity carried more weight."
   }
 }

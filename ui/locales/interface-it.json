@@ -247,7 +247,7 @@
   "Gespräch beendet. Das Mikrofon ist aus. Welchen Einwand möchtest du festhalten?": "Dialogo concluso. Il microfono è spento. Quale obiezione vuoi annotare?",
   "OpenAI-API-Schlüssel des verwendeten Projekts": "Chiave API OpenAI del progetto",
   "Vor dem Start": "Prima di iniziare",
-  "Das Recht, kurz erklärt": "Il diritto in poche parole",
+  "Was sagt die Quelle?": "Che cosa dice la fonte?",
   "Vergleich schliessen": "Chiudi il confronto",
   "Du sprichst mit einer KI von OpenAI über den ausgewählten Fall. Erkläre deine Regel. Die KI stellt eine Gegenfrage. Deine schriftlichen Notizen bleiben auf deinem Gerät.": "Parli del caso scelto con un’IA di OpenAI. Spiega la tua regola. L’IA ti fa una domanda per metterla alla prova. I tuoi appunti scritti restano sul tuo dispositivo.",
   "So läuft das Gespräch": "Come si svolge il dialogo",
@@ -490,7 +490,7 @@
   "Gemeinde (freiwillig)": "Comune (facoltativo)",
   "Das Alter bestimmt, welche Texte du siehst. Mit einer Gemeinde kannst du im Fall zum Stimmalter die Abstimmungszahlen vergleichen.": "L’età scelta determina i testi che vedi. Se scegli un Comune, nel caso sull’età di voto puoi confrontare i risultati della votazione.",
   "Feedback": "Suggerimenti",
-  "info@lernbus.ch": "info@lernbus.ch",
+  "info@lerngesellschaft.ch": "info@lerngesellschaft.ch",
   "Drei verschiedene Sichtweisen": "Tre punti di vista",
   "Die drei Rollen sind erfunden.": "I tre personaggi sono inventati.",
   "Wähle eine Person. Was möchtest du sie fragen?": "Scegli una persona. Che cosa vorresti chiederle?",
@@ -502,5 +502,10 @@
   "Zum Inhalt": "Vai al contenuto",
   "Navigation": "Navigazione",
   "Lesealter im Labor": "Età di lettura nel laboratorio",
-  "Das Thema konnte nicht geladen werden. Wähle es noch einmal.": "Non è stato possibile caricare il tema. Selezionalo di nuovo."
+  "Das Thema konnte nicht geladen werden. Wähle es noch einmal.": "Non è stato possibile caricare il tema. Selezionalo di nuovo.",
+  "Quellen entdecken": "Esplora le fonti",
+  "Weitere Quellen": "Altre fonti",
+  "Mit jüngeren Kindern": "Con i più piccoli",
+  "Ein neues Detail aufdecken": "Scopri un nuovo dettaglio",
+  "Ein neues Detail": "Un nuovo dettaglio"
 }

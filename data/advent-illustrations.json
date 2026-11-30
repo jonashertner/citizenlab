@@ -48,33 +48,35 @@
       "en": "Two letters, two wallets"
     }
   },
-  "versammlung": {
-    "de": "Neben einem Gemüsestand tragen zwei Jugendliche ein Plakat mit Bäumen und einem Fussgängerstreifen. Am Stand wird Gemüse eingekauft.",
-    "fr": "À côté d’un étal de légumes, deux jeunes portent une pancarte avec des arbres et un passage piéton. Une cliente fait ses achats.",
-    "it": "Accanto a un banco di verdura, due giovani reggono un cartello con alberi e strisce pedonali. Una cliente fa la spesa al banco.",
-    "rm": "Sper in stan da verdura portan dus giuvenils in placat cun plantas ed in passadi da peduns. Al stan cumpra ina persuna verdura.",
-    "en": "Beside a vegetable stall, two young people carry a sign showing trees and a pedestrian crossing. A customer buys vegetables.",
+  "schulzeitung": {
+    "de": "Ein Kind zeichnet eine Schnecke mit Menschengesicht und Brille neben eine Schaukel. Ein zweites Kind schaut aus dem Fenster zur abgesperrten Schaukel.",
+    "fr": "Un enfant dessine un escargot au visage humain qui porte des lunettes à côté d’une balançoire. Un autre regarde par la fenêtre une balançoire entourée d’un ruban rouge et blanc.",
+    "it": "Un bambino disegna una lumaca con un viso umano e gli occhiali accanto a un’altalena. Un altro guarda fuori dalla finestra un’altalena circondata da un nastro bianco e rosso.",
+    "rm": "In uffant dissegna sper ina ballabaina ina lindorna cun fatscha umana ed egliers. In auter guarda tras la fanestra vers la ballabaina serrada cun in bindel cotschen ed alv.",
+    "en": "One child draws a snail with a human face and glasses beside a swing. Another looks out of the window at a swing behind red-and-white tape.",
     "caption": {
-      "de": "Mit einem Plakat am Markt",
-      "fr": "Une pancarte au marché",
-      "it": "Un cartello al mercato",
-      "rm": "In placat al martgà",
-      "en": "A sign at the market"
-    }
+      "de": "Die Zeichnung für die Schülerzeitung",
+      "fr": "Le dessin pour le journal",
+      "it": "Il disegno per il giornalino",
+      "rm": "Il dissegn per la gasetta",
+      "en": "The school newspaper drawing"
+    },
+    "landscape": true
   },
-  "teamfoto": {
-    "de": "Vier Kinder in Fussballtrikots versammeln sich um einen Tisch. Eines hält das Mannschaftsfoto hoch, ein anderes meldet sich mit einem Stift in der Hand.",
-    "fr": "Quatre enfants en maillot de foot sont réunis autour d’une table. L’un montre la photo d’équipe et un autre lève la main, un crayon entre les doigts.",
-    "it": "Quattro bambini in maglia da calcio sono riuniti attorno a un tavolo. Uno mostra la foto della squadra e un altro alza la mano con una matita.",
-    "rm": "Quatter uffants en tricots da ballape èn enturn ina maisa. In uffant tegn si la fotografia da l’equipa, in auter auza il maun cun in rispli.",
-    "en": "Four children in football shirts gather around a table. One holds up the team photograph and another raises a hand with a pencil.",
+  "velokamera": {
+    "de": "Zwischen den parkierten Velos sind zwei Rillen im Steinblock frei. In jede passt ein Velorad. Ein Kind hält einen Helm, ein anderes schiebt ein Velo.",
+    "fr": "Entre les vélos, deux rainures dans le bloc de pierre sont libres. Chacune peut accueillir une roue. Un enfant tient un casque, un autre pousse son vélo.",
+    "it": "Nel blocco di pietra tra le bici ci sono due incavi vuoti per le ruote. Un bambino tiene un casco, un altro spinge la sua bici.",
+    "rm": "En il bloc da crap tranter ils velos datti duas crennas vidas per las rodas. In uffant tegna ina chapellina, in auter stauscha ses velo.",
+    "en": "Two empty wheel slots are cut into the stone between the parked bikes. One child holds a helmet and another wheels a bicycle.",
     "caption": {
-      "de": "Das Mannschaftsfoto",
-      "fr": "La photo d’équipe",
-      "it": "La foto della squadra",
-      "rm": "La fotografia da l’equipa",
-      "en": "The team photograph"
-    }
+      "de": "Velos am Schulhaus",
+      "fr": "Les vélos devant l’école",
+      "it": "Le bici davanti alla scuola",
+      "rm": "Ils velos davant la scola",
+      "en": "Bikes outside the school"
+    },
+    "landscape": true
   },
   "haltestelle": {
     "de": "Eine Person im Rollstuhl zeigt einem knienden Mann eine Karte. Daneben steht ein Bus. Stufen führen durch die offene Tür hinein.",
@@ -132,19 +134,20 @@
       "en": "Where the stream meets the waterwheel"
     }
   },
-  "quartierbudget": {
-    "de": "Kinder und ein älterer Mann betrachten zwei Modelle auf einem Tisch. Das eine hat ein Stoffdach, das andere eine Werkbank mit Werkzeug.",
-    "fr": "Des enfants et un homme âgé regardent deux maquettes sur une table. L’une a un toit en toile, l’autre un établi avec des outils.",
-    "it": "Dei bambini e un uomo anziano osservano due modellini sul tavolo. Uno ha un telo per tetto, l’altro un banco da lavoro con degli attrezzi.",
-    "rm": "Uffants ed in um pli vegl guardan dus models sin ina maisa. L’in ha in tetg da taila, l’auter in banc da lavur cun iseglia.",
-    "en": "Children and an older man look at two models on a table. One has a fabric canopy, the other a workbench with tools.",
+  "schulzirkus": {
+    "de": "Zwei Kinder schauen zu, wie eine Frau ein Schild mit einem aufgemalten Brot vor ihren Sternenhimmel hält. Ein Kind hat den Pinsel in der Hand.",
+    "fr": "Une femme tient une pancarte où l’on voit un pain devant le ciel étoilé de la scène. Deux enfants lèvent les yeux, l’un a un pinceau à la main.",
+    "it": "Una donna mostra un’insegna con un pane dipinto davanti al cielo stellato del palco. Due bambini la guardano, uno ha il pennello in mano.",
+    "rm": "Ina dunna tegna ina tavla cun in paun malegià davant il tschiel stailì da la tribuna. Dus uffants guardan ensi, in dad els tegna in penel.",
+    "en": "Two children look up as a woman holds a sign with a painted loaf of bread against their starry backdrop. One child holds a paintbrush.",
     "caption": {
-      "de": "Zwei Modelle für das Quartier",
-      "fr": "Deux maquettes pour le quartier",
-      "it": "Due modellini per il quartiere",
-      "rm": "Dus models per il quartier",
-      "en": "Two ideas for the neighbourhood"
-    }
+      "de": "Die Zirkusbühne",
+      "fr": "La piste du cirque",
+      "it": "Il palco del circo",
+      "rm": "La tribuna dal circus",
+      "en": "The circus stage"
+    },
+    "landscape": true
   },
   "wasserqualitaet": {
     "de": "Auf einer Brücke halten zwei Kinder je ein Glas hoch. Das Wasser im einen Glas ist trüb, das im anderen klar.",
@@ -202,47 +205,50 @@
       "en": "Blackberries beside the path"
     }
   },
-  "museumssprachen": {
-    "de": "Zwei Kinder mit Kopfhörern betrachten im Museum einen alten Reisekoffer in einer Vitrine. Ein Kind deutet auf den Koffer.",
-    "fr": "Au musée, deux enfants munis de casques audio regardent une vieille valise dans une vitrine. L’un la montre du doigt.",
-    "it": "Al museo due bambini con le cuffie osservano una vecchia valigia in una vetrina. Uno la indica con il dito.",
-    "rm": "En il museum guardan dus uffants cun uregliers ina veglia valischa en ina vitrina. In dals uffants mussa cun il det sin la valischa.",
-    "en": "Two children wearing headphones look at an old suitcase in a museum display case. One points to the suitcase.",
+  "sankt-galler-globus": {
+    "de": "Ein Kind schaut zu einem alten Globus auf. Ein Ring umspannt die bemalte Kugel. Auf dem Holzgestell darunter sind kleine Porträts zu sehen.",
+    "fr": "Un enfant lève les yeux vers un vieux globe. Un anneau entoure la sphère peinte. De petits portraits décorent son support en bois.",
+    "it": "Un bambino alza lo sguardo verso un vecchio globo. Un anello circonda la sfera dipinta. Sul sostegno di legno si vedono piccoli ritratti.",
+    "rm": "In uffant guarda ensi vers in globus vegl. In anè circundescha la culla malegiada. Sin il rom da lain ves’ins pitschens purtrets.",
+    "en": "A child looks up at an old globe. A ring circles the painted sphere, and small portraits decorate the wooden stand.",
     "caption": {
-      "de": "Mit Kopfhörern vor der Vitrine",
-      "fr": "Devant la vitrine, casque sur les oreilles",
-      "it": "Con le cuffie davanti alla vetrina",
-      "rm": "Cun uregliers davant la vitrina",
-      "en": "Headphones at the museum display"
-    }
+      "de": "Der St. Galler Globus",
+      "fr": "Le globe de Saint-Gall",
+      "it": "Il globo di San Gallo",
+      "rm": "Il globus da Son Gagl",
+      "en": "The St Gallen globe"
+    },
+    "landscape": true
   },
-  "petition": {
-    "de": "Bei einer Versammlung steht eine junge Person mit einem Blatt in der Hand und spricht. Daneben wartet jemand mit einem zweiten Blatt.",
-    "fr": "Lors d’une assemblée, une jeune personne prend la parole, une feuille à la main. À côté, quelqu’un attend avec une autre feuille.",
-    "it": "Durante un’assemblea due giovani tengono un foglio ciascuno. Una persona prende la parola, l’altra aspetta.",
-    "rm": "Ad ina radunanza prenda ina persuna giuvna il pled cun in fegl en maun. Dasperas spetga in’autra persuna cun in segund fegl.",
-    "en": "At a meeting, a young person stands to speak, a sheet of paper in hand. Another person waits beside them with a second sheet.",
+  "spielstrasse": {
+    "de": "Ein Kind auf Rollschuhen steht auf einer Kreidelinie in der Strasse. Es schaut zu einem Mann mit Gehstock, der an seiner Haustür winkt.",
+    "fr": "Un enfant en patins à roulettes s’arrête sur un trait de craie dans la rue. À sa porte, un homme avec une canne lui fait signe.",
+    "it": "Un bambino con i pattini a rotelle si ferma su una linea di gesso in strada. Un uomo con il bastone lo saluta dalla porta di casa.",
+    "rm": "In uffant cun rullettas stat sin ina lingia da crida sin via. El guarda vers in um cun in bastun che fa in segn cun il maun davant sia porta.",
+    "en": "A child on roller skates stands on a chalk line in the road, looking towards a man with a walking stick waving from his doorstep.",
     "caption": {
-      "de": "Zwei Anliegen an der Versammlung",
-      "fr": "Deux demandes à l’assemblée",
-      "it": "Due richieste all’assemblea",
-      "rm": "Dus giavischs a la radunanza",
-      "en": "Two requests at a meeting"
-    }
+      "de": "Kreide auf der Strasse",
+      "fr": "De la craie dans la rue",
+      "it": "Gessetti in strada",
+      "rm": "Crida sin via",
+      "en": "Chalk on the street"
+    },
+    "landscape": true
   },
-  "schaufensterlicht": {
-    "de": "Am Abend betrachten ein Kind und eine erwachsene Person ein erleuchtetes Schaufenster. Gegenüber blickt jemand zwischen den Vorhängen hervor.",
-    "fr": "Le soir, un enfant et un adulte regardent une vitrine éclairée. En face, quelqu’un regarde entre les rideaux.",
-    "it": "Di sera un bambino e una persona adulta guardano una vetrina illuminata. Di fronte, qualcuno si affaccia tra le tende.",
-    "rm": "La saira guardan in uffant ed ina persuna creschida en ina vaidrina sclerida. Visavi guarda insatgi or tranter las tarlischas.",
-    "en": "At night, a child and an adult look into a lit shop window. Across the street, someone peeks out between the curtains.",
+  "biberweg": {
+    "de": "Die beiden Spuren eines Wegs verschwinden unter Wasser. Am Ufer stehen zwei Menschen mit Rucksäcken. Gegenüber liegt ein Damm aus Ästen.",
+    "fr": "Les deux traces d’un chemin disparaissent sous l’eau. Deux personnes avec des sacs à dos se tiennent sur la rive. En face, on voit un barrage de branches.",
+    "it": "Le due tracce di un sentiero scompaiono sott’acqua. Due persone con lo zaino sono sulla riva. Dall’altra parte dello stagno si vede una diga di rami.",
+    "rm": "Ils dus fastizs d’ina via svaneschan sut l’aua. Duas persunas cun satgados stattan a la riva. Da l’autra vart dal puz ves’ins in rempar da roms.",
+    "en": "Two tracks of a path disappear under water. Two hikers stand on the bank. Across the pond is a dam made of branches.",
     "caption": {
-      "de": "Das Schaufenster am Abend",
-      "fr": "La vitrine le soir",
-      "it": "La vetrina di sera",
-      "rm": "La vaidrina la saira",
-      "en": "The shop window at night"
-    }
+      "de": "Am Biberteich",
+      "fr": "Près de l’étang des castors",
+      "it": "Vicino allo stagno dei castori",
+      "rm": "Sper il puz dal castur",
+      "en": "Beside the beaver pond"
+    },
+    "landscape": true
   },
   "elektrosammlung": {
     "de": "Ein Kind trägt ein altes Radio, eine ältere Frau einen Toaster. Am offenen Lieferwagen streckt ihnen ein Mitarbeiter die Hand entgegen.",
@@ -272,19 +278,20 @@
       "en": "An open comic and a red card"
     }
   },
-  "vorratsregal": {
-    "de": "Zwei verschlossene Papiertüten stehen nebeneinander auf dem Ladentisch. Ein Kunde mit Stofftasche blickt zu der Frau hinter der Theke.",
-    "fr": "Deux sachets en papier fermés sont posés côte à côte sur le comptoir. Un client avec un sac en tissu regarde la femme derrière le comptoir.",
-    "it": "Due sacchetti di carta chiusi sono affiancati sul banco. Un cliente con una borsa di stoffa guarda la donna dietro il banco.",
-    "rm": "Dus satgets da palpiri serrads stattan in sper l’auter sin il banc da butia. In client cun ina tastga da taila guarda la dunna davos il banc.",
-    "en": "Two closed paper bags stand side by side on a shop counter. A customer with a cloth bag looks at the woman behind the counter.",
+  "torentscheid": {
+    "de": "Der Ball ist nahe der weissen Torlinie in der Luft. Ein Kind vor dem Tor und eines mit Handschuhen im Tor schauen beide auf den Ball.",
+    "fr": "Le ballon est en l’air près de la ligne blanche du but. Devant le but, un enfant le regarde. Dans le but, un enfant avec des gants le regarde aussi.",
+    "it": "Il pallone è in aria vicino alla linea bianca di porta. Un bambino davanti alla porta e uno in porta con i guanti guardano entrambi il pallone.",
+    "rm": "La balla è en l’aria sper la lingia alva dal gol. In uffant davant il gol ed in uffant cun guants en il gol guardan omadus la balla.",
+    "en": "The ball is in the air near the white goal line. A child in front of the goal and a child wearing gloves in the goal both watch the ball.",
     "caption": {
-      "de": "Zwei Packungen auf dem Ladentisch",
-      "fr": "Deux sachets sur le comptoir",
-      "it": "Due sacchetti sul banco",
-      "rm": "Dus satgets sin il banc da butia",
-      "en": "Two bags on the shop counter"
-    }
+      "de": "Die Torlinie",
+      "fr": "La ligne de but",
+      "it": "La linea di porta",
+      "rm": "La lingia dal gol",
+      "en": "The goal line"
+    },
+    "landscape": true
   },
   "veloplatz": {
     "de": "Zwei Personen warten mit ihren Velos am Perron. Ein Mann in der offenen Zugtür macht ihnen ein Zeichen. Neben ihm hängen die Velohaken.",

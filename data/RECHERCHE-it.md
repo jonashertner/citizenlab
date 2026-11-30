@@ -36,7 +36,7 @@ A chi appartiene la sera?
 
 ### Altre letture
 
-- [OpenCaseLaw · Testo integrale](https://mcp.opencaselaw.ch/entscheid/bger_1C_278_2010)
+- [Leggi la sentenza su OpenCaseLaw](https://mcp.opencaselaw.ch/entscheid/bger_1C_278_2010)
 - [Open Legal Commentary · Commento IA all’art. 36 Cost.](https://openlegalcommentary.ch/de/bv/art-36/)
 
 ### Fai una ricerca
@@ -85,7 +85,7 @@ A quanto fissare la pena pecuniaria?
 
 ### Altre letture
 
-- [OpenCaseLaw · Testo integrale](https://mcp.opencaselaw.ch/entscheid/bge_134%20IV%2060)
+- [Leggi la sentenza su OpenCaseLaw](https://mcp.opencaselaw.ch/entscheid/bge_134%20IV%2060)
 - [Open Legal Commentary · Commento IA all’art. 34 CP](https://openlegalcommentary.ch/de/stgb/art-34/)
 
 ### Fai una ricerca
@@ -95,46 +95,37 @@ A quanto fissare la pena pecuniaria?
 - **[Che cosa resta per vivere?](https://opencaselaw.ch/search/?q=Tagessatz+Existenzminimum)** Trova una sentenza sulle aliquote giornaliere. Individua una spesa che il tribunale considera nel calcolo. Ne esclude un’altra? Annota che cosa dice la sentenza e mostra il passaggio su cui ti basi. [OpenCaseLaw](https://opencaselaw.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per iniziare, fino a 12 anni · Con una persona adulta, apri una sentenza sulle aliquote giornaliere. Cercate un passaggio sulle spese della persona condannata. Quale spesa menziona il tribunale?
 
-## Protesta
+## Il dilemma della lumaca
 
-A chi va la piazza?
-
-### Fonti originali
-
-- [Tribunale federale · DTF 132 I 256, consid. 3](https://search.bger.ch/ext/eurospider/live/de/php/clir/http/index.php?highlight_docid=BGE-132-I-256&lang=de&type=show_document)
-- [Consiglio federale · Risposta 20.3948, n. 1](https://www.parlament.ch/centers/documents/de/NR_5107_Annex_D.pdf#page=554)
-- [Fedlex · art. 22 Cost.](https://www.fedlex.admin.ch/eli/cc/1999/404/it#art_22)
-- [Fedlex · art. 36 Cost.](https://www.fedlex.admin.ch/eli/cc/1999/404/it#art_36)
-
-### Altre letture
-
-- [OpenCaseLaw · Testo integrale](https://mcp.opencaselaw.ch/entscheid/bge_132%20I%20256)
-- [Open Legal Commentary · Commento IA all’art. 22 Cost.](https://openlegalcommentary.ch/de/bv/art-22/)
-
-### Fai una ricerca
-
-- **[Quali regole valgono sulle piazze di Basilea?](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/724.110)** Leggi nell’ordinanza la definizione di «Veranstaltung» («evento»). Come tratta gli eventi politici? Quale domanda dovresti poi porre al Comune? [Raccolta delle leggi di Basilea Città (in tedesco)](https://www.gesetzessammlung.bs.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Con qualcuno che legge il tedesco, cerca la frase che definisce «Veranstaltung» (evento). Leggete insieme questa definizione. Che cosa dice delle manifestazioni politiche?
-- **[Si può manifestare in Piazza federale durante una sessione?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20143333)** Leggi l’atto parlamentare del 2014 e la risposta. Chi voleva autorizzare le manifestazioni? Chi si preoccupava del funzionamento del Parlamento? Cerca un atto parlamentare successivo sulla stessa piazza. [Ricerca del Parlamento svizzero](https://www.parlament.ch/de/suche) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Guardate insieme il titolo dell’atto parlamentare del 2014. Di quale piazza si tratta? Chi vuole utilizzarla?
-
-## Foto di squadra
-
-Chi può vedere la foto di squadra?
+Il giornalino deve pubblicare la lumaca con il viso della signora Meier?
 
 ### Fonti originali
 
-- [Fedlex · Art. 28 CC](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/it#art_28)
-- [Fedlex · Art. 19c CC](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/it#art_19_c)
-- [IFPDT · Protezione dei dati nelle associazioni](https://www.edoeb.admin.ch/it/protezione-dei-dati-nelle-associazioni)
-- [IFPDT · Come trattare le fotografie](https://www.edoeb.admin.ch/it/scatto-e-pubblicazione-di-fotografie)
+- [Consiglio svizzero della stampa · Guida pratica, domanda 38 (in tedesco)](https://presserat.ch/wp-content/uploads/2017/07/Ratgeber-Fairer-Journalismus.pdf#page=103)
+- [Convenzione sui diritti del fanciullo · Art. 13, esprimersi anche attraverso l’arte](https://www.fedlex.admin.ch/eli/cc/1998/2055_2055_2055/de#art_13)
 
 ### Fai una ricerca
 
-- **[Chi può decidere da solo su una foto?](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/it#art_16)** Leggi che cosa intende la legge per capacità di discernimento. Che cosa dovrebbe sapere una giocatrice sulla cerchia di persone che vedrà la sua foto prima di decidere? [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Leggi l’art. 16 CC insieme a qualcuno. Che cosa dovrebbe sapere un bambino sulla foto per dire da solo sì o no?
-- **[Che cosa rende riconoscibile una persona?](https://opencaselaw.ch/search/?q=Recht+am+eigenen+Bild)** Cerca una sentenza sul diritto alla propria immagine. Confronta lo scopo della pubblicazione con la foto della vostra squadra. [OpenCaseLaw](https://opencaselaw.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Cercate «Recht am eigenen Bild» (diritto alla propria immagine). Chi voleva mostrare una foto e chi si vedeva nella foto?
+- **[Esprimersi con le immagini](https://www.fedlex.admin.ch/eli/cc/1998/2055_2055_2055/de#art_13)** Confronta i modi di esprimersi del paragrafo 1 con i motivi elencati nel paragrafo 2 per limitare questo diritto. [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per iniziare, fino a 12 anni · Trova l’arte nel paragrafo 1.
+- **[Che libertà hanno i media?](https://www.fedlex.admin.ch/eli/cc/1999/404/it#art_17)** Leggi i paragrafi 1 e 2. Che cosa proteggono? Quale domanda sull’esattezza del disegno lasciano aperta? [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per iniziare, fino a 12 anni · Trova nell’art. 17 la parola che indica la censura.
+
+## Telecamera per le bici
+
+La scuola dovrebbe mettere una telecamera vicino alle bici?
+
+### Fonti originali
+
+- [Scuola cantonale di Reussbühl · Videosorveglianza (in tedesco)](https://ksreussbuehl.lu.ch/portrait/ABC_der_KSR/V)
+- [Città di Zurigo · Esame del progetto di telecamera al posteggio per bici (in tedesco)](https://www.stadt-zuerich.ch/artikel/de/taetigkeitsbericht-datenschutzstelle-2025/aufsicht-kontrolle/vorhaben-videoueberwachung.html)
+
+### Fai una ricerca
+
+- **[Che cosa dice la Costituzione sulla sfera privata?](https://www.fedlex.admin.ch/eli/cc/1999/404/it#art_13)** Confronta la protezione della vita privata e la protezione dall’impiego abusivo dei dati personali. Quale domanda faresti alla scuola prima che si cominci a filmare? [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per iniziare, fino a 12 anni · Leggi la prima frase dell’art. 13. Quale parte della vita di tutti i giorni protegge?
+- **[Che cos’altro potrebbe vedere una telecamera?](https://map.geo.admin.ch/)** Disegna su una tua pianta un posteggio per bici e un sentiero pubblico lì vicino. Che cosa riprenderebbe una telecamera al posteggio che non ha niente a che fare con un furto? [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per iniziare, fino a 12 anni · Trova una scuola sulla carta. Traccia un percorso che le passa davanti.
 
 ## Fermata del bus
 
@@ -145,11 +136,15 @@ Quale fermata adeguare per prima?
 - [Fedlex · Art. 22 LDis](https://www.fedlex.admin.ch/eli/cc/2003/667/it#art_22)
 - [Fedlex · Art. 12 LDis](https://www.fedlex.admin.ch/eli/cc/2003/667/it#art_12)
 - [Consiglio federale · Rapporto sul postulato Reynard](https://www.bav.admin.ch/dam/de/sd-web/OYgvsteVrm7F/br-bericht-postulat-reynard.pdf)
+- [Fermata del bus a Wil (AG) · 1C_472/2023, consid. 4.2.3](https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F03-09-2024-1C_472-2023&lang=de&type=show_document)
+
+### Altre letture
+
+- [Leggi la sentenza su OpenCaseLaw](https://mcp.opencaselaw.ch/entscheid/bger_1C_472_2023)
 
 ### Fai una ricerca
 
-- **[Quali informazioni aiutano a salire?](https://opentransportdata.swiss/de/cookbook/accessibility-cookbook/)** Guarda le caratteristiche sull’accessibilità. Quali due informazioni ti servono per un viaggio in sedia a rotelle? Quale informazione può mancare per le fermate del bus? [Piattaforma open data Mobilità Svizzera](https://opentransportdata.swiss/de/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Pensa a una fermata che conosci. Quale indicazione della guida ti aiuterebbe a capire se una persona in sedia a rotelle può salire sul bus a quella fermata?
+- **[Si può salire senza aiuto in entrambi i punti di fermata?](https://data.opentransportdata.swiss/de/dataset/bfr-rollstuhl)** Cerca la tua fermata nei dati. Confronta due punti di salita. Si può salire senza aiuto, serve assistenza oppure manca l’informazione? [Piattaforma open data Mobilità Svizzera](https://opentransportdata.swiss/de/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
 - **[Chi gestisce la linea?](https://www.bav.admin.ch/de/verzeichnis-der-transportunternehmen)** Cerca un’impresa di trasporto della tua regione. Indica una concessione o una linea del registro. Quale domanda sull’accesso al mezzo resta aperta? Elenco delle imprese di trasporto (UFT) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per iniziare, fino a 12 anni · Cerca nel registro il nome dell’impresa che gestisce un bus o un treno vicino a casa tua. Dal solo nome puoi capire se si sale senza gradini?
 
@@ -181,6 +176,10 @@ Chi può conoscere i motivi del rifiuto?
 - [Fedlex · Art. 17 LCit](https://www.fedlex.admin.ch/eli/cc/2016/404/it#art_17)
 - [Cancelleria federale · Materiale 2008](https://www.bk.admin.ch/it/votazione-popolare-del-1-giugno-2008)
 
+### Altre letture
+
+- [Leggi la sentenza su OpenCaseLaw](https://mcp.opencaselaw.ch/entscheid/bge_129%20I%20232)
+
 ### Fai una ricerca
 
 - **[Che cosa conta la statistica delle naturalizzazioni?](https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-0103030100_101/px-x-0103030100_101/px-x-0103030100_101.px/)** Scegli un Cantone e due anni. Confronta le naturalizzazioni ordinarie. La tabella può spiegare perché una singola domanda è stata respinta? [UST STAT-TAB](https://www.pxweb.bfs.admin.ch/pxweb/de/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
@@ -199,30 +198,33 @@ Quanta acqua resta nel ruscello?
 - [UFAM · Dossier Deflussi residuali](https://www.bafu.admin.ch/it/deflussi-residuali)
 - [Consiglio federale · Accertamento del risultato della votazione del 17 maggio 1992 (PDF)](https://swissvotes.ch/vote/377.00/erwahrung-de.pdf)
 - [Cancelleria federale · Votazione del 17 maggio 1992, entrambi gli oggetti](https://www.bk.admin.ch/it/votazione-popolare-del-17-maggio-1992)
+- [Due torrenti nella valle di Goms · DTF 140 II 262, consid. 8.4.3](https://search.bger.ch/ext/eurospider/live/de/php/clir/http/index.php?highlight_docid=BGE-140-II-262&lang=de&type=show_document)
+
+### Altre letture
+
+- [Leggi la sentenza su OpenCaseLaw](https://mcp.opencaselaw.ch/entscheid/bge_140%20II%20262)
 
 ### Fai una ricerca
 
-- **[Quanta acqua passa oggi per Basilea?](https://www.hydrodaten.admin.ch/de/seen-und-fluesse/stationen-und-daten/2289)** Alla stazione Rheinhalle leggi la portata («Abfluss» in tedesco), con l’ora e l’unità di misura. Convertila in litri al secondo. Che cosa dovresti sapere in più sul ruscello del caso? [Dati idrologici dell’UFAM](https://www.hydrodaten.admin.ch/de/aktuelle-lage) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Alla stazione cerca la portata («Abfluss», se la pagina è in tedesco). Quanta acqua passa ogni secondo? Scrivi anche l’unità di misura.
+- **[Quanta acqua resta nel ruscello nei periodi secchi?](https://www.bafu.admin.ch/de/bestimmung-der-abflussmenge-q347)** Cerca un ruscello sulla carta insieme a qualcuno. La quantità d’acqua è stata misurata o stimata? Cosa controlleresti sul posto prima di mandare più acqua alla centrale? [Ufficio federale dell’ambiente](https://www.bafu.admin.ch/bafu/de/home/zustand.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
 - **[Su che cosa si è votato nel 1992?](https://swissvotes.ch/vote/377.00)** Confronta il testo in votazione con un argomento dell’opuscolo informativo («Abstimmungsbüchlein» in tedesco). Quale affermazione sui deflussi residuali ritrovi davvero nella legge? [Swissvotes](https://swissvotes.ch/page/dataset) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per iniziare, fino a 12 anni · Nell’opuscolo informativo del 1992 («Abstimmungsbüchlein» in tedesco) cerca un argomento a favore della legge. Che cosa voleva proteggere?
 
-## Budget di quartiere
+## Cartello della panetteria al circo
 
-Per che cosa bastano i nostri soldi?
+Dove potrebbe il circo ringraziare la panettiera?
 
 ### Fonti originali
 
-- [Fedlex · Art. 50 Cost.](https://www.fedlex.admin.ch/eli/cc/1999/404/it#art_50)
-- [Città di Losanna · Budget participatif 2026/27 (in francese)](https://participer.lausanne.ch/processes/budget-participatif-2026?locale=fr)
-- [Città di Losanna · Svolgimento e partecipazione (in francese)](https://participer.lausanne.ch/processes/budget-participatif-2026/f/681/?locale=fr)
+- [Cantone di Lucerna · Finanziamento e sponsorizzazioni (in tedesco)](https://volksschulbildung.lu.ch/-/media/Volksschulbildung/Dokumente/unterricht_organisation/planen_organisieren/schulinformatik/Umsetzung/medien_informatik_umsetzungshilfe.pdf?rev=1603ca86215b4e28973689a644b21f04#page=26)
+- [Convenzione sui diritti del fanciullo · art. 31, gioco e cultura](https://www.fedlex.admin.ch/eli/cc/1998/2055_2055_2055/de#art_31)
 
 ### Fai una ricerca
 
-- **[In che cosa si distinguono i quartieri?](https://www.lausanne.ch/dam/jcr%3A77dbce1e-9ba0-4c3c-aef1-ef00a5422c85/aper%C3%A7u-demographique-des-quartiers-lausannois-donnees-2022.pdf)** Nel ritratto dei quartieri in francese confronta la distribuzione per età di due quartieri. Che cosa dovresti chiedere alle persone che ci abitano prima di distribuire i soldi? [Statistica della Città di Losanna (in francese)](https://www.lausanne.ch/officiel/statistique.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Con una persona adulta, scegli due quartieri nel rapporto di Losanna, scritto in francese. Confronta il numero o la percentuale di bambini, secondo quello che mostra la tabella. Che cosa vorresti chiedere ai bambini di quei quartieri?
-- **[Per che cosa spendono soldi i Comuni?](https://www.efv.admin.ch/de/finanzstatistik-daten)** Nella statistica finanziaria scegli i Comuni («Gemeinden») e un anno contabile («Rechnungsjahr»). Quali spese vi rientrano? Quali di queste sono davvero tra le scelte possibili nel budget di quartiere di Losanna? [Amministrazione federale delle finanze](https://www.efv.admin.ch/de/finanzstatistik-daten) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Cercate insieme una spesa dei Comuni. Per che cosa serve questo denaro a un Comune?
+- **[Chi può prendere parte all’arte?](https://www.fedlex.admin.ch/eli/cc/1998/2055_2055_2055/de#art_31)** Leggi il capoverso 2. Che cosa potrebbe cambiare per i piani della scuola riguardo a chi si esibisce? Che cosa lascia aperto sul cartello? [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per iniziare, fino a 12 anni · Trova le parole sul gioco o sull’arte nell’art. 31.
+- **[Come attira lo sguardo un manifesto del circo?](https://sammlung.nationalmuseum.ch/de/maincategory)** Confronta la grandezza e la posizione di due nomi o immagini su un manifesto. Disegna due possibili cartelli per la scuola e di’ che cosa noterebbe per prima cosa la gente. [Collezione del Museo nazionale svizzero](https://sammlung.nationalmuseum.ch/de/maincategory) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per iniziare, fino a 12 anni · Cerca «Zirkus» nella collezione del museo e, se ne trovi uno, scegli un manifesto.
 
 ## Qualità dell’acqua
 
@@ -237,8 +239,7 @@ Che cosa rivela il campione torbido?
 
 ### Fai una ricerca
 
-- **[Dove misura la torbidità la Confederazione?](https://www.hydrodaten.admin.ch/de/seen-und-fluesse/messstationen-truebung)** Scegli una stazione sulla carta. Nella pagina in tedesco «Trübung» significa torbidità e «Schwebstoffe» indica il materiale in sospensione. Leggi come l’UFAM confronta le misure della torbidità con i campioni di materiale in sospensione. Perché usa entrambi? [Dati idrologici dell’UFAM](https://www.hydrodaten.admin.ch/de/aktuelle-lage) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Trova una stazione di misurazione sulla carta. Come si chiama il suo fiume? Che cosa si misura lì?
+- **[Quanto è torbida l’acqua della Kleine Emme?](https://www.hydrodaten.admin.ch/de/seen-und-fluesse/stationen-und-daten/2634)** Cerca la torbidità e l’ora della misura per la stazione di Emmen. Cosa sai ora sull’acqua? Cosa ti manca per scoprire da dove vengono le particelle? [Dati idrologici dell’UFAM](https://www.hydrodaten.admin.ch/de/aktuelle-lage) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
 - **[Che cosa c’è a monte della stazione di misurazione?](https://map.geo.admin.ch/#/map?lang=de&center=2766756,1250605&z=7)** La carta si apre su Diepoldsau. Segui il Reno («Rhein» sulla carta) verso monte. Dove faresti una misurazione di confronto? Motiva la scelta del luogo. [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per iniziare, fino a 12 anni · Cerca il Reno («Rhein») e il paese di Diepoldsau sulla carta. Seguendo il corso del fiume, indica un punto prima del paese e un altro dopo. Potresti confrontare l’acqua in quei due punti.
 
@@ -257,8 +258,7 @@ Chi esamina le candidature?
 
 - **[Che cosa può chiedere la persona interessata?](https://www.fedlex.admin.ch/eli/cc/2022/491/it#art_21)** Leggi i cpv. 1 e 2. Quali condizioni fanno scattare i diritti? Confronta con la legge le due situazioni dell’esperimento mentale. [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per iniziare, fino a 12 anni · Leggi con qualcuno il cpv. 2 dell’art. 21 LPD. Chi può chiedere che una persona riesamini una decisione presa da un programma?
-- **[Come si verifica un software con degli esempi?](https://github.com/JoelNiklaus/SwissLegalEvals)** Guarda un compito di verifica di SwissLegalEvals. Seguendo lo stesso schema, inventa due casi di test fittizi per la tua app. Quale errore resterebbe nascosto nonostante entrambi i test? SwissLegalEvals (in inglese) · [IA in Svizzera](https://github.com/rnckp/awesome-ai-switzerland)
-  - Per iniziare, fino a 12 anni · Scegli di far rileggere cinque candidature su dieci. Usa il numero 8 per entrambe le prove. Prima prevedi la risposta dell’app, poi prova la candidatura senza richiesta di verifica. Ripeti la prova con la richiesta. Quale regola cambia risposta? Con una persona adulta, confronta la tua prova con un esempio di SwissLegalEvals.
+- **[Come ci si accorge che un programma si è perso qualcosa?](https://github.com/JoelNiklaus/SwissLegalEvals)** SwissLegalEvals usa domande di cui si conosce la risposta. Inventa una candidatura per l’officina di bici che una persona dovrebbe leggere. Da cosa capiresti che il programma ha sbagliato? [SwissLegalEvals (in inglese)](https://github.com/JoelNiklaus/SwissLegalEvals) · [IA in Svizzera](https://github.com/rnckp/awesome-ai-switzerland)
 
 ## Oggetto trovato
 
@@ -289,56 +289,55 @@ Quante ne lasciamo sul cespuglio?
 
 - **[Quale parola limita la quantità?](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/it#art_699)** Confronta l’uso locale del cpv. 1 con una riserva fissa. Quale informazione sul luogo vi manca? [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per iniziare, fino a 12 anni · Leggi il primo capoverso con qualcuno. Che cosa si può raccogliere nel bosco? Che cosa dice la legge sulla quantità?
-- **[Chi raggiunge il cespuglio?](https://map.geo.admin.ch/)** Confronta due accessi allo stesso bosco. Che cosa rivela la carta sui sentieri e che cosa invece non ti dice sulla quantità di bacche? [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Trova sulla carta un bosco e un sentiero che ci porta dentro.
+- **[Dove c’è una riserva forestale?](https://map.geo.admin.ch/#/map?lang=de&topic=ech&layers=ch.bafu.waldreservate)** Cerca sulla carta una riserva forestale segnata a colori. Prima della visita, cosa dovresti chiedere sul posto a proposito della raccolta? [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
 
-## Lingue al museo
+## Il globo di San Gallo
 
-Chi capisce la storia?
-
-### Fonti originali
-
-- [Fedlex · Art. 4 Cost., Lingue nazionali](https://www.fedlex.admin.ch/eli/cc/1999/404/it#art_4)
-- [Ufficio federale della cultura · Politica linguistica](https://www.bak.admin.ch/it/lingue)
-
-### Fai una ricerca
-
-- **[Quali lingue figurano nella Costituzione?](https://www.fedlex.admin.ch/eli/cc/1999/404/it#art_4)** Confronta l’art. 4 e l’art. 70. Quali termini compaiono solo nel secondo articolo? [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Cercate nell’art. 4 i nomi delle quattro lingue. Quali riconosci?
-- **[Quali nomi ci sono sulla carta?](https://map.geo.admin.ch/)** Confronta la scritta di Biel/Bienne con quella di un’altra località. Perché il nome di un luogo, da solo, dice poco sulle lingue di chi visita il museo? [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Cerca Biel/Bienne sulla carta. Quali due nomi trovi per la località?
-
-## Petizione
-
-Per quanto tempo il microfono è tuo?
+Chi dovrebbe avere il globo originale?
 
 ### Fonti originali
 
-- [Fedlex · Art. 33 Cost., Diritto di petizione](https://www.fedlex.admin.ch/eli/cc/1999/404/it#art_33)
-- [Cancelleria federale · Petizioni](https://www.bk.admin.ch/it/petizioni)
+- [Cantone di Zurigo · Come è stato costruito il secondo globo (in tedesco)](https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2009/07/170.html)
+- [Fai girare il globo ed esplora i suoi disegni](https://3dglobus.ch/)
 
 ### Fai una ricerca
 
-- **[Chi può presentare una petizione?](https://www.fedlex.admin.ch/eli/cc/1999/404/it#art_33)** Confronta i cpv. 1 e 2. Che cosa possono fare le persone? A che cosa obbliga l’autorità il testo? [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Leggete insieme la prima frase. C’è scritta un’età minima?
-- **[Quali richieste sono state presentate?](https://www.parlament.ch/de/suche)** Cerca «Petition». Apri un oggetto concreto. Annota la richiesta e scopri se la pagina mostra anche come l’ha trattata il Parlamento. [Ricerca del Parlamento svizzero](https://www.parlament.ch/de/suche) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Insieme a qualcuno, digita «Petition». Trovi una richiesta che capisci già dal titolo?
+- **[Che cosa è dipinto sul globo?](https://3dglobus.ch/)** Scegli un particolare che si potrebbe fotografare. Descrivi qualcosa che il modello digitale non può dirti su dove dovrebbe stare l’originale. [Collezione del Museo nazionale svizzero](https://sammlung.nationalmuseum.ch/de/maincategory) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per iniziare, fino a 12 anni · Fai girare il globo digitale e trova una figura fatta di stelle.
+- **[Dove si trovavano le due collezioni?](https://map.geo.admin.ch/)** Trova le due città. In che cosa una cartina aiuterebbe un visitatore a organizzarsi? E quali prove ti servirebbero ancora prima di spostare un vecchio globo? [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per iniziare, fino a 12 anni · Trova San Gallo e Zurigo sulla cartina.
 
-## Luce in vetrina
+## Strada per giocare la domenica
 
-Quanto resta accesa la vetrina?
+Chi ci guadagna se una strada chiude alle auto?
 
 ### Fonti originali
 
-- [Fedlex · Art. 11 LPAmb, Limitazione delle emissioni](https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/it#art_11)
-- [UFAM · Misure contro l’inquinamento luminoso](https://www.bafu.admin.ch/de/massnahmen-gegen-lichtverschmutzung)
+- [Città di Berna · La proposta del Parlamento dei bambini (in tedesco)](https://www.bern.ch/mediencenter/medienmitteilungen/aktuell_ptk/kinderparlament-uebergibt-dem-gemeinderat-sechs-postulate-1)
+- [Costituzione federale · Art. 33, diritto di petizione](https://www.fedlex.admin.ch/eli/cc/1999/404/it#art_33)
 
 ### Fai una ricerca
 
-- **[Dove deve intervenire la limitazione?](https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/it#art_11)** Confronta i presupposti dei cpv. 2 e 3. Quali informazioni mancano nel caso per valutare una conseguenza giuridica? [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Leggi il primo capoverso con qualcuno. Dove bisogna limitare le emissioni? Nel nostro caso, da dove viene la luce?
-- **[Dove potrebbero essere diversi i percorsi della luce?](https://map.geo.admin.ch/)** Confronta la larghezza di due strade. Quali informazioni sulla luce e sulle finestre mancano sulla cartina? [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Trova sulla cartina una via commerciale o una piazza. Indica due edifici che si trovano uno di fronte all’altro.
+- **[Che cosa deve fare il Municipio con una petizione?](https://www.fedlex.admin.ch/eli/cc/1999/404/it#art_33)** Confronta il dovere del Municipio di prendere atto della petizione con il desiderio dei bambini di ottenere una certa decisione. [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per iniziare, fino a 12 anni · Trova le parole che dicono chi può inviare una petizione.
+- **[Dove andrebbero le auto deviate?](https://map.geo.admin.ch/)** Disegna una possibile deviazione e segna un punto in cui si attraversa. Che cosa potresti scoprire solo contando le auto o chiedendo a chi passa di lì? [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per iniziare, fino a 12 anni · Trova il quartiere Mattenhof a Berna e segui con il dito due strade che si incontrano.
+
+## Sentiero del castoro allagato
+
+Come sistemiamo un sentiero allagato?
+
+### Fonti originali
+
+- [Servizio dei guardiaparco delle gole del Reno · Rapporto e foto, pag. 16 (in tedesco)](https://www.rheinschlucht.ch/wp-content/uploads/2024/04/Schlussbericht-Rheinschlucht-2023.pdf#page=17)
+- [Pro Natura Grigioni · La zona di Castrisch (in tedesco)](https://www.pronatura-gr.ch/de/isla-mulin-sut)
+
+### Fai una ricerca
+
+- **[Dove si trova lo stagno nella valle?](https://map.geo.admin.ch/)** Confronta una carta e una foto aerea della zona di Castrisch. Che cosa può dire ciascuna a chi progetta un sentiero? Che cosa bisognerebbe ancora misurare sul posto? [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per iniziare, fino a 12 anni · Trova Castrisch sulla carta, poi cerca il Reno anteriore lì vicino.
+- **[Dove sono le zone golenali protette?](https://map.geo.admin.ch/#/map?lang=de&center=2736891,1182110&z=6&layers=ch.bafu.bundesinventare-auen)** Apri la legenda e confronta le aree segnate con il tracciato del fiume. Che cosa mostra la carta sulla protezione della zona? Che cosa non dice sul punto dove mangia un castoro? [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per iniziare, fino a 12 anni · Trova il Reno Anteriore vicino a Castrisch. Le aree colorate indicano le zone golenali dell’inventario federale.
 
 ## Raccolta apparecchi
 
@@ -353,8 +352,7 @@ Quando passa il furgone della raccolta?
 
 - **[Chi restituisce, chi riprende?](https://www.fedlex.admin.ch/eli/cc/2021/633/it#art_5)** Confronta gli art. 5 e 6. Quali obblighi hanno la persona che consegna e il negozio? [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per iniziare, fino a 12 anni · Leggi l’art. 5 con qualcuno. Dove si può riconsegnare un vecchio apparecchio?
-- **[Quale tragitto sarebbe difficile con un apparecchio?](https://map.geo.admin.ch/)** Scegli due possibili punti di fermata per il furgone. Confronta i percorsi per arrivarci. Che cosa bisognerebbe ancora scoprire sul posto riguardo all’accessibilità? [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Cerca un luogo sulla carta. Mostra un percorso che non ti piacerebbe fare con un oggetto pesante.
+- **[Dove si può consegnare davvero un apparecchio?](https://data.bs.ch/explore/assets/100021/)** Trova un punto di raccolta sulla carta di Basilea. Prima di partire con il vecchio tostapane, controlla cosa accetta. [Portale dati di Basilea Città (in tedesco)](https://data.bs.ch/explore/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
 
 ## Fumetto della biblioteca
 
@@ -367,26 +365,25 @@ A chi spetta l'ultimo capitolo?
 
 ### Fai una ricerca
 
-- **[Che cosa può contare una biblioteca?](https://statistik.admin.ch/de/themen/kultur-medien-informationsgesellschaft-sport/kultur/bibliotheken)** Scegli un anno e annota un numero di prestiti con la sua unità. Quale altra informazione ti servirebbe per conoscere il tempo d'attesa per un determinato fumetto? [Portale dati dell’UST](https://data.bfs.admin.ch/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Trova nei dati sulle biblioteche un numero relativo ai prestiti.
+- **[Cosa può contare una biblioteca?](https://data.tg.ch/explore/dataset/dek-kb-3/information/)** Scegli una biblioteca e un anno nella tabella del Canton Turgovia. Trova il numero di prestiti. Ti dice anche quanto deve aspettare un bambino per il suo libro preferito? [Dati aperti del Canton Turgovia](https://data.tg.ch/explore) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
 - **[Quanto è lunga la strada del ritorno?](https://map.geo.admin.ch/)** Cerca «Hofwiesenstrasse 379, Zürich», l'indirizzo della PBZ Oerlikon. Confronta il percorso dalla stazione con quello da un quartiere più lontano. Quale ostacolo a una restituzione puntuale la cartina non mostra? [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per iniziare, fino a 12 anni · Cerca «Zürich Oerlikon». Trova la stazione sulla cartina.
 
-## Scaffale delle scorte
+## Gol conteso sulla linea
 
-Quale confezione va davanti?
+Sasso, carta, forbici può decidere un gol?
 
 ### Fonti originali
 
-- [Fedlex · Ordinanza sulle informazioni sulle derrate alimentari](https://www.fedlex.admin.ch/eli/cc/2017/158/it)
-- [USAV · Etichetta delle derrate alimentari e datazione](https://www.blv.admin.ch/it/etichetta-alimentare)
+- [Gioventù+Sport · Regole di gioco della categoria F, pag. 18 (in tedesco)](https://tool.jugendundsport.ch/asset/68f1f876de4812fa750cf123/download?lang=de#page=6)
+- [IFAB · regola 10.1, segnatura di una rete (inglese)](https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/)
 
 ### Fai una ricerca
 
-- **[Quali sono le due indicazioni di data?](https://www.fedlex.admin.ch/eli/cc/2017/158/it)** Leggi l'art. 13 e l'allegato 8. Per quale tipo di derrate alimentari è prescritta una data di scadenza? Perché la vostra app esamina esclusivamente scorte già approvate? [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Leggi l’allegato 8 con qualcuno. Quali due tipi di data indicano per quanto tempo si può conservare un alimento?
-- **[Che cosa vuole fare la politica contro lo spreco alimentare?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista)** Cerca «Lebensmittelverschwendung». Apri un oggetto parlamentare e distingui la proposta dallo stato delle deliberazioni. Quale effetto della misura bisognerebbe misurare? [Ricerca del Parlamento svizzero](https://www.parlament.ch/de/suche) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Cerca con qualcuno «Lebensmittelverschwendung» e scegli un risultato.
+- **[Quali bambini hanno diritto al gioco?](https://www.fedlex.admin.ch/eli/cc/1998/2055_2055_2055/de#art_31)** Come risolveresti una lite facendo partecipare tutte e due le squadre? Quali dettagli di una regola del calcio sono lasciati ai giocatori o agli organizzatori? [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per iniziare, fino a 12 anni · Trova la parte dell’Art. 31 che parla del gioco.
+- **[Com’è una porta vista dall’alto?](https://map.geo.admin.ch/#/map?lang=de&center=2601996,1201262&z=10&bgLayer=ch.swisstopo.swissimage)** Disegna una linea di porta e segna dove si trovavano Ava e Ivo. Che cosa mostra una vista dall’alto? Che cosa servirebbe per giudicare un tiro preciso? [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per iniziare, fino a 12 anni · Nella foto aerea dello stadio Wankdorf di Berna, trova le due estremità del campo.
 
 ## Posti bici sul treno
 
@@ -399,8 +396,7 @@ Chi può portare la bici?
 
 ### Fai una ricerca
 
-- **[Quali dati sull'orario sono pubblici?](https://opentransportdata.swiss/de/)** Apri la descrizione di un set di dati sull'orario. Quali informazioni contiene su fermate o orari? Trovi anche i posti bici ancora prenotabili? [Piattaforma open data Mobilità Svizzera](https://opentransportdata.swiss/de/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Cerca insieme a qualcuno «Fahrplan». Trova un set di dati sulle corse previste.
+- **[Cosa dice l’orario sui viaggi in bici?](https://opentransportdata.swiss/de/cookbook/timetable-cookbook/)** Nell’esempio si possono portare bici sul treno IC5. Basta saperlo per essere certi che resti un gancio per la tua? Cosa controlleresti prima di partire? [Piattaforma open data Mobilità Svizzera](https://opentransportdata.swiss/de/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
 - **[Che percorso fa il treno?](https://map.geo.admin.ch/)** Segui la linea ferroviaria da Thalwil in direzione di Zurigo. Scegli una fermata da cui potrebbe partire una gita in bici. Quale informazione sul treno dovresti cercare altrove? [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per iniziare, fino a 12 anni · Cerca «Thalwil» e trova la stazione sul lago di Zurigo.
 
@@ -412,6 +408,10 @@ Prenotare oggi o aspettare i soldi?
 
 - [Tribunale federale · 2C_206/2016, consid. 3.1.3](https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F07-12-2017-2C_206-2016&lang=de&type=show_document)
 - [Fedlex · art. 19 Cost., Diritto all'istruzione scolastica di base](https://www.fedlex.admin.ch/eli/cc/1999/404/it#art_19)
+
+### Altre letture
+
+- [Leggi la sentenza su OpenCaseLaw](https://mcp.opencaselaw.ch/entscheid/bge_144%20I%201)
 
 ### Fai una ricerca
 
@@ -433,8 +433,7 @@ Quale storia finisce sulla targa?
 
 - **[Come suona un indirizzo univoco?](https://map.geo.admin.ch/)** Cerca «Bahnhofstrasse» in due località. Quali altre indicazioni aiutano a trovare in modo univoco un indirizzo preciso? [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per iniziare, fino a 12 anni · Cerca «Bahnhofstrasse, Zürich». Quale località va con il nome della via?
-- **[Da dove viene il nome di una via di Basilea?](https://data.bs.ch/explore/dataset/100189/information/)** Scegli due voci. Quali indicazioni trovi sull'origine dei nomi? Per quale storia ti servono altre fonti? [Portale dati di Basilea Città (in tedesco)](https://data.bs.ch/explore/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Apri una via nel set di dati di Basilea e leggi il suo nome ad alta voce.
+- **[Da dove vengono i nomi di queste due strade di Zurigo?](https://data.stadt-zuerich.ch/dataset/geo_strassennamenverzeichnis)** Cerca Käferholzstrasse ed Emilie-Kempin-Spyri-Weg nell’elenco. Leggi le spiegazioni. Quale nome ricorda un luogo e quale una persona? [Open Data Zürich](https://data.stadt-zuerich.ch/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
 
 ## Tavola aperta
 
@@ -450,8 +449,7 @@ Dove mettiamo le due sedie libere?
 
 - **[Che cosa vuol dire uguaglianza davanti alla legge?](https://www.fedlex.admin.ch/eli/cc/1999/404/it#art_8)** Leggi l'art. 8 cpv. 1 e l'art. 35 cpv. 2. Chi è vincolato ai diritti fondamentali quando svolge compiti statali? Quale domanda sull'accoglienza degli ospiti resta aperta? [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per iniziare, fino a 12 anni · Leggi con qualcuno la prima frase dell'art. 8. A chi si applica?
-- **[Che cosa ci dice la grandezza delle economie domestiche?](https://statistik.admin.ch/de/themen/bevoelkerung/familien-haushalte)** Distingui la quota di economie domestiche unipersonali dalla quota di popolazione che vive da sola. Perché nessuno dei due valori rivela se qualcuno, durante il pasto, vuole sedersi accanto a una persona di fiducia? [Portale dati dell’UST](https://data.bfs.admin.ch/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Trova il grafico sui tipi di economie domestiche. In quale tipo vive una sola persona nell'abitazione?
+- **[Quante persone vivono da sole?](https://statistik.admin.ch/de/asset/36841336)** Cerca nella tabella le economie domestiche di una sola persona. Cosa ti dice il numero? Cosa puoi sapere soltanto chiedendolo alla persona invitata? [Portale dati dell’UST](https://data.bfs.admin.ch/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
 
 ## I modelli di linguaggio nel laboratorio di programmazione
 

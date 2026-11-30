@@ -501,10 +501,10 @@ function startStudentApp(config, rule, steps) {
   update();
 }
 async function standaloneFontFace(face) {
-  const match = face.match(/url\((assets\/[a-z0-9.-]+\.woff2)\)/);
+  const match = face.match(/url\(\/?(assets\/[a-z0-9.-]+\.woff2)\)/);
   if (!match) return face;
   try {
-    const response = await fetch(match[1], {
+    const response = await fetch("/" + match[1], {
       mode:"same-origin", credentials:"omit", redirect:"error", cache:"force-cache", signal:AbortSignal.timeout(5000),
     });
     if (!response.ok) return "";
@@ -515,7 +515,7 @@ async function standaloneFontFace(face) {
       reader.onerror = reject;
       reader.readAsDataURL(font);
     });
-    return face.replace(match[1], data);
+    return face.replace(match[0], "url(" + data + ")");
   } catch {
     // The system font stack keeps the downloaded app usable if a font is unavailable.
     return "";
@@ -549,14 +549,14 @@ async function studentApp(d, tree, values) {
   head.prepend(policy);
   const icon = document.querySelector('link[rel="icon"]').cloneNode(true);
   head.append(icon);
-  const rawStyle = document.querySelector("style").textContent;
-  const style = doc.createElement("style"),
-    fonts = rawStyle.match(/@font-face\s*\{[^}]+\}/g) || [];
+  const hostedFonts = typeof publishedExportFonts === "undefined" ? null : publishedExportFonts;
+  const fonts = hostedFonts ? hostedFonts.faces : document.querySelector("style").textContent.match(/@font-face\s*\{[^}]+\}/g) || [];
+  const style = doc.createElement("style");
   style.textContent = document.getElementById("student-styles").textContent;
   head.append(style);
   const license = doc.createElement("script");
   license.type = "text/plain";
-  license.textContent = $("font-licenses").textContent;
+  license.textContent = hostedFonts ? hostedFonts.licence : $("font-licenses").textContent;
   head.append(license);
   const supplied = suppliedRule(tree);
   const main = makeElement("main"),

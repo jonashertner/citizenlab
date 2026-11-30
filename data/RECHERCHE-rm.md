@@ -36,7 +36,7 @@ Da tgi è la saira?
 
 ### Per leger dapli
 
-- [OpenCaseLaw · Text cumplet](https://mcp.opencaselaw.ch/entscheid/bger_1C_278_2010)
+- [Leger la sentenzia sin OpenCaseLaw](https://mcp.opencaselaw.ch/entscheid/bger_1C_278_2010)
 - [Open Legal Commentary · Commentari generà cun IA davart Art. 36 BV](https://openlegalcommentary.ch/de/bv/art-36/)
 
 ### Perscrutaziun per il cas
@@ -85,7 +85,7 @@ Quant aut duai esser il chasti pecuniar?
 
 ### Per leger dapli
 
-- [OpenCaseLaw · Text cumplet](https://mcp.opencaselaw.ch/entscheid/bge_134%20IV%2060)
+- [Leger la sentenzia sin OpenCaseLaw](https://mcp.opencaselaw.ch/entscheid/bge_134%20IV%2060)
 - [Open Legal Commentary · Commentari da IA davart l'art. 34 StGB](https://openlegalcommentary.ch/de/stgb/art-34/)
 
 ### Perscrutaziun per il cas
@@ -95,46 +95,37 @@ Quant aut duai esser il chasti pecuniar?
 - **[Tge resta per viver?](https://opencaselaw.ch/search/?q=Tagessatz+Existenzminimum)** Chatta ina sentenzia davart taxas per di. Tge expensas da la persuna resguarda la dretgira per fixar l'import? Guarda sch'ella menziunescha er expensas ch'ella na resguarda betg. [OpenCaseLaw](https://opencaselaw.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per cumenzar, fin a 12 onns · Tschernai ensemen ina sentenzia. Tge expensas da la persuna menziunescha la dretgira?
 
-## Protesta
+## Dilemma da la lindorna
 
-Tgi survegn la plazza?
-
-### Funtaunas originalas
-
-- [Tribunal federal · BGE 132 I 256, cons. 3](https://search.bger.ch/ext/eurospider/live/de/php/clir/http/index.php?highlight_docid=BGE-132-I-256&lang=de&type=show_document)
-- [Cussegl federal · Resposta 20.3948, cifra 1](https://www.parlament.ch/centers/documents/de/NR_5107_Annex_D.pdf#page=554)
-- [Fedlex · Art. 22 BV](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_22)
-- [Fedlex · Art. 36 BV](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_36)
-
-### Per leger dapli
-
-- [OpenCaseLaw · Text cumplet](https://mcp.opencaselaw.ch/entscheid/bge_132%20I%20256)
-- [Open Legal Commentary · Commentari da IA davart l'art. 22 BV](https://openlegalcommentary.ch/de/bv/art-22/)
-
-### Perscrutaziun per il cas
-
-- **[Tge reglas valan sin las plazzas da Basilea?](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/724.110)** Legia en l'ordinaziun tudestga la definiziun da «Veranstaltung» (occurrenza). Cumpiglia ella er manifestaziuns politicas? Tge dumonda stuessas ti alura far a la vischnanca? [Collecziun da leschas Basilea-Citad](https://www.gesetzessammlung.bs.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per cumenzar, fin a 12 onns · Tschertga ensemen cun insatgi en il text il pled tudestg «Veranstaltung» (occurrenza). Vala l'explicaziun er per ina manifestaziun politica?
-- **[Dastga ins demonstrar sin la Plazza federala durant ina sessiun?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20143333)** Legia l'intervenziun parlamentara da l'onn 2014 e la resposta. Tgi vuleva permetter las manifestaziuns? Tgi sa fascheva quitads per l'andament dal parlament? Tschertga ina intervenziun posteriura davart la medema plazza. [Tschertga dal Parlament svizzer](https://www.parlament.ch/de/suche) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per cumenzar, fin a 12 onns · Guardai ensemen il titel da l'intervenziun da l'onn 2014. Da tge plazza sa tracti? Tgi la vul utilisar?
-
-## Foto da l'equipa
-
-Tgi vesa la foto da l'equipa?
+Duai la gasetta stampar la lindorna cun la fatscha da dunna Meier?
 
 ### Funtaunas originalas
 
-- [Fedlex · art. 28 ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_28)
-- [Fedlex · art. 19c ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_19_c)
-- [IFPDT · Protecziun da datas en uniuns](https://www.edoeb.admin.ch/de/datenschutz-in-vereinen)
-- [IFPDT · Co tractar fotos](https://www.edoeb.admin.ch/de/umgang-mit-fotos)
+- [Cussegl svizzer da la pressa · Schurnalissem fair, dumonda 38](https://presserat.ch/wp-content/uploads/2017/07/Ratgeber-Fairer-Journalismus.pdf#page=103)
+- [Convenziun davart ils dretgs da l’uffant · Art. 13, dir sia opiniun er cun art](https://www.fedlex.admin.ch/eli/cc/1998/2055_2055_2055/de#art_13)
 
 ### Perscrutaziun per il cas
 
-- **[Tgi po decider sez davart ina foto?](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_16)** L'art. 16 ZGB explitga tgi che vala tenor la lescha sco capabel da discernament (Urteilsfähigkeit). El na discurra betg da fotos. Legia l'artitgel e pensa lura a tia equipa. Tge stuess ina giugadra savair davart tgi che vegn a vesair sia foto, avant ch'ella decidia? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per cumenzar, fin a 12 onns · Legia l'art. 16 ZGB cun insatgi. Tge stuess in uffant savair davart la foto per pudair dir sez gea u na?
-- **[Tge renda ina persuna renconuschibla?](https://opencaselaw.ch/search/?q=Recht+am+eigenen+Bild)** Tschertga ina decisiun giudiziala davart il dretg a l'agen maletg. Di la dretgira tras tge che la persuna era renconuschibla? Sche gea, nota quai. Cumpareglia lura pertge che la foto en quel cas è vegnida publitgada cun pertge che tia equipa vul publitgar sia foto. [OpenCaseLaw](https://opencaselaw.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per cumenzar, fin a 12 onns · Tschertga cun ina persuna creschida «Recht am eigenen Bild» (dretg a l'agen maletg). Tscherna ina decisiun che vus pudais leger ensemen. Tgi vuleva mussar la foto? Tgi era sin la foto?
+- **[S’exprimer cun maletgs](https://www.fedlex.admin.ch/eli/cc/1998/2055_2055_2055/de#art_13)** Cumpareglia las furmas d’expressiun en l’alinea 1 cun ils motivs en l’alinea 2 per limitar il dretg. [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Chatta il pled «Kunst» (art) en l’alinea 1.
+- **[Tge libertad han las medias?](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_17)** Legia ils alineas 1 e 2. Tge protegian els? Tge dumonda davart l’exactadad dal dissegn laschan els averta? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Chatta il pled «Zensur» (censura) en l’artitgel 17.
+
+## Camera al parcadi da velos
+
+Duai la scola installar ina camera tar ils velos?
+
+### Funtaunas originalas
+
+- [Scola chantunala da Reussbühl · Surveglianza cun cameras](https://ksreussbuehl.lu.ch/portrait/ABC_der_KSR/V)
+- [Citad da Turitg · Examinaziun d’ina proposta da filmar in parcadi da velos](https://www.stadt-zuerich.ch/artikel/de/taetigkeitsbericht-datenschutzstelle-2025/aufsicht-kontrolle/vorhaben-videoueberwachung.html)
+
+### Perscrutaziun per il cas
+
+- **[Tge di la Constituziun davart la sfera privata?](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_13)** Cumpareglia la protecziun da la vita privata cun la protecziun cunter l’abus da datas persunalas. Tge dumonda faschessas ti a la scola, avant ch’ella filma? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Legia l’emprima frasa da l’art. 13. Tge part da la vita da mintgadi protegia ella?
+- **[Tge pudess ina camera vesair anc?](https://map.geo.admin.ch/)** Dissegna sin tes agen plan in parcadi da velos ed ina senda publica en la vischinanza. Tge registrass ina camera al parcadi che n’ha nagut da far cun in enguladitsch? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga ina scola sin la charta. Suonda ina via che passa sperasvi.
 
 ## Fermada
 
@@ -145,11 +136,15 @@ Nua cumenza l'access?
 - [Fedlex · art. 22 BehiG](https://www.fedlex.admin.ch/eli/cc/2003/667/rm#art_22)
 - [Fedlex · art. 12 BehiG](https://www.fedlex.admin.ch/eli/cc/2003/667/rm#art_12)
 - [Cussegl federal · Rapport davart il postulat Reynard](https://www.bav.admin.ch/dam/de/sd-web/OYgvsteVrm7F/br-bericht-postulat-reynard.pdf)
+- [Fermada dal bus a Wil (AG) · 1C_472/2023, consid. 4.2.3](https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F03-09-2024-1C_472-2023&lang=de&type=show_document)
+
+### Per leger dapli
+
+- [Leger la sentenzia sin OpenCaseLaw](https://mcp.opencaselaw.ch/entscheid/bger_1C_472_2023)
 
 ### Perscrutaziun per il cas
 
-- **[Tge indicaziuns gidan ad entrar?](https://opentransportdata.swiss/de/cookbook/accessibility-cookbook/)** La survista tudestga numna datas davart ils lieus d'entrada («Haltekanten») e las colliaziuns («Verbindungen»). Tscherna duas entradas da la glista. Tge vulessas ti savair davart mintgina avant in viadi en sutga cun rodas? Tge stuessas ti anc controllar a la fermada? [Plattafurma da datas avertas Mobilitad Svizra](https://opentransportdata.swiss/de/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per cumenzar, fin a 12 onns · Tschertga «Haltekanten» en la glista tudestga. Quai èn ils lieus nua ch'ins entra en il bus. Tge vulessas ti savair avant d'entrar en il bus cun ina sutga cun rodas?
+- **[Pon ins entrar senza agid en omadus lieus da fermada?](https://data.opentransportdata.swiss/de/dataset/bfr-rollstuhl)** Tschertga tia fermada en las datas. Cumpareglia dus lieus nua ch’ins po entrar. Pon ins entrar senza agid, dovri agid u manca l’indicaziun? [Plattafurma da datas avertas Mobilitad Svizra](https://opentransportdata.swiss/de/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
 - **[Tgi maina la lingia?](https://www.bav.admin.ch/de/verzeichnis-der-transportunternehmen)** Tschertga in'interpresa da transport da tia regiun. Numna ina concessiun u ina lingia dal register. Tge dumonda davart l'entrada resta averta? Register da las interpresas da transport da l'UFT · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per cumenzar, fin a 12 onns · Tschertga il num d'in'interpresa da bus u da viafier da tes lieu.
 
@@ -181,6 +176,10 @@ Tgi vegn a savair ils motivs?
 - [Fedlex · Art. 17 BüG](https://www.fedlex.admin.ch/eli/cc/2016/404/rm#art_17)
 - [Chanzlia federala · Documentaziun 2008](https://www.bk.admin.ch/de/volksabstimmung-vom-1-juni-2008)
 
+### Per leger dapli
+
+- [Leger la sentenzia sin OpenCaseLaw](https://mcp.opencaselaw.ch/entscheid/bge_129%20I%20232)
+
 ### Perscrutaziun per il cas
 
 - **[Tge dumbra la statistica da natiralisaziun?](https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-0103030100_101/px-x-0103030100_101/px-x-0103030100_101.px/)** Tscherna en la tabella in chantun, dus onns e la natiralisaziun ordinaria. Scriva si il dumber per mintga onn. Po ina da las duas cifras dir pertge ch'ina singula dumonda è vegnida refusada? Explitga. [UST STAT-TAB](https://www.pxweb.bfs.admin.ch/pxweb/de/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
@@ -199,30 +198,33 @@ Tge resta en l'aual?
 - [UFAM · Dossier aua restanta](https://www.bafu.admin.ch/de/dossier-restwasser)
 - [Cussegl federal · Verificaziun da la votaziun dals 17 da matg 1992 (PDF)](https://swissvotes.ch/vote/377.00/erwahrung-de.pdf)
 - [Chanzlia federala · Votaziun dals 17 da matg 1992, omaduas propostas](https://www.bk.admin.ch/de/volksabstimmung-vom-17-mai-1992)
+- [Dus uals en il Goms · DTF 140 II 262, consid. 8.4.3](https://search.bger.ch/ext/eurospider/live/de/php/clir/http/index.php?highlight_docid=BGE-140-II-262&lang=de&type=show_document)
+
+### Per leger dapli
+
+- [Leger la sentenzia sin OpenCaseLaw](https://mcp.opencaselaw.ch/entscheid/bge_140%20II%20262)
 
 ### Perscrutaziun per il cas
 
-- **[Quanta aua curra oz tras Basilea?](https://www.hydrodaten.admin.ch/de/seen-und-fluesse/stationen-und-daten/2289)** Tschertga a la staziun Rheinhalle la deflussiun (tudestg: Abfluss), quai è la quantitad d'aua che curra speravi. Scriva si la cifra, l'ura e l'unitad. Convertescha quella valur en liters per secunda. Tge stuessas ti savair supplementarmain davart l'aual en noss cas? [Datas idrologicas da l'UFAM](https://www.hydrodaten.admin.ch/de/aktuelle-lage) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per cumenzar, fin a 12 onns · Tschertga a la staziun la deflussiun (Abfluss). Quanta aua curra speravi per secunda? Scriva er l'unitad. Sch'i stat m³/s, patratga ch'in meter cubic correspunda a 1000 liters.
+- **[Quanta aua resta en l’ual en temps sitgs?](https://www.bafu.admin.ch/de/bestimmung-der-abflussmenge-q347)** Tschertga cun insatgi in ual sin la carta. È la quantitad d’aua vegnida mesirada u stimada? Tge controllassas ti al lieu avant che manar dapli aua a l’ovra electrica? [Uffizi federal d’ambient](https://www.bafu.admin.ch/bafu/de/home/zustand.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
 - **[Davart tge han ins votà l'onn 1992?](https://swissvotes.ch/vote/377.00)** Tscherna dal cudeschet da votaziun (tudestg: Abstimmungsbüchlein) in argument davart l'aua restanta, quai è l'aua che resta en l'aual. Cumpareglia el cun il text da la Lescha da protecziun da las auas (Gewässerschutzgesetz) ch'è vegnì suttamess a la votaziun. Tge constataziun davart l'aua restanta pos ti propi chattar en questa lescha? [Swissvotes](https://swissvotes.ch/page/dataset) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per cumenzar, fin a 12 onns · Tschertga en il cudeschet da votaziun (Abstimmungsbüchlein) dal 1992 in argument per la lescha. Tge vuleva ella proteger?
 
-## Budget dal quartier
+## Tavla da la furnaria al circus
 
-Per tge tanschan noss daners?
+Nua pudess il circus engraziar a la pasternera?
 
 ### Funtaunas originalas
 
-- [Fedlex · Art. 50 BV](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_50)
-- [Citad da Losanna · Budget participatif 2026/27 (franzos)](https://participer.lausanne.ch/processes/budget-participatif-2026?locale=fr)
-- [Citad da Losanna · Decurs e participaziun (franzos)](https://participer.lausanne.ch/processes/budget-participatif-2026/f/681/?locale=fr)
+- [Chantun da Lucerna · Finanziaziun e sponsuradi](https://volksschulbildung.lu.ch/-/media/Volksschulbildung/Dokumente/unterricht_organisation/planen_organisieren/schulinformatik/Umsetzung/medien_informatik_umsetzungshilfe.pdf?rev=1603ca86215b4e28973689a644b21f04#page=26)
+- [Convenziun davart ils dretgs da l’uffant · art. 31, gieu e cultura](https://www.fedlex.admin.ch/eli/cc/1998/2055_2055_2055/de#art_31)
 
 ### Perscrutaziun per il cas
 
-- **[En tge sa distinguan ils quartiers?](https://www.lausanne.ch/dam/jcr%3A77dbce1e-9ba0-4c3c-aef1-ef00a5422c85/aper%C3%A7u-demographique-des-quartiers-lausannois-donnees-2022.pdf)** Cumpareglia en il portret franzos dals quartiers la repartiziun da la vegliadetgna da dus quartiers. Tge stuessas ti dumandar las persunas là, avant che ti distribueschas ils daners? [Statistica da la citad da Losanna (franzos)](https://www.lausanne.ch/officiel/statistique.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per cumenzar, fin a 12 onns · Guardai cun ina persuna creschida dus quartiers en il rapport da Losanna scrit per franzos. Nua datti dapli uffants, tenor quai che la tabella mussa? Tge dumonda faschessas vus als uffants che abitan là?
-- **[Per tge fan las vischnancas expensas?](https://www.efv.admin.ch/de/finanzstatistik-daten)** Tscherna en la statistica da finanzas (Finanzstatistik) las vischnancas ed in onn da quint. Tge expensas tutgan là tiers? En tge da quests secturs pudess er in pitschen project dal budget participativ da Losanna gidar? [Administraziun federala da finanzas](https://www.efv.admin.ch/de/finanzstatistik-daten) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per cumenzar, fin a 12 onns · La pagina è per tudestg. Tschertgai ensemen cun ina persuna creschida in'expensa da las vischnancas, per exempel per scolas u parcs. Per tge dovra ina vischnanca quests daners?
+- **[Tgi po prender part a l’art?](https://www.fedlex.admin.ch/eli/cc/1998/2055_2055_2055/de#art_31)** Legia l’alinea 2. Tge pudess quai muntar per ils plans da la scola cun ils uffants che fan part a la producziun? Tge lascha el avert davart la tavla? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Tschertga en l’Art. 31 ils pleds davart il gieu u l’art.
+- **[Co tira in placat da circus l’egliada sin sai?](https://sammlung.nationalmuseum.ch/de/maincategory)** Cumpareglia la grondezza e la posiziun da dus nums u maletgs sin in placat. Dissegna duas tavlas pussaivlas per la scola e di tge che la glieud vesess l’emprim. [Collecziun dal Museum naziunal svizzer](https://sammlung.nationalmuseum.ch/de/maincategory) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga «Zirkus» en la collecziun dal museum e tscherna in placat, sche ti chattas in.
 
 ## Qualitad da l'aua
 
@@ -237,8 +239,7 @@ Tge tradescha la prova turbla?
 
 ### Perscrutaziun per il cas
 
-- **[Nua mesira la Confederaziun la turbidad?](https://www.hydrodaten.admin.ch/de/seen-und-fluesse/messstationen-truebung)** Tscherna sin la charta ina staziun. Legia co l'UFAM (l'Uffizi federal d'ambient, per tudestg BAFU) cumpareglia valurs da turbidad cun la quantitad da particlas en suspensiun en provas d'aua. Pertge pudess i esser nizzaivel da mesirar tuttas duas chaussas? [Datas idrologicas da l'UFAM](https://www.hydrodaten.admin.ch/de/aktuelle-lage) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per cumenzar, fin a 12 onns · Tschertga ina staziun da mesiraziun sin la charta. Vi da tge flum sa chatta ella? Tge vegn mesirà là? La pagina è per tudestg. Trübung munta turbidad.
+- **[Quant turbida è l’aua da la Kleine Emme?](https://www.hydrodaten.admin.ch/de/seen-und-fluesse/stationen-und-daten/2634)** Tschertga la turbiditad e l’ura da la mesiraziun a la staziun dad Emmen. Tge sas ti ussa davart l’aua? Tge dovras ti anc per chattar ora danunder che las particlas vegnan? [Datas idrologicas da l'UFAM](https://www.hydrodaten.admin.ch/de/aktuelle-lage) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
 - **[Tge sa chatta survart il lieu da mesiraziun?](https://map.geo.admin.ch/#/map?lang=de&center=2766756,1250605&z=7)** La charta s'avra tar Diepoldsau. Suonda il Rain ensi. Nua faschessas ti ina mesiraziun da cumparegliaziun? Motivescha il lieu. [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per cumenzar, fin a 12 onns · Tschertga il Rain sin la charta. Là sa numna el Rhein. Mussa dus lieus nua che ti pudessas cumparegliar quant turbla che l'aua è.
 
@@ -257,8 +258,7 @@ Tgi legia la candidatura?
 
 - **[Tge dastga pretender la persuna pertutgada?](https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_21)** Legia ils alineas 1 e 2 da l'art. 21 LPD. Tge premissas ston esser ademplidas, per che la persuna haja quests dretgs? Guarda lura las duas situaziuns da l'experiment mental. En tge situaziun pudess la decisiun tuttina valair sco decisiun ch'il program ha prendì sulet? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per cumenzar, fin a 12 onns · Legia l'alinea 2 da l'art. 21 cun insatgi (il text è per tudestg). Tgi è la persuna pertutgada en nossa istorgia, e tge duas chaussas po ella dumandar?
-- **[Co examinescha ins ina software cun exempels?](https://github.com/JoelNiklaus/SwissLegalEvals)** Guarda in pensum da test da SwissLegalEvals. Concepescha tenor il medem model dus cas da test fictivs per tia app. Tge sbagl restass zuppà malgrà omadus tests? SwissLegalEvals (englais) · [IA en Svizra](https://github.com/rnckp/awesome-ai-switzerland)
-  - Per cumenzar, fin a 12 onns · Fixescha tia cifra da controllas sin 3. Dà il numer da sort 8 a duas candidaturas inventadas. En l'ina dumonda la persuna in'examinaziun, en l'autra betg. Spetgas ti gea u na? Testa tia app. Fa la dumonda d'examinaziun anc ina differenza cun il numer da sort 2?
+- **[Co percorsch’ins ch’in program survesa insatge?](https://github.com/JoelNiklaus/SwissLegalEvals)** SwissLegalEvals dovra dumondas da test cun respostas enconuschentas. Inventa in’annunzia per la lavur en il lavuratori da velos ch’ina persuna duess leger. Co percorschessas ti in sbagl dal program? [SwissLegalEvals (englais)](https://github.com/JoelNiklaus/SwissLegalEvals) · [IA en Svizra](https://github.com/rnckp/awesome-ai-switzerland)
 
 ## Object chattà
 
@@ -289,56 +289,55 @@ Quant laschain nus pender?
 
 - **[Tge pled limitescha la quantitad?](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_699)** Cumpareglia il criteri «usità al lieu» da l’al. 1 cun ina reserva fixa. Tge infurmaziun locala ta manca? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per cumenzar, fin a 12 onns · Legia l’emprim alinea cun insatgi. Tge pon ins rimnar en il guaud? Tge di la lescha davart la quantitad?
-- **[Tgi arriva tar la chaglia?](https://map.geo.admin.ch/)** Cumpareglia dus accesses al medem guaud. Tge tradescha la charta davart las vias, e tge n’emprendas ti betg ord quai davart la quantitad da baccas? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per cumenzar, fin a 12 onns · Tschertga sin la charta in toc guaud ed ina via che maina en el.
+- **[Nua datti in reservat da guaud?](https://map.geo.admin.ch/#/map?lang=de&topic=ech&layers=ch.bafu.waldreservate)** Tschertga sin la carta in reservat da guaud marcà cun colur. Tge regla davart il cleger stuessas ti anc sclerir al lieu avant ina visita? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
 
-## Linguas en il museum
+## Il globus da Son Gagl
 
-Tgi chapescha l’istorgia?
-
-### Funtaunas originalas
-
-- [Fedlex · Art. 4 Cst., Linguas naziunalas](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_4)
-- [Uffizi federal da cultura · Politica da linguas](https://www.bak.admin.ch/rm/linguas)
-
-### Perscrutaziun per il cas
-
-- **[Tge linguas stattan en la constituziun?](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_4)** Cumpareglia l’art. 4 e l’art. 70. Tge noziuns cumparan mo en il segund artitgel? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per cumenzar, fin a 12 onns · Tschertgai en l’art. 4 ils nums da las quatter linguas. Tgeninas enconuschas ti?
-- **[Tge nums stattan sin la charta?](https://map.geo.admin.ch/)** Cumpareglia la descripziun da Biel/Bienne cun quella d’in auter lieu. Pertge di in num da lieu sulet pauc davart las linguas da las visitadras e dals visitaders dal museum? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per cumenzar, fin a 12 onns · Tschertga Biel/Bienne sin la charta. Tge dus nums chattas ti per il lieu?
-
-## Petiziun
-
-Quant ditg tutga il microfon a tai?
+Tgi duess survegnir il globus original?
 
 ### Funtaunas originalas
 
-- [Fedlex · Art. 33 Cst., dretg da petiziun](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_33)
-- [Chanzlia federala · Petiziuns](https://www.bk.admin.ch/de/petitionen)
+- [Chantun da Turitg · Co ch’il segund globus è vegnì construì](https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2009/07/170.html)
+- [Volva il globus ed explorescha ses maletgs](https://3dglobus.ch/)
 
 ### Perscrutaziun per il cas
 
-- **[Tgi po inoltrar ina petiziun?](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_33)** Cumpareglia l’al. 1 e 2. Tge dastgan las persunas far? A tge oblighescha il text l’autoritad? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per cumenzar, fin a 12 onns · Legi ensemen l’emprima frasa. Stat là ina vegliadetgna minimala?
-- **[Tge giavischs èn vegnids inoltrads?](https://www.parlament.ch/de/suche)** Tschertga «Petition». Avra ina fatschenta concreta. Nota il giavisch e scuvra, sche la pagina mussa er il tractament tras il parlament. [Tschertga dal Parlament svizzer](https://www.parlament.ch/de/suche) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per cumenzar, fin a 12 onns · Endatescha «Petition» ensemen cun insatgi. Chattas ti in giavisch che ti chapeschas gia dal titel?
+- **[Tge è malegià sin il globus?](https://3dglobus.ch/)** Tscherna in detagl ch’ina fotografia pudess tschiffar. Descriva insatge ch’il model digital na ta po betg dir davart il lieu nua che l’original tutga. [Collecziun dal Museum naziunal svizzer](https://sammlung.nationalmuseum.ch/de/maincategory) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Volva il globus digital e tschertga ina constellaziun.
+- **[Nua eran las duas collecziuns?](https://map.geo.admin.ch/)** Chatta las duas citads. Tge pudess ina persuna en visita planisar cun ina charta, e tge cumprovas duvrassas ti anc, avant ch’ins spustass in globus vegl? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga Son Gagl e Turitg sin la charta.
 
-## Glisch da la vaidrina
+## Via da gieu la dumengia
 
-Quant ditg glischa la vaidrina?
+Tgi gudogna, sch’ina via vegn serrada per ils autos?
 
 ### Funtaunas originalas
 
-- [Fedlex · Art. 11 LPAmb, limitaziun da las emissiuns](https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/de#art_11)
-- [UFAM · Mesiras cunter la polluziun da glisch](https://www.bafu.admin.ch/de/massnahmen-gegen-lichtverschmutzung)
+- [Citad da Berna · La proposta dal parlament dals uffants](https://www.bern.ch/mediencenter/medienmitteilungen/aktuell_ptk/kinderparlament-uebergibt-dem-gemeinderat-sechs-postulate-1)
+- [Constituziun federala · Art. 33, dretg da petiziun](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_33)
 
 ### Perscrutaziun per il cas
 
-- **[Nua duai la limitaziun cumenzar?](https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/de#art_11)** Cumpareglia las premissas en l’al. 2 e 3. Tge indicaziuns mancan en il cas per giuditgar ina consequenza giuridica? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per cumenzar, fin a 12 onns · Legia l’emprim alinea cun insatgi. Nua duain las emissiuns vegnir limitadas? Nua nascha la glisch en noss cas?
-- **[Nua pudessan ils percurs da la glisch esser differents?](https://map.geo.admin.ch/)** Cumpareglia duas largezzas da via. Tge indicaziuns davart la glisch e davart las fanestras mancan sin la charta? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per cumenzar, fin a 12 onns · Tschertga sin la charta ina via da butias u ina plazza. Mussa dus edifizis che stattan in visavi l’auter.
+- **[Tge sto la suprastanza communala far cun ina petiziun?](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_33)** Cumpara il dever da la suprastanza communala da prender enconuschientscha da la petiziun cun il giavisch dals uffants ch’ella prendia ina tscherta decisiun. [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Tschertga ils pleds che din tgi che dastga trametter ina petiziun.
+- **[Nua passassan ils autos, sche la via è serrada?](https://map.geo.admin.ch/)** Dissegna co ch’ils autos pudessan ir enturn e marca in lieu nua ch’ins va sur via. Tge pudessas ti mo eruir, sche ti dumbrassas ils autos u dumandassas las persunas che van là? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga il quartier Mattenhof a Berna e suonda cun il det duas vias che s’inscuntran.
+
+## Senda inundada tar il castur
+
+Co duessan nus reparar ina senda inundada?
+
+### Funtaunas originalas
+
+- [Rangers da la Ruinaulta · Rapport e fotografia, p. 16](https://www.rheinschlucht.ch/wp-content/uploads/2024/04/Schlussbericht-Rheinschlucht-2023.pdf#page=17)
+- [Pro Natura Grischun · Il territori sper Castrisch](https://www.pronatura-gr.ch/de/isla-mulin-sut)
+
+### Perscrutaziun per il cas
+
+- **[Nua sa chatta il puz en la val?](https://map.geo.admin.ch/)** Cumpareglia ina charta ed ina fotografia aviatica da la regiun da Castrisch. Tge pudess mintgina dir ad insatgi che planisescha ina senda? Tge stuess ins anc mesirar sin il terren? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga Castrisch sin la charta e lura il Rain Anteriur en la vischinanza.
+- **[Nua èn las zonas umidas protegidas sper il flum?](https://map.geo.admin.ch/#/map?lang=de&center=2736891,1182110&z=6&layers=ch.bafu.bundesinventare-auen)** Avra la legenda e cumpareglia las surfatschas marcadas cun il curs dal flum. Tge mussa la charta davart la protecziun dal territori? Tge na di ella betg davart il lieu nua ch’in castur maglia? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga il Rain Anteriur sper Castrisch. Las surfatschas coluradas mussan las zonas alluvialas da l’inventari federal.
 
 ## Rimnada d’apparats electrics
 
@@ -353,8 +352,7 @@ Cura vegn il char da rimnada?
 
 - **[Tgi restituescha, tgi prenda enavos?](https://www.fedlex.admin.ch/eli/cc/2021/633/de#art_5)** Cumpareglia ils art. 5 e 6. Tge obligaziuns han la persuna che consegna e la butia? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per cumenzar, fin a 12 onns · Legia l’art. 5 cun insatgi. Nua pon ins consegnar in apparat vegl?
-- **[Tge via fiss difficila cun in apparat?](https://map.geo.admin.ch/)** Tscherna dus puncts da fermada pussaivels per il char. Cumpareglia las vias fin là. Tge stuess ins anc eruir sin il lieu davart l’accessibladad? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per cumenzar, fin a 12 onns · Tschertga in lieu sin la charta. Mussa ina via che ti na faschessas betg gugent cun in object grev.
+- **[Nua pon ins propi dar giu in apparat?](https://data.bs.ch/explore/assets/100021/)** Tschertga in post da rimnada sin la carta da Basilea. Controllescha tge ch’el prenda encunter avant che partir cun il toster vegl. [Portal da datas Basilea-Citad](https://data.bs.ch/explore/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
 
 ## Comic da biblioteca
 
@@ -367,26 +365,25 @@ A tgi tutga l'ultim chapitel?
 
 ### Perscrutaziun per il cas
 
-- **[Tge po ina biblioteca dumbrar?](https://statistik.admin.ch/de/themen/kultur-medien-informationsgesellschaft-sport/kultur/bibliotheken)** Tscherna in onn e nota in dumber d'emprests cun l'unitad. Tge indicaziun supplementara duvrassas ti per enconuscher il temp da spetga per in tschert comic? [Portal da datas da l'UST](https://data.bfs.admin.ch/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per cumenzar, fin a 12 onns · Tschertga en las indicaziuns davart bibliotecas in dumber d'emprests.
+- **[Tge po ina biblioteca dumbrar?](https://data.tg.ch/explore/dataset/dek-kb-3/information/)** Tschern ina biblioteca ed in onn en la tabella dal chantun Turgovia. Tschertga il dumber da las emprestaziuns. Di quella cifra er quant ditg ch’in uffant spetga sin ses cudesch preferì? [Datas avertas dal chantun Turgovia](https://data.tg.ch/explore) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
 - **[Quant lunsch è la via enavos?](https://map.geo.admin.ch/)** Tschertga «Hofwiesenstrasse 379, Zürich», l'adressa da la PBZ Oerlikon. Cumpareglia la via da la staziun cun quella d'in quartier pli lontan. Tge obstachel per ina restituziun ad ura na mussa la charta betg? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per cumenzar, fin a 12 onns · Tschertga «Zürich Oerlikon». Chatta la staziun sin la charta.
 
-## Scaffa da provisiuns
+## Lingia dal gol en dispita
 
-Tge pachet vegn davantvart?
+Duai forsch, crap e palpiri decider davart in gol?
 
 ### Funtaunas originalas
 
-- [Fedlex · Ordinaziun davart l'infurmaziun da victualias](https://www.fedlex.admin.ch/eli/cc/2017/158/de)
-- [USAV · Etichetta da victualias e dataziun](https://www.blv.admin.ch/de/lebensmitteletikette)
+- [Giuventetgna+Sport · Reglas da la categoria F, p. 18](https://tool.jugendundsport.ch/asset/68f1f876de4812fa750cf123/download?lang=de#page=6)
+- [IFAB · regla 10.1, gol valaivel (englais)](https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/)
 
 ### Perscrutaziun per il cas
 
-- **[Tge duas indicaziuns da data datti?](https://www.fedlex.admin.ch/eli/cc/2017/158/de)** Legia l'art. 13 e l'agiunta 8. Per tge gener da victualias è ina data da consum prescritta? Pertge controllescha vossa app exclusivamain provisiuns ch'èn gia vegnidas liberadas? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per cumenzar, fin a 12 onns · Guarda cun insatgi l’agiunta 8. Tge duas sorts da datas chattas ti per la durabilitad d’ina victualia?
-- **[Tge vul la politica far cunter il rument da victualias?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista)** Tschertga «Lebensmittelverschwendung». Avra in fatg e distingua la proposta dal stadi da la deliberaziun. Tge consequenza da la mesira stuess ins quantifitgar? [Tschertga dal Parlament svizzer](https://www.parlament.ch/de/suche) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per cumenzar, fin a 12 onns · Tschertga cun insatgi «Lebensmittelverschwendung» e tscherna in resultat.
+- **[Tge uffants han il dretg da giugar?](https://www.fedlex.admin.ch/eli/cc/1998/2055_2055_2055/de#art_31)** Co decidessas ti ina dispita uschia che omaduas squadras restan participadas? Tge detagls d'ina regla da ballape vegnan laschads als giugaders u als organisaturs? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Tschertga la part da l'artitgel 31 che tracta il gieu.
+- **[Co vesa ina porta ora da surengiu?](https://map.geo.admin.ch/#/map?lang=de&center=2601996,1201262&z=10&bgLayer=ch.swisstopo.swissimage)** Dissegna ina lingia da gol e marchescha nua che Ava ed Ivo stevan. Tge ves’ins da surengiu? Tge dovrassas ti per giuditgar in tschert culp? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga sin la fotografia or da l’aria dal stadion Wankdorf a Berna omaduas fins dal plaz da ballape.
 
 ## Plazs per velos en il tren
 
@@ -399,8 +396,7 @@ Tgi po prender cun sai ses velo?
 
 ### Perscrutaziun per il cas
 
-- **[Tge datas da l'urari èn publicas?](https://opentransportdata.swiss/de/)** Avra la descripziun d'ina rimnada da datas d'urari. Tge indicaziuns cuntegna ella davart fermadas u uras? Chattas ti er plazs per velos anc reservabels? [Plattafurma da datas avertas Mobilitad Svizra](https://opentransportdata.swiss/de/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per cumenzar, fin a 12 onns · Tschertga ensemen cun insatgi «Fahrplan». Chatta ina rimnada da datas davart viadis planisads.
+- **[Tge tradescha l’urari davart ils velos?](https://opentransportdata.swiss/de/cookbook/timetable-cookbook/)** En l’exempel dastga il tren IC5 transportar velos. Mussa quai gia ch’in crutsch è anc liber per tes velo? Tge controllassas ti avant il viadi? [Plattafurma da datas avertas Mobilitad Svizra](https://opentransportdata.swiss/de/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
 - **[Tge tratga fa il tren?](https://map.geo.admin.ch/)** Suonda la lingia da viafier da Thalwil en direcziun da Turitg. Tscherna ina fermada, nua ch'in viadi cun velo pudess cumenzar. Tge infurmaziun davart il tren stuessas ti tschertgar insanua auter? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per cumenzar, fin a 12 onns · Tschertga «Thalwil» e chatta la staziun al Lai da Turitg.
 
@@ -410,8 +406,12 @@ Reservar oz u spetgar sin daners?
 
 ### Funtaunas originalas
 
-- [Tribunal federal · 2C_206/2016, cons. 3.1.3](https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F07-12-2017-2C_206-2016&lang=de&type=show_document)
+- [Tribunal federal · 2C_206/2016, consid. 3.1.3](https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F07-12-2017-2C_206-2016&lang=de&type=show_document)
 - [Fedlex · art. 19 Cst., Instrucziun fundamentala](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_19)
+
+### Per leger dapli
+
+- [Leger la sentenzia sin OpenCaseLaw](https://mcp.opencaselaw.ch/entscheid/bge_144%20I%201)
 
 ### Perscrutaziun per il cas
 
@@ -433,8 +433,7 @@ Tge istorgia vegn sin la tavla?
 
 - **[Co tuna in'adressa univoca?](https://map.geo.admin.ch/)** Tschertga «Bahnhofstrasse» en duas localitads. Tge ulteriuras indicaziuns gidan a chattar senza dubi in'adressa concreta? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per cumenzar, fin a 12 onns · Tschertga «Bahnhofstrasse, Zürich». Tge lieu tutga tar il num da la via?
-- **[Danunder deriva in num da via da Basilea?](https://data.bs.ch/explore/dataset/100189/information/)** Tscherna duas endataziuns. Tge indicaziuns davart l'origin dals nums chattas ti? Per tge istorgia dovras ti ulteriuras funtaunas? [Portal da datas Basilea-Citad](https://data.bs.ch/explore/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per cumenzar, fin a 12 onns · Avra ina via en la collecziun da datas da Basilea e legia ses num a vusch auta.
+- **[Danunder vegnan ils nums da questas duas vias a Turitg?](https://data.stadt-zuerich.ch/dataset/geo_strassennamenverzeichnis)** Tschertga Käferholzstrasse ed Emilie-Kempin-Spyri-Weg en il register. Legia las explicaziuns. Tge num regorda ad in lieu e tgenin ad ina persuna? [Open Data Zürich](https://data.stadt-zuerich.ch/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
 
 ## Maisa averta
 
@@ -450,8 +449,7 @@ Nua stattan las duas sutgas libras?
 
 - **[Tge vul dir egualitad davant la lescha?](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_8)** Legia l'art. 8 al. 1 e l'art. 35 al. 2. Tgi è lià als dretgs fundamentals tar incumbensas statalas? Tge dumonda davart il salid dals giasts resta averta? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per cumenzar, fin a 12 onns · Legia cun insatgi l'emprima frasa da l'art. 8. Per tgi vala ella?
-- **[Tge di la grondezza da las chasadas?](https://statistik.admin.ch/de/themen/bevoelkerung/familien-haushalte)** Distingua la quota da las chasadas d'ina persuna da la quota da la populaziun che viva suletta. Pertge na tradescha nagina da las duas valurs, sch'insatgi vul seser al mangiar dasper ina persuna da confidenza? [Portal da datas da l'UST](https://data.bfs.admin.ch/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per cumenzar, fin a 12 onns · Tschertga la grafica davart ils tips da chasadas. Tar tge tip abitescha mo ina persuna en l'abitaziun?
+- **[Quantas persunas abitan sulettas?](https://statistik.admin.ch/de/asset/36841336)** Tschertga en la tabella las chasadas d’ina persuna. Tge intervegns ti da la cifra? Tge pos ti savair mo sche ti dumondas il giast? [Portal da datas da l'UST](https://data.bfs.admin.ch/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
 
 ## Models da lingua en il lavuratori da programmar
 

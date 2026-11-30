@@ -85,21 +85,33 @@ function learnerPrompt(task) {
   return learnerPrompts[task][readingTier(pick.age)];
 }
 
+// Earlier releases indexed notes by door number. Keep retired subjects separately when a door changes.
+const previousSubjects = {3:"versammlung", 4:"teamfoto", 9:"quartierbudget", 14:"museumssprachen",
+  15:"petition", 16:"schaufensterlicht", 19:"vorratsregal"};
+const savedBySubject = new Map(Object.entries(saved.retiredNotes || {}));
+for (const [i, record] of (Array.isArray(saved.notes) ? saved.notes : []).entries()) {
+  if (record && typeof record === "object") {
+    const subject = record.slug || previousSubjects[i] || corpus.dossiers[i]?.slug;
+    if (typeof subject === "string") savedBySubject.set(subject, record);
+  }
+}
 const notes = corpus.dossiers.map((d, i) => {
-  const s = saved.notes?.[i] || {};
+  const s = savedBySubject.get(d.slug) || {};
+  savedBySubject.delete(d.slug);
   const inRange = (n) =>
     Number.isInteger(n) &&
     n >= d.slider_min &&
     n <= d.slider_max &&
     (n - d.slider_min) % (d.step || 1) === 0;
   return {
+    slug: d.slug,
     ...restoreFamily(s),
     alternative: typeof s.alternative === "string" ? s.alternative.slice(0, 240) : "",
     // A previously opened edition did not track visits independently of work.
     visited: s.visited === true || (s.visited === undefined && (s.touched === true ||
       s.submitted === true || Boolean(s.argument || s.ownQuestion || s.program) ||
       [0, 1, 2].includes(s.role) || (typeof s.stage === "string" && s.stage !== "fall") ||
-      (previousProfile && saved.dossier === i))),
+      (previousProfile && saved.dossier === i && Object.keys(s).length > 0))),
     completed: s.visited === true && s.completed === true,
     doorStep: [0, 1, 2].includes(s.doorStep) ? s.doorStep : 0,
     doorReached: [0, 1, 2].includes(s.doorReached) ? s.doorReached : 0,
@@ -140,7 +152,7 @@ let lastDoor = Number.isInteger(saved.lastDoor) && notes[saved.lastDoor] ? saved
 const note = () => notes[pick.dossier];
 function save() {
   try {
-    sessionStorage.setItem(SESSION, JSON.stringify({ ...pick, placeChosen, lastDoor, notes, welcomeAccepted: true }));
+    sessionStorage.setItem(SESSION, JSON.stringify({ ...pick, placeChosen, lastDoor, notes, retiredNotes: Object.fromEntries(savedBySubject), welcomeAccepted: true }));
   } catch {
     /* The current page still works. */
   }
@@ -293,6 +305,9 @@ function buildResearchLibrary() {
   );
 }
 function artwork(element, index) {
+  const dossier = corpus.dossiers[index];
+  element.classList.toggle("wide-painting", Boolean(dossier.landscape_art));
+  element.dataset.painting = dossier.slug;
   const tile = index % 12;
   element.style.setProperty("--sheet", index < 12 ? "var(--advent-first)" : "var(--advent-stories)");
   element.style.setProperty("--columns", "400%");
@@ -301,16 +316,16 @@ function artwork(element, index) {
   element.style.setProperty("--y", `${Math.floor(tile / 4) * 50}%`);
 }
 const illustrationViewer = $("illustration-viewer");
-$("illustration-open").onclick = () => {
-  const index = pick.dossier, dossier = corpus.dossiers[index];
+function openIllustration(index, opener, title) {
+  const dossier = corpus.dossiers[index];
   const picture = $("illustration-square");
   picture.replaceChildren();
   picture.setAttribute("aria-label", dossier.image_alt);
   artwork(picture, index);
-  text("illustration-heading", doorTitle(dossier));
-  $("illustration-open").focus({ preventScroll: true });
+  text("illustration-heading", title);
+  opener.focus({ preventScroll: true });
   illustrationViewer.showModal();
-  if (publicEdition) {
+  if (publicEdition && !dossier.landscape_art) {
     const full = document.createElement("img");
     full.alt = "";
     full.hidden = true;
@@ -320,7 +335,8 @@ $("illustration-open").onclick = () => {
     picture.append(full);
     full.src = "/illustrations/" + encodeURIComponent(dossier.slug) + ".webp";
   }
-};
+}
+$("illustration-open").onclick = event => openIllustration(pick.dossier, event.currentTarget, doorTitle(corpus.dossiers[pick.dossier]));
 function outsideIllustration(event) {
   const box = illustrationViewer.getBoundingClientRect();
   return event.clientX < box.left || event.clientX >= box.right ||
@@ -740,7 +756,7 @@ function render() {
   text("side-b", d.parl_con);
   const startWithLaw = pick.age <= 12;
   arrangeEvidence(d, startWithLaw);
-  text("docket", startWithLaw ? uiText("Das Recht, kurz erklärt") : d.docket);
+  text("docket", startWithLaw ? uiText("Was sagt die Quelle?") : d.docket);
   text("law-text", startWithLaw ? d.law_simple : d.feynman);
   $("law-citation").hidden = !startWithLaw;
   text("law-citation", d.docket);

@@ -2,7 +2,7 @@
 
 24 Schweizer Alltagsfragen für Familien, Jugendliche und Erwachsene. Am 30. November 2026 ist Vorschau. Vom 1. bis zum 24. Dezember öffnet sich täglich um Mitternacht Schweizer Zeit eine Tür. Einmal geöffnete Türen bleiben zugänglich. Wer eine Tür bis zum Schluss besucht, kann anschliessend im Demokratielabor alle 24 Themen vertiefen.
 
-[Webausgabe auf citizenlab.ch](https://citizenlab.ch) · [Projekt und Downloads](https://github.com/jonashertner/citizenlab/releases)
+[Webausgabe auf citizenlab.ch](https://citizenlab.ch) · [Projekt und Downloads](https://github.com/jonashertner/citizenlab/releases) · [Rückmeldung an info@lerngesellschaft.ch](mailto:info@lerngesellschaft.ch)
 
 ## Im Browser oder auf dem Mac öffnen
 
@@ -32,30 +32,30 @@ Fedlex-Links öffnen die für den zitierten Erlass verfügbare Sprachfassung. Be
 
 | Tür | Thema | Eine Frage aus dem Kalender |
 | --- | --- | --- |
-| [1](https://citizenlab.ch/#tuer-1) | Pausenplatz | Wie lange darf Mia abends noch Basketball spielen? |
-| [2](https://citizenlab.ch/#tuer-2) | Stimmalter | Ab welchem Alter soll man über Fragen für die ganze Schweiz abstimmen dürfen? |
-| [3](https://citizenlab.ch/#tuer-3) | Geldstrafe | Sollen beide zur Strafe gleich viele Franken zahlen? |
-| [4](https://citizenlab.ch/#tuer-4) | Protest | Wie lange darf die Gruppe auf dem Markt ihre Schilder zeigen? |
-| [5](https://citizenlab.ch/#tuer-5) | Teamfoto | Wer soll unser Teamfoto sehen dürfen? |
-| [6](https://citizenlab.ch/#tuer-6) | Haltestelle | Welche Bushaltestelle soll zuerst einen Einstieg ohne Stufe bekommen? |
-| [7](https://citizenlab.ch/#tuer-7) | Ferienjob | Wie lange soll Noas Arbeitstag im Obstladen dauern? |
-| [8](https://citizenlab.ch/#tuer-8) | Einbürgerung | Was darf das Dorf über eine abgelehnte Einbürgerung erfahren? |
-| [9](https://citizenlab.ch/#tuer-9) | Restwasser | Wie viel Wasser soll für die Fische im Bach bleiben? |
-| [10](https://citizenlab.ch/#tuer-10) | Quartierbudget | Wie viel bekommt der Schattenplatz, wie viel die Werkstatt? |
-| [11](https://citizenlab.ch/#tuer-11) | Wasserqualität | Wann soll die Gemeinde sagen, was sie über den braunen Bach weiss? |
-| [12](https://citizenlab.ch/#tuer-12) | Lehrstellenfilter | Wie viele Bewerbungen soll ein Mensch vor der Absage noch einmal lesen? |
-| [13](https://citizenlab.ch/#tuer-13) | Fundsache | Wie viel verrätst du über die gefundenen Schlüssel? |
-| [14](https://citizenlab.ch/#tuer-14) | Waldbeeren | Wie viele Beeren lassen wir am Strauch? |
-| [15](https://citizenlab.ch/#tuer-15) | Museumssprachen | Mehr Dinge erklären oder mehr Sprachen anbieten? |
-| [16](https://citizenlab.ch/#tuer-16) | Petition | Wie teilen wir die Redezeit vor dem Gemeinderat? |
-| [17](https://citizenlab.ch/#tuer-17) | Schaufensterlicht | Wie lange soll das Schaufenster nach Ladenschluss leuchten? |
-| [18](https://citizenlab.ch/#tuer-18) | Elektrosammlung | Wann soll der Wagen die alten Geräte abholen? |
-| [19](https://citizenlab.ch/#tuer-19) | Bibliothekscomic | Darf Mila den Comic noch zu Ende lesen? |
-| [20](https://citizenlab.ch/#tuer-20) | Vorratsregal | Welche Packung Reis würdest du zuerst anbieten? |
-| [21](https://citizenlab.ch/#tuer-21) | Veloplätze im Zug | Wie viele Velohaken soll man vor der Zugfahrt buchen können? |
-| [22](https://citizenlab.ch/#tuer-22) | Klassenausflug | Jetzt das Ortsmuseum buchen oder noch auf das Busgeld warten? |
-| [23](https://citizenlab.ch/#tuer-23) | Strassenschild | An wen oder was soll der Name der neuen Gasse erinnern? |
-| [24](https://citizenlab.ch/#tuer-24) | Offener Tisch | Welche Plätze bietest du den beiden Gästen beim Suppenessen an? |
+| [1](https://citizenlab.ch/s/de/1/) | Pausenplatz | Wie lange darf Mia abends noch Basketball spielen? |
+| [2](https://citizenlab.ch/s/de/2/) | Stimmalter | Soll Nina schon vor ihrem 18. Geburtstag mitstimmen dürfen? |
+| [3](https://citizenlab.ch/s/de/3/) | Geldstrafe | Sollen Jo und Toni die gleiche Geldstrafe zahlen? |
+| [4](https://citizenlab.ch/s/de/4/) | Streit um die Schneckenzeichnung | Soll die Schülerzeitung Frau Meier als Schnecke zeigen? |
+| [5](https://citizenlab.ch/s/de/5/) | Kamera beim Veloständer | Soll eine Kamera unseren Veloständer filmen? |
+| [6](https://citizenlab.ch/s/de/6/) | Haltestelle | Wo soll man zuerst ohne Stufe in den Bus kommen? |
+| [7](https://citizenlab.ch/s/de/7/) | Ferienjob | Soll Noa heute noch eine Kiste Äpfel sortieren? |
+| [8](https://citizenlab.ch/s/de/8/) | Einbürgerung | Elia möchte Schweizer werden. Was darf das Dorf erfahren? |
+| [9](https://citizenlab.ch/s/de/9/) | Restwasser | Wie viel Wasser soll für die Fische im Bach bleiben? |
+| [10](https://citizenlab.ch/s/de/10/) | Bäckereischild im Zirkus | Soll der Name der Bäckerei über unserer Zirkusbühne stehen? |
+| [11](https://citizenlab.ch/s/de/11/) | Wasserqualität | Soll die Gemeinde heute vom braunen Bach berichten oder die nächste Messung abwarten? |
+| [12](https://citizenlab.ch/s/de/12/) | Lehrstellenfilter | Wie viele der zehn Briefe soll die Velowerkstatt noch einmal lesen? |
+| [13](https://citizenlab.ch/s/de/13/) | Fundsache | Was schreibst du über die Schlüssel auf den Fundzettel? |
+| [14](https://citizenlab.ch/s/de/14/) | Waldbeeren | Wie viele Beeren lassen wir am Strauch? |
+| [15](https://citizenlab.ch/s/de/15/) | Der St. Galler Globus | Wo soll der alte Globus stehen? |
+| [16](https://citizenlab.ch/s/de/16/) | Spielstrasse am Sonntag | Soll unsere Strasse am Sonntag zum Spielen da sein? |
+| [17](https://citizenlab.ch/s/de/17/) | Überfluteter Biberweg | Der Biberteich reicht bis auf den Wanderweg. Wo gehen wir jetzt durch? |
+| [18](https://citizenlab.ch/s/de/18/) | Elektrosammlung | Soll der Sammelwagen schon für zwei Geräte losfahren? |
+| [19](https://citizenlab.ch/s/de/19/) | Bibliothekscomic | Wann soll Mila den Comic für Noa zurückbringen? |
+| [20](https://citizenlab.ch/s/de/20/) | Strittige Torlinie | Soll Schere, Stein, Papier entscheiden, ob das Tor zählt? |
+| [21](https://citizenlab.ch/s/de/21/) | Veloplätze im Zug | Wie viele der sechs Veloplätze soll man vor der Zugfahrt buchen können? |
+| [22](https://citizenlab.ch/s/de/22/) | Klassenausflug | Wie lange soll die Klasse auf das Busgeld für den Besuch bei der Weberin warten? |
+| [23](https://citizenlab.ch/s/de/23/) | Strassenschild | Soll die neue Gasse an die Wiese oder an die Hebamme erinnern? |
+| [24](https://citizenlab.ch/s/de/24/) | Offener Tisch | Bietest du den beiden Gästen Plätze nebeneinander oder an zwei Tischen an? |
 
 Ein geteilter Türlink öffnet die verfügbare Kurzgeschichte. Liegt ihr Datum noch in der Zukunft, zeigt der Kalender die gewünschte Tür. Über **Zum Kalender** kommst du zur Übersicht zurück. Geteilte Links enthalten nur die Sprache und gegebenenfalls die Türnummer. Angefangene Antworten im Demokratielabor bleiben im selben Tab erhalten.
 
@@ -130,6 +130,9 @@ Alte mmap-Abbilder lassen sich aus den Quelldaten mit `make all` neu bauen. Der 
 ## Öffentlicher Betrieb und Lizenzen
 
 GitHub Pages veröffentlicht den Kalender auf citizenlab.ch. Der Cloudflare Worker liefert den Stand der Freigabe über `GET /api/calendar/status`. Unter `GET /api/calendar/cases/N?lang=de` erscheint die Kurzgeschichte der Tür N ab ihrem Datum nach Schweizer Zeit. Unter `GET /api/lab/cases/N?lang=de` sind die 24 vertiefenden Unterrichtsfälle als öffentliche Daten abrufbar. Der Kalender zeigt den Zugang zum Labor nach dem ersten abgeschlossenen Kurzbesuch.
+
+Der Befehl `python3 tools/bundle.py hosted` baut auch die Vorschaubilder für geteilte Links. Dafür braucht Python die Bildbibliothek Pillow mit WebP- und FreeType-Unterstützung (unter Ubuntu `python3-pil`). Jede Sprache erhält ein Kalenderbild und 24 Türbilder im Format JPEG (1200 × 630 Pixel) unter `build/site/cards/`.
+
 
 Für den gesponserten Sprachzugang verwendet der Cloudflare Worker das Secret `SPONSOR_OPENAI_API_KEY`. Ohne dieses Secret bleibt der Zugang geschlossen. Die Durable-Object-Klasse `SponsoredVoiceLedger` reserviert vor jeder Verarbeitung den konservativ berechneten Höchstpreis des Gesprächszugs. Auch nach einer ungewissen Anbieterantwort bleibt die Reservierung im Tageszähler. Die Obergrenze betrifft die vom Sponsorzugang ausgelösten OpenAI-Aufrufe. Preise, Modelle und Eingabegrenzen sind gemeinsam in `cloud/sponsor.mjs` dokumentiert. Die zweite Route für eigene Schlüssel stellt eine kurzlebige Berechtigung für ein Live-Gespräch aus.
 

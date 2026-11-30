@@ -25,6 +25,8 @@ def attach_audiences(book, language):
         case.update(AUDIENCES[language][case['slug']])
         painting = ILLUSTRATIONS[case['slug']]
         case['image_alt'] = painting[language]
+        if painting.get('landscape'):
+            case['landscape_art'] = True
         case['caption'] = painting['caption'][language]
         if not all(case.get(k) for k in ('read_aloud', 'adult_angle', 'early_choices')):
             raise ValueError(f"Incomplete age adaptations for {language}/{case['slug']}")

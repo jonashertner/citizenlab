@@ -115,9 +115,9 @@ def exercise(browser, origin, width, height, case, scratch, screenshots):
         painting = 'advent-portrait' if width / height <= 0.8 else 'advent-village'
         expect(page.locator('#calendar-doors a')).to_have_count(24)
         page.wait_for_function("""performance.getEntriesByType('resource').filter(e =>
-            e.name.includes('/assets/advent-first.') || e.name.includes('/assets/advent-stories.')).length === 2""")
+            e.name.includes('/assets/board-first.') || e.name.includes('/assets/board-stories.')).length === 2""")
         initial = resource_names(page)
-        assert initial == {painting,'dm-sans','hedvig-letters-serif','advent-first','advent-stories'}, initial
+        assert initial == {painting,'dm-sans','hedvig-letters-serif','board-first','board-stories','calendar'}, initial
         assert all(status == 200 for status in asset_responses.values()), asset_responses
         if screenshots:
             page.screenshot(path=screenshots / f'{width}-calendar.png')

@@ -118,7 +118,7 @@
           "label": "Fedlex · Art. 11 LPAmb"
         },
         {
-          "label": "OpenCaseLaw · Testo integrale"
+          "label": "Leggi la sentenza su OpenCaseLaw"
         },
         {
           "label": "Open Legal Commentary · Commento IA all’art. 36 Cost."
@@ -411,7 +411,7 @@
           "label": "Tribunale federale · DTF 134 IV 60, consid. 5.3 e 6.1"
         },
         {
-          "label": "OpenCaseLaw · Testo integrale"
+          "label": "Leggi la sentenza su OpenCaseLaw"
         },
         {
           "label": "Open Legal Commentary · Commento IA all’art. 34 CP"
@@ -506,297 +506,283 @@
       "look_closer": "Immagina due borsellini, uno con 20 franchi e l’altro con 80. Se ciascuna persona paga 5 franchi, chi dà la parte più grande dei propri soldi?"
     },
     {
-      "short": "Protesta",
-      "category": "Spazio pubblico",
-      "title": "A chi va la piazza?",
-      "caption": "Una manifestazione sulla piazza del mercato",
-      "image_alt": "Alcuni giovani portano striscioni chiari davanti alle bancarelle di un mercato.",
-      "slider_label": "Per quante ore al massimo lasceresti manifestare il gruppo in questa piazza del mercato?",
-      "unit": " ore",
-      "stories": [
-        "Alcuni ragazzi vogliono mostrare i loro cartelli nella piazza del mercato. Chiedono una strada più sicura per andare a scuola. Quella mattina c’è anche chi vende la verdura in piazza. Per quanto tempo lasceresti manifestare i ragazzi?",
-        "Alcuni giovani vogliono manifestare per un percorso più sicuro da casa a scuola. Hanno scelto la piazza del mercato. Quella mattina anche chi vende la verdura ha bisogno di spazio per le bancarelle e i clienti. Quanto tempo concederesti alla manifestazione?",
-        "Alcuni giovani vogliono manifestare pacificamente per un percorso più sicuro da casa a scuola. È giorno di mercato. Chi vende teme che i clienti non riescano più a raggiungere le bancarelle. Quanto tempo al massimo concederesti alla manifestazione su questa piazza?",
-        "Il Comune deve decidere per quanto tempo una manifestazione pacifica potrà occupare la piazza il giorno del mercato. Il gruppo vuole farsi vedere e sentire. Chi vende al mercato ha bisogno di passaggi liberi per i clienti. Quale durata proporresti? A quali condizioni permetteresti di usare la piazza?"
+      "short": "Il dilemma della lumaca",
+      "category": "Libertà di stampa e correttezza",
+      "title": "Il giornalino deve pubblicare la lumaca con il viso della signora Meier?",
+      "display_title": [
+        "Il giornalino deve pubblicare la",
+        "lumaca con il viso della signora Meier?"
       ],
+      "caption": "Il dilemma della lumaca",
+      "image_alt": "Un bambino disegna una lumaca con un viso umano e gli occhiali accanto a un’altalena. Un altro guarda fuori dalla finestra un’altalena circondata da un nastro bianco e rosso.",
+      "slider_label": "Che cosa dovrebbe pubblicare domani il giornalino della scuola?",
+      "options": [
+        "Pubblicare il viso così com’è",
+        "Tenere il viso e aggiungere la risposta della direttrice",
+        "Disegnare la lumaca senza viso"
+      ],
+      "read_aloud": "L’altalena della scuola è rotta. Mira disegna una lumaca lenta con la faccia della signora Meier, che dirige la scuola. Mira vuole mostrare quanto a lungo i bambini hanno aspettato. La gente penserà che la signora Meier si sia dimenticata dell’altalena? Mira dovrebbe tenere quella faccia?",
+      "stories": [
+        "L’altalena della scuola è rotta da tre settimane. Mira disegna una lumaca che striscia verso l’altalena, con il viso della signora Meier, la direttrice. Luan ride. Poi Luan ha paura che la gente dia la colpa alla signora Meier. Domani il giornalino va in stampa. Che cosa dovrebbe disegnare Mira?",
+        "Da tre settimane l’altalena sta dietro un nastro rosso e bianco. Per il giornalino della scuola Mira disegna una lumaca che avanza piano piano verso l’altalena. La lumaca ha il viso della signora Meier, la direttrice. La signora Meier vuole che qualcuno le chieda perché l’altalena è rotta. Domani il giornalino va in stampa. Il viso deve restare?",
+        "Il disegno che Mira ha fatto per il giornalino della scuola mostra una lumaca con il viso della direttrice, la signora Meier, che striscia verso un’altalena rotta da tre settimane. Luan, che aiuta a preparare il giornalino, ha riso, ma avverte che i lettori daranno la colpa alla signora Meier. La signora Meier spiega che il pezzo di ricambio è stato ordinato il primo giorno. Mira pensa comunque che tre settimane siano troppe. Che cosa dovrebbe pubblicare il giornalino?",
+        "Il disegno di Mira mostra la direttrice, la signora Meier, come una lumaca che striscia verso un’altalena chiusa con il nastro da tre settimane. Mira dice che l’immagine fa capire bene l’attesa. Luan, che fa parte della redazione, teme che i lettori lo prendano come un’affermazione: che sia stata la signora Meier a causare il ritardo. La signora Meier ha ordinato subito il pezzo di ricambio, ma non l’aveva detto agli allievi. Il disegno è una critica corretta o dà la colpa in modo fuorviante?"
+      ],
+      "adult_angle": "Se una didascalia riferisce che il pezzo è stato ordinato il primo giorno, la lumaca fa ancora pensare a una colpa personale? E quali indizi da parte dei lettori lo mostrerebbero?",
       "roles": [
         {
-          "name": "Con il cartellone",
-          "body": "Alla periferia della città ci sarebbe tanto posto per i tuoi cartelli. Però in pochi passerebbero abbastanza vicino da poterli leggere.",
-          "question": "Dove e quando puoi davvero raggiungere il tuo pubblico?"
+          "body": "Con il mio disegno si capisce subito che aspettiamo da tanto tempo.",
+          "question": "Tu sei Mira: che cosa vuoi che i lettori capiscano dalla lumaca? Sarebbe ancora vero se sapessero che il pezzo è stato ordinato il primo giorno?"
         },
         {
-          "name": "Alla bancarella",
-          "body": "Hai scaricato la verdura di buon mattino. Una manifestazione porta gente sulla piazza e può rendere più difficile l’accesso alla tua bancarella.",
-          "question": "Dove bisognerebbe lasciare libero un passaggio perché i clienti possano raggiungere la tua bancarella durante la manifestazione?"
+          "name": "La signora Meier",
+          "body": "Prima chiedetemi perché l’altalena è ancora rotta.",
+          "question": "Tu sei la signora Meier: che cosa vorresti che il giornalino raccontasse sull’altalena prima di pubblicare il tuo viso?"
         },
         {
-          "name": "Con il passeggino",
-          "body": "Vuoi comprare la verdura e guardare i cartelli sulla strada per la scuola. Con il passeggino passi a fatica da un varco stretto.",
-          "question": "Dove ti serve un passaggio libero per poter fare tutte e due le cose?"
+          "name": "Luan, che lavora al giornalino",
+          "body": "La lumaca mi ha fatto ridere. Però, a vedere il disegno, sembra che sia colpa della signora Meier.",
+          "question": "Tu sei Luan: come faresti a mantenere la battuta, evitando che i lettori diano la colpa alla signora Meier per qualcosa che non possono verificare?"
         }
       ],
       "prompts": [
-        "Con la tua regola, dove potrebbe il gruppo raggiungere il suo pubblico?",
-        "Che cosa dovrebbe restare accessibile agli altri durante la manifestazione?",
-        "Se la manifestazione resta in piazza, come disporresti le bancarelle e i passaggi perché entrambi i gruppi possano restare?"
+        "Perché una lumaca con il viso della signora Meier potrebbe far pensare ai lettori che sia stata lei a causare il ritardo?",
+        "Quali prove sul pezzo di ricambio dovrebbe controllare il giornalino prima di pubblicare il disegno della lumaca?",
+        "Se il giornalino aggiunge la risposta della signora Meier, quale argomento potrebbe ancora usare Mira per dire che tre settimane sono un’attesa troppo lunga?"
       ],
-      "norm_primary": "Art. 22 Cost.",
-      "norm_second": "Art. 36 Cost.",
-      "docket": "DTF 132 I 256, consid. 3",
-      "feynman": "Per una manifestazione su suolo pubblico le autorità devono ponderare gli interessi in gioco. Conta se il messaggio può raggiungere il suo pubblico. Devono anche esaminare condizioni e possibili alternative.",
-      "public_title": "Chi altro usa la piazza?",
-      "public_text": "Disegnate la piazza. Tracciate il percorso di una persona in sedia a rotelle, quello di chi vende al mercato e quello di chi manifesta. Dove si incrociano? Come potrebbero mettersi d’accordo?",
-      "parl_title": "Visibilità o passaggi liberi?",
-      "parl_pro": "In piazza anche chi passa per caso può sentire le ragioni del gruppo, pur non essendo disposto ad andare a un incontro su quel tema.",
-      "parl_con": "Chi ha bisogno della piazza per lavorare o per passare deve poterla raggiungere anche durante la manifestazione.",
+      "keywords": [
+        "lumac|caricatur|vignett|esager",
+        "colp|responsabil|reputazion|ricambi"
+      ],
+      "law_type": "Etica del giornalismo e diritti dei minori",
+      "norm_primary": "Consiglio svizzero della stampa · Guida pratica, domanda 38 (in tedesco)",
+      "norm_second": "Convenzione sui diritti del fanciullo · Art. 13, esprimersi anche attraverso l’arte",
+      "docket": "Etica del giornalismo e diritti dei minori",
+      "erwaegung": "La guida del Consiglio svizzero della stampa, alla domanda 38, distingue il messaggio di una vignetta dalla sua esagerazione. I lettori devono riconoscere la satira, e il messaggio sui fatti non deve essere palesemente falso. L’articolo 13 della Convenzione sui diritti del fanciullo protegge l’espressione attraverso l’arte e ammette alcune restrizioni previste dalla legge per proteggere gli altri.",
+      "feynman": "La guida del Consiglio svizzero della stampa, alla domanda 38, distingue il messaggio di una vignetta dalla sua esagerazione. I lettori devono riconoscere la satira, e il messaggio sui fatti non deve essere palesemente falso. L’articolo 13 della Convenzione sui diritti del fanciullo protegge l’espressione attraverso l’arte e ammette alcune restrizioni previste dalla legge per proteggere gli altri.",
+      "law_simple": "I bambini hanno il diritto di condividere le loro idee, anche attraverso l’arte. La legge può limitare questo diritto, per esempio per rispettare il buon nome delle altre persone. Questo non decide che cosa succede nella storia di Mira.",
+      "public_label": "Da esaminare insieme",
+      "public_title": "Due lettori, un disegno",
+      "public_text": "A coppie: uno di voi guarda il disegno della lumaca come Mira, l’altro come la signora Meier. Ognuno scrive su un foglietto adesivo che cosa gli dice l’immagine. Poi confrontate i foglietti e decidete se ogni frase è un’opinione o un fatto suggerito dall’immagine.",
+      "politics_label": "Nel documento",
+      "politics": {
+        "title": "Che cosa dice la domanda 38 sull’esagerazione?",
+        "body": "Nella domanda 38, trova il paragrafo intitolato «Hinweise». Che cosa può esagerare la vignetta? Che cosa devono comunque poter capire i lettori del suo messaggio?",
+        "source": {
+          "label": "Consiglio svizzero della stampa · Guida pratica, domanda 38 (in tedesco)"
+        }
+      },
+      "parl_title": "Due lettori, un disegno",
+      "parl_pro": "Disegnare la signora Meier come una lumaca è un modo facile da riconoscere per criticare un’attesa vera di tre settimane.",
+      "parl_con": "Senza i fatti, i lettori potrebbero pensare che la signora Meier non si sia occupata dell’altalena rotta, ma non è andata così.",
+      "lit": {
+        "author": "Consiglio svizzero della stampa",
+        "work": "Guida pratica, domanda 38 (in tedesco)",
+        "question": "Sotto «Hinweise» nella domanda 38, che cosa dice il Consiglio svizzero della stampa sul messaggio fattuale dietro una vignetta?"
+      },
       "sources": [
         {
-          "label": "Tribunale federale · DTF 132 I 256, consid. 3"
+          "label": "Consiglio svizzero della stampa · Guida pratica, domanda 38 (in tedesco)"
         },
         {
-          "label": "Consiglio federale · Risposta 20.3948, n. 1"
-        },
-        {
-          "label": "Fedlex · art. 22 Cost."
-        },
-        {
-          "label": "Fedlex · art. 36 Cost."
-        },
-        {
-          "label": "OpenCaseLaw · Testo integrale"
-        },
-        {
-          "label": "Open Legal Commentary · Commento IA all’art. 22 Cost."
+          "label": "Convenzione sui diritti del fanciullo · Art. 13, esprimersi anche attraverso l’arte"
         }
       ],
-      "lit": {
-        "question": "Quale responsabilità ha chi si oppone pubblicamente a un’ingiustizia?"
-      },
-      "erwaegung": "Per una manifestazione su suolo pubblico le autorità devono ponderare gli interessi in gioco. Conta se il messaggio può raggiungere il suo pubblico. Devono anche esaminare condizioni e possibili alternative.",
-      "politics": {
-        "title": "Chi decide sulla piazza?",
-        "body": "Nel 2020 il Consiglio federale ha spiegato al Consiglio nazionale che sono i Cantoni e i Comuni a disciplinare l’uso delle piazze pubbliche. Nel farlo devono rispettare i diritti fondamentali.",
-        "source": {
-          "label": "Consiglio federale · Risposta 20.3948, cifra 1"
-        }
-      },
-      "keywords": [
-        "strad|percors|passagg|bancarell|traffic|access",
-        "ascolt|sent|visib|vist|pubblic|opinion"
-      ],
-      "politics_label": "In Parlamento",
-      "law_type": "Giurisprudenza",
-      "public_label": "Domanda alla classe",
       "workshop": {
-        "question": "La manifestazione rispetta la durata consentita?",
-        "context": "Chiedere due ore significa chiedere 120 minuti sulla piazza. Confrontali con il tempo che proponi. Se scegli zero ore, il gruppo non ha tempo a disposizione su questa piazza. L’app non conosce i passaggi tra le bancarelle.",
+        "question": "Il giornalino rivisto sarà pronto per la stampa?",
+        "context": "In questo gioco di pianificazione, per chiedere alla direttrice e ricevere la sua risposta serve il tempo che inserisci tu. Poi, per aggiungere una didascalia servono cinque minuti; per rifare il disegno ne servono dodici. L’app controlla la scadenza.",
         "fields": [
           {
-            "label": "Durata in ore"
+            "label": "Minuti fino alla scadenza per la stampa"
+          },
+          {
+            "label": "Minuti per avere la risposta"
           }
         ],
         "seeds": [
           {
-            "label": "Fino al limite"
+            "label": "Chiedere e aggiungere una didascalia"
           },
           {
-            "label": "Solo sotto il limite"
+            "label": "Chiedere e rifare il disegno"
           }
         ],
+        "step_labels": {
+          "bildtext": "Minuti per risposta e didascalia",
+          "zeichnung": "Minuti per risposta e nuovo disegno"
+        },
         "trials": [
           {
-            "name": "Esattamente il limite scelto"
+            "name": "C’è tempo per tutte e due le versioni"
           },
           {
-            "name": "Un’ora in più"
+            "name": "C’è tempo solo per una piccola modifica"
           },
           {
-            "name": "Un’altra durata richiesta"
+            "name": "La risposta richiede più tempo"
           }
         ],
-        "reflection": "Che cosa dice il tuo codice se la manifestazione dura esattamente quanto consentito? Quale conseguenza avrebbe per il gruppo un limite di zero ore?",
-        "step_labels": {
-          "beantragt": "Tempo richiesto sulla piazza (minuti)",
-          "zeitfenster": "Tempo che proponi per la manifestazione (minuti)"
-        }
+        "reflection": "Cambia la scadenza di un minuto. Anche se i tempi tornano, che cosa resta da decidere alla redazione?"
       },
       "thought": {
-        "shared": "Un gruppo vuole manifestare sabato nella piazza del mercato. Quel giorno in piazza c’è anche il mercato.",
-        "a": "Le bancarelle possono spostarsi nella piazza accanto. Ci vanno altrettante persone a fare la spesa.",
-        "b": "La piazza accanto è chiusa per lavori. Le bancarelle non possono trasferirsi lì.",
-        "question": "Quanto tempo daresti al gruppo nella piazza del mercato? Che cosa cambierebbe per chi lavora al mercato?"
+        "shared": "Il giornalino pubblica il disegno di Mira: la lumaca con il viso della signora Meier accanto all’altalena chiusa con il nastro.",
+        "a": "A: Sotto l’immagine non c’è scritto niente.",
+        "b": "B: Sotto l’immagine c’è scritto che il pezzo di ricambio è stato ordinato il giorno in cui l’altalena si è rotta.",
+        "question": "Cambiano solo le parole. Che cosa cambia per chi legge il giornalino?"
       },
       "research": [
         {
-          "label": "Quali regole valgono sulle piazze di Basilea?",
-          "task": "Leggi nell’ordinanza la definizione di «Veranstaltung» («evento»). Come tratta gli eventi politici? Quale domanda dovresti poi porre al Comune?",
-          "first_step": "Con qualcuno che legge il tedesco, cerca la frase che definisce «Veranstaltung» (evento). Leggete insieme questa definizione. Che cosa dice delle manifestazioni politiche?"
+          "label": "Esprimersi con le immagini",
+          "first_step": "Trova l’arte nel paragrafo 1.",
+          "task": "Confronta i modi di esprimersi del paragrafo 1 con i motivi elencati nel paragrafo 2 per limitare questo diritto."
         },
         {
-          "label": "Si può manifestare in Piazza federale durante una sessione?",
-          "task": "Leggi l’atto parlamentare del 2014 e la risposta. Chi voleva autorizzare le manifestazioni? Chi si preoccupava del funzionamento del Parlamento? Cerca un atto parlamentare successivo sulla stessa piazza.",
-          "first_step": "Guardate insieme il titolo dell’atto parlamentare del 2014. Di quale piazza si tratta? Chi vuole utilizzarla?"
+          "label": "Che libertà hanno i media?",
+          "first_step": "Trova nell’art. 17 la parola che indica la censura.",
+          "task": "Leggi i paragrafi 1 e 2. Che cosa proteggono? Quale domanda sull’esattezza del disegno lasciano aperta?"
         }
       ],
-      "law_simple": "Si ha il diritto di manifestare pacificamente. La Costituzione non stabilisce un numero di ore che vale per ogni manifestazione. Il Comune deve valutare dove il gruppo possa farsi sentire e chi altro abbia bisogno della piazza. Può per esempio proporre un altro orario o chiedere di lasciare libero un passaggio.",
-      "display_title": [
-        "A chi va",
-        "la piazza?"
-      ],
-      "argument_fact": "I giovani che manifestano e chi vende al mercato vogliono usare la stessa piazza la stessa mattina.",
-      "look_closer": "Immagina un banco di frutta a un’estremità della piazza e un gruppo con i cartelli all’altra. Dove lasceresti un passaggio per chi spinge un passeggino?"
+      "argument_fact": "L’altalena è rotta da tre settimane, e la lumaca nel disegno di Mira ha il viso della signora Meier.",
+      "look_closer": "Nel dipinto, che cosa c’è intorno all’altalena fuori dalla finestra?"
     },
     {
-      "short": "Foto di squadra",
-      "category": "Personalità",
-      "title": "Chi può vedere la foto di squadra?",
-      "caption": "La foto della squadra dopo il torneo",
-      "image_alt": "Una squadra in maglia blu posa per una foto con un pallone da calcio.",
-      "slider_label": "Se tutte le persone nella foto sono d’accordo, a chi vorresti mostrarla?",
+      "short": "Telecamera per le bici",
+      "category": "Sfera privata e sicurezza",
+      "title": "La scuola dovrebbe mettere una telecamera vicino alle bici?",
+      "display_title": [
+        "La scuola dovrebbe mettere una",
+        "telecamera vicino alle bici?"
+      ],
+      "caption": "Telecamera per le bici",
+      "image_alt": "Nel blocco di pietra tra le bici ci sono due incavi vuoti per le ruote. Un bambino tiene un casco, un altro spinge la sua bici.",
+      "slider_label": "Una bici è stata rubata anche con una rastrelliera di metallo. Che cosa dovrebbe provare adesso la scuola?",
       "options": [
-        "Solo la squadra",
-        "Squadra e famiglie",
-        "Soci della società sportiva",
-        "Sito web pubblico"
+        "Migliorare il modo di chiudere le bici",
+        "Chiedere se una telecamera potrebbe riprendere soltanto le rastrelliere",
+        "Migliorare il sistema di chiusura e valutare una telecamera puntata solo sulle rastrelliere"
       ],
+      "read_aloud": "A scuola la bici di Juri è sparita. La signora Beck può far montare delle rastrelliere di metallo, così i bambini possono legarci la bici con il lucchetto. Una telecamera potrebbe mostrare chi prende una bici. Però filmerebbe anche Sana ogni volta che parcheggia. Quale idea proveresti?",
       "stories": [
-        "Dopo il torneo c’è una foto della squadra. Una persona chiede chi potrà vederla. A chi vorresti mostrarla? Prima di condividerla, chiedi a ogni persona nella foto se è d’accordo.",
-        "Dopo il torneo la società sportiva scatta una foto alla squadra. Alcuni vorrebbero mostrarla ai nonni. Una giocatrice vuole sapere dove comparirà il suo viso. A chi proporresti di mostrare la foto, se le persone nella foto sono d’accordo?",
-        "Le giocatrici hanno accettato di posare per una foto ricordo. Ora la società vorrebbe metterla sulla copertina del suo rapporto annuale. Chi potrebbe vederla? Per quale uso chiederesti il loro consenso?",
-        "Una società sportiva privata sta valutando come usare una foto di squadra. Potrebbe tenerla nella chat della squadra, mostrarla alle famiglie, inserirla nel rapporto annuale distribuito ai soci o pubblicarla sul sito. Le giocatrici avevano accettato solo di posare per una foto ricordo. Quale uso proporresti alle giocatrici? Di quali informazioni avrebbero bisogno per decidere?"
+        "Alla scuola di Juri sono sparite due bici, così la signora Beck ha messo degli archetti di metallo. Qualche settimana dopo qualcuno ha forzato un lucchetto e ha preso un’altra bici. Juri vuole una telecamera. Sana passa di lì ogni giorno e non vuole essere filmata. Tu che cosa proporresti?",
+        "Alla scuola di Juri sparivano spesso delle bici, così la signora Beck ha montato degli archetti di metallo. Quattro settimane dopo qualcuno ha tagliato un lucchetto e un’altra bici è sparita. Juri vuole una telecamera per prendere il ladro. Sana passa di lì due volte al giorno e chiede chi guarderebbe le registrazioni. La tua classe deve mandare una sola proposta.",
+        "Dopo che erano sparite due bici, la custode, la signora Beck, ha montato degli archetti di metallo. Un mese dopo un ladro ha forzato un lucchetto e ha preso un’altra bici. Juri, la cui bici era tra le prime sparite, vuole delle registrazioni che mostrino chi è stato. Sana passa di lì due volte al giorno e vuole poter dire la sua su chi guarda le registrazioni e per quanto tempo. La tua proposta deve rispondere a tutti e due.",
+        "Erano già sparite due bici quando la custode, la signora Beck, ha montato degli archetti di metallo. Quattro settimane dopo qualcuno ha forzato un lucchetto e ha preso una terza bici. Juri vuole una telecamera che permetta di riconoscere il ladro. Sana, che passa di lì due volte al giorno, fa notare che filmerebbe anche persone innocenti e chiede chi potrebbe guardare le registrazioni. Una telecamera forse non scoraggerebbe i ladri, ma la tua classe deve comunque fare una proposta."
       ],
+      "adult_angle": "Quali prove ti convincerebbero che una telecamera ridurrebbe i furti meglio di archetti più robusti, e come potrebbe Sana metterle in dubbio?",
       "roles": [
         {
-          "name": "Nella foto di squadra",
-          "body": "Hai giocato il torneo con la squadra. Vorresti tenere la foto per ricordo. Non vuoi però che tutti possano vedere il tuo viso su Internet.",
-          "question": "Che cosa chiederesti alla società sportiva prima di dirle dove può mostrare la foto?"
+          "body": "La mia bici è sparita. Vorrei sapere chi l’ha presa.",
+          "question": "Che altro potrebbe aiutarti se la telecamera non riprende il furto?"
         },
         {
-          "name": "Per il giornalino della società sportiva",
-          "body": "Scrivi del torneo per il giornalino della società sportiva. Lea è nella foto di squadra. Ti dice: «Non voglio che la mia foto esca sul giornalino».",
-          "question": "Che cosa potresti raccontare o mostrare alle famiglie sul torneo senza usare una foto di Lea?"
+          "body": "Passo di qui due volte al giorno. Vorrei poter scegliere chi mi vede quando passo.",
+          "question": "Se ci parcheggi la bici, chi dovrebbe poter guardare le immagini?"
         },
         {
-          "name": "Dietro la macchina fotografica",
-          "body": "Fai le foto del torneo. Alcuni vogliono una foto per la famiglia, altri solo per la squadra.",
-          "question": "Cosa chiedi ai bambini prima di fare una foto per le famiglie?"
+          "name": "La signora Beck, la custode",
+          "body": "Potrei cominciare con gli archetti. Se una bici è legata a un archetto, nessuno può portarsela via semplicemente sollevandola.",
+          "question": "Sei la signora Beck. Qualcuno ha forzato un lucchetto legato a uno dei tuoi archetti: che cosa potresti cambiare negli archetti, e basterebbe?"
         }
       ],
       "prompts": [
-        "Quale possibilità resta a un bambino che non vuole essere riconoscibile in questa cerchia?",
-        "Che cosa cambia per la squadra se qualcuno inoltra la foto fuori dalla cerchia prevista?",
-        "Una persona aveva detto sì. Più tardi chiede di togliere la foto. Che cosa può fare la squadra per rimuoverla dai posti in cui è stata condivisa?"
+        "Perché un lucchetto forzato su un archetto di metallo potrebbe farti cambiare idea su una telecamera al posteggio delle bici?",
+        "Quali prove mostrerebbero se una telecamera al posteggio delle bici ha davvero portato a meno furti?",
+        "Qual è l’argomento più forte contro la tua proposta per il posteggio delle bici, e come risponderesti?"
       ],
       "keywords": [
-        "mostr|pubblic|societ|orgogli",
-        "privat|famigli|squadr|chat"
+        "telecamer|film|registr|ripres",
+        "lucchett|archett|caten|posteggi"
       ],
-      "law_type": "Diritto vigente",
-      "norm_primary": "Art. 28 CC",
-      "norm_second": "Art. 19c CC",
-      "docket": "Art. 28 cpv. 2 CC",
-      "feynman": "Pubblicare una foto può ledere i diritti della personalità di chi è ritratto. Il suo consenso può quindi essere decisivo. La persona sa valutare da sola le conseguenze della pubblicazione? A quale uso della foto ha acconsentito? Occorre esaminare entrambe le domande.",
-      "erwaegung": "Pubblicare una foto può ledere i diritti della personalità di chi è ritratto. Il suo consenso può quindi essere decisivo. La persona sa valutare da sola le conseguenze della pubblicazione? A quale uso della foto ha acconsentito? Occorre esaminare entrambe le domande.",
-      "public_label": "Domanda alla squadra",
-      "public_title": "Che cosa vuol dire qui dare il consenso?",
-      "public_text": "Spiegate a una nuova giocatrice a chi è destinata la foto e che cosa può fare se preferisce non comparire nella foto.",
-      "politics_label": "Prassi della società",
+      "law_type": "Prassi scolastica e protezione dei dati",
+      "norm_primary": "Scuola cantonale di Reussbühl · Videosorveglianza (in tedesco)",
+      "norm_second": "Città di Zurigo · Esame del progetto di telecamera al posteggio per bici (in tedesco)",
+      "docket": "Prassi scolastica e protezione dei dati",
+      "erwaegung": "Dopo ripetuti furti e danneggiamenti, la scuola di Reussbühl ha installato delle telecamere. Conserva le registrazioni per tre settimane. Tre collaboratori designati possono consultarle dopo una segnalazione di furto o di danneggiamento. L’ufficio per la protezione dei dati di Zurigo è giunto a una conclusione diversa per il posteggio delle bici nella galleria cittadina, in base alle regole proprie della città.",
+      "feynman": "Dopo ripetuti furti e danneggiamenti, la scuola di Reussbühl ha installato delle telecamere. Conserva le registrazioni per tre settimane. Tre collaboratori designati possono consultarle dopo una segnalazione di furto o di danneggiamento. L’ufficio per la protezione dei dati di Zurigo è giunto a una conclusione diversa per il posteggio delle bici nella galleria cittadina, in base alle regole proprie della città.",
+      "law_simple": "La scuola di Reussbühl conserva le registrazioni delle telecamere per tre settimane. Solo alcune persone del personale possono guardarle, dopo che qualcuno ha segnalato un furto o un danno. Un’altra scuola deve valutare la propria situazione.",
+      "public_label": "Da esaminare insieme",
+      "public_title": "Due punti di vista, un disegno",
+      "public_text": "Lavora in coppia. Insieme disegnate su un solo foglio il posteggio delle bici e il sentiero lì accanto. Uno di voi segna in rosso quello che Juri vorrebbe far vedere a una telecamera; l’altro segna in blu quello che Sana vorrebbe lasciare fuori. Poi confrontate i colori e mettetevi d’accordo su dove potrebbe finire l’inquadratura di una telecamera.",
+      "politics_label": "Nel documento",
       "politics": {
-        "title": "Quando qualcuno ritira il consenso alla foto",
-        "body": "L’Incaricato federale della protezione dei dati spiega che i soci di una società possono revocare il consenso. Se manca un’altra giustificazione, la società deve togliere la foto dal suo sito web.",
+        "title": "Quali limiti fissa Reussbühl?",
+        "body": "Sulla pagina della scuola di Reussbühl, cerca per quanto tempo si conservano le registrazioni, chi può guardarle e quando. È quello che una vera scuola dice di fare; la tua proposta per la scuola inventata è una scelta separata, da fare in classe.",
         "source": {
-          "label": "IFPDT · Protezione dei dati nelle associazioni"
+          "label": "Scuola cantonale di Reussbühl · Videosorveglianza (in tedesco)"
         }
       },
-      "parl_pro": "Una foto ricordo comune può essere importante per le famiglie che vivono lontano.",
-      "parl_con": "Una foto pubblica può raggiungere anche persone che la squadra non conosce.",
+      "parl_title": "Due punti di vista, un disegno",
+      "parl_pro": "Punti più robusti a cui legare le bici le proteggono senza filmare persone che non hanno fatto niente di male.",
+      "parl_con": "Una telecamera con limiti precisi potrebbe aiutare a riconoscere un ladro, visto che un lucchetto legato a un archetto non è bastato.",
       "lit": {
-        "question": "Perché fa differenza se una foto compare nel giornalino della società o sul sito web aperto a tutti?",
-        "author": "IFPDT",
-        "work": "Protezione dei dati nelle associazioni"
+        "author": "Scuola cantonale di Reussbühl",
+        "work": "Videosorveglianza (in tedesco)",
+        "question": "Secondo la pagina della scuola di Reussbühl, per quanto tempo si conservano le registrazioni?"
       },
       "sources": [
         {
-          "label": "Fedlex · Art. 28 CC"
+          "label": "Scuola cantonale di Reussbühl · Videosorveglianza (in tedesco)"
         },
         {
-          "label": "Fedlex · Art. 19c CC"
-        },
-        {
-          "label": "IFPDT · Protezione dei dati nelle associazioni"
-        },
-        {
-          "label": "IFPDT · Come trattare le fotografie"
+          "label": "Città di Zurigo · Esame del progetto di telecamera al posteggio per bici (in tedesco)"
         }
       ],
       "workshop": {
-        "question": "Con questa regola e questo numero di consensi, l’app dice sì per il gruppo che hai scelto?",
-        "context": "Su sei persone, cinque hanno detto sì per il pubblico e l’uso scelti. Manca quindi un consenso. Che cosa rispondono le due regole? Anche se l’app risponde sì, il club non ottiene per questo il diritto di pubblicare la foto.",
+        "question": "Ogni bici si può legare a un archetto di metallo?",
+        "context": "Prova una disposizione prima di chiedere una telecamera. In questo modello ogni archetto serve a due bici, una per lato. Confronta il caso con spazio libero su tutti e due i lati con quello in cui un muro chiude un lato dell’ultimo archetto.",
         "fields": [
           {
-            "label": "Persone che hanno detto sì per questo gruppo (zusagen)"
+            "label": "Numero di archetti"
           },
           {
-            "label": "Persone nella foto (personen)"
+            "label": "Numero di bici"
           }
         ],
         "seeds": [
           {
-            "label": "Tutti sono d’accordo"
+            "label": "Entrambi i lati liberi"
           },
           {
-            "label": "Basta la maggioranza"
+            "label": "Muro accanto all’ultimo archetto"
           }
         ],
+        "step_labels": {
+          "frei": "Posti con entrambi i lati liberi",
+          "wand": "Posti con il muro"
+        },
         "trials": [
           {
-            "name": "Tutte e sei dicono sì"
+            "name": "Quattro bici e due archetti"
           },
           {
-            "name": "Una persona dice no"
+            "name": "Spazio in più"
           },
           {
-            "name": "Tre su sei dicono sì"
+            "name": "Troppo pochi archetti"
           }
         ],
-        "reflection": "Cinque persone su sei hanno detto di sì. Che cosa risponde la regola della maggioranza? Se tu fossi la persona che ha detto di no, che cosa succederebbe alla tua immagine?",
-        "input_check": {
-          "message": "Ci sono più consensi che persone. Controlla i due numeri."
-        },
-        "step_labels": {
-          "ohnezusage": "Persone che non hanno detto sì a questo uso della foto"
-        }
+        "reflection": "Un posto per ogni bici risponderebbe alla domanda di Juri sulla bici sparita? Che cos’altro potrebbe scoprire la scuola?"
       },
       "thought": {
-        "shared": "L’allenatrice vorrebbe mettere la foto di squadra sul sito della società sportiva. Per ora la foto si vede solo nella chat privata della squadra.",
-        "a": "Tutte le persone nella foto hanno detto di sì anche al sito.",
-        "b": "Una persona ha detto di sì solo alla chat della squadra.",
-        "question": "Che cosa consiglieresti all’allenatrice nei due casi?"
+        "shared": "Dal posteggio della scuola sono state rubate tre bici, e la scuola pensa a una telecamera.",
+        "a": "Nel caso A, la telecamera vede solo il posteggio delle bici, non il sentiero accanto.",
+        "b": "Nel caso B, la telecamera vede anche il sentiero affollato dove passa molta gente.",
+        "question": "In tutti e due i casi è stato rubato lo stesso numero di bici. Quello che vede la telecamera cambia la tua risposta?"
       },
       "research": [
         {
-          "label": "Chi può decidere da solo su una foto?",
-          "task": "Leggi che cosa intende la legge per capacità di discernimento. Che cosa dovrebbe sapere una giocatrice sulla cerchia di persone che vedrà la sua foto prima di decidere?",
-          "first_step": "Leggi l’art. 16 CC insieme a qualcuno. Che cosa dovrebbe sapere un bambino sulla foto per dire da solo sì o no?"
+          "label": "Che cosa dice la Costituzione sulla sfera privata?",
+          "first_step": "Leggi la prima frase dell’art. 13. Quale parte della vita di tutti i giorni protegge?",
+          "task": "Confronta la protezione della vita privata e la protezione dall’impiego abusivo dei dati personali. Quale domanda faresti alla scuola prima che si cominci a filmare?"
         },
         {
-          "label": "Che cosa rende riconoscibile una persona?",
-          "task": "Cerca una sentenza sul diritto alla propria immagine. Confronta lo scopo della pubblicazione con la foto della vostra squadra.",
-          "first_step": "Cercate «Recht am eigenen Bild» (diritto alla propria immagine). Chi voleva mostrare una foto e chi si vedeva nella foto?"
+          "label": "Che cos’altro potrebbe vedere una telecamera?",
+          "first_step": "Trova una scuola sulla carta. Traccia un percorso che le passa davanti.",
+          "task": "Disegna su una tua pianta un posteggio per bici e un sentiero pubblico lì vicino. Che cosa riprenderebbe una telecamera al posteggio che non ha niente a che fare con un furto?"
         }
       ],
-      "law_simple": "La società sportiva spiega ai bambini chi vedrà la foto. Un bambino può dire di sì alla chat di squadra e di no al sito. Se capisce le conseguenze, la sua decisione conta. Secondo l’Incaricato federale della protezione dei dati, prima di pubblicare la foto la società deve ottenere anche il consenso dei genitori o di chi rappresenta legalmente il bambino.",
-      "edge_questions": [
-        "Che cosa cambia per la squadra se qualcuno inoltra la foto fuori dalla cerchia prevista?",
-        "Quale possibilità resta a un bambino che non vuole essere riconoscibile in questa cerchia?"
-      ],
-      "display_title": [
-        "Chi può vedere",
-        "la foto di squadra?"
-      ],
-      "argument_fact": "Si può dire sì alla foto nella chat della squadra e no alla pubblicazione su un sito che tutti possono vedere.",
-      "look_closer": "Immagina una foto di squadra sul telefono di una giocatrice. Chi altro potrebbe vederla se la giocatrice la inoltrasse a un’altra chat di gruppo?"
+      "argument_fact": "Una telecamera al posteggio delle bici filmerebbe tutti quelli che parcheggiano lì, non solo un ladro.",
+      "look_closer": "Quanti posti vuoti per le ruote vedi tra le bici parcheggiate?"
     },
     {
       "short": "Fermata del bus",
@@ -875,6 +861,12 @@
         },
         {
           "label": "Consiglio federale · Rapporto sul postulato Reynard"
+        },
+        {
+          "label": "Fermata del bus a Wil (AG) · 1C_472/2023, consid. 4.2.3"
+        },
+        {
+          "label": "Leggi la sentenza su OpenCaseLaw"
         }
       ],
       "workshop": {
@@ -921,9 +913,9 @@
       },
       "research": [
         {
-          "label": "Quali informazioni aiutano a salire?",
-          "task": "Guarda le caratteristiche sull’accessibilità. Quali due informazioni ti servono per un viaggio in sedia a rotelle? Quale informazione può mancare per le fermate del bus?",
-          "first_step": "Pensa a una fermata che conosci. Quale indicazione della guida ti aiuterebbe a capire se una persona in sedia a rotelle può salire sul bus a quella fermata?"
+          "label": "Si può salire senza aiuto in entrambi i punti di fermata?",
+          "task": "Cerca la tua fermata nei dati. Confronta due punti di salita. Si può salire senza aiuto, serve assistenza oppure manca l’informazione?",
+          "first_step": "Cerca la tua fermata nei dati. Confronta due punti di salita. Si può salire senza aiuto, serve assistenza oppure manca l’informazione?"
         },
         {
           "label": "Chi gestisce la linea?",
@@ -1159,6 +1151,9 @@
         },
         {
           "label": "Cancelleria federale · Materiale 2008"
+        },
+        {
+          "label": "Leggi la sentenza su OpenCaseLaw"
         }
       ],
       "workshop": {
@@ -1306,6 +1301,12 @@
         },
         {
           "label": "Cancelleria federale · Votazione del 17 maggio 1992, entrambi gli oggetti"
+        },
+        {
+          "label": "Due torrenti nella valle di Goms · DTF 140 II 262, consid. 8.4.3"
+        },
+        {
+          "label": "Leggi la sentenza su OpenCaseLaw"
         }
       ],
       "workshop": {
@@ -1355,9 +1356,9 @@
       },
       "research": [
         {
-          "label": "Quanta acqua passa oggi per Basilea?",
-          "task": "Alla stazione Rheinhalle leggi la portata («Abfluss» in tedesco), con l’ora e l’unità di misura. Convertila in litri al secondo. Che cosa dovresti sapere in più sul ruscello del caso?",
-          "first_step": "Alla stazione cerca la portata («Abfluss», se la pagina è in tedesco). Quanta acqua passa ogni secondo? Scrivi anche l’unità di misura."
+          "label": "Quanta acqua resta nel ruscello nei periodi secchi?",
+          "task": "Cerca un ruscello sulla carta insieme a qualcuno. La quantità d’acqua è stata misurata o stimata? Cosa controlleresti sul posto prima di mandare più acqua alla centrale?",
+          "first_step": "Cerca un ruscello sulla carta insieme a qualcuno. La quantità d’acqua è stata misurata o stimata? Cosa controlleresti sul posto prima di mandare più acqua alla centrale?"
         },
         {
           "label": "Su che cosa si è votato nel 1992?",
@@ -1374,136 +1375,143 @@
       "look_closer": "Immagina due punti del ruscello dopo una presa che devia parte dell’acqua. In uno l’acqua è profonda, nell’altro è bassa fra i sassi. Dove guarderesti per capire se i pesci riescono ancora a passare?"
     },
     {
-      "short": "Budget di quartiere",
-      "category": "Politica comunale",
-      "title": "Per che cosa bastano i nostri soldi?",
-      "caption": "Due proposte su una pianta del quartiere",
-      "image_alt": "Alcuni bambini si passano dischetti di legno accanto a un plastico con case, alberi e un ruscello.",
-      "slider_label": "Quanti soldi dai al posto all’ombra? Il resto dei 20 000 franchi va al laboratorio.",
-      "stories": [
-        "Il quartiere ha venti gettoni da dividere tra due progetti. Ogni gettone vale mille franchi. Un gruppo vuole un posto all’ombra per ritrovarsi. L’altro vuole aprire un laboratorio dove riparare gli oggetti. Quanti gettoni dai al posto all’ombra? Gli altri vanno al laboratorio.",
-        "Il quartiere può distribuire 20 000 franchi. Una proposta crea un punto d’incontro all’ombra. L’altra apre un laboratorio per fare riparazioni insieme. Quale importo dai al punto d’incontro?",
-        "Il quartiere dispone di 20 000 franchi per due progetti. Un gruppo vorrebbe creare un luogo d’incontro sotto gli alberi, l’altro un laboratorio di riparazione. Quale somma assegneresti al luogo d’incontro? Con il denaro rimasto, che cosa potrebbe offrire davvero il laboratorio?",
-        "In un modello di budget di quartiere, un punto d’incontro ombreggiato e un locale per le riparazioni si contendono 20 000 franchi. Decidi la ripartizione. Quali costi minimi e quali futuri costi di gestione dovresti conoscere prima della realizzazione?"
+      "short": "Cartello della panetteria al circo",
+      "category": "Sponsorizzazioni a scuola",
+      "title": "Dove potrebbe il circo ringraziare la panettiera?",
+      "display_title": [
+        "Dove potrebbe il circo",
+        "ringraziare la panettiera?"
       ],
+      "caption": "Cartello della panetteria al circo",
+      "image_alt": "Una donna mostra un’insegna con un pane dipinto davanti al cielo stellato del palco. Due bambini la guardano, uno ha il pennello in mano.",
+      "slider_label": "Come dovrebbe organizzare la classe lo spettacolo del circo? E quale cartello dovrebbe avere la panettiera, se ne deve avere uno?",
+      "options": [
+        "Palestra senza sponsor",
+        "Tendone con grande cartello sopra il palco",
+        "Proporre il tendone con un piccolo cartello all’ingresso"
+      ],
+      "read_aloud": "Il circo della scuola si fa in una piccola palestra. Ari può invitare la mamma o un fratello. La panettiera pagherebbe un tendone più grande, ma vuole un cartello sopra le stelle dipinte da Kim. I bambini dovrebbero chiedere un piccolo cartello vicino alla porta, o usare la palestra?",
+      "stories": [
+        "Per il circo in palestra ogni bambino può invitare una sola persona. La panettiera pagherebbe un tendone, così ci starebbero tutte le famiglie. Vorrebbe il cartello della sua panetteria sopra il palco, proprio dove Kim ha dipinto le stelle. Così potrebbero venire sia la mamma sia il fratello di Ari. Tu che cosa sceglieresti?",
+        "La classe di Ari fa le prove per un circo. In palestra ogni bambino può invitare una sola persona, quindi Ari deve scegliere tra la mamma e il fratello. Sotto un tendone ci sarebbe posto per tutti, e la panettiera si offre di pagarlo. La sua condizione: un grande cartello della panetteria sopra il palco, sopra il cielo dipinto da Kim. È uno scambio giusto?",
+        "La panettiera si offre di pagare un tendone per il circo della scuola: così potrebbero venire tutte le famiglie, invece di una sola persona per bambino. In cambio chiede un grande cartello con il nome della sua panetteria sopra il palco, proprio dove Kim ha aiutato a dipingere un cielo stellato. Ari vuole il tendone. La classe potrebbe proporre un altro posto per ringraziarla? E lei accetterebbe?",
+        "Una panettiera è disposta a pagare un tendone per il circo, così ci sarebbe posto per le famiglie di tutti gli allievi e non solo per un ospite a testa come in palestra. In cambio vuole il nome della sua panetteria a grandi lettere sopra il palco, sopra lo sfondo che Kim ha dipinto per giorni. La famiglia di Ari avrebbe più posti. Il nome di uno sponsor è un ringraziamento, una pubblicità o una via di mezzo?"
+      ],
+      "adult_angle": "Se la classe accettasse un piccolo cartello all’entrata con solo il nome della panetteria, quali indizi mostrerebbero che il pubblico lo legge come un ringraziamento e non come pubblicità? E che cosa risponderebbe chi è critico?",
       "roles": [
         {
-          "name": "Sulla panchina rovente",
-          "body": "D’estate, dopo la scuola, ti ritrovi in piazza con gli amici. C’è poca ombra. Per sedervi al bar dovreste comprare qualcosa.",
-          "question": "Che cosa cambierebbe per voi se il quartiere pagasse per creare un posto all’ombra?"
+          "body": "Sotto il tendone potrebbero venire a vedermi sia mia mamma sia mio fratello.",
+          "question": "Sei Ari: perché per te è così importante che possano guardarti sia la mamma sia tuo fratello? Un piccolo cartello all’entrata ti darebbe comunque questa possibilità?"
         },
         {
-          "name": "Al banco da lavoro",
-          "body": "Nel quartiere aiuti a rimettere in funzione apparecchi guasti. Per un laboratorio aperto vi servono attrezzi e un locale a un prezzo accessibile.",
-          "question": "Con i soldi che restano per il laboratorio, quali riparazioni potreste offrire nel quartiere?"
+          "name": "La panettiera",
+          "body": "Affittare un tendone costa. Vorrei che la gente sapesse chi ha pagato.",
+          "question": "Sei la panettiera: perché vuoi che la gente sappia chi ha pagato? Varrebbe comunque la pena pagare per un piccolo cartello all’entrata?"
         },
         {
-          "name": "Alla cassa del quartiere",
-          "body": "Fai gli acquisti per tutti e due i gruppi. Non sai ancora quanto costano il tendone per fare ombra e gli attrezzi.",
-          "question": "Quali prezzi vuoi scoprire prima di promettere soldi ai due gruppi?"
+          "body": "Da giorni dipingiamo un cielo stellato per il palco. Adesso il cartello andrebbe proprio lì.",
+          "question": "Sei Kim: che cosa si perderebbe se il cartello coprisse il cielo dipinto? Ci sarebbe un cartello sopra il palco che per te andrebbe bene?"
         }
       ],
       "prompts": [
-        "Quale gruppo riesce davvero a realizzare la sua proposta con la tua ripartizione?",
-        "Come possono dire la loro le persone che non vengono a nessuna assemblea di quartiere?",
-        "Su quali costi chiederesti informazioni prima della decisione definitiva?"
+        "Perché per il pubblico un grande cartello della panetteria sopra il palco del circo potrebbe fare un effetto diverso da un piccolo cartello all’entrata?",
+        "Quali indizi potrebbe raccogliere la classe per capire se il cartello ringrazia la panettiera o fa pubblicità al suo pane?",
+        "Se la classe resta in palestra con un solo ospite per bambino, chi ci perde? E che cosa risponderebbe chi vuole il tendone?"
       ],
       "keywords": [
-        "ugual|metà|divid|equ|giust",
-        "maggioranz|molt|vot"
+        "cartell|pubblicit|logo|sponsor",
+        "tendon|palestr|ospit|invit|famigl"
       ],
-      "law_type": "Diritto comunale",
-      "norm_primary": "Art. 50 Cost.",
-      "norm_second": "Regole comunali di partecipazione",
-      "docket": "Art. 50 cpv. 1 Cost.",
-      "feynman": "Quanto un quartiere possa decidere da solo dipende dal diritto cantonale e dalle regole comunali. A Losanna la Città verifica la fattibilità prima che la popolazione residente voti sui progetti rimasti. I 20 000 franchi fanno parte del gioco di simulazione.",
-      "erwaegung": "Quanto un quartiere possa decidere da solo dipende dal diritto cantonale e dalle regole comunali. A Losanna la Città verifica la fattibilità prima che la popolazione residente voti sui progetti rimasti. I 20 000 franchi fanno parte del gioco di simulazione.",
-      "public_label": "Partecipazione a Losanna",
-      "public_title": "Chi può partecipare alla decisione?",
-      "public_text": "Per il bilancio partecipativo 2026/27 di Losanna, tutti gli abitanti della città possono votare sui progetti, a qualsiasi età e qualunque sia la loro nazionalità.",
-      "politics_label": "Prassi comunale",
+      "law_type": "Guida cantonale",
+      "norm_primary": "Cantone di Lucerna · Finanziamento e sponsorizzazioni (in tedesco)",
+      "norm_second": "Convenzione sui diritti del fanciullo · art. 31, gioco e cultura",
+      "docket": "Guida cantonale",
+      "erwaegung": "La guida per le scuole di Lucerna porta come esempi progetti ed eventi sportivi. Uno sponsor si aspetta qualcosa in cambio. Un donatore può ricevere un ringraziamento neutro, anche con un logo. La guida dice che le scuole devono evitare di diventare dipendenti e che la pubblicità diretta non è ammessa. Non stabilisce dove il circo inventato debba mettere il suo cartello.",
+      "feynman": "La guida per le scuole di Lucerna porta come esempi progetti ed eventi sportivi. Uno sponsor si aspetta qualcosa in cambio. Un donatore può ricevere un ringraziamento neutro, anche con un logo. La guida dice che le scuole devono evitare di diventare dipendenti e che la pubblicità diretta non è ammessa. Non stabilisce dove il circo inventato debba mettere il suo cartello.",
+      "law_simple": "La guida di Lucerna dice che una scuola può ringraziare un donatore nominandolo. Dice anche che la scuola non può fare pubblicità diretta a prodotti. Che cosa potrebbe cambiare se la panettiera chiedesse ai bambini di vendere il suo pane?",
+      "public_label": "Da esaminare insieme",
+      "public_title": "Due cartelli, due punti di vista",
+      "public_text": "Lavora in coppia: una persona parla come Kim, l’altra come la panettiera. Tenete un cartello di carta della panetteria prima sopra un palco disegnato, poi accanto a un’entrata disegnata. Ognuno dice che cosa guadagna o perde in ciascun posto.",
+      "politics_label": "Nel documento",
       "politics": {
-        "title": "Dalla proposta alla votazione",
-        "body": "A Losanna la Città verifica la fattibilità tecnica e giuridica delle idee presentate. Solo i progetti selezionati vanno in votazione.",
+        "title": "Che cosa distingue la guida di Lucerna?",
+        "body": "Trova «Finanzierung und Sponsoring» a pagina 26. Confronta una donazione con una sponsorizzazione. Quale esempio ti aiuta a decidere se il nome sopra il palco sembra un ringraziamento o una pubblicità?",
         "source": {
-          "label": "Città di Losanna · Svolgimento e partecipazione (in francese)"
+          "label": "Cantone di Lucerna · Finanziamento e sponsorizzazioni (in tedesco)"
         }
       },
-      "parl_pro": "Due contributi più piccoli possono coinvolgere più persone nella progettazione del quartiere.",
-      "parl_con": "Una ripartizione può far sì che nessuna delle due proposte riceva abbastanza soldi.",
+      "parl_title": "Due cartelli, due punti di vista",
+      "parl_pro": "Un cartello sopra il palco mostra a tutti, in modo giusto, chi ha reso possibile un pubblico più numeroso.",
+      "parl_con": "Il palco appartiene allo spettacolo dei bambini: il ringraziamento può stare all’entrata, senza coprire il loro lavoro.",
       "lit": {
-        "question": "Chi decide, e in quale fase, se un’idea diventa un progetto?",
-        "author": "Città di Losanna"
+        "author": "Cantone di Lucerna",
+        "work": "Finanziamento e sponsorizzazioni (in tedesco)",
+        "question": "A pagina 26, che cosa può mostrare una scuola quando ringrazia un donatore in modo neutro?"
       },
       "sources": [
         {
-          "label": "Fedlex · Art. 50 Cost."
+          "label": "Cantone di Lucerna · Finanziamento e sponsorizzazioni (in tedesco)"
         },
         {
-          "label": "Città di Losanna · Budget participatif 2026/27 (in francese)"
+          "label": "Convenzione sui diritti del fanciullo · art. 31, gioco e cultura"
         }
       ],
       "workshop": {
-        "question": "La ripartizione rientra nel budget di quartiere?",
-        "context": "Nelle caselle, 1 vale 1 000 franchi. Prova 12 per il punto d’incontro e 8 per il laboratorio. In totale sono 20 000 franchi. La somma è giusta. Anche la ripartizione corrisponde alla tua scelta?",
+        "question": "Gli ospiti ci stanno nei posti disponibili?",
+        "context": "Prova a fare un piano dei posti per uno spettacolo inventato. Ogni artista vuole invitare due ospiti. I posti che inserisci sono solo per gli ospiti. Confronta un invito per un ospite a testa con un invito per due ospiti a testa.",
         "fields": [
           {
-            "label": "Migliaia di franchi per il punto d’incontro"
+            "label": "Numero di artisti"
           },
           {
-            "label": "Migliaia di franchi per il laboratorio"
+            "label": "Posti per gli ospiti"
           }
         ],
         "seeds": [
           {
-            "label": "Verificare ripartizione e somma"
+            "label": "Un ospite a testa"
           },
           {
-            "label": "Verificare solo la somma"
+            "label": "Due ospiti a testa"
           }
         ],
+        "step_labels": {
+          "einzeln": "Posti con un invito a testa",
+          "doppelt": "Posti con due inviti a testa"
+        },
         "trials": [
           {
-            "name": "La tua ripartizione"
+            "name": "Posto per due ospiti a testa"
           },
           {
-            "name": "Il laboratorio ha bisogno di più"
+            "name": "Posto per uno, non per due"
           },
           {
-            "name": "Parte diversa, stesso budget totale"
+            "name": "Meno posti che artisti"
           }
         ],
-        "reflection": "Trova due numeri che insieme fanno 20 ma danno al posto all’ombra una parte diversa da quella che hai scelto. Quale regola si accorge della differenza?",
-        "step_labels": {
-          "verteilt": "Franchi assegnati in tutto ai due progetti",
-          "offen": "Franchi ancora disponibili (numero negativo se il budget è superato)"
-        }
+        "reflection": "Un piano dei posti può dire a Kim dove va il cartello? Proponi una cosa di cui parlare prima di mettervi d’accordo."
       },
       "thought": {
-        "shared": "Il quartiere vota su come dividere 20 000 franchi tra due progetti. Il conteggio dei voti dà lo stesso risultato nei due casi.",
-        "a": "Anche le persone che abitano nella casa per anziani hanno potuto votare.",
-        "b": "Per un errore, le persone che abitano nella casa per anziani non hanno ricevuto la scheda di voto.",
-        "question": "Il risultato dovrebbe valere in entrambi i casi? Che cosa diresti alle persone della casa per anziani?"
+        "shared": "La panettiera paga il tendone e riceve un piccolo cartello all’entrata.",
+        "a": "A: Il cartello mostra solo il nome della panetteria.",
+        "b": "B: Il cartello mostra il nome della panetteria e dice: Venite a comprare il nostro pane!",
+        "question": "Aggiungere un invito a comprare il pane cambierebbe quello che la scuola dovrebbe fare con il cartello? Perché?"
       },
       "research": [
         {
-          "label": "In che cosa si distinguono i quartieri?",
-          "task": "Nel ritratto dei quartieri in francese confronta la distribuzione per età di due quartieri. Che cosa dovresti chiedere alle persone che ci abitano prima di distribuire i soldi?",
-          "first_step": "Con una persona adulta, scegli due quartieri nel rapporto di Losanna, scritto in francese. Confronta il numero o la percentuale di bambini, secondo quello che mostra la tabella. Che cosa vorresti chiedere ai bambini di quei quartieri?"
+          "label": "Chi può prendere parte all’arte?",
+          "first_step": "Trova le parole sul gioco o sull’arte nell’art. 31.",
+          "task": "Leggi il capoverso 2. Che cosa potrebbe cambiare per i piani della scuola riguardo a chi si esibisce? Che cosa lascia aperto sul cartello?"
         },
         {
-          "label": "Per che cosa spendono soldi i Comuni?",
-          "task": "Nella statistica finanziaria scegli i Comuni («Gemeinden») e un anno contabile («Rechnungsjahr»). Quali spese vi rientrano? Quali di queste sono davvero tra le scelte possibili nel budget di quartiere di Losanna?",
-          "first_step": "Cercate insieme una spesa dei Comuni. Per che cosa serve questo denaro a un Comune?"
+          "label": "Come attira lo sguardo un manifesto del circo?",
+          "first_step": "Cerca «Zirkus» nella collezione del museo e, se ne trovi uno, scegli un manifesto.",
+          "task": "Confronta la grandezza e la posizione di due nomi o immagini su un manifesto. Disegna due possibili cartelli per la scuola e di’ che cosa noterebbe per prima cosa la gente."
         }
       ],
-      "law_simple": "Ogni Comune deve seguire le regole del suo Cantone. A Losanna la Città verifica prima quali progetti si possono realizzare. Poi gli abitanti votano. I 20 000 franchi da dividere nel gioco sono una somma inventata.",
-      "display_title": [
-        "Per che cosa bastano",
-        "i nostri soldi?"
-      ],
-      "argument_fact": "I due progetti si dividono 20 000 franchi. Se uno ne riceve 15 000, per l’altro ne restano 5 000.",
-      "look_closer": "Immagina due persone del quartiere. Una cerca un posto all’ombra in una giornata calda, l’altra ha la bici rotta. Che cosa chiederesti a entrambe prima di dividere i soldi?"
+      "argument_fact": "In palestra c’è posto per un ospite per bambino, ma sotto un tendone ci starebbero tutte le famiglie.",
+      "look_closer": "Nel dipinto, quale parte dello sfondo con il cielo stellato copre il cartello della donna?"
     },
     {
       "short": "Qualità dell’acqua",
@@ -1631,9 +1639,9 @@
       },
       "research": [
         {
-          "label": "Dove misura la torbidità la Confederazione?",
-          "task": "Scegli una stazione sulla carta. Nella pagina in tedesco «Trübung» significa torbidità e «Schwebstoffe» indica il materiale in sospensione. Leggi come l’UFAM confronta le misure della torbidità con i campioni di materiale in sospensione. Perché usa entrambi?",
-          "first_step": "Trova una stazione di misurazione sulla carta. Come si chiama il suo fiume? Che cosa si misura lì?"
+          "label": "Quanto è torbida l’acqua della Kleine Emme?",
+          "task": "Cerca la torbidità e l’ora della misura per la stazione di Emmen. Cosa sai ora sull’acqua? Cosa ti manca per scoprire da dove vengono le particelle?",
+          "first_step": "Cerca la torbidità e l’ora della misura per la stazione di Emmen. Cosa sai ora sull’acqua? Cosa ti manca per scoprire da dove vengono le particelle?"
         },
         {
           "label": "Che cosa c’è a monte della stazione di misurazione?",
@@ -1778,9 +1786,9 @@
           "first_step": "Leggi con qualcuno il cpv. 2 dell’art. 21 LPD. Chi può chiedere che una persona riesamini una decisione presa da un programma?"
         },
         {
-          "label": "Come si verifica un software con degli esempi?",
-          "task": "Guarda un compito di verifica di SwissLegalEvals. Seguendo lo stesso schema, inventa due casi di test fittizi per la tua app. Quale errore resterebbe nascosto nonostante entrambi i test?",
-          "first_step": "Scegli di far rileggere cinque candidature su dieci. Usa il numero 8 per entrambe le prove. Prima prevedi la risposta dell’app, poi prova la candidatura senza richiesta di verifica. Ripeti la prova con la richiesta. Quale regola cambia risposta? Con una persona adulta, confronta la tua prova con un esempio di SwissLegalEvals."
+          "label": "Come ci si accorge che un programma si è perso qualcosa?",
+          "task": "SwissLegalEvals usa domande di cui si conosce la risposta. Inventa una candidatura per l’officina di bici che una persona dovrebbe leggere. Da cosa capiresti che il programma ha sbagliato?",
+          "first_step": "SwissLegalEvals usa domande di cui si conosce la risposta. Inventa una candidatura per l’officina di bici che una persona dovrebbe leggere. Da cosa capiresti che il programma ha sbagliato?"
         }
       ],
       "edge_questions": [
@@ -2056,9 +2064,9 @@
           "task": "Confronta l’uso locale del cpv. 1 con una riserva fissa. Quale informazione sul luogo vi manca?"
         },
         {
-          "label": "Chi raggiunge il cespuglio?",
-          "first_step": "Trova sulla carta un bosco e un sentiero che ci porta dentro.",
-          "task": "Confronta due accessi allo stesso bosco. Che cosa rivela la carta sui sentieri e che cosa invece non ti dice sulla quantità di bacche?"
+          "label": "Dove c’è una riserva forestale?",
+          "first_step": "Cerca sulla carta una riserva forestale segnata a colori. Prima della visita, cosa dovresti chiedere sul posto a proposito della raccolta?",
+          "task": "Cerca sulla carta una riserva forestale segnata a colori. Prima della visita, cosa dovresti chiedere sul posto a proposito della raccolta?"
         }
       ],
       "argument_fact": "Con tutte le bacche mature si possono riempire otto tazze. Se ne riempite tre, le bacche rimaste bastano per altre cinque.",
@@ -2069,412 +2077,425 @@
       ]
     },
     {
-      "short": "Lingue al museo",
-      "category": "Lingua e partecipazione",
-      "title": "Chi capisce la storia?",
-      "caption": "Una cuffia davanti a una vetrina e un piano di registrazione per dodici brevi testi audio.",
-      "image_alt": "Due bambini ascoltano in cuffia. Dietro di loro c’è lo scheletro di un animale con lunghe corna ricurve.",
-      "slider_label": "In quante delle quattro lingue nazionali si dovrebbe poter ascoltare lo stesso percorso?",
-      "unit": " lingue",
-      "read_aloud": "Davanti alla vecchia valigia del museo è appesa una cuffia. Il museo può spiegare più oggetti oppure registrare la stessa storia in più lingue. Tu da cosa cominceresti?",
-      "stories": [
-        "Il museo può fare dodici registrazioni. Davanti a una vecchia valigia, una voce racconta che cosa portavano in viaggio le persone un tempo. Per raccontarlo in tedesco e in francese servono due registrazioni. Con dodici si possono quindi presentare sei oggetti in due lingue o dodici oggetti in una lingua. Quante delle quattro lingue nazionali sceglieresti per la visita?",
-        "I soldi bastano per dodici registrazioni. In due lingue si possono spiegare sei oggetti, in quattro lingue tre oggetti. In quante lingue sarà disponibile lo stesso percorso? A chi è utile la tua scelta?",
-        "Il museo vuole offrire un percorso in più lingue nazionali. Sono possibili dodici registrazioni. Ogni nuova versione linguistica occupa un posto nel piano. Tra quante lingue dovrebbero poter scegliere visitatrici e visitatori per l’intero percorso?",
-        "Per la prima edizione sono disponibili dodici registrazioni, tutte dallo stesso costo. Un modello offre lo stesso contenuto in ogni lingua nazionale scelta. Un altro traduce prima l’introduzione e approfondisce singoli oggetti in una sola lingua. Quale forma di accesso vuoi rendere possibile in via prioritaria?"
+      "short": "Il globo di San Gallo",
+      "category": "Contese sul patrimonio culturale",
+      "title": "Chi dovrebbe avere il globo originale?",
+      "display_title": [
+        "Chi dovrebbe avere",
+        "il globo originale?"
       ],
-      "adult_angle": "Verifica se lo stesso numero di registrazioni per lingua permette davvero una visita equivalente. Come terresti conto delle richieste di persone che, a causa dell’offerta attuale, al museo non si fanno mai vedere?",
+      "caption": "Il globo di San Gallo",
+      "image_alt": "Un bambino alza lo sguardo verso un vecchio globo. Un anello circonda la sfera dipinta. Sul sostegno di legno si vedono piccoli ritratti.",
+      "slider_label": "Quale soluzione proporresti per il globo originale e la sua copia?",
+      "options": [
+        "Originale a San Gallo, replica a Zurigo",
+        "Originale a Zurigo, replica a San Gallo",
+        "Proporre un prestito: ogni città espone l’originale"
+      ],
+      "read_aloud": "Su una vecchia sfera sono dipinte la Terra e le stelle. È un globo. Tanto tempo fa alcuni soldati di Zurigo lo portarono via da San Gallo. Oggi è a Zurigo. Un’artigiana può costruirne un altro. Dove metteresti il vecchio globo?",
+      "stories": [
+        "Tanto tempo fa dei soldati hanno portato via da San Gallo un globo dipinto. Oggi si trova in un museo di Zurigo. Lì un bambino va a vederlo con la nonna. Un bambino di San Gallo vuole che il globo torni indietro. Qualcuno si offre di farne una copia. Quale città dovrebbe avere il vecchio globo?",
+        "Nel 1712 dei soldati di Zurigo portarono via il globo dall’abbazia di San Gallo. Un bambino dice che San Gallo dovrebbe ricevere proprio l’oggetto che era stato preso. Un bambino di Zurigo chiede che cosa potrebbero vedere al suo posto i visitatori lì. Se potessi offrire a una delle due città una copia funzionante, dove andrebbe l’originale?",
+        "Le truppe zurighesi portarono via il globo dall’abbazia di San Gallo nel 1712. Immagina i due cantoni che, secoli dopo, discutono del suo futuro. Un bambino chiede di riavere l’originale. Un altro vuole che le famiglie di Zurigo possano continuare a visitarlo. Un’artigiana può costruire una copia funzionante. Che cosa proporresti?",
+        "Zurigo prese il globo a San Gallo durante una guerra nel 1712. Immagina di negoziarne il futuro secoli dopo. Restituire l’originale potrebbe riconoscere il modo in cui è stato portato via. Tenerlo a Zurigo conserverebbe un pezzo d’esposizione a cui il pubblico è affezionato. Una copia funzionante o un prestito potrebbero permettere alle persone di entrambe le città di vedere un globo. Che cosa lascerebbe irrisolto ciascuna soluzione?"
+      ],
+      "adult_angle": "Immagina che con la copia girevole si possano mostrare meglio le costellazioni ai bambini. Quanto conta questo per decidere a chi dare il globo originale, portato via nel 1712?",
       "roles": [
         {
-          "name": "Alla prima visita",
-          "body": "Al museo vedi una vecchia valigia. Il cartello accanto è in una lingua che stai ancora imparando. Con le cuffie potresti ascoltare la storia nella tua lingua.",
-          "question": "Che cosa ti piacerebbe scoprire sulla valigia ascoltando la registrazione?"
+          "name": "Una bambina di San Gallo",
+          "body": "Quel globo non era un regalo. Secondo me dovrebbe tornare qui.",
+          "question": "Dici che nessuno ha regalato il globo. Ti basterebbe una copia perfetta, o deve essere proprio il globo che è stato portato via?"
         },
         {
-          "name": "In studio di registrazione",
-          "body": "Puoi registrare dodici brevi testi. Per ogni versione linguistica in più ti serve un posto.",
-          "question": "Come potresti rendere possibile una prima visita in più lingue?"
+          "name": "Un bambino di Zurigo",
+          "body": "Mia nonna e io lo conosciamo bene, l’abbiamo visto al museo. Se va via, dove potremo scoprire la sua storia?",
+          "question": "Tu e tua nonna conoscete il globo dal museo. Se l’originale lasciasse Zurigo, che cosa vorresti che il museo mostrasse della sua storia?"
         },
         {
-          "name": "Davanti al prossimo oggetto",
-          "body": "Capisci la registrazione sulla valigia. Al prossimo oggetto rimetti le cuffie, ma lì non c’è ancora niente da ascoltare.",
-          "question": "Come potresti scoprire qualcosa di più su questo oggetto se non c’è una registrazione?"
+          "name": "Un’artigiana",
+          "body": "Potrei costruire un secondo globo. Che cosa dovrei rifare proprio uguale perché vi vada bene?",
+          "question": "Ti offri di costruire un secondo globo. Quali particolari copieresti per primi? E il tuo globo dovrebbe poter girare?"
         }
       ],
       "prompts": [
-        "A chi è utile una sola storia in quattro lingue?",
-        "Quando ha valore un percorso più lungo in una sola lingua?",
-        "A chi dovresti chiedere prima di fidarti del numero di visitatori?"
+        "Perché a San Gallo potrebbe ancora importare il globo originale, anche se la replica è proprio uguale?",
+        "Quali prove vorresti avere prima di proporre che il globo originale venga prestato tra Zurigo e San Gallo?",
+        "Che cosa potrebbe dire una persona di Zurigo contro la restituzione del globo originale? E tu come le risponderesti?"
       ],
       "keywords": [
-        "lingu|cap|partecip",
-        "ogget|approfond|percors"
+        "replic|copi|duplic|riproduz",
+        "restitu|torn|portat|prest"
       ],
-      "law_type": "Diritto vigente",
-      "norm_primary": "Art. 4 Cost.",
-      "norm_second": "Art. 70 Cost.",
-      "docket": "Art. 4 Cost.",
-      "erwaegung": "L’art. 4 Cost. elenca le quattro lingue nazionali. L’art. 70 Cost. disciplina tra l’altro le lingue ufficiali della Confederazione e le competenze di Confederazione e Cantoni. Dalla sola enumerazione dell’art. 4 non deriva alcuna quota linguistica fissa per questo percorso inventato.",
-      "feynman": "L’art. 4 Cost. elenca le quattro lingue nazionali. L’art. 70 Cost. disciplina tra l’altro le lingue ufficiali della Confederazione e le competenze di Confederazione e Cantoni. Dalla sola enumerazione dell’art. 4 non deriva alcuna quota linguistica fissa per questo percorso inventato.",
-      "law_simple": "Il tedesco, il francese, l’italiano e il romancio sono le quattro lingue nazionali della Svizzera. La Costituzione le elenca. Nel gioco è il museo a decidere come usare le sue dodici registrazioni.",
-      "public_label": "Domanda al gruppo",
-      "public_title": "Che cosa deve poter sentire ogni persona?",
-      "public_text": "Scegliete un oggetto. Spiegatelo in una frase. Che cosa dovrebbe essere ugualmente comprensibile in ogni versione linguistica?",
-      "politics_label": "Politica linguistica",
+      "law_type": "Accordo tra due Cantoni",
+      "norm_primary": "Cantone di Zurigo · Come è stato costruito il secondo globo (in tedesco)",
+      "norm_second": "Fai girare il globo ed esplora i suoi disegni",
+      "docket": "Accordo tra due Cantoni",
+      "erwaegung": "Il comunicato stampa del Cantone di Zurigo del luglio 2009 parla della replica del globo costruita per San Gallo nell’ambito di un accordo tra i due cantoni, mentre l’originale resta a Zurigo. Documenta un singolo accordo negoziato. Non stabilisce nessuna regola generale sulla restituzione di oggetti portati via in guerra.",
+      "feynman": "Il comunicato stampa del Cantone di Zurigo del luglio 2009 parla della replica del globo costruita per San Gallo nell’ambito di un accordo tra i due cantoni, mentre l’originale resta a Zurigo. Documenta un singolo accordo negoziato. Non stabilisce nessuna regola generale sulla restituzione di oggetti portati via in guerra.",
+      "law_simple": "Zurigo e San Gallo hanno trovato un accordo su questo globo. Zurigo ha tenuto l’originale. Nel 2009 San Gallo ha ricevuto una copia che gira. Non è una regola che vale per tutti i casi.",
+      "public_label": "Da esaminare insieme",
+      "public_title": "I due lati del tavolo",
+      "public_text": "Lavora con un compagno o una compagna. Uno parla per San Gallo, l’altro per Zurigo. Ognuno scrive il suo motivo più forte su un cartoncino. Poi vi scambiate i cartoncini e ognuno ripete con parole sue il motivo dell’altra parte.",
+      "politics_label": "Nel documento",
       "politics": {
-        "title": "Chi promuove la comprensione?",
-        "body": "L’Ufficio federale della cultura spiega come la Confederazione promuove le lingue nazionali e la comprensione tra le comunità linguistiche. La pagina distingue tra lingue nazionali, libertà di lingua e lingue ufficiali.",
+        "title": "Che cosa hanno deciso davvero i due cantoni?",
+        "body": "Leggi il resoconto del cantone sulla replica. Che cosa ha ricevuto San Gallo nel 2009? Quali parti del prestito proposto in classe richiederebbero un accordo diverso?",
         "source": {
-          "label": "Ufficio federale della cultura · Politica linguistica"
+          "label": "Cantone di Zurigo · Come è stato costruito il secondo globo (in tedesco)"
         }
       },
-      "parl_title": "Che cosa deve poter sentire ogni persona?",
-      "parl_pro": "Chi capisce la lingua può scoprire una storia da sé.",
-      "parl_con": "Più storie diverse possono suscitare interessi molto diversi.",
+      "parl_title": "I due lati del tavolo",
+      "parl_pro": "Restituire l’originale riparerebbe una perdita che San Gallo non ha mai accettato.",
+      "parl_con": "Le famiglie di Zurigo hanno imparato a conoscere il vecchio globo lì. Una copia a San Gallo potrebbe mostrare come gira.",
       "lit": {
-        "author": "Ufficio federale della cultura",
-        "work": "Politica linguistica",
-        "question": "Che cosa distingue una lingua nazionale dalla lingua di una singola offerta?"
+        "author": "Cantone di Zurigo",
+        "work": "Come è stato costruito il secondo globo (in tedesco)",
+        "question": "Secondo il comunicato del Cantone di Zurigo, quale città riceve la replica del globo?"
       },
       "sources": [
         {
-          "label": "Fedlex · Art. 4 Cost., Lingue nazionali"
+          "label": "Cantone di Zurigo · Come è stato costruito il secondo globo (in tedesco)"
         },
         {
-          "label": "Ufficio federale della cultura · Politica linguistica"
+          "label": "Fai girare il globo ed esplora i suoi disegni"
         }
       ],
       "workshop": {
-        "question": "Le registrazioni libere bastano per questo percorso?",
-        "context": "Ogni tappa ha bisogno di un testo audio. Ogni versione linguistica è una registrazione. Confronta due piani: tutte le tappe in tutte le lingue scelte, oppure solo la prima in tutte e le altre in una sola lingua.",
+        "question": "Le due esposizioni dell’originale possono stare in un solo anno?",
+        "context": "Prova un prestito immaginario, dopo che una persona esperta di restauro ha detto che il globo può viaggiare senza rischi. Conta 52 settimane. Ogni spostamento, compresi l’imballaggio e la nuova esposizione del globo, dura due settimane. Un piano finisce nella seconda città. L’altro riporta indietro il globo prima della fine dell’anno.",
         "fields": [
           {
-            "label": "Tappe del percorso"
+            "label": "Settimane in esposizione a Zurigo"
           },
           {
-            "label": "Posti di registrazione liberi"
+            "label": "Settimane in esposizione a San Gallo"
           }
         ],
         "seeds": [
           {
-            "label": "Registrare tutto in più lingue"
+            "label": "Un solo spostamento"
           },
           {
-            "label": "Tradurre prima l’inizio"
+            "label": "Andata e ritorno"
           }
         ],
         "step_labels": {
-          "ganz": "Registrazioni per tutte le tappe in tutte le lingue scelte",
-          "einstieg": "Registrazioni con inizio plurilingue"
+          "ausstellung": "Settimane in esposizione nelle due città insieme",
+          "einfach": "Settimane necessarie con uno spostamento",
+          "retour": "Settimane necessarie con il ritorno"
         },
         "trials": [
           {
-            "name": "Solo la prima tappa"
+            "name": "Due esposizioni brevi"
           },
           {
-            "name": "Tre tappe, sei posti"
+            "name": "C’è posto per un solo spostamento"
           },
           {
-            "name": "Quattro tappe, dodici posti"
+            "name": "Troppo tempo in esposizione"
           }
         ],
-        "reflection": "Entrambi i piani possono stare nel budget. Con quale piano la stessa persona capisce anche l’ultima tappa?"
+        "reflection": "Cambia la durata delle due esposizioni. La richiesta di chi conterebbe comunque, anche se entrambi i piani stessero nel calendario?"
       },
       "thought": {
-        "shared": "Il museo può registrare dodici spiegazioni da ascoltare. Tra gli oggetti esposti c’è una vecchia valigia.",
-        "a": "Tutti i gruppi capiscono la lingua del testo accanto alla valigia.",
-        "b": "Un gruppo non capisce né il testo accanto alla valigia né la registrazione già disponibile.",
-        "question": "Quale delle dodici registrazioni dedicheresti a questo gruppo? Perché?"
+        "shared": "Tanto tempo fa un globo dipinto fu portato via da San Gallo. Viene costruita una nuova copia che sembra proprio uguale.",
+        "a": "In A, né il globo vecchio né la copia possono girare.",
+        "b": "In B, il globo vecchio non può girare, ma la copia sì.",
+        "question": "Il fatto che solo la copia possa girare cambia chi dovrebbe ricevere quale globo?"
       },
       "research": [
         {
-          "label": "Quali lingue figurano nella Costituzione?",
-          "first_step": "Cercate nell’art. 4 i nomi delle quattro lingue. Quali riconosci?",
-          "task": "Confronta l’art. 4 e l’art. 70. Quali termini compaiono solo nel secondo articolo?"
+          "label": "Che cosa è dipinto sul globo?",
+          "first_step": "Fai girare il globo digitale e trova una figura fatta di stelle.",
+          "task": "Scegli un particolare che si potrebbe fotografare. Descrivi qualcosa che il modello digitale non può dirti su dove dovrebbe stare l’originale."
         },
         {
-          "label": "Quali nomi ci sono sulla carta?",
-          "first_step": "Cerca Biel/Bienne sulla carta. Quali due nomi trovi per la località?",
-          "task": "Confronta la scritta di Biel/Bienne con quella di un’altra località. Perché il nome di un luogo, da solo, dice poco sulle lingue di chi visita il museo?"
+          "label": "Dove si trovavano le due collezioni?",
+          "first_step": "Trova San Gallo e Zurigo sulla cartina.",
+          "task": "Trova le due città. In che cosa una cartina aiuterebbe un visitatore a organizzarsi? E quali prove ti servirebbero ancora prima di spostare un vecchio globo?"
         }
       ],
-      "argument_fact": "Tre oggetti in quattro lingue richiedono dodici registrazioni. Anche sei oggetti in due lingue ne richiedono dodici.",
-      "look_closer": "Su una pianta del museo c’è solo un numero accanto all’immagine di una cuffia. Dove guarderesti per sapere in quali lingue si può ascoltare la storia?",
-      "display_title": [
-        "Chi capisce",
-        "la storia?"
-      ]
+      "argument_fact": "Alcuni soldati portarono via il globo nel 1712. Oggi la gente va a vederlo in un museo di Zurigo.",
+      "look_closer": "Quanti piccoli ritratti riesci a contare sul supporto di legno sotto il globo?"
     },
     {
-      "short": "Petizione",
-      "category": "Farsi ascoltare",
-      "title": "Per quanto tempo il microfono è tuo?",
-      "caption": "Un microfono, diverse richieste scritte e 24 minuti per il colloquio.",
-      "image_alt": "Una donna con un foglio in mano parla a un gruppo. Sul tavolo c’è una clessidra.",
-      "slider_label": "Quanti minuti dovrebbe avere ogni gruppo per la sua richiesta?",
-      "read_aloud": "Alcuni gruppi hanno portato una lettera al Consiglio. Tutte le lettere vengono lette. Adesso vogliono raccontare qualcosa. È meglio ascoltare più a lungo o sentire più gruppi che parlano poco?",
-      "stories": [
-        "Tutte le lettere con desideri per il Comune vengono lette. Oggi restano 24 minuti perché i gruppi possano anche raccontare il loro desiderio. Quanti minuti riceve ogni gruppo? Chi oggi non riesce a parlare aspetta il prossimo incontro.",
-        "Il Consiglio ha ricevuto tutte le richieste scritte. Per un colloquio facoltativo restano 24 minuti. Con quattro minuti ciascuno ci stanno sei gruppi, con otto ce ne stanno tre. Quanto tempo dovrebbe avere ogni gruppo?",
-        "Tutti i gruppi hanno presentato la richiesta per iscritto. Alcuni potranno anche illustrarla a voce oggi. Sono a disposizione 24 minuti. Scegli tempi di parola uguali per tutti. Che cosa perdi se tutti parlano solo brevemente o se oggi tocca solo a pochi gruppi?",
-        "Il Consiglio prende conoscenza di ogni petizione. In più sperimenta un’audizione con 24 minuti in tutto e interventi di uguale durata. Un tempo di parola uguale può rendere giustizia a richieste che hanno bisogno di spiegazioni molto diverse?"
+      "short": "Strada per giocare la domenica",
+      "category": "Strade e petizioni",
+      "title": "Chi ci guadagna se una strada chiude alle auto?",
+      "display_title": [
+        "Chi ci guadagna se una",
+        "strada chiude alle auto?"
       ],
-      "adult_angle": "Elabora una procedura motivata per un tempo di parola orale limitato. Confronta il tempo di parola uguale con una breve sintesi preparata con un aiuto e seguita da domande. Come verifichi se la selezione svantaggia sistematicamente i gruppi poco organizzati?",
+      "caption": "Strada per giocare la domenica",
+      "image_alt": "Un bambino con i pattini a rotelle si ferma su una linea di gesso in strada. Un uomo con il bastone lo saluta dalla porta di casa.",
+      "slider_label": "Quale piano dovrebbe proporre la classe al Municipio per la domenica pomeriggio?",
+      "options": [
+        "Lasciare la strada aperta e cercare un altro posto per giocare",
+        "Provare una strada per giocare con una pausa concordata per il signor Roth",
+        "Provare la strada per giocare con una pausa e una persona che aiuta ad attraversare sulla deviazione"
+      ],
+      "read_aloud": "Domenica Ida vuole pattinare fuori. Il signor Roth torna a casa in auto e riesce a fare solo pochi passi fino alla porta. Oggi Ida dovrebbe pattinare da un’altra parte, o i bambini dovrebbero smettere di giocare mentre lui scende davanti a casa?",
+      "stories": [
+        "Domenica Ida vuole pattinare sulla strada piana davanti a casa sua. Il signor Roth si fa accompagnare a casa in auto. Riesce a fare solo pochi passi dall’auto alla porta. I bambini possono creare un posto per pattinare e lasciargli comunque un passaggio per tornare a casa?",
+        "Ida e i suoi amici chiedono al Municipio di chiudere la loro strada alle auto la domenica, per pattinare. Il signor Roth riesce a fare solo pochi passi e quel giorno qualcuno lo riaccompagna a casa in auto. Elif abita nella via accanto e teme che, con le auto deviate, per il suo fratellino sarà difficile attraversare. Che cosa dovrebbero proporre?",
+        "Il gruppo di Ida vuole presentare una petizione al Municipio per avere una domenica pomeriggio senza auto nella propria strada. Il signor Roth, che riesce a fare solo pochi passi, verrà riaccompagnato a casa in auto e chiede se il gioco può fermarsi un momento, così da scendere davanti al suo portone. Elif avverte che la deviazione passa davanti a casa sua, dove suo fratello attraversa la strada. Tu che cosa proporresti?",
+        "Ida vuole che il Municipio provi a chiudere la sua strada alle auto per una domenica pomeriggio. Il signor Roth non riesce a camminare dall’angolo della strada, quindi chiede che il gioco si fermi all’ora in cui sa di arrivare. Elif, che abita nella via accanto, fa notare che con la deviazione il traffico passerebbe proprio dove attraversa suo fratello. Proporresti di lasciare la strada aperta, di fare una pausa o di fare una pausa con una persona che aiuta ad attraversare?"
+      ],
+      "adult_angle": "Quali dati mostrerebbero che una persona che aiuta ad attraversare sulla deviazione protegge davvero bambini come il fratello di Elif, invece di spostare semplicemente il rischio in un altro momento o in un altro luogo?",
       "roles": [
         {
-          "name": "Al microfono",
-          "body": "Il tuo gruppo vuole spiegare un nuovo percorso casa-scuola. Sulla piantina si capisce dov’è il problema solo dopo una breve spiegazione.",
-          "question": "Quale punto vuoi assolutamente mostrare nel tuo tempo di parola?"
+          "body": "Davanti a casa mia la strada è bella piana. Potrei imparare a pattinare proprio lì.",
+          "question": "Sei Ida: perché per te pattinare sulla strada davanti alla tua porta conta più che pattinare da un’altra parte?"
         },
         {
-          "name": "In fondo alla fila",
-          "body": "Il tuo gruppo ha consegnato una lettera. Prima di voi aspettano ancora altri gruppi.",
-          "question": "Che cosa dovrebbe succedere oggi perché la vostra richiesta venga ascoltata?"
+          "name": "Il signor Roth",
+          "body": "Dall’auto fino al portone ce la faccio. Dall’angolo della strada è troppo lontano.",
+          "question": "Sei il signor Roth: che cosa dovrebbero fare i bambini perché tu possa scendere dall’auto davanti al tuo portone?"
         },
         {
-          "name": "Con l’orologio",
-          "body": "Tu guidi l’incontro e hai 24 minuti. Alcuni gruppi devono spiegare la loro piantina, ad altri basta una frase.",
-          "question": "Cosa dici a chi aspetta, prima che cominci il primo gruppo?"
+          "name": "Elif, che abita nella via accanto",
+          "body": "Se le auto passano tutte da noi, come fa il mio fratellino ad attraversare?",
+          "question": "Sei Elif: che cosa dovrebbe succedere nella tua via perché il tuo fratellino possa attraversare in sicurezza mentre passano le auto?"
         }
       ],
       "prompts": [
-        "A chi resta meno tempo se un intervento dura più a lungo?",
-        "Come potresti rendere giustizia a una richiesta difficile da spiegare?",
-        "Che cosa succede alla lettera di un gruppo che oggi non riesce a parlare?"
+        "Perché la strada piana di Ida potrebbe essere migliore per imparare a pattinare rispetto a un altro posto per giocare più lontano?",
+        "Quali informazioni farebbero capire al Municipio se, con le auto deviate, per bambini come il fratello di Elif diventa più difficile attraversare la via accanto?",
+        "Che cosa potrebbe dire qualcuno contro la pausa nel gioco quando arriva il signor Roth? E tu come risponderesti?"
       ],
       "keywords": [
-        "temp|minut|finir",
-        "tutt|aspett|fil"
+        "paus|porton|arriv|accompagn",
+        "deviaz|attravers|fratell|aiut"
       ],
-      "law_type": "Diritto vigente",
-      "norm_primary": "Art. 33 Cost.",
-      "norm_second": "Art. 33 cpv. 2 Cost.",
-      "docket": "Art. 33 Cost.",
-      "erwaegung": "L’art. 33 Cost. protegge il diritto di ogni persona di rivolgere petizioni alle autorità senza subirne pregiudizi. Le autorità devono prenderne conoscenza. L’articolo non garantisce né un’audizione orale né l’accoglimento della richiesta. Il tempo di parola riguarda solo il colloquio facoltativo del gioco.",
-      "feynman": "L’art. 33 Cost. protegge il diritto di ogni persona di rivolgere petizioni alle autorità senza subirne pregiudizi. Le autorità devono prenderne conoscenza. L’articolo non garantisce né un’audizione orale né l’accoglimento della richiesta. Il tempo di parola riguarda solo il colloquio facoltativo del gioco.",
-      "law_simple": "Ogni persona può mandare a un’autorità una richiesta o un reclamo. Si chiama petizione. L’autorità deve prenderne conoscenza. Nel gioco si tratta di un colloquio in più.",
-      "public_label": "Domanda al gruppo",
-      "public_title": "Quando serve una domanda di chiarimento?",
-      "public_text": "Descrivete una richiesta in una frase. Chiedete a qualcuno quale informazione manca ancora per capirla.",
-      "politics_label": "Prassi della Confederazione",
+      "law_type": "Diritto di petizione",
+      "norm_primary": "Costituzione federale · Art. 33, diritto di petizione",
+      "norm_second": "Città di Berna · La proposta del Parlamento dei bambini (in tedesco)",
+      "docket": "Diritto di petizione",
+      "erwaegung": "L’art. 33 della Costituzione federale permette a chiunque di rivolgere petizioni alle autorità senza subirne pregiudizi e obbliga le autorità a prenderne atto. Non le obbliga però ad accogliere la richiesta. Nel 2026 il Parlamento dei bambini di Berna ha chiesto al Municipio di prevedere regolarmente delle domeniche senza auto: una proposta, non una decisione. Ida, il signor Roth ed Elif sono inventati.",
+      "feynman": "L’art. 33 della Costituzione federale permette a chiunque di rivolgere petizioni alle autorità senza subirne pregiudizi e obbliga le autorità a prenderne atto. Non le obbliga però ad accogliere la richiesta. Nel 2026 il Parlamento dei bambini di Berna ha chiesto al Municipio di prevedere regolarmente delle domeniche senza auto: una proposta, non una decisione. Ida, il signor Roth ed Elif sono inventati.",
+      "law_simple": "In Svizzera chiunque può inviare una richiesta alle autorità. Le autorità devono prenderne atto, ma non sono obbligate a dire di sì. La strada di Ida è inventata.",
+      "public_label": "Da esaminare insieme",
+      "public_title": "Due strade sul tavolo",
+      "public_text": "Insieme ai compagni disponi due strade di carta e alcuni pupazzetti. Un gruppo porta l’auto del signor Roth fino al portone mentre il gioco è in pausa; l’altro fa passare le auto deviate dal punto in cui attraversa il fratello di Elif. Poi i gruppi si scambiano i ruoli e ognuno racconta che cosa ha notato.",
+      "politics_label": "Nel documento",
       "politics": {
-        "title": "Che cosa fa la Cancelleria federale con una petizione?",
-        "body": "La Cancelleria federale riceve le petizioni indirizzate al Consiglio federale e trasmette il testo e il numero di firme al dipartimento competente. Di regola risponde il dipartimento. Questa è la prassi della Confederazione. Il colloquio descritto nel caso è inventato.",
+        "title": "Che cosa hanno chiesto davvero i bambini di Berna?",
+        "body": "Leggi il comunicato stampa della Città di Berna (in tedesco) e trova che cosa ha consegnato il Parlamento dei bambini al Municipio a proposito delle domeniche senza auto. Quella è una richiesta vera; la pausa e la persona che aiuta ad attraversare di questa lezione sono idee per la classe, non qualcosa che Berna ha deciso.",
         "source": {
-          "label": "Cancelleria federale · Petizioni"
+          "label": "Città di Berna · La proposta del Parlamento dei bambini (in tedesco)"
         }
       },
-      "parl_title": "Quando serve una domanda di chiarimento?",
-      "parl_pro": "Più tempo di parola permette di spiegare in modo comprensibile una richiesta e le sue conseguenze.",
-      "parl_con": "Interventi più brevi permettono a più gruppi di prendere la parola nello stesso giorno.",
+      "parl_title": "Due strade sul tavolo",
+      "parl_pro": "Chiudere la strada dà ai bambini un posto piano e tranquillo per giocare vicino a casa.",
+      "parl_con": "Lasciare la strada aperta evita di mandare più traffico in una via dove attraversano altri bambini.",
       "lit": {
-        "author": "Cancelleria federale",
-        "work": "Petizioni",
-        "question": "Che cosa succede dopo la presentazione di una petizione al Consiglio federale?"
+        "author": "Città di Berna",
+        "work": "La proposta del Parlamento dei bambini (in tedesco)",
+        "question": "Che cosa hanno organizzato da soli i bambini di Berna, e che cosa hanno poi chiesto al Consiglio comunale di prendere in considerazione?"
       },
       "sources": [
         {
-          "label": "Fedlex · Art. 33 Cost., Diritto di petizione"
+          "label": "Città di Berna · La proposta del Parlamento dei bambini (in tedesco)"
         },
         {
-          "label": "Cancelleria federale · Petizioni"
+          "label": "Costituzione federale · Art. 33, diritto di petizione"
         }
       ],
       "workshop": {
-        "question": "Tutti gli interventi stanno nel tempo del colloquio?",
-        "context": "Moltiplica il numero dei gruppi per il tuo tempo di parola. Una regola pianifica solo gli interventi. L’altra aggiunge, dopo ogni intervento, altri due minuti per una domanda di chiarimento.",
+        "question": "Il gruppo può pattinare in un unico turno lungo?",
+        "context": "I bambini pattinano prima e dopo la pausa prevista per il signor Roth. Mentre scende dall’auto, lasciano libera la strada. Inserisci i minuti di gioco prima e dopo la pausa. Per avere mezz’ora di gioco basta sommarli o ci vogliono 30 minuti di fila?",
         "fields": [
           {
-            "label": "Gruppi con un intervento"
+            "label": "Minuti di gioco prima della pausa"
           },
           {
-            "label": "Tempo totale del colloquio (minuti)"
+            "label": "Minuti di gioco dopo la pausa"
           }
         ],
         "seeds": [
           {
-            "label": "Contare solo gli interventi"
+            "label": "Trenta minuti in tutto"
           },
           {
-            "label": "Prevedere una domanda di chiarimento"
+            "label": "Trenta minuti senza interruzioni"
           }
         ],
         "step_labels": {
-          "rede": "Minuti per tutti gli interventi",
-          "gespraech": "Minuti per tutti gli interventi, ciascuno con una domanda di chiarimento"
+          "insgesamt": "Minuti di gioco totali",
+          "amstueck": "Periodo di gioco più lungo senza pausa"
         },
         "trials": [
           {
-            "name": "Tre gruppi, molto tempo"
+            "name": "Un lungo periodo di gioco"
           },
           {
-            "name": "Sei gruppi, 24 minuti"
+            "name": "Due periodi più brevi"
           },
           {
-            "name": "Otto gruppi, poco tempo"
+            "name": "Meno di mezz’ora"
           }
         ],
-        "reflection": "La richiesta di chi diventa più comprensibile se sono possibili domande di chiarimento? Chi magari aspetta più a lungo?"
+        "reflection": "Accorcia il secondo periodo di gioco. Che cosa riesci a calcolare? Che cosa dovresti ancora sapere sulla strada di Elif?"
       },
       "thought": {
-        "shared": "Un gruppo chiede un passaggio sicuro sul torrente. In consiglio comunale tutti i gruppi hanno lo stesso tempo per parlare.",
-        "a": "Al gruppo basta una sola piantina per spiegare la sua proposta.",
-        "b": "Una piantina non basta. Il gruppo deve spiegare due possibili percorsi.",
-        "question": "Daresti più tempo al gruppo? Che altro potrebbe aiutarlo?"
+        "shared": "Domenica la strada di Ida è chiusa per pattinare. Quando arriva il signor Roth il gioco si ferma, così lui può scendere davanti al suo portone. Le auto fanno il giro passando dalla via accanto.",
+        "a": "A: Nella via accanto, le auto passano lungo una stradina tranquilla dove quasi nessuno attraversa.",
+        "b": "B: Nella via accanto, le auto passano in un punto dove a quell’ora attraversano molte famiglie.",
+        "question": "Cambia solo il punto in cui si attraversa nella via accanto. Nel caso B, che cosa cambieresti in quella via?"
       },
       "research": [
         {
-          "label": "Chi può presentare una petizione?",
-          "first_step": "Leggete insieme la prima frase. C’è scritta un’età minima?",
-          "task": "Confronta i cpv. 1 e 2. Che cosa possono fare le persone? A che cosa obbliga l’autorità il testo?"
+          "label": "Che cosa deve fare il Municipio con una petizione?",
+          "first_step": "Trova le parole che dicono chi può inviare una petizione.",
+          "task": "Confronta il dovere del Municipio di prendere atto della petizione con il desiderio dei bambini di ottenere una certa decisione."
         },
         {
-          "label": "Quali richieste sono state presentate?",
-          "first_step": "Insieme a qualcuno, digita «Petition». Trovi una richiesta che capisci già dal titolo?",
-          "task": "Cerca «Petition». Apri un oggetto concreto. Annota la richiesta e scopri se la pagina mostra anche come l’ha trattata il Parlamento."
+          "label": "Dove andrebbero le auto deviate?",
+          "first_step": "Trova il quartiere Mattenhof a Berna e segui con il dito due strade che si incontrano.",
+          "task": "Disegna una possibile deviazione e segna un punto in cui si attraversa. Che cosa potresti scoprire solo contando le auto o chiedendo a chi passa di lì?"
         }
       ],
-      "argument_fact": "Un gruppo che oggi non arriva al microfono ha comunque presentato la sua lettera.",
-      "look_closer": "Davanti a te c’è un foglio vuoto per una petizione. Quale titolo mostrerebbe al Consiglio in poche parole di che cosa si tratta?",
-      "display_title": [
-        "Per quanto tempo",
-        "il microfono è tuo?"
-      ]
+      "argument_fact": "Il signor Roth riesce ad arrivare dall’auto fino al portone, ma non dall’angolo della strada.",
+      "look_closer": "Che cosa è disegnato sulla strada sotto i pattini a rotelle del bambino?"
     },
     {
-      "short": "Luce in vetrina",
-      "category": "Luce e quiete notturna",
-      "title": "Quanto resta accesa la vetrina?",
-      "caption": "Una vetrina illuminata, una camera da letto di fronte e un lampione tutto suo sul marciapiede.",
-      "image_alt": "Una vetrina e un lampione illuminano la stradina di sera.",
-      "slider_label": "Per quanto tempo la luce in vetrina dovrebbe poter restare accesa dopo la chiusura del negozio?",
-      "read_aloud": "Il negozio chiude. Di sera a qualcuno piace guardare gli animaletti fatti a mano in vetrina. Di fronte, qualcuno vorrebbe dormire al buio. La vetrina deve spegnersi subito o restare accesa ancora un pochino?",
-      "stories": [
-        "Il negozio chiude alle otto di sera. In vetrina ci sono animaletti fatti a mano. Ad alcuni piace guardarli tornando a casa. Di fronte, la luce entra in una camera da letto. Il marciapiede ha un lampione tutto suo. Per quanto tempo la vetrina dovrebbe restare illuminata?",
-        "Il negozio illumina la vetrina per far vedere gli oggetti esposti anche di sera. Il marciapiede ha una lampada separata. Il negozio chiude alle 20. Per quante ore, dopo la chiusura, il negozio dovrebbe poter tenere accesa la vetrina?",
-        "Il negozio chiude alle 20. Tornando a casa, la gente dà un’occhiata alla vetrina. Di fronte, alcune persone si lamentano della luce in camera da letto. Quale durata dopo la chiusura proveresti per prima? Dove verificheresti quanta luce arriva?",
-        "Per un accordo volontario sulla vetrina si può scegliere tra zero e quattro ore dopo la chiusura. L’illuminazione del marciapiede è indipendente. Quando ha senso un orario fisso e quando sarebbero l’orientamento o la schermatura l’intervento più efficace?"
+      "short": "Sentiero del castoro allagato",
+      "category": "Natura e accesso",
+      "title": "Come sistemiamo un sentiero allagato?",
+      "display_title": [
+        "Come sistemiamo un",
+        "sentiero allagato?"
       ],
-      "adult_angle": "Confronta un orario fisso di spegnimento con una limitazione della luce alla finestra interessata. Quali osservazioni permettono di verificare il disturbo e l’utilità della vetrina illuminata, e chi si fa carico dell’onere?",
+      "caption": "Sentiero del castoro allagato",
+      "image_alt": "Le due tracce di un sentiero scompaiono sott’acqua. Due persone con lo zaino sono sulla riva. Dall’altra parte dello stagno si vede una diga di rami.",
+      "slider_label": "Che cosa bisognerebbe fare con il tratto di sentiero allagato vicino a Castrisch?",
+      "options": [
+        "Spostare il sentiero attorno allo stagno",
+        "Costruire una passerella sul tratto bagnato",
+        "Una soluzione diversa per ogni tratto"
+      ],
+      "read_aloud": "Mia ha un telo blu. È lo stagno del castoro. Il suo pupazzetto deve passare dall’altra parte. Può camminare tutto intorno allo stagno. Oppure Mia può posare sopra un pezzo di cartone, come un ponticello. Quale strada lascia al castoro un angolo tranquillo?",
+      "stories": [
+        "Vicino a Castrisch un castoro ha alzato la sua diga ed è caduta molta pioggia. Una parte del sentiero si è allagata. Nela vorrebbe attraversare una passerella di legno. Samir si chiede se un passeggino passerebbe sullo stretto sentiero intorno all’acqua. Quale strada proveresti?",
+        "Una diga di castori e forti piogge hanno allagato un sentiero vicino a Castrisch. Nela vorrebbe una passerella di legno per osservare le tracce dei castori. Samir vuole abbastanza spazio per un passeggino. Il ranger vuole un posto tranquillo dove gli animali possano mangiare. Dove cercheresti un percorso?",
+        "Vicino a Castrisch una parte del sentiero escursionistico si è allagata. Immagina di progettare due tratti. Su un tratto una deviazione potrebbe stare lontana dai castori che mangiano, ma sull’altro potrebbe far passare le persone proprio accanto a loro. Come sceglieresti tra una deviazione e una passerella di legno in ciascun punto?",
+        "Vicino a Castrisch, la diga più alta di un castoro e la pioggia forte hanno messo sott’acqua un tratto di sentiero. Nela propone una passerella di legno che tiene i visitatori su un percorso fisso, sopra il terreno bagnato. Samir fa notare che il viottolo stretto per girare attorno esiste già, ma un passeggino ci passa a malapena. Quale proposta trova il miglior equilibrio tra accesso, costi e tranquillità dei castori?"
+      ],
+      "adult_angle": "Quali prove mostrerebbero che una passerella disturba i castori meno di una deviazione, e che cosa invece parlerebbe contro?",
       "roles": [
         {
-          "name": "Davanti alla vetrina",
-          "body": "Tornando dal corso serale passi davanti al negozio. In vetrina gli animaletti fatti a mano cambiano ogni settimana.",
-          "question": "Per quanto tempo la vetrina dovrebbe restare illuminata perché tu possa guardarla?"
+          "body": "Sulla passerella potrei camminare lungo l’acqua e cercare le tracce del castoro.",
+          "question": "Se tu fossi Nela, che cosa perderesti se tutti passassero semplicemente dal viottolo stretto attorno allo stagno?"
         },
         {
-          "name": "Nella camera di fronte",
-          "body": "Dal letto vedi la vetrina illuminata. Il lampione del marciapiede ha un interruttore separato.",
-          "question": "Che cosa dovrebbe cambiare nella tua camera?"
+          "body": "Con il passeggino a volte faccio fatica a passare sui sentieri stretti. Quanto sarebbe largo il nuovo sentiero?",
+          "question": "Se tu fossi Samir, quanto dovrebbe essere largo un sentiero perché tu lo trovi abbastanza buono, e come lo controlleresti?"
         },
         {
-          "name": "Sistemando la vetrina",
-          "body": "Metti gli animaletti fatti a mano in vetrina e orienti la lampada. Di fronte c’è una camera da letto, e il marciapiede ha già il suo lampione.",
-          "question": "Cosa potresti provare dopo la chiusura del negozio per vedere dove arriva la luce?"
+          "name": "La guardiaparco",
+          "body": "Vorrei sapere dove gli animali potranno mangiare tranquilli anche quando passa tanta gente.",
+          "question": "Se tu fossi la guardiaparco, quale parte dello stagno proteggeresti per prima, e che cosa osserveresti per decidere?"
         }
       ],
       "prompts": [
-        "A chi serve la luce quando il negozio è già chiuso?",
-        "Dove guarderesti per verificare se la tua regola funziona?",
-        "Oltre alla durata dell’illuminazione, che cosa si potrebbe cambiare?"
+        "Perché il tratto vicino al posto dove il castoro mangia potrebbe aver bisogno di una soluzione diversa da un tratto più lontano?",
+        "Che cosa potresti osservare al sentiero allagato vicino a Castrisch per capire se chi cammina disturba i castori?",
+        "Qualcuno dice che una passerella di legno porta più visitatori vicino allo stagno. Che cosa risponderesti?"
       ],
       "keywords": [
-        "luc|ved|finestr",
-        "bui|dorm|ripos"
+        "castor|dig|stagn|mangi|nutr",
+        "passerell|ponticell|ponte|deviazion|aggir"
       ],
-      "law_type": "Diritto vigente",
-      "norm_primary": "Art. 11 LPAmb",
-      "norm_second": "Art. 11 cpv. 1 LPAmb",
-      "docket": "Art. 11 LPAmb",
-      "erwaegung": "L’art. 11 LPAmb esige che le emissioni siano limitate alla fonte. A titolo preventivo vale quanto è possibile sul piano tecnico e dell’esercizio ed economicamente sopportabile. L’UFAM illustra questi principi per la luce. Da questa disposizione, da sola, non deriva un orario di spegnimento fisso valido in tutto il Paese per tutte le vetrine.",
-      "feynman": "L’art. 11 LPAmb esige che le emissioni siano limitate alla fonte. A titolo preventivo vale quanto è possibile sul piano tecnico e dell’esercizio ed economicamente sopportabile. L’UFAM illustra questi principi per la luce. Da questa disposizione, da sola, non deriva un orario di spegnimento fisso valido in tutto il Paese per tutte le vetrine.",
-      "law_simple": "La luce può arrivare anche dove nessuno ne ha bisogno. La legge sulla protezione dell’ambiente chiede di limitare gli effetti alla loro fonte. Nel gioco proponete un orario per questa vetrina.",
-      "public_label": "Domanda al gruppo",
-      "public_title": "Dove va a finire la luce?",
-      "public_text": "Disegnate una finestra e una lampada. Con una freccia mostrate dove deve andare la luce e dove potrebbe dare fastidio.",
-      "politics_label": "Raccomandazione della Confederazione",
+      "law_type": "Rapporto dei guardiaparco",
+      "norm_primary": "Servizio dei guardiaparco delle gole del Reno · Rapporto e foto, pag. 16 (in tedesco)",
+      "norm_second": "Pro Natura Grigioni · La zona di Castrisch (in tedesco)",
+      "docket": "Rapporto dei guardiaparco",
+      "erwaegung": "Pro Natura descrive l’innalzamento della diga del castoro e le forti piogge a Castrisch. Nella sezione 4.2 del rapporto dei guardiaparco si legge che la diga è rimasta e che una deviazione e una passerella in legno hanno reso nuovamente percorribile il sentiero. La foto mostra la passerella. Il rapporto non prescrive una larghezza per un nuovo sentiero.",
+      "feynman": "Pro Natura descrive l’innalzamento della diga del castoro e le forti piogge a Castrisch. Nella sezione 4.2 del rapporto dei guardiaparco si legge che la diga è rimasta e che una deviazione e una passerella in legno hanno reso nuovamente percorribile il sentiero. La foto mostra la passerella. Il rapporto non prescrive una larghezza per un nuovo sentiero.",
+      "law_simple": "A Castrisch il sentiero era sott’acqua. La diga del castoro è rimasta. Con una deviazione e una passerella in legno si è potuti passare di nuovo. Nella foto del rapporto puoi vedere la passerella.",
+      "public_label": "Da esaminare insieme",
+      "public_title": "Due sentieri accanto allo stagno",
+      "public_text": "A coppie, stendete un telo blu come stagno e mettete una foglia dove mangia il castoro. Uno di voi fa Samir, l’altro la guardiaparco. Ognuno posa con uno spago un sentiero che passa accanto allo stagno. Poi confrontate quanto ogni spago arriva vicino alla foglia e quanto sarebbe facile passarci con un passeggino.",
+      "politics_label": "Nel documento",
       "politics": {
-        "title": "Come si può evitare la luce superflua?",
-        "body": "L’UFAM descrive sette passi. Tra questi ci sono la domanda sullo scopo di un’illuminazione, il suo orientamento, gli orari e un’eventuale schermatura. La raccomandazione aiuta a valutare diverse soluzioni.",
+        "title": "Che cosa hanno fatto davvero i guardiaparco?",
+        "body": "Guarda la sezione 4.2 «Biber» e la foto a pag. 16 (numerazione stampata) del rapporto dei guardiaparco: scopri che cosa è stato fatto in ciascun punto allagato. È un risultato locale documentato. La scelta della tua classe è un’altra cosa: una proposta immaginata.",
         "source": {
-          "label": "UFAM · Misure contro l’inquinamento luminoso"
+          "label": "Servizio dei guardiaparco delle gole del Reno · Rapporto e foto, pag. 16 (in tedesco)"
         }
       },
-      "parl_title": "Dove va a finire la luce?",
-      "parl_pro": "Una vetrina illuminata può raggiungere ancora delle persone la sera.",
-      "parl_con": "Un’illuminazione più breve può dare più ore di buio alle camere interessate.",
+      "parl_title": "Due sentieri accanto allo stagno",
+      "parl_pro": "Un percorso intorno allo stagno potrebbe tenere chi cammina lontano dall’acqua e usare un sentiero che c’è già.",
+      "parl_con": "Una passerella tiene chi cammina su un percorso fisso e potrebbe essere costruita abbastanza larga per i passeggini.",
       "lit": {
-        "author": "UFAM",
-        "work": "Misure contro l’inquinamento luminoso",
-        "question": "Che cosa si può cambiare alla lampada prima di litigare sull’orario?"
+        "author": "Servizio dei guardiaparco delle gole del Reno",
+        "work": "Rapporto e foto, pag. 16 (in tedesco)",
+        "question": "Secondo la sezione 4.2 del rapporto dei guardiaparco, che cosa è stato fatto nel primo punto allagato e che cosa nel secondo?"
       },
       "sources": [
         {
-          "label": "Fedlex · Art. 11 LPAmb, Limitazione delle emissioni"
+          "label": "Servizio dei guardiaparco delle gole del Reno · Rapporto e foto, pag. 16 (in tedesco)"
         },
         {
-          "label": "UFAM · Misure contro l’inquinamento luminoso"
+          "label": "Pro Natura Grigioni · La zona di Castrisch (in tedesco)"
         }
       ],
       "workshop": {
-        "question": "Secondo questa regola, la luce deve essere accesa adesso?",
-        "context": "Un timer conta a partire dalla chiusura del negozio. Con una durata di due ore, la luce si spegne esattamente due ore dopo. Confronta il semplice orario con una regola che in più richiede la presenza di qualcuno davanti alla vetrina. Il marciapiede resta illuminato.",
+        "question": "Nel punto più stretto c’è abbastanza spazio?",
+        "context": "Metti alla prova un sentiero inventato con un passeggino largo 70 centimetri. Inserisci la larghezza libera misurata nel punto più stretto e il margine che vuoi lasciare su ogni lato. Sono numeri per la pianificazione. Contano anche il fondo, la pendenza e lo spazio per incrociarsi.",
         "fields": [
           {
-            "label": "Ore dalla chiusura del negozio"
+            "label": "Larghezza libera del sentiero (cm)"
           },
           {
-            "label": "Persone davanti alla vetrina"
+            "label": "Margine voluto per lato (cm)"
           }
         ],
         "seeds": [
           {
-            "label": "Fino all’orario scelto"
+            "label": "Controlla solo la larghezza del passeggino"
           },
           {
-            "label": "Solo se c’è qualcuno"
+            "label": "Lascia il margine scelto sui due lati"
           }
         ],
         "step_labels": {
-          "rest": "Durata di illuminazione restante secondo l’orario (ore)"
+          "mitrand": "Larghezza necessaria con i due margini (cm)",
+          "platz": "Larghezza che resta oltre il passeggino (cm)"
         },
         "trials": [
           {
-            "name": "Chiusura del negozio, nessuno davanti"
+            "name": "Spazio su tutti e due i lati"
           },
           {
-            "name": "Due ore dopo la chiusura, una persona guarda"
+            "name": "Ci sta, ma senza i due margini"
           },
           {
-            "name": "Quattro ore dopo la chiusura del negozio"
+            "name": "Più stretto del passeggino"
           }
         ],
-        "reflection": "Se la luce si accende solo quando qualcuno è davanti alla vetrina, chi può vedere da lontano che cosa c’è esposto?"
+        "reflection": "Il sentiero supera la prova della larghezza. Che cos’altro dovrebbero controllare sul posto Samir e la guardiaparco?"
       },
       "thought": {
-        "shared": "La sera la vetrina di un negozio è illuminata. Il marciapiede ha già i suoi lampioni.",
-        "a": "La luce della vetrina entra nella camera da letto di fronte.",
-        "b": "Uno schermo tiene al buio la camera da letto. La vetrina si vede ancora bene.",
-        "question": "A che ora spegneresti la luce della vetrina? Che cosa conta per te?"
+        "shared": "Due nuovi sentieri girano attorno allo stagno del castoro. Hanno la stessa larghezza e sono solidi allo stesso modo.",
+        "a": "Il sentiero A passa dal posto dove il castoro viene spesso a mangiare.",
+        "b": "Il sentiero B resta lontano dal posto dove il castoro mangia.",
+        "question": "La distanza tra il sentiero e il posto dove i castori mangiano cambia il punto in cui faresti passare chi cammina?"
       },
       "research": [
         {
-          "label": "Dove deve intervenire la limitazione?",
-          "first_step": "Leggi il primo capoverso con qualcuno. Dove bisogna limitare le emissioni? Nel nostro caso, da dove viene la luce?",
-          "task": "Confronta i presupposti dei cpv. 2 e 3. Quali informazioni mancano nel caso per valutare una conseguenza giuridica?"
+          "label": "Dove si trova lo stagno nella valle?",
+          "first_step": "Trova Castrisch sulla carta, poi cerca il Reno anteriore lì vicino.",
+          "task": "Confronta una carta e una foto aerea della zona di Castrisch. Che cosa può dire ciascuna a chi progetta un sentiero? Che cosa bisognerebbe ancora misurare sul posto?"
         },
         {
-          "label": "Dove potrebbero essere diversi i percorsi della luce?",
-          "first_step": "Trova sulla cartina una via commerciale o una piazza. Indica due edifici che si trovano uno di fronte all’altro.",
-          "task": "Confronta la larghezza di due strade. Quali informazioni sulla luce e sulle finestre mancano sulla cartina?"
+          "label": "Dove sono le zone golenali protette?",
+          "first_step": "Trova il Reno Anteriore vicino a Castrisch. Le aree colorate indicano le zone golenali dell’inventario federale.",
+          "task": "Apri la legenda e confronta le aree segnate con il tracciato del fiume. Che cosa mostra la carta sulla protezione della zona? Che cosa non dice sul punto dove mangia un castoro?"
         }
       ],
-      "argument_fact": "Un paraluce può cambiare dove cade la luce. Il numero di ore di illuminazione può restare lo stesso.",
-      "look_closer": "Guarda il disegno di una lampada sopra una vetrina. Dove dovrebbe stare un piccolo tettuccio perché la luce colpisca la vetrina e non l’altro lato della strada?",
-      "display_title": [
-        "Quanto resta",
-        "accesa la vetrina?"
-      ]
+      "argument_fact": "Samir vuole sapere se un passeggino passerebbe sul nuovo percorso. Intorno al punto allagato c’è già un sentiero stretto.",
+      "look_closer": "Dove vedi la diga del castoro nel dipinto? Di che cosa è fatta?"
     },
     {
       "short": "Raccolta apparecchi",
@@ -2600,9 +2621,9 @@
           "task": "Confronta gli art. 5 e 6. Quali obblighi hanno la persona che consegna e il negozio?"
         },
         {
-          "label": "Quale tragitto sarebbe difficile con un apparecchio?",
-          "first_step": "Cerca un luogo sulla carta. Mostra un percorso che non ti piacerebbe fare con un oggetto pesante.",
-          "task": "Scegli due possibili punti di fermata per il furgone. Confronta i percorsi per arrivarci. Che cosa bisognerebbe ancora scoprire sul posto riguardo all’accessibilità?"
+          "label": "Dove si può consegnare davvero un apparecchio?",
+          "first_step": "Trova un punto di raccolta sulla carta di Basilea. Prima di partire con il vecchio tostapane, controlla cosa accetta.",
+          "task": "Trova un punto di raccolta sulla carta di Basilea. Prima di partire con il vecchio tostapane, controlla cosa accetta."
         }
       ],
       "argument_fact": "Con un limite di sei apparecchi, se le prenotazioni sono quattro ne mancano ancora due. Questo non dice nulla su da quanto tempo i quattro stanno aspettando.",
@@ -2735,9 +2756,9 @@
       },
       "research": [
         {
-          "label": "Che cosa può contare una biblioteca?",
-          "first_step": "Trova nei dati sulle biblioteche un numero relativo ai prestiti.",
-          "task": "Scegli un anno e annota un numero di prestiti con la sua unità. Quale altra informazione ti servirebbe per conoscere il tempo d'attesa per un determinato fumetto?"
+          "label": "Cosa può contare una biblioteca?",
+          "first_step": "Scegli una biblioteca e un anno nella tabella del Canton Turgovia. Trova il numero di prestiti. Ti dice anche quanto deve aspettare un bambino per il suo libro preferito?",
+          "task": "Scegli una biblioteca e un anno nella tabella del Canton Turgovia. Trova il numero di prestiti. Ti dice anche quanto deve aspettare un bambino per il suo libro preferito?"
         },
         {
           "label": "Quanto è lunga la strada del ritorno?",
@@ -2754,145 +2775,142 @@
       ]
     },
     {
-      "short": "Scaffale delle scorte",
-      "category": "Scelta e responsabilità",
-      "title": "Quale confezione va davanti?",
-      "caption": "Due confezioni chiuse di riso con termini minimi di conservazione più o meno lontani.",
-      "image_alt": "Quattro persone sono davanti a scatole di cartone aperte. Due di loro osservano barattoli di conserve.",
-      "slider_label": "Quanti giorni prima del termine minimo di conservazione il punto di distribuzione dovrebbe offrire per prima una confezione controllata?",
+      "short": "Gol conteso sulla linea",
+      "category": "Regole di fair play",
+      "title": "Sasso, carta, forbici può decidere un gol?",
+      "display_title": [
+        "Sasso, carta, forbici",
+        "può decidere un gol?"
+      ],
+      "caption": "Gol conteso sulla linea",
+      "image_alt": "Il pallone è in aria vicino alla linea bianca di porta. Un bambino davanti alla porta e uno in porta con i guanti guardano entrambi il pallone.",
+      "slider_label": "Che cosa dovrebbero fare i bambini con il pallone conteso prima di riprendere la partita?",
       "options": [
-        "Un giorno prima",
-        "Tre giorni prima",
-        "Sette giorni prima"
+        "Ascoltare prima chi altro ha visto il pallone",
+        "Far decidere il primo lancio vinto a sasso, carta, forbici",
+        "Accordarsi per rigiocare l’azione"
       ],
-      "read_aloud": "Qui ci sono due pacchi di riso chiusi. Sui pacchi ci sono due date diverse. Il riso è ancora buono in tutti e due. Mostri prima il pacco con la data più vicina o chiedi alla persona quando vuole cucinare?",
+      "read_aloud": "Ava e Ivo giocano a calcio. La palla rimbalza vicino al palo e torna indietro. Ava dice che ha superato la linea. Ivo dice che una parte è rimasta sulla linea. Nessuno fa l’arbitro. Dovrebbero giocare a sasso, carta, forbici o rigiocare l’azione?",
       "stories": [
-        "Nel negozio di quartiere il riso è gratis. Su ogni pacco c’è scritto «da consumarsi preferibilmente entro», seguito da una data. Il riso può essere ancora buono anche dopo. Due pacchi sono stati controllati e il riso è buono in entrambi. Uno ha una data più vicina. Quando cominceresti a offrirlo per primo? Sette giorni, tre giorni o un giorno prima di quella data? Chi prende il riso può sempre scegliere.",
-        "Un punto di distribuzione vuole evitare che il riso resti sullo scaffale. Alcune persone fanno scorta per domani, altre per più avanti. Entrambe le confezioni sono controllate e non hanno ancora raggiunto il termine minimo di conservazione. Da quando il gruppo dovrebbe offrire per prima la confezione con la data più vicina?",
-        "Chi vede per prima la confezione con la data più vicina forse la prende. Questo può ridurre gli sprechi. Chi vuole conservare a lungo ha un buon motivo per scegliere l'altra. Da quando dovrebbe il gruppo cambiare l'ordine e come resta visibile la scelta?",
-        "Il gruppo si chiede a partire da quando offrire per prime le scorte con il termine minimo di conservazione più vicino. Le confezioni buttate si possono contare. Come capiresti se alcune persone volevano un'altra confezione ma non osavano chiederla?"
+        "Ava era vicino al palo. Pensa che tutta la palla abbia superato la linea. Ivo era in porta. Pensa che una parte fosse ancora sulla linea. Non c’è un arbitro. Che cosa dovrebbero fare i bambini perché la partita possa continuare?",
+        "La palla colpisce un palo e torna indietro. Ava grida gol. Ivo ha visto una parte della palla ancora sulla linea. Lou propone sasso, carta, forbici: chi vince per primo un lancio decide la questione. Sarebbe giusto, se nessuno può capire dove è andata la palla?",
+        "Ava pensa che tutta la palla abbia superato la linea. Ivo non è d’accordo. Non ci sono né un arbitro né una telecamera. Un altro giocatore, che stava al palo più lontano e gioca nella squadra di Ava, dice che la palla era ancora sulla linea. Ascolteresti quel giocatore, useresti sasso, carta, forbici o accetteresti di rigiocare l’azione?",
+        "Perché ci sia gol, tutta la palla deve superare la linea. Ava, vicino a un palo, ha visto un gol. Ivo, in porta, non è d’accordo. Un giocatore della squadra di Ava, vicino all’altro palo, dà ragione a Ivo. Lou propone di decidere a sasso, carta, forbici. Quale procedura accetteresti se andasse contro la tua squadra?"
       ],
-      "adult_angle": "Una prova riduce il numero di confezioni smaltite sul posto. Come verificheresti se nel complesso si butta meno riso o se una parte dello spreco si sposta nelle economie domestiche? Come si può verificare la libertà di scelta senza fare un interrogatorio a chi viene?",
+      "adult_angle": "Un giocatore parla contro l’interesse della propria squadra. Che cosa rende la sua versione degna di essere ascoltata, e che cosa potrebbe comunque limitarne la precisione?",
       "roles": [
         {
-          "name": "Nel gruppo di distribuzione",
-          "body": "Sistemi lo scaffale. L'ultima volta è avanzata la confezione con la data più vicina.",
-          "question": "Come rendi visibili entrambe le confezioni?"
+          "body": "Ero accanto al palo. Per me era gol.",
+          "question": "Eri accanto al palo e hai visto un gol. Che cosa ti farebbe accettare di aver forse visto male?"
         },
         {
-          "name": "Davanti allo scaffale del riso",
-          "body": "Prendi del riso per la prossima settimana. Chi distribuisce il cibo ti offre per primo il pacco con la data più vicina. Il riso in entrambi i pacchi è ancora buono. Conosci appena chi te lo offre.",
-          "question": "Che cosa potrebbe dirti per farti capire che puoi scegliere anche il pacco con la data più lontana?"
+          "body": "Ero in porta. Da lì vedevo ancora un pezzetto del pallone sulla linea.",
+          "question": "Eri in porta e hai visto un pezzo del pallone sulla linea. Perché dovrebbe contare quello che hai visto, quando «niente gol» favorisce la tua squadra?"
         },
         {
-          "name": "Per il pasto di oggi",
-          "body": "Oggi cucini il riso per diverse persone e ti servirà tutto il pacco. La prossima persona forse cucinerà solo fra una settimana.",
-          "question": "Cosa ti può chiedere il team prima di offrirti uno dei due pacchi buoni?"
+          "body": "Da noi i due che non sono d’accordo giocano a sasso, carta, forbici finché uno fa il primo punto. Poi la partita riprende, anche se non sappiamo chi aveva ragione.",
+          "question": "Vuoi che tutti possano continuare a giocare. Quando accetteresti di ascoltare prima un altro testimone?"
         }
       ],
       "prompts": [
-        "Che cosa rivela la data sul programma della persona?",
-        "Che cosa ti farebbe scegliere la confezione che si conserva più a lungo?",
-        "Come potrebbe il gruppo verificare se la sua idea funziona?"
+        "Che cosa potresti scoprire chiedendo al giocatore all’altro palo dove si trovava?",
+        "Il bambino all’altro palo vedeva bene la linea? Che cosa avrebbe potuto coprirgli la visuale?",
+        "Qual è l’argomento migliore contro sasso, carta, forbici, dopo che ha parlato un nuovo testimone?"
       ],
       "keywords": [
-        "scelt|chied|pian",
-        "sprec|dat|conserv"
+        "testimon|compagn|angol|vist|ved",
+        "sasso|forbic|caso|fortun|sort"
       ],
-      "law_type": "Caratterizzazione delle derrate alimentari",
-      "norm_primary": "OID · art. 13 e allegato 8",
-      "norm_second": "Ordinanza sulle informazioni sulle derrate alimentari",
-      "docket": "OID · art. 13 e allegato 8",
-      "feynman": "L’ordinanza sulle informazioni concernenti le derrate alimentari (OID, RS 817.022.16) distingue tra termine minimo di conservazione e data di scadenza. L'USAV spiega a quali condizioni le derrate alimentari controllate per sicurezza e qualità possono essere distribuite anche dopo il termine minimo di conservazione. Dopo la data di scadenza la distribuzione non è ammessa. In questo esercizio le confezioni sono chiuse e sono già state controllate. Il termine minimo di conservazione è oggi o più avanti.",
-      "erwaegung": "L’ordinanza sulle informazioni concernenti le derrate alimentari (OID, RS 817.022.16) distingue tra termine minimo di conservazione e data di scadenza. L'USAV spiega a quali condizioni le derrate alimentari controllate per sicurezza e qualità possono essere distribuite anche dopo il termine minimo di conservazione. Dopo la data di scadenza la distribuzione non è ammessa. In questo esercizio le confezioni sono chiuse e sono già state controllate. Il termine minimo di conservazione è oggi o più avanti.",
-      "public_label": "In discussione",
-      "public_title": "Come resta aperta la scelta?",
-      "public_text": "Metti due confezioni una accanto all'altra. Prova una frase con cui offrire per prima quella con la data più vicina lasciando comunque libera la scelta.",
-      "politics_label": "Informazioni sulla confezione",
+      "law_type": "Regole del gioco",
+      "norm_primary": "Gioventù+Sport · Regole di gioco della categoria F, pag. 18 (in tedesco)",
+      "norm_second": "IFAB · regola 10.1, segnatura di una rete (inglese)",
+      "docket": "Regole del gioco",
+      "erwaegung": "Le regole di Gioventù+Sport per F e FF-9, alla pagina stampata 18, prevedono sasso, carta, forbici a un punto per le situazioni contestate. Un lancio pari non dà punti. La Regola 10.1 dell’IFAB richiede che tutta la palla passi tra i pali e sotto la traversa, senza che la squadra che segna abbia commesso un fallo. I giocatori devono comunque giudicare ciò che hanno visto.",
+      "feynman": "Le regole di Gioventù+Sport per F e FF-9, alla pagina stampata 18, prevedono sasso, carta, forbici a un punto per le situazioni contestate. Un lancio pari non dà punti. La Regola 10.1 dell’IFAB richiede che tutta la palla passi tra i pali e sotto la traversa, senza che la squadra che segna abbia commesso un fallo. I giocatori devono comunque giudicare ciò che hanno visto.",
+      "law_simple": "Nel calcio svizzero per bambini, le regole F e FF-9 usano sasso, carta, forbici in caso di disputa. Decide il primo lancio vinto. Se entrambi mostrano lo stesso segno, si ripete.",
+      "public_label": "Da esaminare insieme",
+      "public_title": "Due posti, due punti di vista",
+      "public_text": "Mettete un pallone su una linea fatta con il nastro adesivo. Metà del gruppo sta accanto al palo come Ava, l’altra metà si inginocchia in porta come Ivo. Ogni metà dice quanta parte del pallone sembra oltre la linea. Poi scambiatevi di posto e confrontate che cosa è cambiato.",
+      "politics_label": "Nel documento",
       "politics": {
-        "title": "Due indicazioni con compiti diversi",
-        "body": "L'Ufficio federale della sicurezza alimentare e di veterinaria spiega le indicazioni sulle confezioni delle derrate alimentari. Un termine minimo di conservazione non è un invito a buttare una confezione in quel giorno.",
+        "title": "Che cosa dice davvero la regola della categoria F?",
+        "body": "Trova la sezione intitolata «Spielleitung» alla pagina stampata 18. Come si risolve una disputa? Confronta questa procedura con la verifica se tutta la palla ha superato la linea.",
         "source": {
-          "label": "USAV · Etichetta delle derrate alimentari e datazione"
+          "label": "Gioventù+Sport · Regole di gioco della categoria F, pag. 18 (in tedesco)"
         }
       },
-      "parl_title": "Come resta aperta la scelta?",
-      "parl_pro": "Chi mostra per prima la data più vicina può evitare che riso buono resti sullo scaffale.",
-      "parl_con": "Chi chiede prima quando la persona vuole cucinare scopre quale confezione fa al caso suo.",
+      "parl_title": "Due posti, due punti di vista",
+      "parl_pro": "Sasso, carta, forbici dà a entrambe le parti la possibilità di risolvere la disputa e continuare a giocare.",
+      "parl_con": "Ascoltare prima un nuovo testimone dà al gruppo più possibilità di decidere giusto sul gol.",
       "lit": {
-        "author": "USAV",
-        "work": "L'etichetta delle derrate alimentari",
-        "question": "Dove spiega l'USAV la differenza tra le due indicazioni di data?"
+        "author": "Gioventù+Sport",
+        "work": "Regole di gioco della categoria F, pag. 18 (in tedesco)",
+        "question": "Alla pagina stampata 18, quanti punti servono a un bambino per vincere la decisione a sasso, carta, forbici?"
       },
       "sources": [
         {
-          "label": "Fedlex · Ordinanza sulle informazioni sulle derrate alimentari"
+          "label": "Gioventù+Sport · Regole di gioco della categoria F, pag. 18 (in tedesco)"
         },
         {
-          "label": "USAV · Etichetta delle derrate alimentari e datazione"
+          "label": "IFAB · regola 10.1, segnatura di una rete (inglese)"
         }
       ],
       "workshop": {
-        "question": "Il gruppo dovrebbe offrire per prima la confezione con la data più vicina?",
-        "context": "Entrambe le confezioni sono già controllate. Tutti possono scegliere liberamente. Prova la regola prima solo con la data e poi sapendo quando la persona vuole cucinare. Zero giorni significa che il termine minimo di conservazione è oggi.",
+        "question": "Il pallone modello ha superato del tutto la linea?",
+        "context": "Guarda dall’alto, dritto in giù, un pallone modello tra i pali. Misura dal bordo della linea di porta che sta dalla parte della rete, andando verso la rete. Inserisci di quanto il centro del pallone ha superato quel bordo e il raggio del pallone. Zero vuol dire che il centro è proprio sopra il bordo. Confronta il controllo del solo centro con quello di tutto il pallone.",
         "fields": [
           {
-            "label": "Giorni fino al termine minimo di conservazione"
+            "label": "Centro oltre il bordo della linea (cm)"
           },
           {
-            "label": "La persona vuole cucinare il riso presto (0 = no, 1 = sì)"
+            "label": "Raggio del pallone modello (cm)"
           }
         ],
         "seeds": [
           {
-            "label": "Offrire secondo la data"
+            "label": "Controlla solo il centro"
           },
           {
-            "label": "Considerare data e programma di cucina"
+            "label": "Controlla tutto il pallone"
           }
         ],
         "step_labels": {
-          "grenze": "Numero di giorni scelto prima della data",
-          "abstand": "Giorni fuori dalla finestra di tempo scelta"
+          "hinterkante": "Distanza dell’ultima parte del pallone oltre il bordo (cm)",
+          "zentrum": "Distanza del centro oltre il bordo (cm)"
         },
         "trials": [
           {
-            "name": "Data oggi, cucinare più avanti"
+            "name": "Un pezzo è ancora sopra la linea"
           },
           {
-            "name": "Data oggi, cucinare presto"
+            "name": "Il pallone tocca appena il bordo"
           },
           {
-            "name": "Quattro giorni prima della data, il riso sarà cucinato presto"
+            "name": "Tutto il pallone è passato"
           }
         ],
-        "reflection": "Che cosa dovrebbe fare il gruppo se qualcuno non vuole dire quando cucinerà?"
+        "reflection": "Prova le due regole proprio sul bordo. Se nessuno ha misurato il tiro vero, che cosa può stabilire questa app sulla partita di Ava?"
       },
       "thought": {
-        "shared": "Al banco dove si distribuisce il cibo ci sono due pacchi di riso controllati. Il riso è buono in entrambi. Su un pacco la data dopo «da consumarsi preferibilmente entro» è più vicina.",
-        "a": "La persona al banco vuole cucinare il riso domani.",
-        "b": "Vuole conservare il riso per il mese prossimo.",
-        "question": "Quale pacco le offriresti per primo? Che cosa le chiederesti?"
+        "shared": "Il pallone rimbalza vicino al palo. Ava dice gol, Ivo dice di no. Un altro bambino era all’altro palo e dice: «Il pallone era ancora sulla linea.»",
+        "a": "Nella versione A, quel bambino gioca nella squadra di Ivo.",
+        "b": "Nella versione B, quel bambino gioca nella squadra di Ava.",
+        "question": "Il bambino era nello stesso posto e ha detto le stesse parole. Dovrebbe contare in che squadra gioca? Perché?"
       },
       "research": [
         {
-          "label": "Quali sono le due indicazioni di data?",
-          "first_step": "Leggi l’allegato 8 con qualcuno. Quali due tipi di data indicano per quanto tempo si può conservare un alimento?",
-          "task": "Leggi l'art. 13 e l'allegato 8. Per quale tipo di derrate alimentari è prescritta una data di scadenza? Perché la vostra app esamina esclusivamente scorte già approvate?"
+          "label": "Quali bambini hanno diritto al gioco?",
+          "first_step": "Trova la parte dell’Art. 31 che parla del gioco.",
+          "task": "Come risolveresti una lite facendo partecipare tutte e due le squadre? Quali dettagli di una regola del calcio sono lasciati ai giocatori o agli organizzatori?"
         },
         {
-          "label": "Che cosa vuole fare la politica contro lo spreco alimentare?",
-          "first_step": "Cerca con qualcuno «Lebensmittelverschwendung» e scegli un risultato.",
-          "task": "Cerca «Lebensmittelverschwendung». Apri un oggetto parlamentare e distingui la proposta dallo stato delle deliberazioni. Quale effetto della misura bisognerebbe misurare?"
+          "label": "Com’è una porta vista dall’alto?",
+          "first_step": "Nella foto aerea dello stadio Wankdorf di Berna, trova le due estremità del campo.",
+          "task": "Disegna una linea di porta e segna dove si trovavano Ava e Ivo. Che cosa mostra una vista dall’alto? Che cosa servirebbe per giudicare un tiro preciso?"
         }
       ],
-      "law_simple": "«Da consumarsi preferibilmente entro» descrive la qualità se il prodotto è conservato correttamente. «Da consumare entro» vale per le derrate alimentari particolarmente deperibili. Le volontarie e i volontari adulti controllano la sicurezza prima della distribuzione.",
-      "argument_fact": "La stessa confezione può essere più adatta a un pasto di domani che alla scorta per il mese prossimo.",
-      "look_closer": "Su una confezione c'è scritto «da consumarsi preferibilmente entro». Come distingueresti questa indicazione da «da consumare entro»?",
-      "display_title": [
-        "Quale confezione",
-        "va davanti?"
-      ]
+      "argument_fact": "Ava e Ivo si trovavano in posti diversi mentre guardavano il pallone.",
+      "look_closer": "Nel dipinto, dove si trova il bambino con i guanti e da dove guarda l’altro bambino?"
     },
     {
       "short": "Posti bici sul treno",
@@ -3017,9 +3035,9 @@
       },
       "research": [
         {
-          "label": "Quali dati sull'orario sono pubblici?",
-          "first_step": "Cerca insieme a qualcuno «Fahrplan». Trova un set di dati sulle corse previste.",
-          "task": "Apri la descrizione di un set di dati sull'orario. Quali informazioni contiene su fermate o orari? Trovi anche i posti bici ancora prenotabili?"
+          "label": "Cosa dice l’orario sui viaggi in bici?",
+          "first_step": "Nell’esempio si possono portare bici sul treno IC5. Basta saperlo per essere certi che resti un gancio per la tua? Cosa controlleresti prima di partire?",
+          "task": "Nell’esempio si possono portare bici sul treno IC5. Basta saperlo per essere certi che resti un gancio per la tua? Cosa controlleresti prima di partire?"
         },
         {
           "label": "Che percorso fa il treno?",
@@ -3113,6 +3131,9 @@
         },
         {
           "label": "Fedlex · art. 19 Cost., Diritto all'istruzione scolastica di base"
+        },
+        {
+          "label": "Leggi la sentenza su OpenCaseLaw"
         }
       ],
       "workshop": {
@@ -3304,9 +3325,9 @@
           "task": "Cerca «Bahnhofstrasse» in due località. Quali altre indicazioni aiutano a trovare in modo univoco un indirizzo preciso?"
         },
         {
-          "label": "Da dove viene il nome di una via di Basilea?",
-          "first_step": "Apri una via nel set di dati di Basilea e leggi il suo nome ad alta voce.",
-          "task": "Scegli due voci. Quali indicazioni trovi sull'origine dei nomi? Per quale storia ti servono altre fonti?"
+          "label": "Da dove vengono i nomi di queste due strade di Zurigo?",
+          "first_step": "Cerca Käferholzstrasse ed Emilie-Kempin-Spyri-Weg nell’elenco. Leggi le spiegazioni. Quale nome ricorda un luogo e quale una persona?",
+          "task": "Cerca Käferholzstrasse ed Emilie-Kempin-Spyri-Weg nell’elenco. Leggi le spiegazioni. Quale nome ricorda un luogo e quale una persona?"
         }
       ],
       "law_simple": "Nella città di Zurigo chiunque può proporre un nome e motivarlo. La Commissione consiglia il Municipio. Decide il Municipio. I nomi non devono poter essere confusi con quelli di altre strade.",
@@ -3328,10 +3349,10 @@
         "Una accanto all'altra allo stesso tavolo",
         "Una per ciascun tavolo"
       ],
-      "read_aloud": "Due bambini arrivano insieme a mangiare la minestra. Vicini vicini si sentono bene. A ogni tavolo c'è anche qualcuno che vorrebbe conoscere un bambino nuovo. Metti tutte e due le sedie a un tavolo o una per tavolo?",
+      "read_aloud": "Lino e Nora arrivano insieme a mangiare la zuppa. Lino vorrebbe sedersi accanto a Nora. Nora vorrebbe conoscere qualcuno. Resta una sedia a ognuno dei due tavoli. Che cosa proponi ai due ospiti?",
       "stories": [
         "Per il pasto nella casa comunale il gruppo tiene libere due sedie. Due nuovi ospiti arrivano insieme. Seduti vicini, conoscono già qualcuno. A due tavoli diversi potrebbero conoscere vicini di posto diversi. Come proporresti loro le sedie, per cominciare?",
-        "Un quartiere mangia insieme la minestra. A due tavoli siedono persone a cui piace conoscere nuovi vicini. Due nuovi ospiti arrivano insieme e all’inizio vorrebbero restare vicini. Come dovrebbe il team offrire le sedie libere senza scegliere al posto degli ospiti?",
+        "Al pranzo a base di zuppa resta una sedia libera a ognuno dei due tavoli. Lino vorrebbe sedersi accanto a Nora. A Nora piacerebbe conoscere qualcuno all’altro tavolo, se qualcuno la presentasse. Puoi spostare una sedia. Come offriresti un posto a ciascuno?",
         "Il Comune organizza un pasto aperto a tutti. Arrivare insieme può rendere più facile il primo passo. Un posto a ogni tavolo può far nascere nuove conversazioni. Si tratta della prima proposta. Chi lo desidera può chiedere un altro posto. Che cosa sceglieresti come principio?",
         "Il team vuole favorire gli incontri tra vicini. Allo stesso tempo, una persona di fiducia deve poter rendere più facile la prima visita. Nessuno deve essere costretto a spiegare un motivo personale per un desiderio sul posto a sedere. Quale disposizione dei posti proporresti per prima e da che cosa capiresti che non va bene?"
       ],
@@ -3343,9 +3364,9 @@
           "question": "Quale proposta ti renderebbe più facile il primo passo?"
         },
         {
-          "name": "Già al tavolo",
-          "body": "Vieni spesso. Oggi ti piacerebbe conoscere una persona che non ha mai mangiato qui.",
-          "question": "Come puoi invitarla lasciandole la scelta?"
+          "name": "Nora viene per la prima volta",
+          "body": "Vieni con Lino. Durante il pranzo ti piacerebbe conoscere qualcuno. All’altro tavolo non sai ancora il nome di nessuno.",
+          "question": "Che cosa ti aiuterebbe a iniziare una conversazione a quel tavolo?"
         },
         {
           "name": "Con la pentola della minestra",
@@ -3446,9 +3467,9 @@
           "task": "Leggi l'art. 8 cpv. 1 e l'art. 35 cpv. 2. Chi è vincolato ai diritti fondamentali quando svolge compiti statali? Quale domanda sull'accoglienza degli ospiti resta aperta?"
         },
         {
-          "label": "Che cosa ci dice la grandezza delle economie domestiche?",
-          "first_step": "Trova il grafico sui tipi di economie domestiche. In quale tipo vive una sola persona nell'abitazione?",
-          "task": "Distingui la quota di economie domestiche unipersonali dalla quota di popolazione che vive da sola. Perché nessuno dei due valori rivela se qualcuno, durante il pasto, vuole sedersi accanto a una persona di fiducia?"
+          "label": "Quante persone vivono da sole?",
+          "first_step": "Cerca nella tabella le economie domestiche di una sola persona. Cosa ti dice il numero? Cosa puoi sapere soltanto chiedendolo alla persona invitata?",
+          "task": "Cerca nella tabella le economie domestiche di una sola persona. Cosa ti dice il numero? Cosa puoi sapere soltanto chiedendolo alla persona invitata?"
         }
       ],
       "law_simple": "Un Comune deve trattare le persone in modo uguale davanti alla legge. Nel gioco gli ospiti hanno voce in capitolo su dove sedersi. La Costituzione non prescrive una disposizione dei posti per un pasto in comune.",
@@ -3525,6 +3546,18 @@
     },
     "parlament": {
       "label": "Ricerca del Parlamento svizzero"
+    },
+    "museum": {
+      "label": "Collezione del Museo nazionale svizzero"
+    },
+    "zuerich": {
+      "label": "Open Data Zürich"
+    },
+    "thurgau": {
+      "label": "Dati aperti del Canton Turgovia"
+    },
+    "environment": {
+      "label": "Ufficio federale dell’ambiente"
     }
   },
   "ai_research": [

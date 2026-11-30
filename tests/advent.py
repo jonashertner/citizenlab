@@ -35,6 +35,14 @@ def short_visits(browser, url, language, age):
             page.locator(f'#calendar-doors [data-door="{i+1}"]').click()
             expect(page.locator('#door-visit-title')).to_have_text(case['door_question'])
             expect(page.locator('#door-story')).to_have_text(case['quick_opening'])
+            if case.get('landscape_art'):
+                picture = page.locator('#door-image')
+                expect(picture).to_have_css('aspect-ratio', '3 / 2')
+                expect(picture).to_have_css('background-size', 'contain')
+                page.locator('#door-enlarge').click()
+                expect(page.locator('#illustration-square')).to_have_attribute('aria-label', case['image_alt'])
+                page.keyboard.press('Escape')
+                expect(page.locator('#door-enlarge')).to_be_focused()
             expect(page.locator('#lab-age')).to_be_hidden()
             expect(page.locator('#main')).to_be_hidden()
             page.locator('#door-next').click()
@@ -46,6 +54,13 @@ def short_visits(browser, url, language, age):
             expect(page.locator('#door-law')).to_have_text(case['door_law'])
             page.locator('#door-flap > summary').click()
             expect(page.locator('#door-observation')).to_have_text(case['door_detail'])
+            if case.get('door_reflect'):
+                expect(page.locator('#door-reflection')).to_have_text(case['door_reflect'])
+                page.locator('#door-young summary').click()
+                expect(page.locator('#door-young-text')).to_have_text(case['door_young'])
+            else:
+                expect(page.locator('#door-reflection')).to_be_hidden()
+                expect(page.locator('#door-young')).to_be_hidden()
             expect(page.locator('#door-next')).to_be_hidden()
             expect(page.locator('#end-next')).to_be_hidden()
             page.locator('#door-complete').click()

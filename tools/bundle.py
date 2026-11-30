@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 UI = ROOT / 'ui'
 DATA = ROOT / 'data'
 BUILD = ROOT / 'build'
+ILLUSTRATIONS = ROOT / 'public/illustrations'
 
 
 def compact(value):
@@ -127,7 +128,7 @@ def asset(file, mime, directory=None):
     digest = hashlib.sha256(data).hexdigest()[:20]
     name = f'{source.stem}.{digest}{source.suffix}'
     (directory / name).write_bytes(data)
-    return f'assets/{name}'
+    return f'/assets/{name}'
 
 
 def research_guide(content, lang, labels):
@@ -142,7 +143,10 @@ def research_guide(content, lang, labels):
         catalog = collections[portal['catalog']]
         target = link(entry['label'], entry.get('url', portal['url']))
         via = link(portal['label'], portal['url']) if 'url' in entry else portal['label']
-        return f"- **{target}** {entry['task']} {via} · {link(catalog['short'], catalog['url'])}\n  - {labels[4]} · {entry['first_step']}"
+        description = f"- **{target}** {entry['task']} {via} · {link(catalog['short'], catalog['url'])}"
+        if entry['first_step'] != entry['task']:
+            description += f"\n  - {labels[4]} · {entry['first_step']}"
+        return description
 
     lines = [f'# {labels[0]}', '', labels[1], '', f'## {labels[9]}', '',
              *[f'- {tip}' for tip in [labels[17], *labels[10:14], labels[18]]], '', f'### {labels[14]}', '', labels[15], '', labels[16], '',
@@ -173,6 +177,13 @@ def guides(content):
         research_guide(book, lang, labels[lang])
 
 
+def browser_policy(script_sources, style_sources, font_sources):
+    return (f"default-src 'none'; script-src {script_sources}; style-src {style_sources}; "
+            f"script-src-attr 'none'; style-src-attr 'none'; img-src 'self' data:; font-src {font_sources}; media-src blob: mediastream:; "
+            "connect-src 'self' https://api.openai.com/v1/realtime/calls https://citizenlab-voice.jonashertner.workers.dev/api/realtime/session https://citizenlab-voice.jonashertner.workers.dev/api/sponsored/ https://citizenlab-voice.jonashertner.workers.dev/api/calendar/ https://citizenlab-voice.jonashertner.workers.dev/api/lab/cases/; "
+            "worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'")
+
+
 def browser(content, hosted=False):
     with (DATA/'municipalities.csv').open(encoding='utf-8', newline='') as src:
         municipalities = [[int(r['bfs_id']), r['name'], r['canton'], r['lang'], *[int(r[k] or 0) for k in ('yes','valid','canton_yes','canton_valid')]] for r in csv.DictReader(src)]
@@ -190,6 +201,14 @@ def browser(content, hosted=False):
         '__ADVENT_VILLAGE__': ('advent-village.webp', 'image/webp'),
         '__ADVENT_PORTRAIT__': ('advent-portrait.webp', 'image/webp'),
     }
+    # The same 3:2 original is used for the opened door, classroom and picture viewer.
+    # Closed doors use the small square atlas, so none of the originals are fetched on entry.
+    illustrations = json.loads((DATA/'advent-illustrations.json').read_text())
+    for slug, painting in illustrations.items():
+        if painting.get('landscape'):
+            path = 'illustrations/' + slug + '.webp'
+            url = '/' + path if hosted else 'data:image/webp;base64,' + base64.b64encode((ILLUSTRATIONS/(slug+'.webp')).read_bytes()).decode('ascii')
+            css += f'\n[data-painting="{slug}"] {{ --whole-painting: url({url}); }}'
     for token, (file, mime) in assets.items():
         css = css.replace(token, asset(file, mime, directory))
     js='\n'.join((UI/name).read_text() for name in ('app.js','rule-language.js','workshop.js','thought.js','navigation.js','calendar.js','visit-navigation.js','door.js','family.js','sharing.js','sponsored-voice.js','voice.js'))
@@ -197,23 +216,27 @@ def browser(content, hosted=False):
     js = (UI/'bootstrap.js').read_text() + '\n' + js
     books = door_editions(editions(content))
     if hosted:
-        keys = ('slug','short','title','door_titles','door_question','image_alt','category','slider_min','slider_max','slider_default','step')
+        from social_cards import card_catalog
+        catalog = card_catalog(books)
+        keys = ('slug','short','title','door_titles','door_question','image_alt','landscape_art','category','slider_min','slider_max','slider_default','step')
         for book in books.values():
             book['dossiers'] = [{k:d[k] for k in keys if k in d} for d in book['dossiers']]
     data=compact(dict(editions=books, municipalities=municipalities, messages=messages, hosted=hosted)).replace('<','\\u003c')
-    html=template.replace('/*__STYLE__*/',css).replace('/*__STUDENT__*/',(UI/'student.css').read_text()).replace('__DATA__',data).replace('/*__APP__*/',js)
+    student_css = (UI/'student.css').read_text()
     licenses='\n'.join(p.read_text() for p in sorted((UI/'fonts').glob('*-OFL.txt')))
+    if hosted:
+        from calendar_landing import write_landings
+        board_sheets = {part: asset(f'board-{part}.webp', 'image/webp', directory) for part in ('first', 'stories')}
+        write_landings(target, template, css, js, data, student_css, licenses, browser_policy, board_sheets, catalog)
+        return catalog
+    html=template.replace('/*__STYLE__*/',css).replace('/*__STUDENT__*/',student_css).replace('__DATA__',data).replace('/*__APP__*/',js)
     html=html.replace('</head>', '<script type="text/plain" id="font-licenses">'+licenses+'</script></head>')
     def source_hash(tag):
         source = re.search(fr'<{tag}>(.*?)</{tag}>', html, re.S).group(1)
         digest = hashlib.sha256(source.encode()).digest()
         return "'sha256-" + base64.b64encode(digest).decode() + "'"
 
-    font_sources = "'self'" if hosted else 'data:'
-    policy = (f"default-src 'none'; script-src {source_hash('script')}; style-src {source_hash('style')}; "
-              f"script-src-attr 'none'; style-src-attr 'none'; img-src 'self' data:; font-src {font_sources}; media-src blob: mediastream:; "
-              "connect-src 'self' https://api.openai.com/v1/realtime/calls https://citizenlab-voice.jonashertner.workers.dev/api/realtime/session https://citizenlab-voice.jonashertner.workers.dev/api/sponsored/ https://citizenlab-voice.jonashertner.workers.dev/api/calendar/ https://citizenlab-voice.jonashertner.workers.dev/api/lab/cases/; "
-              "worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'")
+    policy = browser_policy(source_hash('script'), source_hash('style'), 'data:')
     html=html.replace('<!--__POLICY__-->', '<meta http-equiv="Content-Security-Policy" content="'+policy+'">')
     (target/'index.html').write_text(html,encoding='utf-8')
 
@@ -226,12 +249,16 @@ def calendar_export(content):
 
 def hosted_site(content):
     from shutil import copyfile, copytree
-    browser(content, hosted=True)
+    catalog = browser(content, hosted=True)
     target = BUILD/'site'
     copytree(ROOT/'public'/'illustrations',target/'illustrations',dirs_exist_ok=True)
     copyfile(ROOT/'public'/'kalender.jpg',target/'kalender.jpg')
     from share_pages import write_share_pages
-    write_share_pages(target, editions(content))
+    from social_cards import write_social_cards
+    write_social_cards(target, catalog)
+    write_share_pages(target, catalog)
+    from review_shell import write_review_shell
+    write_review_shell(target, UI)
     # GitHub Pages has no path routing. Preserve legacy PDF bookmarks through the dated download endpoint.
     copyfile(ROOT/'ui'/'not-found.html',target/'404.html')
     for name in ['CNAME','.nojekyll']:

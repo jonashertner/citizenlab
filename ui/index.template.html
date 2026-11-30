@@ -91,7 +91,11 @@
             <p id="door-story"></p>
             <div id="door-opening-action"></div>
           </div>
-          <div id="door-image" class="short-door-art" role="img"></div>
+          <div class="illustration-frame door-art-frame"><div id="door-image" class="short-door-art" role="img"></div>
+            <button id="door-enlarge" class="illustration-open" type="button" aria-label="Illustration vergrössern" title="Illustration vergrössern" aria-haspopup="dialog" aria-controls="illustration-viewer">
+              <span aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14 4h6v6M10 20H4v-6m16-10-7 7M4 20l7-7"/></svg></span>
+            </button>
+          </div>
         </section>
         <section id="door-perspectives" class="short-door-perspectives" hidden>
           <h1 id="door-voices-title" tabindex="-1">Drei verschiedene Sichtweisen</h1>
@@ -110,15 +114,25 @@
                 <div id="door-ruling-link"></div>
               </div>
               <details id="door-sources" class="short-door-sources">
-                <summary>Originalquellen ansehen</summary>
+                <summary>Quellen entdecken</summary>
                 <ul id="door-source-list"></ul>
+                <section id="door-explore" class="door-explore" aria-labelledby="door-explore-title" hidden>
+                  <h2 id="door-explore-title"></h2>
+                  <p id="door-explore-action"></p>
+                  <div id="door-explore-link"></div>
+                  <p class="door-directory"><span>Weitere Quellen</span> · <span id="door-directory-link"></span></p>
+                </section>
               </details>
             </div>
             <details id="door-flap" class="short-door-flap">
-              <summary><span class="door-flap-window" aria-hidden="true"><span id="door-flap-art" class="short-door-art"></span><span class="door-flap-paper"></span></span><span>Schau genau</span></summary>
+              <summary><span class="door-flap-window" aria-hidden="true"><span id="door-flap-art" class="short-door-art"></span><span class="door-flap-paper"></span></span><span id="door-flap-title">Schau genau</span></summary>
               <p id="door-observation"></p>
+              <p id="door-reflection" hidden></p>
             </details>
           </div>
+          <details id="door-young" class="short-door-young" hidden>
+            <summary>Mit jüngeren Kindern</summary><p id="door-young-text"></p>
+          </details>
         </section>
         <footer id="door-actions" class="short-door-actions">
           <button type="button" id="door-prev" class="door-secondary" hidden>Zurück</button>
@@ -485,7 +499,7 @@
         >
       </footer>
     </main>
-    <footer class="site-credit wrap"><span class="credit-signature"><span>Gemacht mit</span><svg class="credit-heart" role="img" aria-label="Liebe" focusable="false" viewBox="0 0 24 24"><path d="M12 20.1 3.9 12A5.2 5.2 0 0 1 11.3 4.7l.7.8.7-.8a5.2 5.2 0 0 1 7.4 7.3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" /></svg><span>von</span><a href="https://lerngesellschaft.ch/" rel="noopener noreferrer">lerngesellschaft.ch</a></span><span class="credit-feedback"><span>Feedback</span> <a href="mailto:info@lernbus.ch">info@lernbus.ch</a></span></footer>
+    <footer class="site-credit wrap"><span class="credit-signature"><span>Gemacht mit</span><svg class="credit-heart" role="img" aria-label="Liebe" focusable="false" viewBox="0 0 24 24"><path d="M12 20.1 3.9 12A5.2 5.2 0 0 1 11.3 4.7l.7.8.7-.8a5.2 5.2 0 0 1 7.4 7.3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" /></svg><span>von</span><a href="https://lerngesellschaft.ch/" rel="noopener noreferrer">lerngesellschaft.ch</a></span><span class="credit-feedback"><span>Feedback</span> <a href="mailto:info@lerngesellschaft.ch">info@lerngesellschaft.ch</a></span></footer>
     <dialog id="illustration-viewer" aria-labelledby="illustration-heading">
       <div class="illustration-toolbar">
         <h2 id="illustration-heading"></h2>

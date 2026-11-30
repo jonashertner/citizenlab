@@ -27,7 +27,7 @@ function renderDoorVisit(index, step, focus = false) {
       card.append(makeElement("h2", speaker.name), makeElement("p", speaker.line));
       return card;
     }));
-    text("door-discussion", uiText("Wähle eine Person. Was möchtest du sie fragen?"));
+    text("door-discussion", d.door_discussion || uiText("Wähle eine Person. Was möchtest du sie fragen?"));
     text("door-law", d.door_law || d.law_simple || "");
     const ruling = publicDoorSource(d.door_ruling) ? d.door_ruling : null;
     $("door-ruling").hidden = !ruling;
@@ -42,11 +42,26 @@ function renderDoorVisit(index, step, focus = false) {
       return true;
     });
     $("door-source-list").replaceChildren(...sourceLinks(originals));
-    $("door-sources").hidden = !originals.length;
+    const trail = d.door_explore;
+    const canExplore = publicDoorSource(trail) && publicDoorSource(trail.collection);
+    $("door-explore").hidden = !canExplore;
+    if (canExplore) {
+      text("door-explore-title", trail.label);
+      text("door-explore-action", trail.action);
+      $("door-explore-link").replaceChildren(link({label:trail.publisher, url:trail.url}));
+      $("door-directory-link").replaceChildren(link(trail.collection));
+    }
+    $("door-sources").hidden = !originals.length && !canExplore;
     $("door-sources").open = false;
     text("door-observation", d.door_detail || "");
     $("door-flap").hidden = !d.door_detail;
     $("door-flap").open = false;
+    text("door-flap-title", d.door_reflect ? uiText("Ein neues Detail aufdecken") : uiText("Schau genau"));
+    text("door-reflection", d.door_reflect || "");
+    $("door-reflection").hidden = !d.door_reflect;
+    $("door-young").hidden = !d.door_young;
+    $("door-young").open = false;
+    text("door-young-text", d.door_young || "");
   }
 
   shortDoorPanels.forEach((id, i) => { $(id).hidden = i !== step; });
@@ -60,7 +75,9 @@ function renderDoorVisit(index, step, focus = false) {
   if (next.parentElement !== nextHome) nextHome.insertBefore(next, step === 0 ? null : $("door-complete"));
   $("door-actions").hidden = step === 0;
   next.hidden = final;
-  if (!final) text("door-next", step === 0 ? uiText("Drei verschiedene Sichtweisen") : uiText("Was gilt?"));
+  const grounding = d.door_reflect ? uiText("Ein neues Detail") : uiText("Was gilt?");
+  text("door-law-title", grounding);
+  if (!final) text("door-next", step === 0 ? uiText("Drei verschiedene Sichtweisen") : grounding);
   $("door-continue-calendar").hidden = !final;
   $("door-complete").hidden = !final || done;
   $("door-finished").hidden = !final || !done;
@@ -70,6 +87,9 @@ function renderDoorVisit(index, step, focus = false) {
     $(shortDoorHeadings[step]).focus({preventScroll:true});
   }
 }
+$("door-enlarge").addEventListener("click", event => {
+  openIllustration(shortDoorIndex, event.currentTarget, corpus.dossiers[shortDoorIndex].door_question);
+});
 $("door-prev").addEventListener("click", () => { goDoorStep(shortDoorStep - 1); });
 $("door-next").addEventListener("click", () => { goDoorStep(shortDoorStep + 1); });
 $("door-calendar-top").addEventListener("click", event => { event.preventDefault(); visitCalendar(); });
@@ -80,7 +100,7 @@ $("door-lab").addEventListener("click", () => openFullLab());
 let doorPrintState = null;
 window.addEventListener("beforeprint", () => {
   if ($("door-visit").hidden || doorPrintState) return;
-  doorPrintState = [$("door-sources"), $("door-flap")].filter(detail => !detail.hidden && !detail.open);
+  doorPrintState = [$("door-sources"), $("door-flap"), $("door-young")].filter(detail => !detail.hidden && !detail.open);
   for (const detail of doorPrintState) detail.open = true;
 });
 window.addEventListener("afterprint", () => {

@@ -247,7 +247,7 @@
   "Gespräch beendet. Das Mikrofon ist aus. Welchen Einwand möchtest du festhalten?": "Débat terminé. Le micro est coupé. Quelle objection veux-tu noter ?",
   "OpenAI-API-Schlüssel des verwendeten Projekts": "Clé API OpenAI du projet utilisé",
   "Vor dem Start": "Avant de commencer",
-  "Das Recht, kurz erklärt": "Le droit en quelques mots",
+  "Was sagt die Quelle?": "Que dit la source ?",
   "Vergleich schliessen": "Fermer la comparaison",
   "Du sprichst mit einer KI von OpenAI über den ausgewählten Fall. Erkläre deine Regel. Die KI stellt eine Gegenfrage. Deine schriftlichen Notizen bleiben auf deinem Gerät.": "Tu parles du cas choisi avec une IA d’OpenAI. Explique ta règle. L’IA te pose une question pour la mettre à l’épreuve. Tes notes écrites restent sur ton appareil.",
   "So läuft das Gespräch": "Comment se déroule le débat",
@@ -490,7 +490,7 @@
   "Gemeinde (freiwillig)": "Commune (facultatif)",
   "Das Alter bestimmt, welche Texte du siehst. Mit einer Gemeinde kannst du im Fall zum Stimmalter die Abstimmungszahlen vergleichen.": "L’âge choisi détermine les textes que tu vois. Si tu choisis une commune, tu peux comparer ses résultats dans le cas sur le droit de vote.",
   "Feedback": "Suggestions",
-  "info@lernbus.ch": "info@lernbus.ch",
+  "info@lerngesellschaft.ch": "info@lerngesellschaft.ch",
   "Drei verschiedene Sichtweisen": "Trois points de vue",
   "Die drei Rollen sind erfunden.": "Les trois personnages sont imaginaires.",
   "Wähle eine Person. Was möchtest du sie fragen?": "Choisis une personne. Quelle question aimerais-tu lui poser ?",
@@ -502,5 +502,10 @@
   "Zum Inhalt": "Aller au contenu",
   "Navigation": "Navigation",
   "Lesealter im Labor": "Âge de lecture au labo",
-  "Das Thema konnte nicht geladen werden. Wähle es noch einmal.": "Le sujet n’a pas pu être chargé. Choisis-le à nouveau."
+  "Das Thema konnte nicht geladen werden. Wähle es noch einmal.": "Le sujet n’a pas pu être chargé. Choisis-le à nouveau.",
+  "Quellen entdecken": "Explorer les sources",
+  "Weitere Quellen": "Autres sources",
+  "Mit jüngeren Kindern": "Avec de jeunes enfants",
+  "Ein neues Detail aufdecken": "Découvrir un nouveau détail",
+  "Ein neues Detail": "Un nouveau détail"
 }

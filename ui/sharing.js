@@ -1,13 +1,7 @@
 // Build a public link from the language and door only. Classroom notes stay in the tab.
 function shareAddress(day) {
-  const address = new URL("https://citizenlab.ch/");
-  if (publicEdition) {
-    address.pathname = "/s/" + editionLanguage + "/" + (day === null ? "" : day + "/");
-  } else {
-    address.searchParams.set("lang", editionLanguage);
-    address.hash = day === null ? "kalender" : "tuer-" + day;
-  }
-  return address.href;
+  const path = day === null ? "" : day + "/";
+  return new URL("/s/" + editionLanguage + "/" + path, "https://citizenlab.ch").href;
 }
 
 async function shareCalendar(day) {
