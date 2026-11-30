@@ -361,7 +361,7 @@ function buildLibrary() {
   const allowed = labAvailable();
   for (const control of document.querySelectorAll("[data-lab-entry]")) control.hidden = !allowed;
   if (!allowed && $("library").open) $("library").close();
-  const count = allowed ? corpus.dossiers.length : 0, key = pick.age + "/" + count;
+  const count = allowed ? releasedDoors() : 0, key = pick.age + "/" + count;
   if ($("case-list").dataset.profile === key) return;
   $("case-list").dataset.profile = key;
   text("library-guide", count ? uiText("Wähle einen Fall, den du untersuchen möchtest.")
@@ -383,7 +383,7 @@ function buildLibrary() {
     copy.append(label, title);
     button.append(thumbnail, copy);
     button.onclick = () => {
-      if (!labAvailable()) return;
+      if (!canUseLabCase(i)) return;
       $("library").close();
       openLabCase(i);
     };

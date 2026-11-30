@@ -2,7 +2,7 @@
 <html lang="de-CH">
   <head>
     <meta charset="utf-8" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-NZqEXWOeCPu4bQBCN7OPZdlqN5q9p2d3jf94M5kjz5E='; style-src 'sha256-WswHFnqeIqu/i79trla2cFOM5MWelFaL5ooVu6OaeXU='; script-src-attr 'none'; style-src-attr 'none'; img-src 'self' data:; font-src data:; media-src blob: mediastream:; connect-src 'self' https://api.openai.com/v1/realtime/calls https://citizenlab-voice.jonashertner.workers.dev/api/realtime/session https://citizenlab-voice.jonashertner.workers.dev/api/sponsored/ https://citizenlab-voice.jonashertner.workers.dev/api/calendar/ https://citizenlab-voice.jonashertner.workers.dev/api/lab/cases/; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-hAhFK5U/KNN2/+k5uCqtfNRQ3Samb4zBKOVbQ+8Nhfc='; style-src 'sha256-WswHFnqeIqu/i79trla2cFOM5MWelFaL5ooVu6OaeXU='; script-src-attr 'none'; style-src-attr 'none'; img-src 'self' data:; font-src data:; media-src blob: mediastream:; connect-src 'self' https://api.openai.com/v1/realtime/calls https://citizenlab-voice.jonashertner.workers.dev/api/realtime/session https://citizenlab-voice.jonashertner.workers.dev/api/sponsored/ https://citizenlab-voice.jonashertner.workers.dev/api/calendar/ https://citizenlab-voice.jonashertner.workers.dev/api/lab/cases/; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="description" content="24 Fragen aus dem Alltag. Ein Adventskalender für Kinder und Erwachsene in fünf Sprachen." />
     <meta property="og:type" content="website" />
@@ -9596,7 +9596,7 @@ function buildLibrary() {
   const allowed = labAvailable();
   for (const control of document.querySelectorAll("[data-lab-entry]")) control.hidden = !allowed;
   if (!allowed && $("library").open) $("library").close();
-  const count = allowed ? corpus.dossiers.length : 0, key = pick.age + "/" + count;
+  const count = allowed ? releasedDoors() : 0, key = pick.age + "/" + count;
   if ($("case-list").dataset.profile === key) return;
   $("case-list").dataset.profile = key;
   text("library-guide", count ? editionText(34)
@@ -9618,7 +9618,7 @@ function buildLibrary() {
     copy.append(label, title);
     button.append(thumbnail, copy);
     button.onclick = () => {
-      if (!labAvailable()) return;
+      if (!canUseLabCase(i)) return;
       $("library").close();
       openLabCase(i);
     };
@@ -11283,17 +11283,20 @@ function navigateTo(hash) {
 }
 function restoreJourney() {
   const hash = location.hash;
-  if (stageTarget(hash) && labAvailable()) {
+  if (stageTarget(hash)) {
     captureDoorIntent();
     const record = history.state?.gerecht;
     const index = history.state?.routeSession === routeSession && record ? record.dossier : requestedDoor ?? pick.dossier;
-    openLabCase(index, true, hash);
-  } else {
-    captureDoorIntent();
-    const index = linkedDoor(hash);
-    if (index !== null && canOpenDoor(index)) openDoor(index, true, hash);
-    else { stopLessonActivity(); showCalendar(true); }
+    if (canUseLabCase(index)) { openLabCase(index, true, hash); return; }
+    stopLessonActivity();
+    if (Number.isInteger(index) && corpus.dossiers[index]) requestCalendarDoor(index, hash);
+    else showCalendar(true);
+    return;
   }
+  captureDoorIntent();
+  const index = linkedDoor(hash);
+  if (index !== null && canOpenDoor(index)) openDoor(index, true, hash);
+  else { stopLessonActivity(); showCalendar(true); }
 }
 function setupNavigation() {
   const original = location.hash;
@@ -11304,7 +11307,7 @@ function setupNavigation() {
   renderCalendar();
   calendarReady.then(() => {
     if (location.hash !== original || !calendarShowing) return;
-    if (stageTarget(original) && labAvailable()) openLabCase(index ?? pick.dossier, true, original);
+    if (stageTarget(original) && canUseLabCase(index ?? pick.dossier)) openLabCase(index ?? pick.dossier, true, original);
     else if (linkedDoor(original) !== null && canOpenDoor(index)) openDoor(index, true, original);
     else showCalendar();
   });
@@ -11419,7 +11422,7 @@ function validRelease(state) {
 }
 function updateReleaseViews() {
   if (calendarShowing) renderCalendar();
-  else if ((doorShowing && !canOpenDoor(pick.dossier)) || (!welcomeShowing && !labAvailable())) {
+  else if ((doorShowing && !canOpenDoor(pick.dossier)) || (!welcomeShowing && !canUseLabCase(pick.dossier))) {
     requestCalendarDoor(pick.dossier);
   }
   else if (!welcomeShowing && active) renderNavigation(active.dossier, String(pick.dossier + 1).padStart(2, "0"));
@@ -11694,7 +11697,7 @@ function doorAddress(index, step) {
   return "#tuer-" + (index + 1) + doorSuffix[step];
 }
 function canUseLabCase(index) {
-  return Number.isInteger(index) && Boolean(corpus.dossiers[index]) && labAvailable();
+  return canOpenDoor(index) && labAvailable();
 }
 async function openDoor(index, back = false, target = "") {
   const attempt = ++opening;

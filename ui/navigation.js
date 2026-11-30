@@ -167,17 +167,20 @@ function navigateTo(hash) {
 }
 function restoreJourney() {
   const hash = location.hash;
-  if (stageTarget(hash) && labAvailable()) {
+  if (stageTarget(hash)) {
     captureDoorIntent();
     const record = history.state?.gerecht;
     const index = history.state?.routeSession === routeSession && record ? record.dossier : requestedDoor ?? pick.dossier;
-    openLabCase(index, true, hash);
-  } else {
-    captureDoorIntent();
-    const index = linkedDoor(hash);
-    if (index !== null && canOpenDoor(index)) openDoor(index, true, hash);
-    else { stopLessonActivity(); showCalendar(true); }
+    if (canUseLabCase(index)) { openLabCase(index, true, hash); return; }
+    stopLessonActivity();
+    if (Number.isInteger(index) && corpus.dossiers[index]) requestCalendarDoor(index, hash);
+    else showCalendar(true);
+    return;
   }
+  captureDoorIntent();
+  const index = linkedDoor(hash);
+  if (index !== null && canOpenDoor(index)) openDoor(index, true, hash);
+  else { stopLessonActivity(); showCalendar(true); }
 }
 function setupNavigation() {
   const original = location.hash;
@@ -188,7 +191,7 @@ function setupNavigation() {
   renderCalendar();
   calendarReady.then(() => {
     if (location.hash !== original || !calendarShowing) return;
-    if (stageTarget(original) && labAvailable()) openLabCase(index ?? pick.dossier, true, original);
+    if (stageTarget(original) && canUseLabCase(index ?? pick.dossier)) openLabCase(index ?? pick.dossier, true, original);
     else if (linkedDoor(original) !== null && canOpenDoor(index)) openDoor(index, true, original);
     else showCalendar();
   });

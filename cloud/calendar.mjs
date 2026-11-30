@@ -1,8 +1,8 @@
 import books from "./calendar-cases.json" with {type:"json"};
 import { calendarStatus } from "./calendar-clock.mjs";
 
-// Catalogue metadata is shared. The door narrative and its editorial source selection
-// are released by date, while the public classroom API serves all in-depth topics.
+// Catalogue metadata is shared. Both the short door narrative and its
+// in-depth Democracy Lab case unlock together on the door's calendar date.
 const sharedFields = ["slug", "short", "category", "title", "door_titles", "image_alt", "caption", "look_closer", "landscape_art"];
 const calendarFields = [...sharedFields, "door_question", "quick_opening", "door_voices", "door_detail", "door_law", "door_ruling", "door_sources", "door_source_trail", "door_explore", "door_discussion", "door_reflect", "door_young"];
 const classroomFields = [...sharedFields,
@@ -54,7 +54,7 @@ export function calendarRequest(request, now = Date.now()) {
   const found = /^\/api\/(calendar|lab)\/cases\/([1-9]|1\d|2[0-4])$/.exec(url.pathname);
   if (!found) return reply({error:"not_found"},404);
   const calendar = found[1] === "calendar", day = Number(found[2]);
-  if (calendar && day > state.openDoors) return reply({error:"door_locked",day},423);
+  if (day > state.openDoors) return reply({error:"door_locked",day},423);
   const lang = url.searchParams.get("lang") || "de";
   if (!Object.hasOwn(books,lang)) return reply({error:"language"},400);
   return reply(caseFields(books[lang][day-1], calendar ? calendarFields : classroomFields));

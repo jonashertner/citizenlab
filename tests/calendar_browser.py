@@ -48,7 +48,7 @@ def public_journey(browser, html, cases):
                 return req.abort()
             section, number = matched.group(1), int(matched.group(2))
             fetched.append((section, number))
-            if section=='calendar' and number>opened:
+            if number > opened:
                 return req.fulfill(headers=headers,status=423,json={'error':'door_locked','day':number})
             return req.fulfill(headers=headers,json=cases[section][number-1])
 
@@ -85,14 +85,51 @@ def public_journey(browser, html, cases):
         finish_short_door(page)
         assert fetched and set(fetched)=={('calendar',1)}
         page.locator('#door-lab').click()
-        expect(page.locator('.case-card')).to_have_count(24)
+        expect(page.locator('.case-card')).to_have_count(1)
         expect(page.locator('#lab-age')).to_have_value('17')
-        page.locator('.case-card').nth(23).click()
+        page.locator('.case-card').first.click()
         expect(page.locator('#fall')).to_be_visible()
+        first = cases['lab'][0]
+        expect(page.locator('#story')).to_have_text(first['stories'][3])
+        assert ('lab', 1) in fetched and ('lab', 24) not in fetched and ('calendar', 24) not in fetched
+        page.locator('#brand-link').click()
+        expect(page.locator('#calendar-lab')).to_be_visible()
+        page.reload()
+        expect(page.locator('#calendar-lab')).to_be_visible()
+        expect(page.locator('[data-door="24"]')).to_have_attribute('aria-disabled','true')
+        # Deep-linking to a future lab case before its door opens stays locked and never fetches it.
+        page.goto('https://citizenlab.ch/?lang=en&age=17&dossier=23#fall')
+        expect(page.locator('#calendar')).to_be_visible()
+        assert ('lab', 24) not in fetched
+        page.locator('#calendar-lab').click()
+        expect(page.locator('.case-card')).to_have_count(1)
+        page.locator('#lab-age').select_option('5')
+        page.locator('.case-card').first.click()
+        expect(page.locator('#story')).to_have_text(cases['lab'][0]['read_aloud'])
+        page.locator('#brand-link').click()
+        # Opening up to day 5 unlocks only cases 1-5 in the Democracy Lab, never future doors 6-24.
+        clock['open'] = 5
+        page.evaluate('refreshCalendarPolicy()')
+        page.locator('#calendar-lab').click()
+        expect(page.locator('.case-card')).to_have_count(5)
+        page.locator('#lab-age').select_option('17')
+        page.locator('.case-card').nth(4).click()
+        expect(page.locator('#fall')).to_be_visible()
+        assert ('lab', 5) in fetched and ('lab', 6) not in fetched and ('lab', 24) not in fetched
+        page.locator('#brand-link').click()
+        page.evaluate("location.hash='#tuer-24'")
+        expect(page.locator('#calendar')).to_be_visible()
+        expect(page.locator('[data-door="24"]')).to_have_attribute('aria-disabled','true')
+        assert ('calendar',24) not in fetched
+        # Opening all 24 doors unlocks all 24 lab cases and printable sheets.
+        clock['open'] = 24
+        page.evaluate('refreshCalendarPolicy()')
+        page.locator('#calendar-lab').click()
+        expect(page.locator('.case-card')).to_have_count(24)
+        page.locator('.case-card').nth(23).click()
+        expect(page.locator('#main')).to_be_visible()
         last = cases['lab'][23]
         expect(page.locator('#story')).to_have_text(last['stories'][3])
-        assert ('lab',24) in fetched and ('calendar',24) not in fetched
-        # A full lab case is printable even if its corresponding Advent visit is dated later.
         page.evaluate('document.fonts.ready')
         page.emulate_media(media='print')
         pdf = PdfReader(BytesIO(page.pdf(prefer_css_page_size=True)))
@@ -100,30 +137,9 @@ def public_journey(browser, html, cases):
         assert len(pdf.pages) == 1, [p.extract_text()[-130:] for p in pdf.pages]
         assert ' '.join(last['door_titles'][4].split()) in ' '.join(pdf.pages[0].extract_text().split())
         page.locator('#brand-link').click()
-        expect(page.locator('#calendar-lab')).to_be_visible()
-        page.reload()
-        expect(page.locator('#calendar-lab')).to_be_visible()
-        expect(page.locator('[data-door="24"]')).to_have_attribute('aria-disabled','true')
-        page.locator('#calendar-lab').click()
-        page.locator('#lab-age').select_option('5')
-        page.locator('.case-card').first.click()
-        expect(page.locator('#story')).to_have_text(cases['lab'][0]['read_aloud'])
-        assert ('lab',1) in fetched
-        page.locator('#brand-link').click()
-        page.evaluate("location.hash='#tuer-24'")
-        expect(page.locator('#calendar')).to_be_visible()
-        expect(page.locator('[data-door="24"]')).to_have_attribute('aria-disabled','true')
-        assert ('calendar',24) not in fetched
-        # Lab fetch and visit fetch are independent in both orders.
-        page.locator('#calendar-lab').click()
-        page.locator('.case-card').nth(23).click()
-        expect(page.locator('#main')).to_be_visible()
-        page.locator('#brand-link').click()
-        clock['open'] = 24
-        page.evaluate('refreshCalendarPolicy()')
         page.locator('#calendar-doors a[data-door="24"]').click()
         expect(page.locator('#door-story')).to_have_text(cases['calendar'][23]['quick_opening'])
-        assert ('calendar',24) in fetched and not errors, (fetched,errors)
+        assert ('calendar',24) in fetched and ('lab',24) in fetched and not errors, (fetched,errors)
 
 
 if __name__ == '__main__':

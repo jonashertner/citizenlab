@@ -15,12 +15,15 @@ test("Zurich opening boundaries and perpetual availability", () => {
   assert.equal(calendarStatus(Date.parse("2028-02-02")).openDoors,24);
 });
 const lightOnly = ["door_question", "quick_opening", "door_voices", "door_detail", "door_law", "door_ruling", "door_sources", "door_source_trail", "door_explore", "door_discussion"];
-test("the short calendar waits for its date while every in-depth lesson is publicly available", async () => {
+test("both the short calendar and its Democracy Lab case wait for the door's date", async () => {
   for (let i = 1; i <= 24; i++) for (const lang of ["de", "fr", "it", "rm", "en"]) {
     const calendar = new Request(root + "cases/" + i + "?lang=" + lang + "&now=9999999999999");
     const locked = calendarRequest(calendar, t + (i - 1) * day - 1);
     assert.equal(locked.status, 423);
     assert.deepEqual(await locked.json(), {error:"door_locked", day:i});
+    const deepLocked = calendarRequest(new Request(calendar.url.replace("/calendar/", "/lab/")), t + (i - 1) * day - 1);
+    assert.equal(deepLocked.status, 423);
+    assert.deepEqual(await deepLocked.json(), {error:"door_locked", day:i});
     const opened = calendarRequest(calendar, t + (i - 1) * day);
     assert.equal(opened.status, 200);
     assert.equal(opened.headers.get("cache-control"), "no-store");
@@ -42,7 +45,7 @@ test("the short calendar waits for its date while every in-depth lesson is publi
     if (door.door_ruling) assert.ok(door.door_ruling.url.startsWith("https://"));
     for (const field of ["workshop", "stories", "roles", "thought", "early_choices"])
       assert.equal(Object.hasOwn(door, field), false);
-    const deep = calendarRequest(new Request(calendar.url.replace("/calendar/", "/lab/")), t - 365 * day);
+    const deep = calendarRequest(new Request(calendar.url.replace("/calendar/", "/lab/")), t + (i - 1) * day);
     assert.equal(deep.status, 200);
     const lab = await deep.json();
     assert.equal(lab.slug, door.slug);
@@ -55,16 +58,18 @@ test("the short calendar waits for its date while every in-depth lesson is publi
 });
 test("public Worker routes the lab through the same constrained read-only handler", async () => {
   const url = "https://worker.example/api/lab/cases/24";
-  assert.equal((await worker.fetch(new Request(url))).status, 200);
+  const liveStatus = calendarStatus().openDoors >= 24 ? 200 : 423;
+  assert.equal((await worker.fetch(new Request(url))).status, liveStatus);
   for (const invalid of [url + "?lang=constructor", url + "?lang=xx"]) {
-    assert.equal((await worker.fetch(new Request(invalid))).status, 400);
+    assert.equal((await worker.fetch(new Request(invalid))).status, liveStatus === 423 ? 423 : 400);
+    assert.equal(calendarRequest(new Request(invalid), t + 23 * day).status, 400);
   }
   for (const invalid of ["0", "25", "1/extra", "01", "-1", "1.1"]) {
     assert.equal((await worker.fetch(new Request(url.replace("24", invalid)))).status, 404);
   }
   assert.equal((await worker.fetch(new Request(url, {method:"POST"}))).status, 405);
   assert.equal((await worker.fetch(new Request(url.replace("https:", "http:")))).status, 400);
-  const head = await worker.fetch(new Request(url, {method:"HEAD"}));
+  const head = calendarRequest(new Request(url, {method:"HEAD"}), t + 23 * day);
   assert.equal(head.status, 200);
   assert.equal(await head.text(), "");
 });

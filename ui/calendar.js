@@ -48,7 +48,7 @@ function validRelease(state) {
 }
 function updateReleaseViews() {
   if (calendarShowing) renderCalendar();
-  else if ((doorShowing && !canOpenDoor(pick.dossier)) || (!welcomeShowing && !labAvailable())) {
+  else if ((doorShowing && !canOpenDoor(pick.dossier)) || (!welcomeShowing && !canUseLabCase(pick.dossier))) {
     requestCalendarDoor(pick.dossier);
   }
   else if (!welcomeShowing && active) renderNavigation(active.dossier, String(pick.dossier + 1).padStart(2, "0"));

@@ -3,7 +3,7 @@ function doorAddress(index, step) {
   return "#tuer-" + (index + 1) + doorSuffix[step];
 }
 function canUseLabCase(index) {
-  return Number.isInteger(index) && Boolean(corpus.dossiers[index]) && labAvailable();
+  return canOpenDoor(index) && labAvailable();
 }
 async function openDoor(index, back = false, target = "") {
   const attempt = ++opening;
