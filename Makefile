@@ -5,14 +5,14 @@ ifeq ($(shell uname -s),Linux)
 LDFLAGS += -fuse-ld=lld
 endif
 PORT ?= 8080
-LOCALES := $(wildcard ui/locales/*.json) data/fedlex-languages.json data/source-editions.json tools/editions.py tools/localize_ui.py
-UI := $(LOCALES) ui/bootstrap.js ui/brands.json ui/index.template.html ui/style.css ui/app.js ui/navigation.js ui/voice.js ui/rule-language.js ui/workshop.js ui/thought.js ui/workshop.css ui/student.css ui/scenes.webp ui/more-scenes.webp ui/wasserqualitaet.webp ui/lehrstellenfilter.webp ui/fonts/hedvig-letters-serif.woff2 ui/fonts/dm-sans.woff2 $(wildcard ui/fonts/*-OFL.txt)
+LOCALES := data/advent-audiences.json data/advent-illustrations.json tools/audiences.py $(wildcard ui/locales/*.json) data/fedlex-languages.json data/source-editions.json tools/editions.py tools/localize_ui.py
+UI := $(LOCALES) ui/bootstrap.js ui/brands.json ui/index.template.html ui/style.css ui/app.js ui/navigation.js ui/calendar.js ui/family.js ui/advent-village.webp ui/advent-stories.webp ui/voice.js ui/sponsored-voice.js ui/rule-language.js ui/workshop.js ui/thought.js ui/workshop.css ui/student.css ui/advent-first.webp ui/fonts/hedvig-letters-serif.woff2 ui/fonts/dm-sans.woff2 $(wildcard ui/fonts/*-OFL.txt)
 SERVER := src/server.c src/reactor.c src/realtime.c
 .PHONY: all clean run test test-server macos-release
-all: build/gerecht build/gerecht.mmap data/RECHERCHE.md cloud/titles.json cloud/debate.json
+all: build/gerecht build/gerecht.mmap data/RECHERCHE.md cloud/titles.json cloud/debate.json cloud/calendar-cases.json
 build:
 	mkdir -p $@
-build/content.h: data/labor.json tools/bundle.py | build
+build/content.h: data/labor.json data/advent-audiences.json data/advent-illustrations.json tools/audiences.py tools/bundle.py | build
 	python3 tools/bundle.py native
 public/index.html: $(UI) data/labor.json data/municipalities.csv tools/bundle.py
 	python3 tools/bundle.py browser
@@ -47,3 +47,6 @@ macos-release: all
 	$(CC) -arch arm64 -arch x86_64 -mmacosx-version-min=12.0 $(CPPFLAGS) $(CFLAGS) $(SERVER) -o macos/gerecht $(LDLIBS)
 	codesign --force --sign - macos/gerecht
 	cp build/gerecht.mmap macos/gerecht.mmap
+
+cloud/calendar-cases.json: $(LOCALES) data/labor.json tools/bundle.py
+	python3 tools/bundle.py calendar

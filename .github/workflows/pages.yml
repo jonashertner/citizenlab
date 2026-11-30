@@ -19,17 +19,19 @@ jobs:
           python3 tools/bundle.py guide
           python3 tools/bundle.py titles
           python3 tools/bundle.py debate
-          git diff --exit-code -- public/index.html cloud/titles.json cloud/debate.json 'data/RECHERCHE*.md'
+          python3 tools/bundle.py calendar
+          python3 tools/bundle.py hosted
+          git diff --exit-code -- public/index.html cloud/titles.json cloud/debate.json cloud/calendar-cases.json 'data/RECHERCHE*.md'
       - name: Build and exercise the Linux epoll server
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends libcurl4-openssl-dev
           make -j2 all
           make test
-          node --test tests/worker.mjs
+          node --test tests/worker.mjs tests/sponsor.mjs tests/calendar.mjs
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
-          path: public
+          path: build/site
   deploy:
     needs: build
     runs-on: ubuntu-latest

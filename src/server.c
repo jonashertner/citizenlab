@@ -125,19 +125,24 @@ static int load_db(const char *path) {
         perror(path);
         return 0;
     }
-    if (fstat(fd, &st) < 0 || st.st_size != (off_t)sizeof(*db)) {
+    const size_t legacy_size = sizeof(*db) - (MAX_DOSSIERS - LEGACY_DOSSIERS) * sizeof(dossier_record_t);
+    if (fstat(fd, &st) < 0 || (st.st_size != (off_t)sizeof(*db) && st.st_size != (off_t)legacy_size)) {
         close(fd);
         return 0;
     }
-    db = mmap(NULL, sizeof(*db), PROT_READ, MAP_PRIVATE, fd, 0);
+    db = mmap(NULL, (size_t)st.st_size, PROT_READ, MAP_PRIVATE, fd, 0);
     close(fd);
-    if (db == MAP_FAILED || (db->magic != GERECHT_MAGIC && db->magic != GERECHT_MAGIC_V7) || db->fnv1a_hash != gerecht_checksum(db) ||
-        db->dossier_count != MAX_DOSSIERS || !db->muni_count || db->muni_count > MAX_MUNIS)
+    if (db == MAP_FAILED) return 0;
+    int legacy = st.st_size == (off_t)legacy_size;
+    if ((legacy ? (db->magic != GERECHT_MAGIC_V7 && db->magic != GERECHT_MAGIC_V8) : db->magic != GERECHT_MAGIC) ||
+        db->dossier_count != (legacy ? LEGACY_DOSSIERS : MAX_DOSSIERS) ||
+        db->fnv1a_hash != gerecht_checksum_bytes(db, (size_t)st.st_size) ||
+        !db->muni_count || db->muni_count > MAX_MUNIS)
         return 0;
     for (size_t i = 0; i < MAX_AGES; ++i)
         if (!memchr(db->ages[i].json, 0, sizeof(db->ages[i].json)))
             return 0;
-    for (size_t i = 0; i < MAX_DOSSIERS; ++i) {
+    for (size_t i = 0; i < db->dossier_count; ++i) {
         const dossier_record_t *d = &db->dossiers[i];
         if (!memchr(d->title, 0, sizeof(d->title)))
             return 0;
@@ -193,18 +198,13 @@ static void state(client_t *c, int bfs, int age, int dossier, int language) {
         return;
     }
     const muni_record_t *m = &db->munis[ix - 1];
-    const dossier_record_t *d = &db->dossiers[dossier];
-    int tier = age <= 9 ? 0 : age <= 12 ? 1 : age <= 15 ? 2 : 3;
-    int age_index = age <= 9 ? 0 : age - 9;
-    const char *a = language ? translated[language - 1].ages[age_index] : db->ages[age_index].json;
-    const char *lesson;
-    char assembled[sizeof(d->lesson.shared) + sizeof(d->lesson.stories[0]) + 16];
-    if (language) {
-        lesson = translated[language - 1].tiers[dossier][tier];
-    } else if (db->magic == GERECHT_MAGIC_V7) {
-        lesson = d->v7_tier_json[tier];
-    } else {
-        // The four age groups share the case, its sources and its program.
+    int tier = age < 8 ? 4 : age == 19 ? 5 : age <= 9 ? 0 : age <= 12 ? 1 : age <= 15 ? 2 : 3;
+    int age_index = age < 8 ? 10 : age == 19 ? 11 : age <= 9 ? 0 : age - 9;
+    const char *a = (!language && age_index < MAX_AGES) ? db->ages[age_index].json : translated[language].ages[age_index];
+    const char *lesson = translated[language].tiers[dossier][tier];
+    char assembled[sizeof(db->dossiers[0].lesson.shared) + sizeof(db->dossiers[0].lesson.stories[0]) + 16];
+    if (!language && tier < TIERS && dossier < (int)db->dossier_count && db->magic == GERECHT_MAGIC) {
+        const dossier_record_t *d = &db->dossiers[dossier];
         snprintf(assembled, sizeof(assembled), "{\"story\":%s,%s", d->lesson.stories[tier], d->lesson.shared + 1);
         lesson = assembled;
     }
@@ -267,7 +267,7 @@ static int query_params(char *s, choice *pick) {
         if (target && !integer(value, target))
             return 0;
     }
-    return pick->age >= 8 && pick->age <= 18 && pick->dossier >= 0 && pick->dossier < MAX_DOSSIERS;
+    return pick->age >= 4 && pick->age <= 19 && pick->dossier >= 0 && pick->dossier < MAX_DOSSIERS;
 }
 static int local_host(const char *host) {
     char ip[40], local[40];
@@ -343,7 +343,7 @@ static void dispatch(client_t *c) {
             json(c, 400, "{\"error\":\"invalid_selection\"}");
             return;
         }
-        if (pick.age < 16) {
+        if (pick.age < 16 || pick.age > 18) {
             json(c, 403, "{\"error\":\"voice_age\"}");
             return;
         }

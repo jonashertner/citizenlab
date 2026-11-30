@@ -63,7 +63,7 @@ def core(temp):
             partial.sendall(b'\r\n'); partial.shutdown(socket.SHUT_WR)
             assert partial.recv(100).startswith(b'HTTP/1.1 200')
         languages = json.loads((ROOT/'cloud/titles.json').read_text())
-        cases = [(lang,a,d) for lang in languages for a in range(8,19) for d in range(12)]
+        cases = [(lang,a,d) for lang in languages for a in range(4,20) for d in range(24)]
         def check(case):
             lang,age,dossier=case
             status,j=request(port,'/api/state?'+urlencode({'age':age,'bfs':2701,'dossier':dossier,'lang':lang}))
@@ -76,13 +76,13 @@ def core(temp):
         assert request(port,'/api/state?bfs=7999')[0]==404
         assert request(port,'/api/state?age=bad')[0]==400
         assert request(port,'/api/state?lang=unknown')[0]==400
-        assert request(port,'/api/state?dossier=12')[0]==400
+        assert request(port,'/api/state?dossier=24')[0]==400
     independent=temp/'repeat.mmap'
     subprocess.run([ROOT/'build/gerecht-compile',independent],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
     assert independent.read_bytes()==IMAGE.read_bytes()
     damaged=bytearray(independent.read_bytes());damaged[-1]^=1;independent.write_bytes(damaged)
     assert subprocess.run([binary,independent,'0'],capture_output=True,timeout=2).returncode!=0
-    print('Passed native UI, Basel API, 660 language/age/case combinations, municipality register, concurrent reads and image integrity.')
+    print('Passed native UI, Basel API, 1,920 language/age/case combinations, municipality register, concurrent reads and image integrity.')
 
 
 class Provider(BaseHTTPRequestHandler):

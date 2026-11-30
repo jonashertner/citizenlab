@@ -173,6 +173,7 @@ function buildTrials(w) {
   );
 }
 $("work-open").onclick = () => {
+  if (!active || welcomeShowing || !canOpenDoor(pick.dossier)) return;
   const d = active.dossier,
     w = d.workshop,
     n = note();
@@ -703,7 +704,7 @@ async function studentApp(d, tree, values) {
   return "<!doctype html>\n" + root.outerHTML;
 }
 $("export-app").onclick = async () => {
-  if (!ruleTree) return;
+  if (!ruleTree || welcomeShowing || !canOpenDoor(pick.dossier)) return;
   const d = active.dossier,
     values = readValues("work-inputs");
   if (invalidValues(d.workshop, values)) return;

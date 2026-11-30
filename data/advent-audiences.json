@@ -1,0 +1,1812 @@
+{
+  "de": {
+    "pausenplatz": {
+      "read_aloud": "Mia will noch Ball spielen. Neben dem Platz hört Leo den Ball vom Bett aus. Soll Mia noch ein Spiel machen dürfen?",
+      "adult_angle": "Wer trägt die Kosten einer frühen Schliessung, wer jene einer späten? Entwirf eine befristete Regel und nenne eine Beobachtung, die ihren Widerruf rechtfertigt.",
+      "early_choices": [
+        "Noch ein Spiel erlauben",
+        "Jetzt Ruhe geben"
+      ],
+      "door_titles": [
+        "Noch ein Spiel vor dem Schlafen?",
+        "Wann soll der letzte Ball hüpfen?",
+        "Wann soll unser Platz schliessen?",
+        "Wessen Abend bestimmt die Schliesszeit?",
+        "Wie lange darf ein Quartierplatz offen bleiben?",
+        "Was würde eine andere Schliesszeit rechtfertigen?"
+      ]
+    },
+    "stimmrecht16": {
+      "read_aloud": "Im Garten soll entweder eine Schaukel oder ein Beet entstehen. Die Kinder spielen dort. Die Erwachsenen pflegen den Garten. Wessen Stimme soll zählen?",
+      "adult_angle": "Begründe eine Altersgrenze, die auch für schlecht informierte Erwachsene und gut informierte Jugendliche vertretbar ist. Welche Hürde würde ein Wissenstest schaffen?",
+      "early_choices": [
+        "Kinder stimmen mit",
+        "Kinder beraten, Erwachsene stimmen ab"
+      ],
+      "door_titles": [
+        "Wer darf über den Garten entscheiden?",
+        "Ab wann darfst du abstimmen?",
+        "Ab welchem Geburtstag zählt die Stimme?",
+        "Wo würdest du die Altersgrenze ziehen?",
+        "Kann ein einziger Tag jemanden stimmreif machen?",
+        "Was rechtfertigt eine feste Stimmrechtsgrenze?"
+      ]
+    },
+    "bussen": {
+      "read_aloud": "Zwei Erwachsene müssen wegen derselben Tat Geld als Strafe zahlen. Eine Person hat vier volle Geldbeutel, die andere nur einen. Soll jede gleich viele Münzen abgeben?",
+      "adult_angle": "Gleiche Schuld, ungleiche Mittel. Soll die gleiche Sanktion dasselbe Opfer verlangen? Prüfe deine Regel an gleichem Lohn, aber sehr verschiedenen Unterhaltspflichten.",
+      "early_choices": [
+        "Gleich viele Münzen geben",
+        "Wer mehr hat, gibt mehr Münzen"
+      ],
+      "door_titles": [
+        "Wie viele Münzen aus jedem Beutel?",
+        "Sollen beide dieselbe Geldstrafe zahlen?",
+        "Soll die Geldstrafe vom Lohn abhängen?",
+        "Was macht zwei Geldstrafen gleich schwer?",
+        "Wie soll der Lohn einen Tagessatz beeinflussen?",
+        "Wann belasten Geldstrafen zwei Menschen gleich?"
+      ]
+    },
+    "versammlung": {
+      "read_aloud": "Auf dem Platz wollen Kinder mit Schildern zeigen: «Unser Schulweg soll sicherer werden.» Am selben Ort möchten Händler Gemüse verkaufen. Wer bekommt den Platz zuerst?",
+      "adult_angle": "Werden beide Seiten tatsächlich gleich behandelt, wenn beide auf einen anderen Ort ausweichen dürfen? Prüfe Sichtbarkeit der Kundgebung und Erwerbsverlust getrennt.",
+      "early_choices": [
+        "Zuerst die Kinder mit den Schildern",
+        "Zuerst die Marktstände"
+      ],
+      "door_titles": [
+        "Wer bekommt Platz auf dem Markt?",
+        "Wo haben Schilder und Marktstände Platz?",
+        "Wie lange soll die Kundgebung den Platz nutzen?",
+        "Wer bekommt am Markttag den Platz?",
+        "Wann taugt ein anderer Ort für einen Protest?",
+        "Wer trägt die Kosten einer verlegten Kundgebung?"
+      ]
+    },
+    "teamfoto": {
+      "read_aloud": "Alle im Team haben beim Foto mitgemacht. Ein Kind sagt: «Dieses Bild soll im Team bleiben.» Die Grosseltern würden gern ein Foto sehen. Was könnte das Team tun?",
+      "adult_angle": "Die Zustimmung zur Aufnahme und die Zustimmung zum Publikum sind getrennte Entscheidungen. Wer kann nach einer Weitergabe einen Widerruf noch wirksam machen?",
+      "early_choices": [
+        "Das Bild im Team anschauen",
+        "Ein zweites Foto mit denen machen, die es den Familien zeigen möchten"
+      ],
+      "door_titles": [
+        "Wer darf unser Foto sehen?",
+        "Dürfen wir das Teamfoto weitergeben?",
+        "Wer soll jeder Nutzung zustimmen?",
+        "Wer bestimmt, wer das Teamfoto sieht?",
+        "Was ändert sich mit einem öffentlichen Teamfoto?",
+        "Wie weit trägt die Zustimmung bei einer Weitergabe?"
+      ]
+    },
+    "haltestelle": {
+      "read_aloud": "An zwei Haltestellen ist die Stufe zu hoch für einen Rollstuhl. Am Bahnhof warten viele Menschen. Beim Spital müssen Menschen zu ihrem Termin. Wo soll das Bauteam anfangen?",
+      "adult_angle": "Hohe Fahrgastzahlen messen heutige Nutzung. Wer fehlt in dieser Zahl gerade wegen der Stufe? Welche Erhebung könnte die Reihenfolge der Umbauten verändern?",
+      "early_choices": [
+        "Zuerst am Bahnhof bauen",
+        "Zuerst beim Spital bauen"
+      ],
+      "door_titles": [
+        "Welche Bushaltestelle bauen wir zuerst um?",
+        "Wo soll die hohe Stufe zuerst weg?",
+        "Wer wartet am längsten auf einen stufenfreien Bus?",
+        "Welches Hindernis soll die Gemeinde zuerst beseitigen?",
+        "Wie ordnet man drei unzugängliche Haltestellen?",
+        "Wessen Wartezeit zählt beim barrierefreien Umbau?"
+      ]
+    },
+    "ferienjob": {
+      "read_aloud": "Noa packt Äpfel in eine Kiste. Im Obstladen gibt es noch Arbeit. Noa möchte etwas mehr verdienen, ist aber müde. Noch eine Kiste packen oder für heute aufhören?",
+      "adult_angle": "Wie unterscheidest du eine freie Wahl von finanziell erzwungener Zustimmung? Prüfe zwei zulässige Arbeitspläne auch aus Sicht einer Person, die auf den Lohn angewiesen ist.",
+      "early_choices": [
+        "Noch eine Kiste packen",
+        "Jetzt Feierabend machen"
+      ],
+      "door_titles": [
+        "Noch eine Kiste oder ausruhen?",
+        "Wann hat Noa Feierabend?",
+        "Wie lang soll eine Ferienschicht dauern?",
+        "Was ist ein fairer Arbeitstag mit vierzehn?",
+        "Wie viel Erholung soll ein Ferienjob lassen?",
+        "Wer trägt die Kosten geschützter Erholungszeit?"
+      ]
+    },
+    "einbuergerung": {
+      "read_aloud": "Die Gemeinde sagt manchen Menschen Ja und anderen Nein. Jede Person bekommt einen Brief mit dem Grund. Andere im Dorf fragen: «Ist das fair?» Was darf die Gemeinde ihnen zeigen?",
+      "adult_angle": "Eine Gemeinde erklärt Ablehnungen mit anonymisierten Beispielen. In einem kleinen Dorf erkennen Nachbarn die Person. Welche öffentliche Kontrolle bleibt ohne dieses Risiko möglich?",
+      "early_choices": [
+        "Sagen, wie oft es Ja und Nein gab",
+        "Auch ein Beispiel ohne Namen zeigen"
+      ],
+      "door_titles": [
+        "Wer darf den Grund erfahren?",
+        "Wer darf lesen, warum die Gemeinde Nein sagt?",
+        "Was darf die Gemeinde den Nachbarn erzählen?",
+        "Wie erklärt eine Gemeinde eine abgelehnte Einbürgerung?",
+        "Wann erkennt man jemanden trotz fehlendem Namen?",
+        "Wie viel Offenheit braucht öffentliche Kontrolle?"
+      ]
+    },
+    "restwasser": {
+      "read_aloud": "Ein Bach fliesst an einem Wasserrad vorbei. Das Wasser kann das Rad drehen oder im Bachbett zu den Fischen fliessen. Wie würdest du das Wasser teilen?",
+      "adult_angle": "Stromertrag und Lebensraum ändern sich unterschiedlich, wenn der Abfluss sinkt. Welches ökologische Minimum muss auch in einem trockenen Sommer jeder Verhandlung vorausgehen?",
+      "early_choices": [
+        "Mehr Wasser beim Fisch lassen",
+        "Mehr Wasser zum Rad leiten"
+      ],
+      "door_titles": [
+        "Wasser für das Rad oder die Fische?",
+        "Wie viel Wasser bleibt bei den Fischen?",
+        "Wie viel Bachwasser soll Strom erzeugen?",
+        "Wie viel Wasser braucht ein lebendiger Bach?",
+        "Reicht das gesetzliche Minimum für diesen Bach?",
+        "Wer trägt das Risiko, wenn der Bach wenig Wasser führt?"
+      ]
+    },
+    "quartierbudget": {
+      "read_aloud": "Es reicht zuerst für ein Sonnendach oder für Werkzeug zum Flicken. Unter dem Dach können Leute ausruhen. Mit Werkzeug können sie kaputte Dinge flicken. Was kommt zuerst?",
+      "adult_angle": "Wie gewichtest du einen Nutzen für viele gegen einen unverzichtbaren Nutzen für wenige? Prüfe deinen Verteilungsschlüssel, wenn ein sehr heisser Sommer bevorsteht.",
+      "early_choices": [
+        "Zuerst das Sonnendach bauen",
+        "Zuerst das Werkzeug kaufen"
+      ],
+      "door_titles": [
+        "Zuerst Schatten oder Werkzeug?",
+        "Wie teilen wir das Geld im Quartier?",
+        "Wie viel für Schatten, wie viel fürs Reparieren?",
+        "Welches Quartierprojekt braucht den nächsten Franken?",
+        "Wem nützt ein geteiltes Quartierbudget?",
+        "Welche Folgekosten gehören in den heutigen Entscheid?"
+      ]
+    },
+    "wasserqualitaet": {
+      "read_aloud": "Das Bachwasser ist braun. Noch weiss niemand, warum. Die Leute am Steg fragen, was passiert ist. Gleich erzählen, was wir sehen, oder erst weiter oben nachschauen?",
+      "adult_angle": "Eine frühe Meldung verhindert Gerüchte und kann selbst neue auslösen. Formuliere eine Meldeschwelle und den genauen Satz, mit dem du Beobachtung und Ursachenvermutung trennst.",
+      "early_choices": [
+        "Jetzt sagen, was wir sehen",
+        "Zuerst weiter oben nachsehen"
+      ],
+      "door_titles": [
+        "Gleich erzählen oder erst am Bach nachschauen?",
+        "Wann erzählen wir dem Dorf vom braunen Bach?",
+        "Was zeigt uns eine trübe Wasserprobe?",
+        "Wann soll die Gemeinde den ersten Messwert melden?",
+        "Wie berichtet man über einen unsicheren Wasserbefund?",
+        "Welche Belege braucht eine öffentliche Aussage zum Wasser?"
+      ]
+    },
+    "lehrstellenfilter": {
+      "read_aloud": "Viele junge Leute möchten in einer Werkstatt lernen. Sie schreiben Briefe. Heute reicht die Zeit für zwei Briefe. Ein Computer wählt zwei aus. Welche zwei würdest du lesen?",
+      "adult_angle": "Eine Rangliste kann frühere Auswahlfehler wiederholen. Wie würdest du übersehene Bewerbungen prüfen, wenn du den späteren Erfolg abgelehnter Personen kaum beobachten kannst?",
+      "early_choices": [
+        "Die beiden vorgeschlagenen Briefe lesen",
+        "Einen der beiden Briefe gegen einen anderen tauschen"
+      ],
+      "door_titles": [
+        "Welche zwei Briefe lesen wir?",
+        "Wie viele Absagen soll ein Mensch prüfen?",
+        "Was übersieht ein Programm vielleicht?",
+        "Wer prüft eine vorgeschlagene Absage?",
+        "Wie viele abgelehnte Bewerbungen brauchen eine Prüfung?",
+        "Wer trägt die Folgen einer übersehenen Bewerbung?"
+      ]
+    },
+    "fundsache": {
+      "early_choices": [
+        "Nur einen kleinen Hinweis geben",
+        "Mehrere Merkmale des Schlüsselbunds beschreiben"
+      ],
+      "door_titles": [
+        "Was verraten wir über die Schlüssel?",
+        "Welcher Hinweis hilft beim Suchen?",
+        "Wie viel soll auf dem Fundzettel stehen?",
+        "Welches Merkmal soll das Fundbüro für sich behalten?",
+        "Wann erschwert ein hilfreicher Hinweis die Prüfung?",
+        "Was belegt unabhängig, wem der Fund gehört?"
+      ]
+    },
+    "waldbeeren": {
+      "early_choices": [
+        "Mehr für die Gruppe pflücken",
+        "Mehr für Tiere und andere Leute lassen"
+      ],
+      "door_titles": [
+        "Wer möchte auch noch Beeren?",
+        "Wie viele Beeren lassen wir hängen?",
+        "Wer bekommt nach uns noch Beeren?",
+        "Wie viel lassen die ersten Sammler übrig?",
+        "Welche Reserve passt, wenn niemand die nächste Gruppe kennt?",
+        "Wann sollte sich eine freiwillige Ernteregel ändern?"
+      ]
+    },
+    "museumssprachen": {
+      "early_choices": [
+        "Mehr Dinge in einer Sprache erklären",
+        "Weniger Dinge in mehreren Sprachen erklären"
+      ],
+      "door_titles": [
+        "Welche Museumsgeschichte erzählen wir?",
+        "Mehr Dinge oder mehr Sprachen?",
+        "Wer versteht den Museumsführer?",
+        "Wie verteilen wir zwölf Hörtexte?",
+        "Was kommt zuerst, Übersetzung oder Vertiefung?",
+        "Was wäre gleichwertiger Zugang zu einer Sammlung?"
+      ]
+    },
+    "petition": {
+      "early_choices": [
+        "Jeder Gruppe länger zuhören",
+        "Heute mehr Gruppen kurz zuhören"
+      ],
+      "door_titles": [
+        "Wer darf als Nächstes sprechen?",
+        "Länger erzählen oder mehr Gruppen hören?",
+        "Wie teilst du die Zeit im Rat auf?",
+        "Soll jede Petition gleich viel Redezeit erhalten?",
+        "Verschafft dieselbe Redezeit allen gleich viel Gehör?",
+        "Wessen Anliegen passt kaum in eine kurze Anhörung?"
+      ]
+    },
+    "schaufensterlicht": {
+      "early_choices": [
+        "Nach Ladenschluss das Licht löschen",
+        "Das Fenster am Abend noch leuchten lassen"
+      ],
+      "door_titles": [
+        "Dürfen die Tiere im Laden noch leuchten?",
+        "Wann soll das Schaufenster dunkel werden?",
+        "Wie lange soll das Licht im Laden brennen?",
+        "Wer bestimmt, wie dunkel die Strasse wird?",
+        "Hilft eine Abschirmung mehr als eine feste Ausschaltzeit?",
+        "Wer soll für dunkle Schlafzimmer sorgen?"
+      ]
+    },
+    "elektrosammlung": {
+      "early_choices": [
+        "Die Geräte früher abholen",
+        "Auf mehr Geräte warten"
+      ],
+      "door_titles": [
+        "Holen wir den alten Toaster heute ab?",
+        "Wann soll der Sammelwagen kommen?",
+        "Für wie viele alte Geräte lohnt sich die Fahrt?",
+        "Wer wartet länger, wenn der Wagen voll werden soll?",
+        "Wie erreicht ein Abholdienst Menschen mit eingeschränkter Mobilität?",
+        "Welche Kosten übersieht man, wenn nur die Fahrten zählen?"
+      ]
+    },
+    "buecherfrist": {
+      "early_choices": [
+        "Das letzte Kapitel fertig lesen lassen",
+        "Den Comic jetzt weitergeben"
+      ],
+      "door_titles": [
+        "Wer bekommt das Buch heute Abend?",
+        "Darf Mila das letzte Kapitel fertig lesen?",
+        "Wie lange soll das nächste Kind auf das Buch warten?",
+        "Soll eine Bibliothek ein vorgemerktes Buch verlängern?",
+        "Wem hilft eine Ausnahme bei der Rückgabe?",
+        "Wie viel Spielraum soll eine Ausleihregel lassen?"
+      ]
+    },
+    "vorratsregal": {
+      "early_choices": [
+        "Zuerst den Reis mit dem früheren Datum zeigen",
+        "Zuerst fragen, wann gekocht wird"
+      ],
+      "door_titles": [
+        "Welchen Reis bietest du zuerst an?",
+        "Welche Packung kommt nach vorn?",
+        "Wer wählt, welcher Reis mit nach Hause kommt?",
+        "Wann soll der Laden kürzer haltbare Vorräte zuerst anbieten?",
+        "Wie bleibt bei der Lebensmittelabgabe eine echte Wahl?",
+        "Wie kann eine Abgabestelle einen unausgesprochenen Wunsch erkennen?"
+      ]
+    },
+    "veloplatz": {
+      "early_choices": [
+        "Einen Platz vor der Reise reservieren lassen",
+        "Einen Platz für den Perron freihalten"
+      ],
+      "door_titles": [
+        "Wer bekommt einen Haken fürs Velo?",
+        "Darf mein Velo ohne Buchung mit?",
+        "Wie viele Veloplätze sollen buchbar sein?",
+        "Wer bekommt einen Velohaken, wenn der Zug voll wird?",
+        "Welche Reisenden fehlen in den Buchungszahlen?",
+        "Was würde mehr reservierbare Veloplätze rechtfertigen?"
+      ]
+    },
+    "schulausflug": {
+      "early_choices": [
+        "Jetzt gemeinsam in der Nähe bleiben",
+        "Auf die Antwort zum Busgeld warten"
+      ],
+      "door_titles": [
+        "Heute ins Dorfmuseum oder später zum Webstuhl?",
+        "Welchen Ausflug buchen wir?",
+        "Wie lange soll die Klasse auf das Busgeld warten?",
+        "Den nahen Besuch buchen oder auf die Weberin warten?",
+        "Wer trägt das Risiko eines späten Ausflugsentscheids?",
+        "Welche Unsicherheit darf die Schule allen zumuten?"
+      ]
+    },
+    "strassenname": {
+      "early_choices": [
+        "Den alten Wiesennamen nehmen",
+        "Die Hebamme mit dem Namen ehren"
+      ],
+      "door_titles": [
+        "Wie soll die Gasse heissen: Wiese oder Hebamme?",
+        "Welche Geschichte soll das Strassenschild erzählen?",
+        "Wessen Geschichte bekommt einen Platz auf der Karte?",
+        "Woran soll eine neue Gasse erinnern?",
+        "Wie wählt man zwischen zwei belegten Geschichten?",
+        "Wessen Vergangenheit wird durch eine Adresse sichtbar?"
+      ]
+    },
+    "offener-tisch": {
+      "early_choices": [
+        "Zwei Stühle nebeneinander freihalten",
+        "An jedem Tisch einen Stuhl freihalten"
+      ],
+      "door_titles": [
+        "Wohin stellen wir zwei leere Stühle?",
+        "Nebeneinander oder an zwei Tischen?",
+        "Welche Plätze heissen neue Gäste willkommen?",
+        "Wie macht ein gemeinsames Essen Platz für neue Gäste?",
+        "Kann eine Sitzordnung vertraute und fremde Menschen willkommen heissen?",
+        "Woran wäre zu erkennen, dass eine Sitzregel jemanden ausschliesst?"
+      ]
+    }
+  },
+  "fr": {
+    "pausenplatz": {
+      "read_aloud": "Mia veut encore jouer au ballon. Dans son lit, Léo entend chaque rebond. Est-ce que Mia peut faire une dernière partie ?",
+      "adult_angle": "Qui supporte le coût d’une fermeture précoce, et qui celui d’une fermeture tardive ? Propose un essai limité et un constat qui justifierait de l’arrêter.",
+      "early_choices": [
+        "Permettre une dernière partie",
+        "Laisser le calme revenir"
+      ],
+      "door_titles": [
+        "Encore jouer au ballon ou laisser dormir Léo ?",
+        "À quelle heure fermer le terrain ?",
+        "Qui entend le ballon le soir ?",
+        "Une semaine d’essai suffirait-elle ?",
+        "Quel bruit ferait changer l’horaire ?",
+        "Qui paie le prix d’une fermeture plus tôt ?"
+      ]
+    },
+    "stimmrecht16": {
+      "read_aloud": "Au jardin, il y a de la place pour une balançoire ou un potager. Les enfants y jouent. Les adultes s’en occupent. Qui devrait voter ?",
+      "adult_angle": "Défends une limite d’âge qui reste défendable pour un adulte mal informé et une adolescente bien informée. Quel obstacle créerait un examen ?",
+      "early_choices": [
+        "Les enfants votent aussi",
+        "Les enfants donnent leur avis et les adultes votent"
+      ],
+      "door_titles": [
+        "Qui choisit entre la balançoire et le potager ?",
+        "À quel anniversaire devrait-on pouvoir voter ?",
+        "Quand ta voix devrait-elle compter ?",
+        "Pourquoi choisir le même âge pour tous ?",
+        "L’âge dit-il qui peut se prononcer ?",
+        "Un âge commun protège-t-il mieux qu’un examen ?"
+      ]
+    },
+    "bussen": {
+      "read_aloud": "Deux adultes doivent payer une peine pour le même acte. L’un a quatre bourses pleines, l’autre une seule. Chacun doit-il donner le même nombre de pièces ?",
+      "adult_angle": "À faute égale, une peine doit-elle demander le même sacrifice ? Teste ta règle avec deux salaires identiques, mais des charges de famille très différentes.",
+      "early_choices": [
+        "Donner le même nombre de pièces",
+        "La personne qui a plus donne plus de pièces"
+      ],
+      "door_titles": [
+        "Faut-il donner autant de pièces ?",
+        "La même peine pour deux salaires différents ?",
+        "Cent francs pèsent-ils autant pour chacun ?",
+        "Même somme ou même part du salaire ?",
+        "Que manque-t-il si l’on regarde seulement le salaire ?",
+        "À faute égale, faut-il imposer un sacrifice égal ?"
+      ]
+    },
+    "versammlung": {
+      "read_aloud": "Sur la place, des enfants ont des pancartes. Ils veulent un chemin plus sûr pour aller à l’école. Au même endroit, des marchands veulent vendre leurs légumes. Qui aura la place en premier ?",
+      "adult_angle": "Offrir un autre lieu aux deux parties les traite-t-il équitablement ? Examine séparément la visibilité du rassemblement et la perte de revenus.",
+      "early_choices": [
+        "D’abord les enfants avec les pancartes",
+        "D’abord les étals du marché"
+      ],
+      "door_titles": [
+        "Où mettre les légumes et les pancartes ?",
+        "Qui peut rester sur la place du marché ?",
+        "Combien de temps laisser au rassemblement ?",
+        "Une autre place offre-t-elle le même public ?",
+        "Comment partager la place aux heures du marché ?",
+        "Déplacer les deux groupes leur coûte-t-il autant ?"
+      ]
+    },
+    "teamfoto": {
+      "read_aloud": "Toute l’équipe a posé pour une photo. Un enfant dit que cette photo doit rester dans l’équipe. Les grands-parents aimeraient voir un souvenir. Que pourrait faire l’équipe ?",
+      "adult_angle": "Accepter la prise de vue et en choisir le public sont deux décisions. Qui peut encore rendre un retrait effectif après un transfert ?",
+      "early_choices": [
+        "Regarder la photo dans l’équipe",
+        "Faire une autre photo avec ceux qui veulent bien la montrer aux familles"
+      ],
+      "door_titles": [
+        "Quelle photo montrer aux grands-parents ?",
+        "Qui peut voir la photo d’équipe ?",
+        "À qui peut-on envoyer cette photo ?",
+        "Qui décide quand la photo change de public ?",
+        "Peut-on consentir pour le groupe entier ?",
+        "Peut-on encore retirer une photo déjà transférée ?"
+      ]
+    },
+    "haltestelle": {
+      "read_aloud": "À deux arrêts, la marche est trop haute pour un fauteuil roulant. À la gare, beaucoup de monde attend. À l’hôpital, des personnes doivent arriver à leur rendez-vous. Par où commencer ?",
+      "adult_angle": "Les chiffres comptent les usagers actuels. Qui manque précisément à cause de la marche ? Quelle enquête pourrait modifier l’ordre des travaux ?",
+      "early_choices": [
+        "Commencer par la gare",
+        "Commencer par l’hôpital"
+      ],
+      "door_titles": [
+        "Quel arrêt aménager d’abord ?",
+        "La gare ou l’hôpital en premier ?",
+        "À quel arrêt la marche gêne-t-elle le plus ?",
+        "Qui attendra pendant les travaux ?",
+        "Le nombre de voyageurs suffit-il pour choisir ?",
+        "Qui manque dans les chiffres de fréquentation ?"
+      ]
+    },
+    "ferienjob": {
+      "read_aloud": "Noa met des pommes dans une caisse au magasin de fruits. Noa voudrait gagner un peu plus, mais la fatigue arrive. Remplir une dernière caisse ou finir pour aujourd’hui ?",
+      "adult_angle": "Comment distinguer un choix libre d’un accord dicté par le besoin d’argent ? Compare deux horaires licites aussi du point de vue de la personne qui dépend du salaire.",
+      "early_choices": [
+        "Remplir une dernière caisse",
+        "Finir le travail maintenant"
+      ],
+      "door_titles": [
+        "Noa remplit une dernière caisse ou s’arrête là ?",
+        "À quelle heure finit la journée de Noa ?",
+        "Combien d’heures pour une journée de vacances ?",
+        "Quel horaire laisse assez de temps pour récupérer ?",
+        "Quel poids donner au salaire et à la fatigue ?",
+        "Quand le besoin d’argent limite-t-il le choix ?"
+      ]
+    },
+    "einbuergerung": {
+      "read_aloud": "La commune dit oui à certaines personnes et non à d’autres. Chacune reçoit une lettre qui dit pourquoi. Au village, on se demande si c’est juste. Que peut montrer la commune ?",
+      "adult_angle": "Une commune explique ses refus par des exemples anonymisés. Dans un petit village, on reconnaît la personne. Quel contrôle public reste possible sans ce risque ?",
+      "early_choices": [
+        "Dire combien de fois la commune a dit oui ou non",
+        "Montrer aussi un exemple sans nom"
+      ],
+      "door_titles": [
+        "Que peut-on raconter sans dire le nom ?",
+        "Que montrer aux autres après un refus ?",
+        "Des chiffres ou aussi un exemple ?",
+        "Peut-on reconnaître quelqu’un sans son nom ?",
+        "Comment rendre les refus vérifiables ?",
+        "Quel contrôle public protège la vie privée ?"
+      ]
+    },
+    "restwasser": {
+      "read_aloud": "Un ruisseau passe près d’une roue. L’eau peut faire tourner la roue ou rester dans le lit du ruisseau avec les poissons. Comment la partager ?",
+      "adult_angle": "Production électrique et habitat réagissent différemment à une baisse du débit. Quel minimum écologique doit précéder toute négociation même en été sec ?",
+      "early_choices": [
+        "Laisser plus d’eau aux poissons",
+        "Amener plus d’eau à la roue"
+      ],
+      "door_titles": [
+        "De l’eau pour les poissons ou pour la roue ?",
+        "Combien d’eau laisser dans le ruisseau ?",
+        "Que reste-t-il quand la turbine prend de l’eau ?",
+        "Un débit mesuré aujourd’hui suffit-il ?",
+        "Quelle marge laisser à un ruisseau changeant ?",
+        "Quel minimum faut-il garantir en année sèche ?"
+      ]
+    },
+    "quartierbudget": {
+      "read_aloud": "On peut d’abord acheter un abri contre le soleil ou des outils. L’abri permet de se reposer. Les outils permettent de réparer des objets. Par quoi commencer ?",
+      "adult_angle": "Comment comparer un avantage pour beaucoup à une aide indispensable pour quelques personnes ? Revois la répartition si l’été s’annonce très chaud.",
+      "early_choices": [
+        "Installer d’abord l’abri",
+        "Acheter d’abord les outils"
+      ],
+      "door_titles": [
+        "D’abord un abri ou des outils ?",
+        "Combien donner au coin à l’ombre ?",
+        "Comment partager 20 000 francs ?",
+        "Les votes suffisent-ils pour partager l’argent ?",
+        "Faut-il compter les voix ou les besoins ?",
+        "Comment comparer un besoin rare et un bénéfice partagé ?"
+      ]
+    },
+    "wasserqualitaet": {
+      "read_aloud": "Le ruisseau est brun. Personne ne sait encore pourquoi. Au pont, on demande ce qui s’est passé. Dire ce qu’on voit maintenant ou regarder d’abord plus en amont ?",
+      "adult_angle": "Un avis rapide peut freiner des rumeurs et en créer. Propose un seuil de communication et une phrase distinguant observation et hypothèse sur la cause.",
+      "early_choices": [
+        "Dire maintenant ce qu’on voit",
+        "Regarder d’abord plus en amont"
+      ],
+      "door_titles": [
+        "Que dire quand le ruisseau devient brun ?",
+        "Quand donner des nouvelles du ruisseau ?",
+        "Faut-il attendre une deuxième mesure ?",
+        "Que montre une mesure prise plus en amont ?",
+        "Comment informer sans attribuer une cause ?",
+        "Quand l’incertitude justifie-t-elle un premier avis ?"
+      ]
+    },
+    "lehrstellenfilter": {
+      "read_aloud": "Des jeunes aimeraient apprendre un métier dans un atelier. Ils écrivent des lettres. Aujourd’hui, on a juste le temps d’en lire deux. Un ordinateur en choisit deux. Lesquelles lirais-tu ?",
+      "adult_angle": "Un classement peut reproduire des erreurs passées. Comment repérer les candidatures manquées si le parcours ultérieur des personnes refusées est rarement observable ?",
+      "early_choices": [
+        "Lire les deux lettres proposées",
+        "Remplacer une des deux lettres par une autre"
+      ],
+      "door_titles": [
+        "Quelles lettres lire aujourd’hui ?",
+        "Combien de refus faudrait-il faire relire ?",
+        "Que risque de manquer le programme ?",
+        "Combien de dossiers revoir après le premier tri ?",
+        "Qui peut repérer une candidature écartée à tort ?",
+        "Comment mesurer les occasions manquées par un classement ?"
+      ]
+    },
+    "fundsache": {
+      "early_choices": [
+        "Donner un seul petit indice",
+        "Décrire plusieurs détails du trousseau"
+      ],
+      "door_titles": [
+        "Que mettre sur le mot pour les clés ?",
+        "Combien d’indices afficher sur les clés trouvées ?",
+        "Quel détail garder pour le guichet ?",
+        "Un avis précis aide-t-il aussi la mauvaise personne ?",
+        "Quels détails permettent vraiment de reconnaître les clés ?",
+        "Comment vérifier à qui sont les clés malgré un souvenir imprécis ?"
+      ]
+    },
+    "waldbeeren": {
+      "early_choices": [
+        "En cueillir plus pour le groupe",
+        "En laisser plus aux animaux et aux autres"
+      ],
+      "door_titles": [
+        "Combien de baies laisser sur le buisson ?",
+        "Combien de tasses laisser pour la suite ?",
+        "Qui viendra cueillir après nous ?",
+        "Garder une quantité fixe ou la moitié ?",
+        "Une même réserve convient-elle à toute récolte ?",
+        "Qui supporte le risque d’une mauvaise récolte ?"
+      ]
+    },
+    "museumssprachen": {
+      "early_choices": [
+        "Expliquer plus d’objets dans une langue",
+        "Expliquer moins d’objets dans plusieurs langues"
+      ],
+      "door_titles": [
+        "Plus d’histoires ou plus de langues au musée ?",
+        "Combien de langues pour la visite du musée ?",
+        "Plus d’objets ou plus de langues ?",
+        "Que peut-on faire avec douze enregistrements ?",
+        "Faut-il traduire le parcours ou d’abord l’introduction ?",
+        "Comment entendre les visiteurs qui ne viennent pas ?"
+      ]
+    },
+    "petition": {
+      "early_choices": [
+        "Écouter chaque groupe plus longtemps",
+        "Écouter brièvement plus de groupes aujourd’hui"
+      ],
+      "door_titles": [
+        "Écouter longtemps ou donner la parole à d’autres ?",
+        "Combien de minutes donner à chaque groupe ?",
+        "Qui passera au micro aujourd’hui ?",
+        "Faut-il garder du temps pour les questions ?",
+        "Un temps de parole égal donne-t-il à tous la même chance ?",
+        "Quelle procédure entend aussi les groupes peu organisés ?"
+      ]
+    },
+    "schaufensterlicht": {
+      "early_choices": [
+        "Éteindre à la fermeture",
+        "Laisser la vitrine éclairée un moment"
+      ],
+      "door_titles": [
+        "Quand éteindre la lumière de la vitrine ?",
+        "La vitrine doit-elle briller après la fermeture ?",
+        "Combien de temps éclairer la vitrine le soir ?",
+        "Où vérifier si le soir la lumière gêne ?",
+        "Éteindre plus tôt ou mieux orienter la lampe ?",
+        "Faut-il mesurer la durée ou la lumière reçue ?"
+      ]
+    },
+    "elektrosammlung": {
+      "early_choices": [
+        "Ramasser les appareils plus tôt",
+        "Attendre d’avoir plus d’appareils"
+      ],
+      "door_titles": [
+        "Le camion part maintenant ou attend encore ?",
+        "Quand venir chercher les vieux appareils ?",
+        "Combien d’appareils attendre avant de partir ?",
+        "Quand le temps d’attente doit-il compter aussi ?",
+        "Qui ne peut pas porter son appareil jusqu’au magasin ?",
+        "Quels trajets la collecte évite-t-elle vraiment ?"
+      ]
+    },
+    "buecherfrist": {
+      "early_choices": [
+        "Laisser finir le dernier chapitre",
+        "Passer la BD à la personne qui attend"
+      ],
+      "door_titles": [
+        "Finir la BD ou la passer maintenant ?",
+        "Qui peut lire le dernier chapitre ?",
+        "Combien de temps faire attendre le lecteur suivant ?",
+        "Quand prolonger un prêt déjà réservé ?",
+        "Comment aider les lecteurs lents sans bloquer la file ?",
+        "Comment distinguer lenteur de lecture et forte demande ?"
+      ]
+    },
+    "vorratsregal": {
+      "early_choices": [
+        "Montrer d’abord le riz dont la date est la plus proche",
+        "Demander d’abord quand la personne veut cuisiner"
+      ],
+      "door_titles": [
+        "Quel paquet de riz proposer d’abord ?",
+        "Quel paquet mettre devant sur l’étagère ?",
+        "Quand proposer le riz à utiliser en premier ?",
+        "Que dit la date sur les deux paquets ?",
+        "Peut-on réduire les pertes en laissant le choix ?",
+        "Où finit le riz que le dépôt ne jette plus ?"
+      ]
+    },
+    "veloplatz": {
+      "early_choices": [
+        "Permettre de réserver avant le voyage",
+        "Garder une place pour une personne sur le quai"
+      ],
+      "door_titles": [
+        "Quel crochet garder pour un vélo sur le quai ?",
+        "Combien de places vélo peut-on réserver ?",
+        "Quelles places garder pour le voyage du jour ?",
+        "Qui perd sa place quand le train se remplit ?",
+        "Une réservation inutilisée devrait-elle être libérée ?",
+        "Comment compter la demande de celles et ceux qui restent à quai ?"
+      ]
+    },
+    "schulausflug": {
+      "early_choices": [
+        "Partir ensemble près d’ici dès maintenant",
+        "Attendre la réponse pour l’argent du bus"
+      ],
+      "door_titles": [
+        "Au musée près d’ici ou plus loin plus tard ?",
+        "Quelle sortie réservons-nous ?",
+        "Combien de temps attendre l’aide pour le bus ?",
+        "Quand faut-il confirmer une sortie pour toute la classe ?",
+        "Que gagnerait-on à attendre le musée plus éloigné ?",
+        "Quel gain d’apprentissage justifie une réservation tardive ?"
+      ]
+    },
+    "strassenname": {
+      "early_choices": [
+        "Garder le nom du pré",
+        "Donner à la rue le nom de la sage-femme"
+      ],
+      "door_titles": [
+        "Sur la plaque, le pré ou la sage-femme ?",
+        "Quel nom donner à la nouvelle rue ?",
+        "Quelle histoire raconter avec un nom de rue ?",
+        "Quelles traces appuient chaque nom proposé ?",
+        "Un souvenir doit-il déjà figurer sur une carte ?",
+        "Un silence des archives suffit-il pour écarter un nom ?"
+      ]
+    },
+    "offener-tisch": {
+      "early_choices": [
+        "Garder deux chaises côte à côte",
+        "Garder une chaise à chaque table"
+      ],
+      "door_titles": [
+        "Les deux chaises ensemble ou séparées ?",
+        "Où placer les deux chaises pour la soupe ?",
+        "S’asseoir avec un ami ou rencontrer quelqu’un ?",
+        "Quand proposer deux sièges côte à côte ?",
+        "Une place libre est-elle une place où l’on veut s’asseoir ?",
+        "Comment entendre les personnes qui ne viennent pas au repas ?"
+      ]
+    }
+  },
+  "it": {
+    "pausenplatz": {
+      "read_aloud": "Mia vuole giocare ancora a palla. Leo sente i rimbalzi dal letto accanto al campo. Mia può fare un’ultima partita?",
+      "adult_angle": "Chi paga il prezzo di una chiusura anticipata e chi quello di una tardiva? Proponi una prova a termine e un’osservazione che ne giustifichi la revoca.",
+      "early_choices": [
+        "Permettere un’ultima partita",
+        "Fare silenzio adesso"
+      ],
+      "door_titles": [
+        "Giochiamo ancora o lasciamo dormire Leo?",
+        "A che ora chiude il campo?",
+        "Chi sente il pallone la sera?",
+        "Proviamo un orario per una settimana?",
+        "Quale rumore ci farebbe cambiare orario?",
+        "Chi paga il prezzo di chiudere prima?"
+      ]
+    },
+    "stimmrecht16": {
+      "read_aloud": "In giardino c’è spazio per un’altalena o per un orto. I bambini ci giocano. Gli adulti lo curano. Chi dovrebbe votare?",
+      "adult_angle": "Motiva una soglia di età difendibile sia per un adulto poco informato sia per una ragazza informata. Quale ostacolo creerebbe un esame?",
+      "early_choices": [
+        "Votano anche i bambini",
+        "I bambini danno un parere e gli adulti votano"
+      ],
+      "door_titles": [
+        "Chi sceglie fra l’altalena e l’orto?",
+        "Da quale compleanno si dovrebbe poter votare?",
+        "Quando dovrebbe contare il tuo voto?",
+        "Perché fissare la stessa età per tutti?",
+        "L’età dice chi sa decidere?",
+        "Un limite d’età è più equo di un esame?"
+      ]
+    },
+    "bussen": {
+      "read_aloud": "Due adulti devono pagare una pena per lo stesso fatto. Uno ha quattro borsellini pieni, l’altro uno solo. Devono dare lo stesso numero di monete?",
+      "adult_angle": "A parità di colpa, la pena deve comportare lo stesso sacrificio? Prova la regola con due stipendi identici e obblighi familiari molto diversi.",
+      "early_choices": [
+        "Dare lo stesso numero di monete",
+        "Chi ne ha di più dà più monete"
+      ],
+      "door_titles": [
+        "Si devono dare le stesse monete?",
+        "La stessa pena per due stipendi diversi?",
+        "Cento franchi pesano allo stesso modo?",
+        "Stessa somma o stessa parte dello stipendio?",
+        "Che cosa sfugge se si guarda solo al salario?",
+        "A parità di colpa, anche il sacrificio dev’essere uguale?"
+      ]
+    },
+    "versammlung": {
+      "read_aloud": "In piazza ci sono bambini con dei cartelli. Chiedono una strada più sicura per andare a scuola. Nello stesso posto alcuni venditori vogliono vendere la verdura. A chi daresti lo spazio per primo?",
+      "adult_angle": "Offrire a entrambi un altro luogo li tratta davvero allo stesso modo? Distingui la visibilità della manifestazione dalla perdita di guadagno.",
+      "early_choices": [
+        "Prima i bambini con i cartelli",
+        "Prima le bancarelle del mercato"
+      ],
+      "door_titles": [
+        "Dove mettiamo le verdure e i cartelli?",
+        "Chi può restare in piazza?",
+        "Quanto tempo lasciare a chi manifesta?",
+        "In un’altra piazza si raggiungono le stesse persone?",
+        "Come condividere la piazza nelle ore di mercato?",
+        "Spostarsi costa lo stesso ai due gruppi?"
+      ]
+    },
+    "teamfoto": {
+      "read_aloud": "Tutta la squadra ha posato per una foto. Un bambino vorrebbe che quella foto restasse in squadra. I nonni vorrebbero vedere un ricordo. Che cosa potrebbe fare la squadra?",
+      "adult_angle": "Accettare lo scatto e accettare il pubblico sono scelte distinte. Chi può rendere efficace una revoca dopo un inoltro?",
+      "early_choices": [
+        "Guardare la foto nella squadra",
+        "Fare un’altra foto con chi vuole mostrarla alle famiglie"
+      ],
+      "door_titles": [
+        "Quale foto mostriamo ai nonni?",
+        "Chi può vedere la foto di squadra?",
+        "A chi possiamo mandare la foto?",
+        "Chi decide se la foto cambia pubblico?",
+        "Si può dare il consenso per tutta la squadra?",
+        "Si può ritirare una foto già inoltrata?"
+      ]
+    },
+    "haltestelle": {
+      "read_aloud": "A due fermate il gradino è troppo alto per una sedia a rotelle. Alla stazione aspettano in tanti. All’ospedale c’è chi deve arrivare in tempo per una visita. Da dove iniziare?",
+      "adult_angle": "I conteggi misurano l’uso attuale. Chi manca proprio a causa del gradino? Quale indagine potrebbe cambiare l’ordine dei lavori?",
+      "early_choices": [
+        "Iniziare dalla stazione",
+        "Iniziare dall’ospedale"
+      ],
+      "door_titles": [
+        "Quale fermata sistemiamo per prima?",
+        "Prima la stazione o l’ospedale?",
+        "Dove è più difficile salire sul bus?",
+        "Chi aspetta mentre si fanno i lavori?",
+        "Per scegliere basta contare i viaggiatori?",
+        "Chi manca dai conteggi dei passeggeri?"
+      ]
+    },
+    "ferienjob": {
+      "read_aloud": "Noa mette le mele in una cassetta nel negozio di frutta. Vorrebbe guadagnare un po’ di più, ma comincia a sentire la stanchezza. Riempire ancora una cassetta o finire per oggi?",
+      "adult_angle": "Come distinguere una scelta libera da un assenso dettato dal bisogno? Confronta due orari leciti anche dal punto di vista di chi dipende dal salario.",
+      "early_choices": [
+        "Preparare un’altra cassa",
+        "Finire il lavoro adesso"
+      ],
+      "door_titles": [
+        "Ancora una cassa o si finisce qui?",
+        "A che ora può smettere Noa?",
+        "Quante ore lavorare in un giorno di vacanza?",
+        "Quale orario lascia tempo per riposare?",
+        "Quanto pesano la paga e la stanchezza?",
+        "Quando il bisogno di soldi limita la scelta?"
+      ]
+    },
+    "einbuergerung": {
+      "read_aloud": "Il Comune dice di sì ad alcune persone e di no ad altre. Ognuna riceve una lettera che spiega perché. In paese ci si chiede se è giusto. Che cosa può mostrare il Comune?",
+      "adult_angle": "Un comune illustra i rifiuti con esempi anonimi. In un piccolo paese i vicini riconoscono la persona. Quale controllo pubblico resta possibile senza questo rischio?",
+      "early_choices": [
+        "Dire quante volte il Comune ha detto sì o no",
+        "Mostrare anche un esempio senza nome"
+      ],
+      "door_titles": [
+        "Che cosa raccontiamo senza fare nomi?",
+        "Che cosa mostrare agli altri dopo un rifiuto?",
+        "Bastano i numeri o serve anche un esempio?",
+        "Si può riconoscere qualcuno anche senza nome?",
+        "Come rendere verificabili i motivi di un rifiuto?",
+        "Quale verifica pubblica tutela la sfera privata?"
+      ]
+    },
+    "restwasser": {
+      "read_aloud": "Un ruscello scorre accanto a una ruota. L’acqua può far girare la ruota o restare nel letto del ruscello con i pesci. Come dividerla?",
+      "adult_angle": "Produzione elettrica e habitat reagiscono diversamente a una portata ridotta. Quale minimo ecologico deve precedere ogni trattativa anche con un’estate secca?",
+      "early_choices": [
+        "Lasciare più acqua ai pesci",
+        "Portare più acqua alla ruota"
+      ],
+      "door_titles": [
+        "Acqua per i pesci o per la ruota?",
+        "Quanta acqua lasciamo nel ruscello?",
+        "Che cosa resta quando la turbina prende acqua?",
+        "Basta misurare la portata di oggi?",
+        "Quale margine lasciare a un ruscello che cambia?",
+        "Quale minimo garantire anche in un anno secco?"
+      ]
+    },
+    "quartierbudget": {
+      "read_aloud": "Per ora ci sono soldi per una tettoia oppure per attrezzi. Sotto la tettoia ci si riposa. Con gli attrezzi si riparano oggetti rotti. Da cosa iniziare?",
+      "adult_angle": "Come pesare un beneficio per molti contro un aiuto indispensabile per pochi? Verifica la ripartizione se si prevede un’estate molto calda.",
+      "early_choices": [
+        "Costruire prima la tettoia",
+        "Comprare prima gli attrezzi"
+      ],
+      "door_titles": [
+        "Prima la tettoia o gli attrezzi?",
+        "Quanto diamo al ritrovo all’ombra?",
+        "Come dividere 20 000 franchi?",
+        "I voti bastano per dividere i soldi?",
+        "Contano di più i voti o i bisogni?",
+        "Come confrontare un bisogno di pochi e un vantaggio per molti?"
+      ]
+    },
+    "wasserqualitaet": {
+      "read_aloud": "L’acqua del ruscello è marrone. Nessuno sa ancora perché. Al ponte chiedono cosa sia successo. Diciamo cosa vediamo adesso o guardiamo prima più a monte?",
+      "adult_angle": "Un avviso tempestivo può frenare le voci e generarne altre. Proponi una soglia per informare e una frase che separi osservazione e ipotesi sulla causa.",
+      "early_choices": [
+        "Dire subito cosa vediamo",
+        "Guardare prima più a monte"
+      ],
+      "door_titles": [
+        "Che cosa diciamo se l’acqua diventa marrone?",
+        "Quando dare notizie del ruscello?",
+        "Aspettiamo una seconda misura?",
+        "Che cosa mostra una misura più a monte?",
+        "Come informare senza indovinare la causa?",
+        "Quando conviene informare anche se la causa è ignota?"
+      ]
+    },
+    "lehrstellenfilter": {
+      "read_aloud": "Ragazze e ragazzi scrivono per imparare un mestiere in un’officina. Oggi c’è tempo per leggere solo due lettere. Un computer ne sceglie due. Quali leggeresti?",
+      "adult_angle": "Una graduatoria può ripetere errori precedenti. Come scoprire candidature trascurate se il futuro successo delle persone respinte resta poco osservabile?",
+      "early_choices": [
+        "Leggere le due lettere proposte",
+        "Sostituire una delle due lettere con un’altra"
+      ],
+      "door_titles": [
+        "Quali lettere leggiamo oggi?",
+        "Quanti rifiuti deve ricontrollare una persona?",
+        "Che cosa potrebbe sfuggire al programma?",
+        "Quante candidature ricontrollare dopo la selezione?",
+        "Chi può accorgersi di una candidatura scartata per errore?",
+        "Come misurare le occasioni perse a causa di una graduatoria?"
+      ]
+    },
+    "fundsache": {
+      "early_choices": [
+        "Dare un solo piccolo indizio",
+        "Descrivere diversi dettagli del mazzo di chiavi"
+      ],
+      "door_titles": [
+        "Che cosa scriviamo sul foglio delle chiavi?",
+        "Quanti indizi dare sulle chiavi trovate?",
+        "Quale dettaglio tenere per la riconsegna?",
+        "Un annuncio preciso aiuta anche chi si finge il proprietario?",
+        "Quali dettagli permettono davvero di riconoscere le chiavi?",
+        "Come verificare a chi sono le chiavi se il ricordo è impreciso?"
+      ]
+    },
+    "waldbeeren": {
+      "early_choices": [
+        "Raccoglierne di più per il gruppo",
+        "Lasciarne di più agli animali e agli altri"
+      ],
+      "door_titles": [
+        "Quante bacche lasciamo sul cespuglio?",
+        "Quante tazze lasciamo per dopo?",
+        "Chi raccoglierà le bacche dopo di noi?",
+        "Lasciare sempre la stessa quantità o la metà?",
+        "Va bene la stessa riserva per ogni raccolto?",
+        "Chi sopporta il rischio di un raccolto scarso?"
+      ]
+    },
+    "museumssprachen": {
+      "early_choices": [
+        "Spiegare più oggetti in una lingua",
+        "Spiegare meno oggetti in più lingue"
+      ],
+      "door_titles": [
+        "Più storie o più lingue al museo?",
+        "In quante lingue ascoltiamo la visita?",
+        "Più oggetti o più lingue?",
+        "Che cosa entra in dodici registrazioni?",
+        "Tradurre tutto il percorso o prima l’introduzione?",
+        "Come ascoltare anche chi al museo non viene?"
+      ]
+    },
+    "petition": {
+      "early_choices": [
+        "Ascoltare ogni gruppo più a lungo",
+        "Ascoltare più gruppi per meno tempo oggi"
+      ],
+      "door_titles": [
+        "Ascoltare più a lungo o far parlare più gruppi?",
+        "Quanti minuti dare a ogni gruppo?",
+        "Chi arriva al microfono oggi?",
+        "Teniamo del tempo per le domande?",
+        "Stesso tempo di parola, stessa possibilità di farsi capire?",
+        "Come ascoltare anche i gruppi meno organizzati?"
+      ]
+    },
+    "schaufensterlicht": {
+      "early_choices": [
+        "Spegnere alla chiusura",
+        "Lasciare la vetrina accesa ancora un po’"
+      ],
+      "door_titles": [
+        "Quando spegniamo la luce in vetrina?",
+        "La vetrina deve brillare anche dopo la chiusura?",
+        "Per quante ore illuminare la vetrina la sera?",
+        "Dove verificare se la luce disturba?",
+        "Spegnere prima o orientare meglio la lampada?",
+        "Misurare le ore di luce o la luce che arriva in casa?"
+      ]
+    },
+    "elektrosammlung": {
+      "early_choices": [
+        "Ritirare prima gli apparecchi",
+        "Aspettare che ci siano più apparecchi"
+      ],
+      "door_titles": [
+        "Il furgone parte adesso o aspetta?",
+        "Quando ritirare i vecchi apparecchi?",
+        "Quanti apparecchi aspettare prima di partire?",
+        "Quando conta anche il tempo di attesa?",
+        "Chi non riesce a portare l’apparecchio in negozio?",
+        "Quali spostamenti evita davvero la raccolta?"
+      ]
+    },
+    "buecherfrist": {
+      "early_choices": [
+        "Lasciar finire l’ultimo capitolo",
+        "Passare ora il fumetto a chi aspetta"
+      ],
+      "door_titles": [
+        "Finire il fumetto o passarlo subito?",
+        "Chi può leggere l’ultimo capitolo?",
+        "Quanto può aspettare chi leggerà dopo?",
+        "Quando prolungare il prestito di un fumetto prenotato?",
+        "Come aiutare chi legge piano e chi aspetta?",
+        "Come distinguere i tempi di lettura dalla forte domanda?"
+      ]
+    },
+    "vorratsregal": {
+      "early_choices": [
+        "Mostrare prima il riso con la data più vicina",
+        "Chiedere prima quando la persona vuole cucinare"
+      ],
+      "door_titles": [
+        "Quale pacco di riso offriamo per primo?",
+        "Quale pacco mettere davanti sullo scaffale?",
+        "Quando proporre il riso da usare prima?",
+        "Che cosa indica la data sui due pacchi?",
+        "Come ridurre gli sprechi lasciando la scelta?",
+        "Dove finisce il riso che il centro non scarta più?"
+      ]
+    },
+    "veloplatz": {
+      "early_choices": [
+        "Permettere di prenotare prima del viaggio",
+        "Tenere un posto per chi arriva al binario"
+      ],
+      "door_titles": [
+        "Quale gancio teniamo per chi arriva con la bici?",
+        "Quanti posti bici si potranno prenotare?",
+        "Quanti posti tenere per chi è già sul binario?",
+        "Chi resta a terra quando il treno è pieno?",
+        "Quando liberare un posto prenotato ma inutilizzato?",
+        "Come contare la domanda di chi resta sul binario?"
+      ]
+    },
+    "schulausflug": {
+      "early_choices": [
+        "Partire insieme qui vicino adesso",
+        "Aspettare la risposta per i soldi del bus"
+      ],
+      "door_titles": [
+        "Al museo qui vicino o più lontano un altro giorno?",
+        "Quale gita prenotiamo?",
+        "Quanto aspettare il contributo per il bus?",
+        "Quando confermare la gita di tutta la classe?",
+        "Che cosa si impara in più nel museo lontano?",
+        "Quale vantaggio didattico giustifica una prenotazione tardiva?"
+      ]
+    },
+    "strassenname": {
+      "early_choices": [
+        "Conservare il nome del prato",
+        "Dare alla strada il nome della levatrice"
+      ],
+      "door_titles": [
+        "Sulla targa mettiamo il prato o la levatrice?",
+        "Quale nome diamo alla nuova via?",
+        "Quale storia racconta il nome di una via?",
+        "Quali tracce sostengono ciascun nome?",
+        "Un ricordo deve già figurare su una carta?",
+        "Una lacuna negli archivi basta per scartare un nome?"
+      ]
+    },
+    "offener-tisch": {
+      "early_choices": [
+        "Tenere due sedie vicine",
+        "Tenere una sedia a ogni tavolo"
+      ],
+      "door_titles": [
+        "Le due sedie insieme o separate?",
+        "Dove mettiamo le due sedie per la zuppa?",
+        "Sedersi con un amico o conoscere qualcuno?",
+        "Quando offrire due posti vicini?",
+        "Un posto libero è anche un posto gradito?",
+        "Come ascoltare anche chi al pranzo non viene?"
+      ]
+    }
+  },
+  "rm": {
+    "pausenplatz": {
+      "read_aloud": "Mia vul anc giugar a balla. Leo auda la balla da ses letg sper la plazza. Duai Mia pudair far anc in gieu?",
+      "adult_angle": "Tgi porta ils custs, sche la plazza serra baud, e tgi, sch’ella serra tard? Propona ina regla sin prova ed ina observaziun che giustifitgass da la revocar.",
+      "early_choices": [
+        "Laschar giugar anc in gieu",
+        "Dar ruaus ussa"
+      ],
+      "door_titles": [
+        "Anc in gieu cun la balla?",
+        "Cura duai il gieu finir?",
+        "Quant ditg dastga la plazza restar averta?",
+        "Cura paisa il ruaus dapli ch’il gieu?",
+        "Tge po ina mesiraziun da la canera mussar?",
+        "Tgi porta ils custs da serrar pli baud?"
+      ]
+    },
+    "stimmrecht16": {
+      "read_aloud": "En iert hai plaz per ina ballabaina u per in’era da verdura. Ils uffants giogan là. Ils creschids tgiran l’iert. Tgi duai votar?",
+      "adult_angle": "Giustifitgescha ina limita da vegliadetgna era per creschids pauc infurmads e giuvenils bain infurmads. Tge obstachel creass in test?",
+      "early_choices": [
+        "Ils uffants voteschan era",
+        "Ils uffants dan lur avis ed ils creschids voteschan"
+      ],
+      "door_titles": [
+        "Tgi po votar davart l’iert?",
+        "Tgi po votar cun ils creschids?",
+        "A partir da tge vegliadetgna votar?",
+        "Tge pleda per votar cun sedesch?",
+        "Co giustifitgar ina limita per votar?",
+        "Tge motiv giustifitgescha d’excluder ina vusch?"
+      ]
+    },
+    "bussen": {
+      "read_aloud": "Dus creschids ston pajar in chasti per il medem delict. Ina persuna ha quatter bursas plainas, l’autra mo ina. Duain omaduas dar tuttina bleras munaidas?",
+      "adult_angle": "Duai il medem chasti per la medema culpa muntar il medem sacrifizi? Emprova la regla cun duas pajas tuttina autas, ma obligaziuns da mantegniment fitg differentas.",
+      "early_choices": [
+        "Dar tuttina bleras munaidas",
+        "Tgi che ha dapli dat dapli munaidas"
+      ],
+      "door_titles": [
+        "Tuttina bleras munaidas sco chasti?",
+        "Tuttina blers francs sco chasti per omadus?",
+        "Chasti fix u tenor il salari?",
+        "Duai il chasti tutgar tuts tuttina ferm?",
+        "Tge rolla ha il salari tar il chasti?",
+        "Co cumparegliar il pais d’in chasti pecuniar?"
+      ]
+    },
+    "versammlung": {
+      "read_aloud": "Sin la plazza han uffants placats. Els vulan ina via pli segira per ir a scola. En il medem lieu vul la glieud dal martgà vender verdura. Tgi duai survegnir l’emprim la plazza?",
+      "adult_angle": "Èsi gist d’offrir in auter lieu ad omaduas varts? Examinescha separadamain la visibilitad da la manifestaziun e la perdita d’entradas.",
+      "early_choices": [
+        "L’emprim ils uffants cun ils placats",
+        "L’emprim ils stans dal martgà"
+      ],
+      "door_titles": [
+        "Tgi survegn la plazza oz?",
+        "Co parter la plazza cun il martgà?",
+        "Quant temp survegn la radunanza?",
+        "Nua pon omaduas gruppas vegnir udidas?",
+        "Tge perda la radunanza en in auter lieu?",
+        "È in’autra plazza propi ina alternativa?"
+      ]
+    },
+    "teamfoto": {
+      "read_aloud": "Tut ils uffants da l’equipa èn sin la foto. In uffant vul che questa foto restia en l’equipa. Ils tats e las tattas vesessan gugent ina foto. Tge pudess l’equipa far?",
+      "adult_angle": "Acceptar la fotografia e tscherner ses public èn duas decisiuns. Tgi po anc far valair ina revocaziun suenter ch’il maletg è vegnì tramess vinavant?",
+      "early_choices": [
+        "Guardar la fotografia en la squadra",
+        "Far ina segunda foto cun tgi che vul mussar ella a las famiglias"
+      ],
+      "door_titles": [
+        "Tgi dastga vesair nossa fotografia?",
+        "Po la fotografia ir tar las famiglias?",
+        "Tgi decida nua che la fotografia cumpara?",
+        "Per tge public vala il consentiment?",
+        "Tge mida la publicaziun sin internet?",
+        "Co po la squadra respectar in na?"
+      ]
+    },
+    "haltestelle": {
+      "read_aloud": "Tar duas fermadas è il stgalim memia aut per ina sutga cun rodas. A la staziun spetgan bleras persunas. Tar il spital vulan persunas arrivar a temp per ina visita. Nua duai la gruppa da construcziun cumenzar?",
+      "adult_angle": "Las cifras quintan ils passagiers actuals. Tgi manca gist pervia dal stgalim? Tge retschertga pudess midar la successiun da las lavurs?",
+      "early_choices": [
+        "Cumenzar a la staziun",
+        "Cumenzar tar l’ospital"
+      ],
+      "door_titles": [
+        "Nua duai il stgalim svanir l’emprim?",
+        "Tge fermada survegn l’emprim agid?",
+        "Tge fermada duain ins transfurmar l’emprim?",
+        "Quants viadis na figureschan en nagina statistica?",
+        "Tgi manca, sche nus quintain mo passagiers?",
+        "Co cumparegliar la frequenza e la mancanza d’alternativas?"
+      ]
+    },
+    "ferienjob": {
+      "read_aloud": "Noa metta maila en ina chascha en la butia da fritga. Noa vuless gudagnar in pau dapli, ma senta la stancladad. Emplenir anc ina chascha u finir per oz?",
+      "adult_angle": "Co distinguer ina tscherna libra d’in consentiment per mancanza da daners? Cumpareglia dus uraris permess era ord vista da tgi che dependa da la paja.",
+      "early_choices": [
+        "Pachetar anc ina chascha",
+        "Terminar la lavur ussa"
+      ],
+      "door_titles": [
+        "Anc ina chascha u finir per oz?",
+        "Cura duai Noa finir la lavur?",
+        "Quant ditg duai in di da lavur durar?",
+        "Tgi decida cur ch’igl è avunda?",
+        "Tge di il plan da lavur davart il ruaus?",
+        "Cura è la tscherna da lavurar dapli libra?"
+      ]
+    },
+    "einbuergerung": {
+      "read_aloud": "La vischnanca di gea a tschertas persunas e na ad autras. Mintga persuna survegn ina brev cun il motiv. En il vitg vulan ins savair sche quai è gist. Tge po la vischnanca mussar?",
+      "adult_angle": "La vischnanca declera refusas cun exempels anonims. En in pitschen vitg enconuschan ils vischins la persuna. Tge controlla publica resta pussaivla senza quest ristg?",
+      "early_choices": [
+        "Dir quants gea e quants na ch’i ha dà",
+        "Mussar era in exempel senza num"
+      ],
+      "door_titles": [
+        "Tge dastgan ils auters savair?",
+        "Tgi duai pudair leger ils motivs?",
+        "Quant bler duai il vitg raquintar?",
+        "Po in exempel tradir ina persuna?",
+        "Co declerar ina refusa senza tradir insatgi?",
+        "Quant detagl dovra la controlla publica?"
+      ]
+    },
+    "restwasser": {
+      "read_aloud": "In aual passa sper ina roda d’aua. L’aua po volver la roda u restar en il letg da l’aual cun ils peschs. Co la partir?",
+      "adult_angle": "Producziun d’electricitad e spazi vital reageschan differentamain, sche l’aua sa reducescha. Tge minimum ecologic sto valair avant mintga tractativa era en ina stad sitga?",
+      "early_choices": [
+        "Laschar dapli aua als peschs",
+        "Manar dapli aua a la roda"
+      ],
+      "door_titles": [
+        "Quanta aua resta per ils peschs?",
+        "Quanta aua laschain nus en l’aual?",
+        "Quanta aua po ir tar la turbina?",
+        "Quanta aua resta suenter la derivaziun?",
+        "Quant segir è il minimum per l’aual?",
+        "Tge pretenda l’aual ultra dal minimum legal?"
+      ]
+    },
+    "quartierbudget": {
+      "read_aloud": "Ils daners bastan per il mument per in tetg da sumbriva u per iseglia. Sut il tetg pon ins ruassar. Cun l’iseglia pon ins reparar chaussas. Tge vegn l’emprim?",
+      "adult_angle": "Co valiteschas ti in niz per blers envers in agid indispensabel per paucs? Examinescha la repartiziun per ina stad fitg chauda.",
+      "early_choices": [
+        "Construir l’emprim il tetg",
+        "Cumprar l’emprim l’iseglia"
+      ],
+      "door_titles": [
+        "Il tetg u l’iseglia l’emprim?",
+        "Per tge tanschan noss daners?",
+        "Co parter ils daners dal quartier?",
+        "Tge pais ha in basegn da paucs?",
+        "Tge na di il dumber da vuschs betg?",
+        "Co valitar il niz per ina minoritad?"
+      ]
+    },
+    "wasserqualitaet": {
+      "read_aloud": "L’aua da l’aual è brina. Nagin na sa anc pertge. Sin la punt dumonda la glieud tge ch’è capità. Dir tge che nus vesain u guardar l’emprim pli ensi?",
+      "adult_angle": "Ina communicaziun tempriva po franar e svegliar rumurs. Propona ina limita per infurmar e scriva ina frasa che separa observaziun e supposiziun davart la causa.",
+      "early_choices": [
+        "Dir ussa tge che nus vesain",
+        "Guardar l’emprim pli ensi"
+      ],
+      "door_titles": [
+        "Pertge è l’aua brina?",
+        "Tge vesain nus en l’aual?",
+        "Cura duai il vitg infurmar?",
+        "Tge po ina segunda mesiraziun mussar?",
+        "Co rapportar ina midada senza enconuscher la causa?",
+        "Tge evidenza giustifitgescha in emprim rapport?"
+      ]
+    },
+    "lehrstellenfilter": {
+      "read_aloud": "Giuvnas e giuvens vulan emprender in mastergn en in lavuratori. Els scrivan brevs. Oz tanscha il temp per leger duas brevs. In computer tscherna duas. Tgeninas legessas ti?",
+      "adult_angle": "Ina rangaziun po repeter sbagls da pli baud. Co chattar annunzias survesidas, sche ti na pos strusch observar il success da persunas refusadas?",
+      "early_choices": [
+        "Leger las duas brevs proponidas",
+        "Barattar ina da las duas brevs cun in’autra"
+      ],
+      "door_titles": [
+        "Tge duas brevs legiain nus?",
+        "Quantas refutaziuns duai ina persuna controllar?",
+        "Tge pudess il program survesair?",
+        "Tgi controlla la tscherna dal computer?",
+        "Tge mussan las candidaturas betg legidas?",
+        "Cura dovri ina controlla senza dumonda?"
+      ]
+    },
+    "fundsache": {
+      "early_choices": [
+        "Dar mo in pitschen indizi",
+        "Descriver plirs detagls dal maz da clavs"
+      ],
+      "door_titles": [
+        "Tge scrivain nus davart la clav?",
+        "Tge dastga star sin l’avis?",
+        "Quants indizis pon ins dar davart la clav?",
+        "Tge detagl duai restar zuppà?",
+        "Co distinguer il possessur d’in bun engiavinader?",
+        "Co restituir la clav senza revelar tut ils indizis?"
+      ]
+    },
+    "waldbeeren": {
+      "early_choices": [
+        "Rimnar dapli per la gruppa",
+        "Laschar dapli als animals ed als auters"
+      ],
+      "door_titles": [
+        "Quantas baccas laschain nus pender?",
+        "Tgi vegn anc tar la chaglia?",
+        "Quantas tazzas laschain nus enavos?",
+        "Tanscha la medema reserva per mintga racolta?",
+        "Co parter ina racolta ch’ins na po betg prevesair?",
+        "Tgi porta il ristg d’ina nauscha racolta?"
+      ]
+    },
+    "museumssprachen": {
+      "early_choices": [
+        "Explitgar dapli objects en ina lingua",
+        "Explitgar damain objects en pliras linguas"
+      ],
+      "door_titles": [
+        "Tgi chapescha la vusch en il museum?",
+        "Dapli objects u dapli linguas?",
+        "En quantas linguas tadlain nus la visita?",
+        "Tge va a perder tar mintga tscherna?",
+        "Tge visita fan ils dudesch texts pussaivla?",
+        "Co valitar l’access linguistic e la profunditad?"
+      ]
+    },
+    "petition": {
+      "early_choices": [
+        "Tadlar pli ditg mintga gruppa",
+        "Tadlar oz dapli gruppas per pli curt temp"
+      ],
+      "door_titles": [
+        "Tgi dastga discurrer ussa?",
+        "Quant ditg dastga mintga gruppa discurrer?",
+        "Co parter il temp al microfon?",
+        "Dovran tut las gruppas tuttina bler temp?",
+        "Cura basta in curt pled per vegnir udì?",
+        "Co distinguer il temp da pled da l’influenza?"
+      ]
+    },
+    "schaufensterlicht": {
+      "early_choices": [
+        "Stizzar la glisch a la serrada",
+        "Laschar anc in mument la glisch en fanestra"
+      ],
+      "door_titles": [
+        "Duai la glisch restar envidada?",
+        "Cura vegn la fanestra stgira?",
+        "Cura stizzain nus la glisch da la vaidrina?",
+        "Tgi vesa la glisch suenter la serrada?",
+        "Basta ina ura fixa per proteger il ruaus?",
+        "È il temp u la direcziun da la glisch decisiva?"
+      ]
+    },
+    "elektrosammlung": {
+      "early_choices": [
+        "Ir per ils apparats pli baud",
+        "Spetgar sin dapli apparats"
+      ],
+      "door_titles": [
+        "Cura vegn il char per il tostader?",
+        "Partir ussa u spetgar dapli apparats?",
+        "Quants apparats fan vegnir il char?",
+        "Quant ditg vala la paina da spetgar?",
+        "Tgi na po betg ir al post da rimnada?",
+        "Co mesirar ils viadis che la rimnada spargna?"
+      ]
+    },
+    "buecherfrist": {
+      "early_choices": [
+        "Laschar finir l’ultim chapitel",
+        "Dar vinavant ussa il comic"
+      ],
+      "door_titles": [
+        "Dastga Mila finir il comic?",
+        "Tgi survegn il comic oz?",
+        "Quants dis supplementars per finir da leger?",
+        "Quant ditg po Noa spetgar il comic?",
+        "Cura è in termin da return fidaivel?",
+        "Co valitar il temp da lectura e da spetga?"
+      ]
+    },
+    "vorratsregal": {
+      "early_choices": [
+        "Mussar l’emprim il ris cun la data pli proxima",
+        "Dumandar emprima cura che la persuna vul cuschinar"
+      ],
+      "door_titles": [
+        "Tge pachet da ris mussas ti l’emprim?",
+        "Tge ris vegn davant sin la scaffa?",
+        "Cura porschain nus il pachet cun la data pli proxima?",
+        "Co evitar rument e laschar tscherner?",
+        "Co vesain nus tge che la glieud vuless propi?",
+        "Reducescha l’offerta il rument er a chasa?"
+      ]
+    },
+    "veloplatz": {
+      "early_choices": [
+        "Laschar reservar avant il viadi",
+        "Tegnair liber in plaz per tgi che arriva al binari"
+      ],
+      "door_titles": [
+        "Tgi survegn in crutsch per il velo?",
+        "Quants plazs reservain nus per ils velos?",
+        "Quants plazs per velos restan al perrun?",
+        "A tgi gida ina reservaziun anticipada?",
+        "Tgi manca en la statistica da las reservaziuns?",
+        "Co mesirar la dumonda da tgi che na po betg viagiar?"
+      ]
+    },
+    "schulausflug": {
+      "early_choices": [
+        "Far ussa ensemen ina excursiun en vischinanza",
+        "Spetgar la resposta davart ils daners per il bus"
+      ],
+      "door_titles": [
+        "Ir al museum oz u spetgar?",
+        "Tge excursiun reservain nus?",
+        "Quant ditg spetgain nus il sustegn finanzial?",
+        "Cura duai la classa reservar l’excursiun?",
+        "Tge pudess giustifitgar da spetgar il subsid?",
+        "Tge gudogn per la classa giustifitgescha la spetga?"
+      ]
+    },
+    "strassenname": {
+      "early_choices": [
+        "Tegnair il num dal prà",
+        "Onurar la spendrera cun il num da la via"
+      ],
+      "door_titles": [
+        "Tge num survegn nossa vietta?",
+        "Il num dal prà u da la spendrera?",
+        "Tge istorgia duai la tavla raquintar?",
+        "Co evitar dus nums che sa sumeglian?",
+        "Tge po in vegl plan u ina brev cumprovar?",
+        "Tge istorgias restan zuppadas en l’archiv?"
+      ]
+    },
+    "offener-tisch": {
+      "early_choices": [
+        "Tegnair duas sutgas ina sper l’autra",
+        "Tegnair ina sutga libra a mintga maisa"
+      ],
+      "door_titles": [
+        "Nua mettain nus las duas sutgas?",
+        "Duain ils novs giasts seser ensemen?",
+        "Co purschain nus ils dus plazs libers?",
+        "Tge gida a far in emprim contact?",
+        "Tgi po tscherner ses plaz senza sa giustifitgar?",
+        "Co vesain nus sch’ils giasts han propi ina tscherna?"
+      ]
+    }
+  },
+  "en": {
+    "pausenplatz": {
+      "read_aloud": "Mia wants one last ball game. From his bed next to the court, Leo can hear every bounce. Should Mia get one more game?",
+      "adult_angle": "Who bears the cost of an early closure, and who bears the cost of a late one? Design a time-limited rule and name an observation that would justify ending it.",
+      "early_choices": [
+        "Allow one last game",
+        "Give the neighbours quiet now"
+      ],
+      "door_titles": [
+        "One more game before bed?",
+        "When should the last ball bounce?",
+        "When should our court close?",
+        "Whose evening sets closing time?",
+        "How late can a shared court stay open?",
+        "What would justify changing closing time?"
+      ]
+    },
+    "stimmrecht16": {
+      "read_aloud": "There is room for a swing or a vegetable patch. The children play in the garden. The adults look after it. Whose votes should count?",
+      "adult_angle": "Defend an age threshold for both a poorly informed adult and a well-informed teenager. Whom might a knowledge test exclude?",
+      "early_choices": [
+        "Children vote too",
+        "Children advise and the adults vote"
+      ],
+      "door_titles": [
+        "Who gets to choose our garden?",
+        "When is it your turn to vote?",
+        "Which birthday should bring a vote?",
+        "Where would you draw the voting-age line?",
+        "Can one day make a voter ready?",
+        "What makes an age limit defensible?"
+      ]
+    },
+    "bussen": {
+      "read_aloud": "Two adults have to pay a penalty for doing the same wrong. One has four full purses and the other has one. Should they give up the same number of coins?",
+      "adult_angle": "Should equal guilt require an equal sacrifice? Test your rule on two equal salaries where only one person supports several dependants.",
+      "early_choices": [
+        "Give the same total number of coins",
+        "The person with more gives more coins"
+      ],
+      "door_titles": [
+        "How many coins from each purse?",
+        "Should both adults pay the same penalty?",
+        "Should a criminal penalty depend on pay?",
+        "What makes two criminal penalties equal?",
+        "How should income affect a day-fine?",
+        "What makes a criminal penalty an equal burden?"
+      ]
+    },
+    "versammlung": {
+      "read_aloud": "Children are holding up signs in the square. They want a safer way to walk to school. Market traders want the same space to sell vegetables. Who should have it first?",
+      "adult_angle": "Is offering both groups another location an equal concession? Evaluate the loss of political visibility separately from lost income.",
+      "early_choices": [
+        "The children with the signs first",
+        "The market stalls first"
+      ],
+      "door_titles": [
+        "Who gets space in the square?",
+        "Where can the protesters and market stalls go?",
+        "How long should the protest have the square?",
+        "Who gets the square on market day?",
+        "When is another protest site good enough?",
+        "Who bears the cost of moving a protest?"
+      ]
+    },
+    "teamfoto": {
+      "read_aloud": "Everyone on the team posed for a photo. One child says, “Please keep this picture just for the team.” The grandparents would love a photo. What could the team do?",
+      "adult_angle": "Agreement to pose and agreement about the audience are separate decisions. Who can make a withdrawal effective after someone forwards a copy?",
+      "early_choices": [
+        "Look at the picture with the team",
+        "Take another photo with just those who want to show it to families"
+      ],
+      "door_titles": [
+        "Who can see our photo?",
+        "Can we share the team photo?",
+        "Who needs to agree to each use?",
+        "Can a team choose its photo’s audience?",
+        "What changes when a photo goes public?",
+        "Can consent survive redistribution?"
+      ]
+    },
+    "haltestelle": {
+      "read_aloud": "At two bus stops a step is too high for a wheelchair. Many people wait at the station. People going to the hospital need to reach their appointments. Which stop should the builders fix first?",
+      "adult_angle": "Passenger counts describe current use. Who is absent from the count precisely because of the step? What evidence might change the order of construction?",
+      "early_choices": [
+        "Fix the station stop first",
+        "Fix the hospital stop first"
+      ],
+      "door_titles": [
+        "Which bus stop shall we fix first?",
+        "Which bus step comes out first?",
+        "Whose wait for an accessible stop is longest?",
+        "Which barrier should the town remove first?",
+        "How should a town rank inaccessible stops?",
+        "Whose delay counts in an accessibility budget?"
+      ]
+    },
+    "ferienjob": {
+      "read_aloud": "Noa packs apples into a crate at the fruit shop. Noa would like to earn a little more but feels tired. Pack one more crate or stop for today?",
+      "adult_angle": "How can you distinguish a voluntary choice from agreement driven by financial need? Compare two lawful timetables from the perspective of someone who depends on the pay.",
+      "early_choices": [
+        "Pack one more box",
+        "Finish work now"
+      ],
+      "door_titles": [
+        "One more box or time to rest?",
+        "When can Noa finish work?",
+        "How long should a holiday shift be?",
+        "What makes a fair working day at fourteen?",
+        "How much rest should a paid holiday job leave?",
+        "Who should bear the cost of protecting rest?"
+      ]
+    },
+    "einbuergerung": {
+      "read_aloud": "The town says yes to some people and no to others. Each person gets a letter saying why. People in the town wonder whether that is fair. What could the town show them?",
+      "adult_angle": "A town explains refusals using anonymised examples. In a small village, neighbours recognise the applicant. What public scrutiny is still possible without that risk?",
+      "early_choices": [
+        "Say how many people got a yes or a no",
+        "Also share an example without names"
+      ],
+      "door_titles": [
+        "Who gets to hear the reason?",
+        "Who may read why the town said no?",
+        "What can a town tell its neighbours?",
+        "How can a town explain a citizenship refusal?",
+        "When might an unnamed case identify someone?",
+        "How much disclosure makes public scrutiny possible?"
+      ]
+    },
+    "restwasser": {
+      "read_aloud": "A stream passes a waterwheel. Water can turn the wheel or stay in the stream bed where the fish live. How would you share the flow?",
+      "adult_angle": "Electricity production and habitat respond differently to falling flow. What ecological floor should precede negotiation even in a dry summer?",
+      "early_choices": [
+        "Leave more water for the fish",
+        "Send more water to the wheel"
+      ],
+      "door_titles": [
+        "Water for the wheel or the fish?",
+        "How much water stays with the fish?",
+        "How much of the stream should power the town?",
+        "How much flow does a living stream need?",
+        "Is the legal minimum enough for this stream?",
+        "Who bears the risk when the stream runs low?"
+      ]
+    },
+    "quartierbudget": {
+      "read_aloud": "There is money for a shade canopy or a set of repair tools first. People could rest under the canopy. They could mend broken things with the tools. Which comes first?",
+      "adult_angle": "How do you weigh a modest benefit for many against an essential benefit for a few? Test your allocation when an exceptionally hot summer is forecast.",
+      "early_choices": [
+        "Build the shade canopy first",
+        "Buy the repair tools first"
+      ],
+      "door_titles": [
+        "Shade or tools first?",
+        "How should we share our town’s money?",
+        "How much for shade and how much for repairs?",
+        "Which neighbourhood project needs the next franc?",
+        "Who benefits from a divided budget?",
+        "Which future costs belong in today’s budget?"
+      ]
+    },
+    "wasserqualitaet": {
+      "read_aloud": "The stream is brown. Nobody knows why yet. People at the bridge ask what happened. Tell them what you see now, or check farther upstream first?",
+      "adult_angle": "An early notice can prevent rumours and start new ones. Define a reporting threshold and write the sentence that separates an observation from a causal hypothesis.",
+      "early_choices": [
+        "Share what we see now",
+        "Check upstream first"
+      ],
+      "door_titles": [
+        "Tell people now or check upstream?",
+        "When should we tell the village about the stream?",
+        "What can one cloudy water sample tell us?",
+        "When is it fair to publish the first reading?",
+        "How should a town report an uncertain water result?",
+        "What evidence warrants a public claim about water?"
+      ]
+    },
+    "lehrstellenfilter": {
+      "read_aloud": "Young people write to a workshop to ask if they can learn a trade there. There is time to read two letters today. A computer picks two. Which two would you read?",
+      "adult_angle": "A ranking can repeat earlier selection errors. How would you check for overlooked applicants when you rarely observe the later success of those rejected?",
+      "early_choices": [
+        "Read the two suggested letters",
+        "Swap one of the two letters for a different one"
+      ],
+      "door_titles": [
+        "Which two letters shall we read?",
+        "How many rejections should a person check?",
+        "What might the program miss?",
+        "Who checks an automated rejection?",
+        "How many rejected applications deserve review?",
+        "Who bears the cost of an overlooked applicant?"
+      ]
+    },
+    "fundsache": {
+      "early_choices": [
+        "Give just one small clue",
+        "Describe several details of the bunch of keys"
+      ],
+      "door_titles": [
+        "What shall we say about the keys?",
+        "Which clue helps someone find their keys?",
+        "How much should the lost-key notice say?",
+        "Which detail should the finder hold back?",
+        "When does a useful clue make a claim harder to check?",
+        "What counts as independent proof of ownership?"
+      ]
+    },
+    "waldbeeren": {
+      "early_choices": [
+        "Pick more for the group",
+        "Leave more for animals and later visitors"
+      ],
+      "door_titles": [
+        "Who else wants some berries?",
+        "How many berries should we leave?",
+        "Who gets a share after we leave the woods?",
+        "How much should the first pickers leave?",
+        "What reserve makes sense when the next group is unknown?",
+        "When should a voluntary harvest rule change?"
+      ]
+    },
+    "museumssprachen": {
+      "early_choices": [
+        "Explain more objects in one language",
+        "Explain fewer objects in more languages"
+      ],
+      "door_titles": [
+        "Which museum story shall we tell?",
+        "More objects or more languages?",
+        "Who can understand the museum guide?",
+        "How should twelve recordings be shared?",
+        "Which comes first, translation or depth?",
+        "What would count as equal access to a collection?"
+      ]
+    },
+    "petition": {
+      "early_choices": [
+        "Hear each group for longer",
+        "Hear more groups briefly today"
+      ],
+      "door_titles": [
+        "Who gets a turn to speak?",
+        "Longer turns or more speakers?",
+        "How would you divide the council’s time?",
+        "Should every petition get equal speaking time?",
+        "Does an equal time limit give each group a fair hearing?",
+        "Whose case is hardest to make in a short hearing?"
+      ]
+    },
+    "schaufensterlicht": {
+      "early_choices": [
+        "Switch it off at closing time",
+        "Leave the shop window lit a little longer"
+      ],
+      "door_titles": [
+        "Can the shop animals glow a little longer?",
+        "When should the shop window go dark?",
+        "How late should the window light stay on?",
+        "Who gets to decide how dark the street is?",
+        "Would a screen work better than a curfew for light?",
+        "Who should pay to keep light out of bedrooms?"
+      ]
+    },
+    "elektrosammlung": {
+      "early_choices": [
+        "Collect the appliances sooner",
+        "Wait for more appliances"
+      ],
+      "door_titles": [
+        "Pick up the old toaster today?",
+        "When should the collection van come?",
+        "How many old appliances make a trip worthwhile?",
+        "Who waits when a collection van needs a full load?",
+        "How should a pickup rule account for limited mobility?",
+        "Which costs disappear when only trips are counted?"
+      ]
+    },
+    "buecherfrist": {
+      "early_choices": [
+        "Let the reader finish the last chapter",
+        "Pass the comic to the waiting reader"
+      ],
+      "door_titles": [
+        "Who gets the book tonight?",
+        "Can Mila finish the last chapter?",
+        "How long should the next reader wait?",
+        "Should a library ever extend a reserved loan?",
+        "Who gains from an exception to a return date?",
+        "How much discretion should a lending rule allow?"
+      ]
+    },
+    "vorratsregal": {
+      "early_choices": [
+        "Show the rice with the earlier date first",
+        "Ask when the person wants to cook first"
+      ],
+      "door_titles": [
+        "Which rice would you offer first?",
+        "Which pack should go to the front?",
+        "Who chooses which rice goes home?",
+        "When should the pantry favour shorter dates?",
+        "How can a pantry offer a real choice?",
+        "How could a food pantry notice an unspoken preference?"
+      ]
+    },
+    "veloplatz": {
+      "early_choices": [
+        "Let a cyclist book before travelling",
+        "Keep space for someone arriving on the platform"
+      ],
+      "door_titles": [
+        "Who gets a hook for a bike?",
+        "Can I bring my bike without booking?",
+        "How many bike spaces should be bookable?",
+        "Who gets a bike hook when the train fills up?",
+        "Which travellers are missing from booking figures?",
+        "What evidence would justify reserving more bike spaces?"
+      ]
+    },
+    "schulausflug": {
+      "early_choices": [
+        "Take the local trip together now",
+        "Wait to hear whether the bus money will come"
+      ],
+      "door_titles": [
+        "The nearby museum now or the loom later?",
+        "Which trip should the class book?",
+        "How long should the class wait for bus money?",
+        "Book the local visit or wait for the weaver?",
+        "Who bears the risk of a late trip decision?",
+        "Which uncertainty should a school accept for everyone?"
+      ]
+    },
+    "strassenname": {
+      "early_choices": [
+        "Keep the old meadow name",
+        "Name the street for the village midwife"
+      ],
+      "door_titles": [
+        "Name the lane for a meadow or a midwife?",
+        "Which story should our street sign tell?",
+        "Whose story gets a place on the map?",
+        "What should a new street name preserve?",
+        "How should a town choose between two documented histories?",
+        "Whose past becomes visible in a public address?"
+      ]
+    },
+    "offener-tisch": {
+      "early_choices": [
+        "Keep two chairs together",
+        "Keep one chair free at each table"
+      ],
+      "door_titles": [
+        "Where shall we put two empty chairs?",
+        "Together or at two tables?",
+        "Which seats would welcome the next guests?",
+        "How should a shared meal make space for newcomers?",
+        "Can a seating rule welcome friends and strangers alike?",
+        "How would you tell whether a seating rule excludes anyone?"
+      ]
+    }
+  }
+}

@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 
 from playwright.sync_api import expect, sync_playwright
 
-from pupil_navigation import open_stage, open_tool, start_lesson, switch_language
+from pupil_navigation import classroom_page, enter_door, open_stage, open_tool, start_lesson, switch_language
 from smoke import server
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -23,7 +23,7 @@ def welcome(page):
 def first_visit(browser, url, native, width):
     with browser.new_context(locale='en-GB', offline=not native, reduced_motion='reduce',
                              viewport={'width': width, 'height': 840}) as context:
-        page = context.new_page()
+        page = classroom_page(context)
         errors = []
         page.on('pageerror', lambda error: errors.append(str(error)))
         page.goto(url)
@@ -32,7 +32,7 @@ def first_visit(browser, url, native, width):
         age = page.locator('#welcome-age')
         expect(place).to_have_value('')
         expect(age).to_have_value('')
-        assert [int(value) for value in age.locator('option').evaluate_all('opts=>opts.map(o=>o.value).filter(Boolean)')] == list(range(8,19))
+        assert [int(value) for value in age.locator('option').evaluate_all('opts=>opts.map(o=>o.value).filter(Boolean)')] == list(range(4,20))
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         page.emulate_media(media='print')
         expect(page.locator('.print-sheet')).not_to_be_visible()
@@ -41,37 +41,40 @@ def first_visit(browser, url, native, width):
         welcome(page)
         assert page.locator('#welcome-form :invalid').count() >= 1
         age.select_option('13')
+        page.locator('#welcome-start').click()
+        expect(place).to_be_visible()
         place.fill('Not a Swiss municipality')
         page.locator('#welcome-start').click()
         welcome(page)
         expect(place).to_be_focused()
         assert place.evaluate('input=>!input.validity.valid && !!input.validationMessage')
         place.fill('Ch')
-        first_history_length = page.evaluate('history.length')
         switch_language(page,'rm')
         welcome(page)
         expect(place).to_have_value('Ch')
+        page.locator('#welcome-previous').click()
         expect(age).to_have_value('13')
+        page.locator('#welcome-start').click()
+        expect(place).to_have_value('Ch')
         page.reload()
         welcome(page)
+        expect(place).to_be_visible()
         place.fill('3901')
         page.locator('#welcome-start').click()
-        expect(page.locator('#welcome')).not_to_be_visible()
+        expect(page.locator('#calendar')).to_be_visible()
+        page.locator('[data-door="1"]').click()
         expect(page.locator('#fall')).to_be_visible()
         assert page.evaluate('[pick.age,pick.bfs,pick.dossier]') == [13,3901,0]
         assert 'bfs=' not in page.url and 'age=' not in page.url
-        # Back across the language choice made before starting must respect the
-        # accepted tab profile, just as moving between later lesson stages does.
-        if page.evaluate('history.length') > first_history_length:
-            page.go_back()
-            expect(page.locator('#main')).to_be_visible()
-            expect(page.locator('#welcome')).not_to_be_visible()
-            page.go_forward()
-            expect(page.locator('#fall')).to_be_visible()
+        page.go_back()
+        expect(page.locator('#calendar')).to_be_visible()
+        page.go_forward()
+        expect(page.locator('#fall')).to_be_visible()
         open_stage(page,'coach')
         reason = 'La regla sto proteger er persunas che na pon betg sa dustar.'
         page.locator('#argument').fill(reason)
         page.reload()
+        enter_door(page, 1)
         expect(page.locator('#coach')).to_be_visible()
         expect(page.locator('#argument')).to_have_value(reason)
         open_stage(page,'quellen')
@@ -81,11 +84,16 @@ def first_visit(browser, url, native, width):
         page.go_forward()
         expect(page.locator('#quellen')).to_be_visible()
         page.locator('#nav-open').click()
-        page.locator('#navigation a[href="#willkommen"]').click()
+        page.locator('#welcome-open').click()
+        expect(page.locator('#calendar')).to_be_visible()
+        page.locator('#calendar-profile').click()
         welcome(page)
         expect(age).to_have_value('13')
+        page.locator('#welcome-start').click()
         assert 'Chur' in place.input_value() or place.input_value() == '3901'
         page.locator('#welcome-start').click()
+        expect(page.locator('#calendar')).to_be_visible()
+        page.locator('#calendar-resume').click()
         expect(page.locator('#quellen')).to_be_visible()
         open_tool(page,'profile-open')
         expect(page.locator('#age')).to_have_value('13')
@@ -96,7 +104,7 @@ def first_visit(browser, url, native, width):
 
 def shared_link(browser, url, native):
     with browser.new_context(locale='fr-CH',offline=not native,reduced_motion='reduce') as context:
-        page=context.new_page()
+        page=classroom_page(context)
         page.goto(url+'?lang=fr&age=17&bfs=2701&dossier=10#own-question')
         welcome(page)
         expect(page.locator('#welcome-age')).to_have_value('17')
@@ -106,7 +114,7 @@ def shared_link(browser, url, native):
         welcome(page)
         assert urlparse(page.url).fragment == 'own-question'
         # Choosing another profile must still open the particular teacher's activity.
-        start_lesson(page,9,'5586')
+        start_lesson(page,9,'5586',door=11)
         expect(page.locator('#quellen')).to_be_visible()
         expect(page.locator('#own-question')).to_be_visible()
         expect(page.locator('#own-question')).to_be_focused()
@@ -114,18 +122,19 @@ def shared_link(browser, url, native):
         expect(page.locator('#story')).to_have_text(page.evaluate('corpus.dossiers[10].stories[0]'))
         page.locator('#own-question').fill('Was the water already cloudy upstream?')
         page.reload()
+        enter_door(page, 11)
         expect(page.locator('#quellen')).to_be_visible()
         expect(page.locator('#own-question')).to_have_value('Was the water already cloudy upstream?')
         assert page.evaluate('[pick.age,pick.bfs,pick.dossier]') == [9,5586,10]
-        page.locator('#nav-open').click()
-        page.locator('#welcome-open').click()
-        page.locator('#welcome-place').fill('Gen')
+        page.goto(page.url.split('#')[0] + '#willkommen')
         page.locator('#welcome-age').select_option('10')
+        page.locator('#welcome-start').click()
+        page.locator('#welcome-place').fill('Gen')
         switch_language(page,'it')
         welcome(page)
         expect(page.locator('#welcome-place')).to_have_value('Gen')
         expect(page.locator('#welcome-age')).to_have_value('10')
-        start_lesson(page,10,'6621')
+        start_lesson(page,10,'6621',door=11)
         expect(page.locator('#quellen')).to_be_visible()
         expect(page.locator('#own-question')).to_have_value('Was the water already cloudy upstream?')
         assert page.evaluate('[pick.age,pick.bfs,pick.dossier]') == [10,6621,10]
@@ -135,42 +144,54 @@ def available_ages(browser, url, native):
     # Age and municipality can be shared independently. Confirm each supported age
     # through the same controls pupils use and check the story they receive.
     with browser.new_context(locale='en',offline=not native,reduced_motion='reduce') as context:
-        for age in range(8,19):
-            page = context.new_page()
+        for age in range(4,20):
+            page = classroom_page(context)
             page.goto(url + f'?age={age}&dossier=2#fall')
             welcome(page)
             expect(page.locator('#welcome-age')).to_have_value(str(age))
             expect(page.locator('#welcome-place')).to_have_value('')
+            page.locator('#welcome-start').click()
             page.locator('#welcome-place').fill('Basel (BS)')
             page.locator('#welcome-start').click()
+            enter_door(page, 3)
             expect(page.locator('#fall')).to_be_visible()
             tier = sum(age > upper for upper in (9,12,15))
-            expect(page.locator('#story')).to_have_text(page.evaluate(f'corpus.dossiers[2].stories[{tier}]'))
+            story = 'd.read_aloud' if age < 8 else (
+                'd.stories[3] + " " + d.adult_angle' if age == 19 else f'd.stories[{tier}]')
+            expected = page.evaluate(f'() => {{ const d = corpus.dossiers[2]; return {story}; }}')
+            expect(page.locator('#story')).to_have_text(expected)
+            title_tier = 0 if age < 8 else 5 if age == 19 else tier + 1
+            title = page.evaluate(f'corpus.dossiers[2].door_titles[{title_tier}]')
+            expect(page.locator('#title')).to_have_text(title)
+            expect(page.locator('#p-title')).to_have_text(title)
             assert page.evaluate('[pick.age,pick.bfs]') == [age,2701]
             page.close()
-        page = context.new_page()
+        page = classroom_page(context)
         page.goto(url + '?bfs=3901#main')
         welcome(page)
         expect(page.locator('#welcome-age')).to_have_value('')
         assert 'Chur' in page.locator('#welcome-place').input_value() or page.locator('#welcome-place').input_value() == '3901'
         page.locator('#welcome-age').select_option('11')
         page.locator('#welcome-start').click()
+        page.locator('#welcome-start').click()
+        enter_door(page, 1)
         expect(page.locator('#fall')).to_be_visible()
-        assert urlparse(page.url).fragment == 'main'
+        assert urlparse(page.url).fragment == 'fall'
+        expect(page.locator('#title')).to_be_focused()
 
 
 def late_register(browser, url):
     # A slow register request must not overwrite the pupil's explicit choice
     # with the municipality from the teacher's original link.
     with browser.new_context(locale='en',reduced_motion='reduce') as context:
-        page = context.new_page()
+        page = classroom_page(context)
         held = []
         page.route('**/api/municipalities', lambda route: held.append(route))
         with page.expect_request('**/api/municipalities'):
             page.goto(url+'?age=14&bfs=2701&dossier=1')
         expect(page.locator('#welcome-place')).to_have_value('Basel (BS)')
         old_register = page.evaluate_handle('directory')
-        start_lesson(page,14,'Lausanne (VD)')
+        start_lesson(page,14,'Lausanne (VD)',door=2)
         assert page.evaluate('pick.bfs') == 5586
         open_tool(page,'profile-open')
         expect(page.locator('#place')).to_have_value('Lausanne (VD)')
@@ -200,8 +221,10 @@ def previous_notes(browser, url, native):
     prior = {'age': 14, 'bfs': 3901, 'dossier': 4, 'notes': notes}
     with browser.new_context(locale='en',offline=not native,reduced_motion='reduce') as context:
         context.add_init_script("sessionStorage.setItem('gerecht-labor-4', "+json.dumps(json.dumps(prior))+");")
-        page=context.new_page()
+        page=classroom_page(context)
         page.goto(url)
+        expect(page.locator('#calendar')).to_be_visible()
+        page.locator('#calendar-resume').click()
         expect(page.locator('#coach')).to_be_visible()
         expect(page.locator('#welcome')).not_to_be_visible()
         expect(page.locator('#argument')).to_have_value(note)

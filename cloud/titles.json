@@ -11,7 +11,19 @@
     "Was bleibt im Bach?",
     "Wofür reicht unser Geld?",
     "Was verrät die trübe Probe?",
-    "Wer liest die Bewerbung?"
+    "Wer liest die Bewerbung?",
+    "Was verrät der Aushang?",
+    "Wie viel lassen wir hängen?",
+    "Wer versteht die Geschichte?",
+    "Wie lange gehört dir das Mikrofon?",
+    "Wie lange leuchtet die Auslage?",
+    "Wann kommt der Sammelwagen?",
+    "Wem gehört das letzte Kapitel?",
+    "Welche Packung kommt nach vorn?",
+    "Wer kann sein Velo mitnehmen?",
+    "Heute buchen oder auf Geld warten?",
+    "Welche Geschichte kommt aufs Schild?",
+    "Wo stehen die zwei freien Stühle?"
   ],
   "fr": [
     "À qui appartient la soirée ?",
@@ -25,7 +37,19 @@
     "Que reste-t-il dans le ruisseau ?",
     "Que pouvons-nous payer avec notre argent ?",
     "Que révèle l’échantillon trouble ?",
-    "Qui examine les candidatures ?"
+    "Qui examine les candidatures ?",
+    "Que révèle l’avis affiché ?",
+    "Combien en laissons-nous sur le buisson ?",
+    "Qui comprend l’histoire ?",
+    "Le micro est à toi pour combien de temps ?",
+    "Combien de temps la vitrine reste-t-elle allumée ?",
+    "Quand passe la camionnette de collecte ?",
+    "À qui appartient le dernier chapitre ?",
+    "Quel paquet mettre devant ?",
+    "Qui peut emporter son vélo ?",
+    "Réserver aujourd’hui ou attendre l’argent ?",
+    "Quelle histoire mettre sur la plaque ?",
+    "Où placer les deux chaises libres ?"
   ],
   "it": [
     "A chi appartiene la sera?",
@@ -39,7 +63,19 @@
     "Quanta acqua resta nel ruscello?",
     "Per che cosa bastano i nostri soldi?",
     "Che cosa rivela il campione torbido?",
-    "Chi esamina le candidature?"
+    "Chi esamina le candidature?",
+    "Che cosa rivela l’avviso?",
+    "Quante ne lasciamo sul cespuglio?",
+    "Chi capisce la storia?",
+    "Per quanto tempo il microfono è tuo?",
+    "Quanto resta accesa la vetrina?",
+    "Quando passa il furgone della raccolta?",
+    "A chi spetta l'ultimo capitolo?",
+    "Quale confezione va davanti?",
+    "Chi può portare la bici?",
+    "Prenotare oggi o aspettare i soldi?",
+    "Quale storia finisce sulla targa?",
+    "Dove mettiamo le due sedie libere?"
   ],
   "rm": [
     "Da tgi è la saira?",
@@ -53,7 +89,19 @@
     "Tge resta en l'aual?",
     "Per tge tanschan noss daners?",
     "Tge tradescha la prova turbla?",
-    "Tgi legia la candidatura?"
+    "Tgi legia la candidatura?",
+    "Tge tradescha l’avis?",
+    "Quant laschain nus pender?",
+    "Tgi chapescha l’istorgia?",
+    "Quant ditg tutga il microfon a tai?",
+    "Quant ditg glischa la vaidrina?",
+    "Cura vegn il char da rimnada?",
+    "A tgi tutga l'ultim chapitel?",
+    "Tge pachet vegn davantvart?",
+    "Tgi po prender cun sai ses velo?",
+    "Reservar oz u spetgar sin daners?",
+    "Tge istorgia vegn sin la tavla?",
+    "Nua stattan las duas sutgas libras?"
   ],
   "en": [
     "When should the playground close?",
@@ -67,6 +115,18 @@
     "What stays in the stream?",
     "How far does our money go?",
     "What does the cloudy sample tell us?",
-    "Who reads the application?"
+    "Who reads the application?",
+    "What does the notice give away?",
+    "How many do we leave on the bush?",
+    "Who understands the story?",
+    "How long is the microphone yours?",
+    "How long should the shop window stay lit?",
+    "When will the collection van come?",
+    "Who gets the last chapter?",
+    "Which pack goes to the front?",
+    "Who can bring their bike?",
+    "Book today or wait for the money?",
+    "Which story goes on the sign?",
+    "Where do the two empty chairs go?"
   ]
 }

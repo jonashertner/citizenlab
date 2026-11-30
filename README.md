@@ -1,12 +1,12 @@
 # GERECHT? · JUSTE ? · GIUSTO? · GIST? · FAIR?
 
-Ein Schweizer Demokratielabor für Schülerinnen und Schüler von 8 bis 18 Jahren. Eine Lektion dauert 45 Minuten. Die Lernenden entscheiden über einen von zwölf Fällen, übernehmen eine Rolle und halten fest, ob ein Gegenargument ihre Regel verändert. Der eigene Entscheid und die Quellen stehen am Schluss auf einem A4-Blatt.
+Ein Adventskalender mit 24 Schweizer Alltagsfragen für Kinder ab vier Jahren, Jugendliche und Erwachsene. Hinter jeder Tür treffen zwei berechtigte Anliegen aufeinander. Wer entscheidet, darf die eigene Regel nach einem Einwand ändern. Am 30. November 2026 ist Vorschau. Ab 1. Dezember öffnet sich täglich um Mitternacht Schweizer Zeit die nächste Tür. Offene Türen bleiben dauerhaft zugänglich. **Zum Demokratielabor** im Kalender führt zu den schon geöffneten Fällen.
 
 [Webausgabe auf citizenlab.ch](https://citizenlab.ch) · [Projekt und Downloads](https://github.com/jonashertner/citizenlab/releases)
 
 ## Im Browser oder auf dem Mac öffnen
 
-Beim ersten Besuch öffnet sich die Einführung. Nach dem Beispiel zum Pausenplatz wählst du eine Schweizer Gemeinde und ein Alter von 8 bis 18 Jahren. Mit **Fall öffnen** gelangst du zur Geschichte. Wenn dir jemand einen Link zu einer bestimmten Aufgabe gegeben hat, gelangst du direkt zu dieser Aufgabe. Für eine Lektion ohne Internet lade vorher die HTML-Datei oder den passenden PDF-Klassensatz herunter.
+Wähle zuerst dein Alter oder **Erwachsen**, dann eine Schweizer Gemeinde. Der Kalender zeigt dir zu jedem Thema eine passende Frage. Mit vier bis sieben Jahren kann jemand die Geschichte vorlesen. Du kannst auf eine der beiden Ideen zeigen, darüber sprechen und noch einmal wählen. Ab acht Jahren führen dich Rollen, Gegenfragen, Originalquellen und die Regelwerkstatt durch den Fall. Erwachsene prüfen zusätzlich, welche Belege ihren Entscheid ändern könnten.
 
 Für die Mac-Ausgabe: Entpacke das ZIP und doppelklicke auf **GERECHT starten.command**. Das mitgelieferte Programm für Apple Silicon und Intel startet auf einer freien lokalen Adresse und öffnet den Browser. Solange das Terminalfenster offen ist, läuft das Labor. Mit Ctrl+C beendest du es.
 
@@ -16,43 +16,56 @@ Du kannst auch `public/index.html` direkt öffnen. Fallauswahl, Lernprofil, Roll
 
 | Sprache | Labor | Arbeitsblätter nach Alter | Quellen und Recherche |
 | --- | --- | --- | --- |
-| Deutsch | [GERECHT?](https://citizenlab.ch/?lang=de) | [8–9](public/arbeitsblaetter-8-9.pdf) · [10–12](public/arbeitsblaetter.pdf) · [13–15](public/arbeitsblaetter-13-15.pdf) · [16–18](public/arbeitsblaetter-16-18.pdf) | [Quellen](data/RECHERCHE.md) |
-| Français | [JUSTE ?](https://citizenlab.ch/?lang=fr) | [8–9](public/arbeitsblaetter-fr-8-9.pdf) · [10–12](public/arbeitsblaetter-fr.pdf) · [13–15](public/arbeitsblaetter-fr-13-15.pdf) · [16–18](public/arbeitsblaetter-fr-16-18.pdf) | [Sources](data/RECHERCHE-fr.md) |
-| Italiano | [GIUSTO?](https://citizenlab.ch/?lang=it) | [8–9](public/arbeitsblaetter-it-8-9.pdf) · [10–12](public/arbeitsblaetter-it.pdf) · [13–15](public/arbeitsblaetter-it-13-15.pdf) · [16–18](public/arbeitsblaetter-it-16-18.pdf) | [Fonti](data/RECHERCHE-it.md) |
-| Rumantsch Grischun | [GIST?](https://citizenlab.ch/?lang=rm) | [8–9](public/arbeitsblaetter-rm-8-9.pdf) · [10–12](public/arbeitsblaetter-rm.pdf) · [13–15](public/arbeitsblaetter-rm-13-15.pdf) · [16–18](public/arbeitsblaetter-rm-16-18.pdf) | [Funtaunas](data/RECHERCHE-rm.md) |
-| English | [FAIR?](https://citizenlab.ch/?lang=en) | [8–9](public/arbeitsblaetter-en-8-9.pdf) · [10–12](public/arbeitsblaetter-en.pdf) · [13–15](public/arbeitsblaetter-en-13-15.pdf) · [16–18](public/arbeitsblaetter-en-16-18.pdf) | [Sources](data/RECHERCHE-en.md) |
+| Deutsch | [GERECHT?](https://citizenlab.ch/?lang=de) | [4–7](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-4-7.pdf) · [8–9](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-8-9.pdf) · [10–12](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter.pdf) · [13–15](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-13-15.pdf) · [16–18](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-16-18.pdf) · [Erwachsen](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-adult.pdf) | [Quellen](data/RECHERCHE.md) |
+| Français | [JUSTE ?](https://citizenlab.ch/?lang=fr) | [4–7](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-fr-4-7.pdf) · [8–9](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-fr-8-9.pdf) · [10–12](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-fr.pdf) · [13–15](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-fr-13-15.pdf) · [16–18](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-fr-16-18.pdf) · [Adulte](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-fr-adult.pdf) | [Sources](data/RECHERCHE-fr.md) |
+| Italiano | [GIUSTO?](https://citizenlab.ch/?lang=it) | [4–7](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-it-4-7.pdf) · [8–9](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-it-8-9.pdf) · [10–12](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-it.pdf) · [13–15](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-it-13-15.pdf) · [16–18](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-it-16-18.pdf) · [Adulti](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-it-adult.pdf) | [Fonti](data/RECHERCHE-it.md) |
+| Rumantsch Grischun | [GIST?](https://citizenlab.ch/?lang=rm) | [4–7](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-rm-4-7.pdf) · [8–9](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-rm-8-9.pdf) · [10–12](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-rm.pdf) · [13–15](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-rm-13-15.pdf) · [16–18](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-rm-16-18.pdf) · [Creschids](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-rm-adult.pdf) | [Funtaunas](data/RECHERCHE-rm.md) |
+| English | [FAIR?](https://citizenlab.ch/?lang=en) | [4–7](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-en-4-7.pdf) · [8–9](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-en-8-9.pdf) · [10–12](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-en.pdf) · [13–15](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-en-13-15.pdf) · [16–18](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-en-16-18.pdf) · [Adult](https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/arbeitsblaetter-en-adult.pdf) | [Sources](data/RECHERCHE-en.md) |
 
 Beim ersten Besuch öffnet sich das Labor nach Möglichkeit in der Browsersprache. Wähle eine andere Sprache oben auf der Seite oder im Menü. Der Fall, dein Entwurf und deine Notizen bleiben beim Wechsel im selben Tab erhalten. Alle fünf Ausgaben sind in derselben Offline-Datei enthalten. Für die Regeln im Programmcode gelten in allen Sprachen dieselben Variablennamen. Die Werkstatt erklärt sie in der gewählten Sprache.
 
-Fedlex-Links öffnen die für den zitierten Erlass verfügbare Sprachfassung. Auch acht Artikel von Bundesbehörden öffnen nach Möglichkeit in der gewählten Sprache. Ein Sprachkürzel am Quellenlink weist auf eine andere Sprache hin. Rechercheaufträge behalten die Suchwörter aus der Originalquelle bei.
+Fedlex-Links öffnen die für den zitierten Erlass verfügbare Sprachfassung. Bei weiteren Artikeln von Behörden öffnet das Labor nach Möglichkeit die entsprechende Sprachfassung. Ein Sprachkürzel weist auf Quellen in einer anderen Sprache hin. Rechercheaufträge behalten die Suchwörter aus der Originalquelle bei.
 
-## Die zwölf Fälle
+## Die 24 Türen
 
-| Fall | Frage |
-| --- | --- |
-| Pausenplatz | Wem gehört der Abend? |
-| Stimmalter | Wann zählt deine Stimme? |
-| Geldstrafe | Wie hoch soll die Geldstrafe sein? |
-| Protest | Wer bekommt den Platz? |
-| Teamfoto | Wer sieht das Teamfoto? |
-| Haltestelle | Wo beginnt der Zugang? |
-| Ferienjob | Wie lang ist ein Arbeitstag? |
-| Einbürgerung | Wer erfährt die Gründe? |
-| Restwasser | Was bleibt im Bach? |
-| Quartierbudget | Wofür reicht unser Geld? |
-| Wasserqualität | Was verrät die trübe Probe? |
-| Lehrstellenfilter | Wer liest die Bewerbung? |
+| Tür | Thema | Eine Frage aus dem Kalender |
+| --- | --- | --- |
+| [1](https://citizenlab.ch/#tuer-1) | Pausenplatz | Wann soll unser Platz schliessen? |
+| [2](https://citizenlab.ch/#tuer-2) | Stimmalter | Ab welchem Geburtstag zählt die Stimme? |
+| [3](https://citizenlab.ch/#tuer-3) | Geldstrafe | Soll die Geldstrafe vom Lohn abhängen? |
+| [4](https://citizenlab.ch/#tuer-4) | Protest | Wie lange soll die Kundgebung den Platz nutzen? |
+| [5](https://citizenlab.ch/#tuer-5) | Teamfoto | Wer soll jeder Nutzung zustimmen? |
+| [6](https://citizenlab.ch/#tuer-6) | Haltestelle | Wer wartet am längsten auf einen stufenfreien Bus? |
+| [7](https://citizenlab.ch/#tuer-7) | Ferienjob | Wie lang soll eine Ferienschicht dauern? |
+| [8](https://citizenlab.ch/#tuer-8) | Einbürgerung | Was darf die Gemeinde den Nachbarn erzählen? |
+| [9](https://citizenlab.ch/#tuer-9) | Restwasser | Wie viel Bachwasser soll Strom erzeugen? |
+| [10](https://citizenlab.ch/#tuer-10) | Quartierbudget | Wie viel für Schatten, wie viel fürs Reparieren? |
+| [11](https://citizenlab.ch/#tuer-11) | Wasserqualität | Was zeigt uns eine trübe Wasserprobe? |
+| [12](https://citizenlab.ch/#tuer-12) | Lehrstellenfilter | Soll jemand die Auswahl des Computers prüfen? |
+| [13](https://citizenlab.ch/#tuer-13) | Fundsache | Wie viel soll auf dem Fundzettel stehen? |
+| [14](https://citizenlab.ch/#tuer-14) | Waldbeeren | Wer bekommt nach uns noch Beeren? |
+| [15](https://citizenlab.ch/#tuer-15) | Museumssprachen | Wer versteht den Museumsführer? |
+| [16](https://citizenlab.ch/#tuer-16) | Petition | Wie teilst du die Zeit im Rat auf? |
+| [17](https://citizenlab.ch/#tuer-17) | Schaufensterlicht | Wie lange soll das Licht im Laden brennen? |
+| [18](https://citizenlab.ch/#tuer-18) | Elektrosammlung | Für wie viele alte Geräte lohnt sich die Fahrt? |
+| [19](https://citizenlab.ch/#tuer-19) | Bibliothekscomic | Wie lange soll das nächste Kind auf das Buch warten? |
+| [20](https://citizenlab.ch/#tuer-20) | Vorratsregal | Wer wählt, welcher Reis mit nach Hause kommt? |
+| [21](https://citizenlab.ch/#tuer-21) | Veloplätze im Zug | Wie viele Veloplätze sollen buchbar sein? |
+| [22](https://citizenlab.ch/#tuer-22) | Klassenausflug | Wie lange soll die Klasse auf das Busgeld warten? |
+| [23](https://citizenlab.ch/#tuer-23) | Strassenschild | Wessen Geschichte bekommt einen Platz auf der Karte? |
+| [24](https://citizenlab.ch/#tuer-24) | Offener Tisch | Welche Plätze heissen neue Gäste willkommen? |
 
-Öffne **Alle 12 Fälle**, um eine Frage zu wählen. Über **Alter und Ort wählen** kannst du dein Profil später ändern. Die **Einführung** ist auch im Menü erreichbar. Lies die Geschichte und setze deine erste Regel. Danach lernst du eine andere Sicht kennen, begründest deinen Entscheid, liest die Quellen und vergleichst eure Überlegungen. Jeder Schritt hat eine eigene Seite. Im Menü kannst du jederzeit einen anderen Schritt öffnen.
+Ein geteilter Link führt nach der Wahl von Alter und Gemeinde zum Kalender. Dort ist die gewünschte Tür markiert. Ihr könnt sie ab ihrem Datum öffnen. Mit **Zum Kalender** findest du alle Themen wieder. Im Menü kannst du Alter, Gemeinde und Sprache wechseln. Angefangene Antworten findest du im selben Tab wieder.
 
-Unter **Was zeigen die Quellen?** führen die Quellenangaben direkt zum Gesetz, Urteil, politischen Entscheid oder Abstimmungsergebnis. **Selbst weiterforschen** bietet zwei Aufgaben zum gewählten Fall und Links zu den drei Schweizer Quellensammlungen. Die Regelwerkstatt enthält ausserdem zwei Aufgaben über Trainingsdaten und die Prüfung von Sprachmodellen. [Rechercheaufträge und Originalquellen für alle zwölf Fälle](data/RECHERCHE.md)
+Unter **Was zeigen die Quellen?** führen die Quellenangaben direkt zum Gesetz, Urteil, politischen Entscheid oder Abstimmungsergebnis. **Selbst weiterforschen** bietet zwei Aufgaben zum gewählten Fall und Links zu den drei Schweizer Quellensammlungen. Die Regelwerkstatt enthält ausserdem zwei Aufgaben über Trainingsdaten und die Prüfung von Sprachmodellen. [Rechercheaufträge und Originalquellen für alle 24 Fälle](data/RECHERCHE.md)
 
 ## Sokratisches Streitgespräch für die Altersstufe 16–18
 
-1. Wähle ein Lernprofil von 16 bis 18 Jahren und öffne im Fall **Mit der KI diskutieren**. Du kannst zuerst das Beispiel lesen, ohne das Mikrofon freizugeben.
-2. Gib den Schlüssel eines OpenAI-API-Projekts ein, das du verwenden darfst. In der Klasse kann die Lehrperson den Schlüssel am Gerät eingeben. Wer unter 18 ist, braucht für das Sprachgespräch das Einverständnis einer erziehungsberechtigten Person. Wenn auf dem lokalen Server `OPENAI_API_KEY` eingerichtet ist, darf das Feld leer bleiben.
-3. Lies die Bestätigung zum Alter, zur Nutzung des API-Projekts und gegebenenfalls zum Einverständnis. Setze das Häkchen. Wähle **Gespräch starten**, erlaube den Mikrofonzugriff und nenne deinen Vorschlag mit einem Grund. Die KI kennt den ausgewählten Fall und das Gedankenexperiment. Sie fragt nach, vertritt einen begründeten Einwand und lässt dich entscheiden, ob du deine Regel anpassen möchtest. Prüfe Tatsachenbehauptungen an den verlinkten Quellen.
-4. **Gespräch beenden** und das Schliessen des Dialogs schalten das Mikrofon aus. Auch ein Profilwechsel oder ein Verbindungsabbruch schaltet das Mikrofon aus. Nach fünf Minuten endet das Gespräch automatisch. Halte den wichtigsten Einwand selbst auf dem Arbeitsblatt fest.
+1. Wähle ein Profil von 16 bis 18 Jahren und öffne im Fall **Mit der KI diskutieren**. Lies zuerst das Beispiel. Das Mikrofon startet erst nach deiner Bestätigung und der Freigabe im Browser. Unter 18 Jahren brauchst du das Einverständnis einer erziehungsberechtigten Person.
+2. Bei aktiviertem Tageskontingent kannst du ohne persönlichen Schlüssel sprechen. Nimm jeweils bis zu 15 Sekunden auf. Der Coach antwortet mit einer gesprochenen Gegenfrage. Im Dialog erscheint auch der Text. Du entscheidest selbst, ob du die Antwort anhörst oder eine neue Aufnahme beginnst.
+3. Eine gesponserte Sitzung dauert höchstens fünf Minuten und endet spätestens um Schweizer Mitternacht. Alle Teilnehmenden teilen sich während des Piloten vom 30. November bis 31. Dezember 2026 ein Tageskontingent von 10 US-Dollar für OpenAI-Aufrufe. Ist es ausgeschöpft oder fehlt der Projektschlüssel, steht die schriftliche Gegenfrage zur Verfügung.
+4. Über den zweiten Sprachzugang kann eine berechtigte Person ihren eigenen OpenAI-Projektschlüssel für ein Live-Gespräch angeben. Dafür gelten die Abrechnung dieses Projekts und der Mikrofonhinweis im Dialog. Beim lokalen Server kann die Umgebungsvariable `OPENAI_API_KEY` den Schlüssel bereitstellen.
+5. Beim Beenden schliesst das Labor das Mikrofon. Die gesponserte Funktion verarbeitet Aufnahme, Transkript und Antwort über den Cloudflare Worker und OpenAI. Im Kontingentregister liegen Sitzungskennungen, Zeitgrenzen und Zähler. Für die Datenverarbeitung durch OpenAI gilt dessen [API-Datenleitfaden](https://developers.openai.com/api/docs/guides/your-data/).
 
 OpenAI verarbeitet den Ton und rechnet die Nutzung über das verwendete API-Projekt ab. Für die kurzlebige Sprachberechtigung leitet der Citizenlab-Dienst auf Cloudflare den Schlüssel bei jedem Gesprächsstart einmal über HTTPS an OpenAI weiter. Im lokalen Labor übernimmt das der Server auf deinem Rechner. Der Browser verbindet sich mit der kurzlebigen Berechtigung direkt mit OpenAI. Citizenlab speichert weder Schlüssel noch Tonaufnahmen oder Gesprächsprotokolle. Die schriftlichen Notizen verlassen das Gerät nicht. Ein eingegebener Schlüssel hat Vorrang vor dem lokal eingerichteten Schlüssel. Die schriftliche Gegenfrage funktioniert in jeder Altersstufe ohne API-Zugang. [OpenAI Realtime](https://developers.openai.com/api/docs/guides/realtime) · [Hinweise für Anwendungen mit Minderjährigen](https://developers.openai.com/api/docs/guides/safety-checks/under-18-api-guidance).
 
@@ -70,13 +83,13 @@ Im Menü erreichst du jeden Abschnitt direkt. Am Ende eines Falls gelangst du zu
 
 Notizen bleiben im Sitzungsspeicher dieses Browser-Tabs. Jeder Fall behält seine eigenen Einträge. Der Browser kann Tabs bei einer Sitzungswiederherstellung wiederherstellen. Das Labor führt keine gemeinsame Klassendatenbank. Lokales Diktat und Vorlesen erscheinen nur mit verfügbarer Unterstützung für die gewählte Sprache auf dem Gerät. Für externe Quellenlinks ist Internetzugang nötig.
 
-Über das Menü öffnest du den Klassensatz zur gewählten Sprache und Altersstufe. Jeder Satz enthält zwölf A4-Blätter. Die vorgedruckten Beispiele verwenden Basel und das Alter 8, 11, 14 oder 17. Über die Druckfunktion im Fall erhältst du ein Blatt mit deinem eigenen Profil und deinen Einträgen.
+Über das Menü öffnest du den Klassensatz für deine Sprache und Altersstufe. Jeder Satz enthält 24 A4-Blätter. Die Beispielprofile für Basel sind 5, 8, 11, 14 und 17 Jahre sowie Erwachsene. Die Druckfunktion im Fall übernimmt dein Profil und deine eigenen Einträge.
 
-Die zwanzig PDF-Klassensätze lassen sich mit `python3 tools/worksheets.py` aus der gebauten HTML-Datei neu erzeugen. Dazu werden Playwright mit Chromium und pypdf benötigt.
+Die 30 PDF-Sätze lassen sich mit `python3 tools/worksheets.py` aus der gebauten HTML-Datei erzeugen. Dazu werden Playwright mit Chromium und pypdf benötigt.
 
 ## Im Gedankenexperiment urteilen
 
-Unter **Rollentausch** öffnet ihr das Gedankenexperiment. Haltet in Situation A einen Grundsatz fest. Deckt Situation B auf, formuliert den stärksten Einwand und erklärt, ob ihr eure Regel beibehaltet, ändert oder eine Tatsache klären müsst. Das Arbeitsblatt übernimmt eure Überlegungen. Die zwölf Fallpaare sind für dieses Labor verfasst. Die Unterrichtsmethode greift den Wechsel zwischen konkretem Urteil und begründendem Prinzip auf, den Michael Sandel in *Justice* beschreibt. [Harvard-Kurs](https://sandel.scholars.harvard.edu/justice), [Kapitel 1, S. 27–29](https://courses.edx.org/c4x/HarvardX/ER22x/asset/Chapter_1_-_Doing_the_Right_Thing__21-30_.pdf).
+Unter **Rollentausch** öffnet ihr das Gedankenexperiment. Haltet in Situation A einen Grundsatz fest. Deckt Situation B auf, formuliert den stärksten Einwand und erklärt, ob ihr eure Regel beibehaltet, ändert oder eine Tatsache klären müsst. Das Arbeitsblatt übernimmt eure Überlegungen. Die 24 Fallpaare sind für dieses Labor verfasst. Die Unterrichtsmethode greift den Wechsel zwischen konkretem Urteil und begründendem Prinzip auf, den Michael Sandel in *Justice* beschreibt. [Harvard-Kurs](https://sandel.scholars.harvard.edu/justice), [Kapitel 1, S. 27–29](https://courses.edx.org/c4x/HarvardX/ER22x/asset/Chapter_1_-_Doing_the_Right_Thing__21-30_.pdf).
 
 ## Eine eigene Regel-App bauen
 
@@ -114,8 +127,10 @@ Alte mmap-Abbilder lassen sich aus den Quelldaten mit `make all` neu bauen. Der 
 
 ## Öffentlicher Betrieb und Lizenzen
 
-GitHub Pages veröffentlicht den Inhalt von `public/`. Der schriftliche Unterrichtsteil ist vollständig in der HTML-Datei enthalten. Der optionale Cloudflare Worker unter `cloud/` tauscht den Schlüssel des autorisierten API-Projekts für das Lernprofil 16–18 gegen eine kurzlebige Sprachberechtigung. Er hat keinen eigenen OpenAI-Schlüssel und keine Datenbank. `node --test tests/worker.mjs` überprüft den Austausch mit einem lokalen Testdoppel. Der Worker lässt sich mit `npx wrangler deploy --config cloud/wrangler.jsonc` veröffentlichen. Der Browsertest `python3 tests/debate.py` prüft alle Sprachen, die Altersgrenze, den Mikrofonstart und das Abschalten mit simuliertem Ton.
+GitHub Pages veröffentlicht auf citizenlab.ch einen Kalender mit Titel, Bildern und Altersstufen. Die Webausgabe bezieht jeden Fall einzeln vom Cloudflare Worker, der das Öffnungsdatum nach Schweizer Zeit prüft. Ein verstelltes Gerätedatum schaltet auf der Website keine Tür frei. Für die eigenständige Offline-Datei gilt die Uhr des Geräts. Für den gesponserten Sprachzugang verwendet der Cloudflare Worker das Secret `SPONSOR_OPENAI_API_KEY`. Ohne dieses Secret bleibt der Zugang geschlossen. Die Durable-Object-Klasse `SponsoredVoiceLedger` reserviert vor jeder Verarbeitung den konservativ berechneten Höchstpreis des Gesprächszugs. Auch nach einer ungewissen Anbieterantwort bleibt die Reservierung im Tageszähler. Die Obergrenze betrifft die vom Sponsorzugang ausgelösten OpenAI-Aufrufe. Preise, Modelle und Eingabegrenzen sind gemeinsam in `cloud/sponsor.mjs` dokumentiert. Die zweite Route für eigene Schlüssel stellt eine kurzlebige Berechtigung für ein Live-Gespräch aus.
 
-Für die optionale Prüfung im Browser werden Playwright für Python, dessen Chromium und pypdf benötigt. `python3 tests/classroom.py` prüft alle zwölf Gedankenexperimente, die drei Vorhersagen pro Fall, die exportierten Apps und die vollständigen A4-Blätter. `python3 tests/learner_flows.py` prüft die Tastaturnavigation, eigene Prüffälle und die Sicherheitsrichtlinien der Downloads. `python3 tests/languages.py` prüft Browser-Sprachauswahl, Sprachwechsel, Notizen und Quellen in der Offline-Datei und auf dem lokalen Server.
+Mit `node --test tests/worker.mjs tests/sponsor.mjs` lassen sich Zugang, Kontingente und Anbieterfehler mit Testdaten prüfen. Wrangler verwendet die Konfiguration `cloud/wrangler.jsonc`. In der selbst betriebenen Ausgabe kann ein anderer Betreiber seinen eigenen Projektschlüssel als Cloudflare-Secret einrichten.
+
+Für die optionale Prüfung im Browser werden Playwright für Python, dessen Chromium und pypdf benötigt. `python3 tests/classroom.py` prüft alle 24 Gedankenexperimente, die drei Vorhersagen pro Fall, die exportierten Apps und die vollständigen A4-Blätter. `python3 tests/learner_flows.py` prüft die Tastaturnavigation, eigene Prüffälle und die Sicherheitsrichtlinien der Downloads. `python3 tests/languages.py` prüft Browser-Sprachauswahl, Sprachwechsel, Notizen und Quellen in der Offline-Datei und auf dem lokalen Server. `python3 tests/advent.py` prüft die Kalendernavigation, die Türfragen nach Alter, die lokale Tagesanzeige sowie den mündlichen und den erwachsenen Lernweg.
 
 Der Programmcode steht unter der [MIT-Lizenz](LICENSE). Die für GERECHT? verfassten Unterrichtstexte in allen fünf Sprachen, Arbeitsblätter und Illustrationen dürfen unter [CC BY 4.0](LICENSES/CC-BY-4.0.txt) verwendet und bearbeitet werden. Als Quellenangabe eignet sich **GERECHT? Schweizer Demokratielabor, Jonas Hertner und Mitwirkende, citizenlab.ch**. Bearbeitungen bitte kennzeichnen. Die mitgelieferten Schriften behalten die SIL Open Font License. Für die Daten und verlinkten Werke gelten ihre jeweiligen Bedingungen. [Herkunft, Bearbeitungen und Quellen](data/SOURCES.md).

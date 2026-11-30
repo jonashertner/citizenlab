@@ -1,9 +1,14 @@
+import { calendarRequest } from "./calendar.mjs";
+import { calendarStatus } from "./calendar-clock.mjs";
 import debate from "./debate.json" with { type: "json" };
+
+import { sponsoredRequest } from "./sponsor.mjs";
+export { SponsoredVoiceLedger } from "./sponsor.mjs";
 
 const origins = new Set(["https://citizenlab.ch", "https://www.citizenlab.ch"]);
 const provider = "https://api.openai.com/v1/realtime/client_secrets";
 
-export async function handle(request, send = fetch) {
+export async function handle(request, send = fetch, now = Date.now()) {
   const url = new URL(request.url),
     origin = request.headers.get("Origin");
   const headers = new Headers({
@@ -45,6 +50,7 @@ export async function handle(request, send = fetch) {
     Number(selected) >= debate.cases.de.length
   )
     return json({ error: "dossier" }, 400);
+  if (Number(selected) >= calendarStatus(now).openDoors) return json({error:"door_locked"}, 423);
   const lang = url.searchParams.get("lang") ?? "de";
   if (!Object.hasOwn(debate.cases, lang)) return json({ error: "language" }, 400);
   const authorization = request.headers.get("Authorization") || "";
@@ -53,7 +59,7 @@ export async function handle(request, send = fetch) {
   try {
     const remote = await send(provider, {
       method: "POST",
-      redirect: "error",
+      redirect: "manual",
       headers: {
         Authorization: authorization,
         "Content-Type": "application/json",
@@ -103,7 +109,11 @@ export async function handle(request, send = fetch) {
   }
 }
 export default {
-  fetch(request) {
+  fetch(request, env) {
+    if (new URL(request.url).pathname.startsWith("/api/calendar/")) return calendarRequest(request);
+    if (new URL(request.url).pathname.startsWith("/api/sponsored/")) {
+      return sponsoredRequest(request, env);
+    }
     return handle(request);
   },
 };

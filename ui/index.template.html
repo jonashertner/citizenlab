@@ -19,7 +19,7 @@
     <a id="skip-link" class="skip" href="#main">Zum Fall springen</a>
     <header class="mast">
       <div class="wrap mast-in">
-        <a id="brand-link" class="brand" href="#fall" aria-label="Gerecht? Zum aktuellen Fall"
+        <a id="brand-link" class="brand" href="#kalender" aria-label="Gerecht? Zum aktuellen Fall"
           ><span class="mark" aria-hidden="true"><i></i><i></i></span
           ><b>__BRAND_STEM__<span>__BRAND_PUNCT__</span></b></a
         ><span class="brand-desc">Schweizer<br />Demokratielabor</span>
@@ -32,35 +32,66 @@
         </nav>
       </div>
     </header>
+    <main id="calendar" class="calendar wrap" aria-labelledby="calendar-title" hidden>
+      <div id="kalender" class="calendar-hero">
+        <div class="calendar-heading">
+          <p class="calendar-eyebrow"><span>Adventskalender</span><span>1.–24. Dezember 2026</span></p>
+          <h1 id="calendar-title" tabindex="-1">Was wäre gerecht?</h1>
+          <p class="calendar-lede">Hinter jeder Tür wartet eine Frage aus dem Alltag. Welche macht dich neugierig?</p>
+        </div>
+        <div class="calendar-village" role="img" aria-label="Eine verschneite Schweizer Ortschaft im Abendlicht"></div>
+      </div>
+      <section class="calendar-collection" aria-labelledby="doors-title">
+        <div class="calendar-collection-head">
+          <div><h2 id="doors-title">Die 24 Türen</h2>
+            <p id="calendar-guide" role="status"></p>
+            <p id="calendar-offline" hidden>Offline bestimmt die Uhr dieses Geräts, welche Türen in der Zeitzone Zürich schon offen sind.</p>
+            <p id="calendar-request" role="status" hidden></p>
+          </div>
+          <div class="calendar-links">
+            <button id="calendar-profile" class="calendar-profile" type="button"><span>Alter und Ort ändern</span><small id="calendar-profile-value"></small></button>
+            <a id="calendar-today" class="action" href="#kalender" hidden></a>
+            <button class="outline" id="calendar-lab" type="button" aria-haspopup="dialog" aria-controls="library">Zum Demokratielabor</button>
+            <button class="outline" id="calendar-retry" type="button" hidden>Erneut versuchen</button>
+            <button class="outline" id="calendar-resume" type="button" hidden></button>
+          </div>
+        </div>
+        <ol id="calendar-doors" class="calendar-doors"></ol>
+      </section>
+    </main>
     <main id="welcome" class="wrap welcome" aria-labelledby="welcome-title">
       <div id="willkommen" class="welcome-grid">
         <div class="welcome-intro">
-          <h1 id="welcome-title" tabindex="-1">Was findest du gerecht?</h1>
-          <p class="welcome-dilemma">Am Abend wollen Kinder auf dem Pausenplatz spielen. Die Nachbarn möchten schlafen. Wann soll der Platz schliessen?</p>
-          <p class="welcome-purpose">Das ist einer von zwölf Fällen. Du schlägst eine Regel vor, lernst eine andere Sicht kennen und liest, was in der Schweiz wirklich entschieden wurde.</p>
+          <p class="calendar-eyebrow"><span>Adventskalender</span><span>1.–24. Dezember 2026</span></p>
+          <h1 id="welcome-title" tabindex="-1">Für welches Alter?</h1>
+          <p id="welcome-guide">Wähle ein Alter für dich oder deine Gruppe. Danach wählst du eine Gemeinde.</p>
+          <div class="welcome-village" role="img" aria-label="Eine verschneite Schweizer Ortschaft im Abendlicht"></div>
         </div>
-        <form id="welcome-form" class="welcome-form" novalidate aria-labelledby="welcome-form-title">
-          <h2 id="welcome-form-title">Ort und Alter</h2>
-          <p id="welcome-guide">Du kannst jede Schweizer Gemeinde wählen. Das Alter bestimmt, welche Texte und Fragen du liest.</p>
+        <form id="welcome-form" class="welcome-form" novalidate aria-labelledby="welcome-title">
+          <p class="welcome-door" id="welcome-door" hidden></p>
           <div class="welcome-fields">
-            <div>
-              <label for="welcome-place">Gemeinde</label>
-              <input id="welcome-place" name="place" type="search" list="places" required autocomplete="off" placeholder="z. B. Basel (BS)" />
-            </div>
-            <div>
+            <div id="welcome-age-step">
               <label for="welcome-age">Alter</label>
               <select id="welcome-age" name="age" required><option value="">Alter wählen</option></select>
             </div>
+            <div id="welcome-place-step" hidden>
+              <label for="welcome-place">Gemeinde</label>
+              <input id="welcome-place" name="place" type="search" list="places" required autocomplete="off" placeholder="z. B. Basel (BS)" />
+            </div>
           </div>
           <p id="welcome-link-note" hidden>Vorgaben aus dem Link kannst du ändern.</p>
-          <button id="welcome-start" class="action" type="submit">Fall öffnen <span class="arrow" aria-hidden="true"></span></button>
+          <div class="welcome-actions">
+            <button class="text-btn" id="welcome-previous" type="button" hidden>Zurück</button>
+            <button id="welcome-start" class="action" type="submit"><span id="welcome-start-label">Weiter</span><span class="arrow" aria-hidden="true"></span></button>
+          </div>
+          <a class="calendar-back" id="calendar-back" href="#kalender" hidden>Zum Kalender</a>
         </form>
       </div>
     </main>
     <datalist id="places"></datalist>
     <main id="main" class="wrap" hidden>
       <div class="journey-context" id="journey-context">
-        <span id="current-case"></span>
+        <div class="journey-origin"><a href="#kalender">Adventskalender</a><span id="current-case"></span></div>
         <span id="journey-count"></span>
         <progress id="journey-progress" max="6" value="1" aria-hidden="true"></progress>
       </div>
@@ -77,7 +108,7 @@
               <path
                 d="M3.5 4.5h4v15h-4zm6.5 0h4v15h-4zm6.5 1 3.5-1 3.1 14.7-3.5.8z"
               /></svg
-            >Alle 12 Fälle
+            >Alle 24 Fälle
           </button>
         </div>
         <button
@@ -97,13 +128,17 @@
       <section data-stage id="fall" class="cover" aria-labelledby="title">
         <div class="intro">
           <div class="kicker">
-            <span class="redline"></span><span id="folio">Dossier 01 / 12</span
+            <span class="redline"></span><span id="folio"></span
             ><span class="dot"> · </span
             ><span id="category">Zusammenleben</span>
           </div>
           <h1 id="title" tabindex="-1">Wem gehört der Abend?</h1>
           <p id="story"></p>
-          <p class="fiction-note">
+          <div class="family-story-tools" data-family-only hidden>
+            <p>Die Geschichte ist ausgedacht. Lies sie mit jemandem oder lass sie dir erzählen.</p>
+            <button class="text-btn" id="family-listen" type="button" hidden>Geschichte vorlesen</button>
+          </div>
+          <p class="fiction-note" data-older-only>
             Die Geschichte und die Rollen sind erfunden. In den Quellen liest du, was in der Schweiz tatsächlich entschieden wurde.
           </p>
           <div id="cover-actions">
@@ -115,8 +150,11 @@
           </div>
         </div>
         <figure>
-          <div id="scene" class="scene" role="img">
-            <div class="plate"></div>
+          <div class="illustration-frame">
+            <div id="scene" class="scene" role="img"><div class="plate"></div></div>
+            <button id="illustration-open" class="illustration-open" type="button" aria-label="Illustration vergrössern" title="Illustration vergrössern" aria-haspopup="dialog" aria-controls="illustration-viewer">
+              <span aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14 4h6v6M10 20H4v-6m16-10-7 7M4 20l7-7"/></svg></span>
+            </button>
           </div>
           <figcaption>
             <span id="figure-id">ABB. 01</span><span id="caption"></span>
@@ -124,13 +162,13 @@
         </figure>
       </section>
       <section data-stage id="regel" hidden class="chapter">
-        <div class="chapter-head">
+        <div class="chapter-head" data-older-only>
           <div>
             <h2>Deine Regel</h2>
             <p id="rule-guide"></p>
           </div>
         </div>
-        <div class="rule-box">
+        <div class="rule-box" data-older-only>
           <div id="numeric-rule">
             <div class="slider-head">
               <label for="slider" id="slider-label"></label
@@ -150,16 +188,27 @@
             Diesen Wert als meine Regel wählen
           </button>
           <p id="model-result" class="model" hidden></p>
+          <details id="alternative-rule"><summary>Ich habe einen anderen Vorschlag</summary>
+            <label for="alternative">Mein eigener Vorschlag</label>
+            <textarea id="alternative" rows="2" maxlength="240" aria-describedby="alternative-help"></textarea>
+            <p id="alternative-help">Wenn das Modell deine Idee nicht abbildet, schreib sie hier auf. Diese Idee erscheint als dein Vorschlag auf dem Arbeitsblatt.</p>
+          </details>
+        </div>
+        <div class="family-panel" data-family-only hidden>
+          <h2 id="family-rule-title">Welche Idee gefällt dir?</h2>
+          <p>Hör dir beide Ideen an. Du kannst auf eine zeigen.</p>
+          <fieldset class="family-choices" id="family-choices" aria-labelledby="family-rule-title"></fieldset>
         </div>
       </section>
       <section data-stage id="wechsel" hidden class="chapter">
-        <div class="chapter-head">
+        <div class="chapter-head" data-older-only>
           <div>
             <h2>Rollentausch</h2>
             <p>Zieh eine Rolle. Was würde sich für diese Person ändern, wenn deine Regel gilt?</p>
           </div>
         </div>
-        <div class="perspectives">
+        <div class="perspectives" data-older-only>
+          <dl id="role-proposal" class="decision-reminder" hidden><div><dt>Mein Vorschlag</dt><dd></dd></div></dl>
           <div class="role-box">
             <div id="role-text" aria-live="polite" hidden>
               <h3 id="role-name"></h3>
@@ -183,24 +232,36 @@
             >Meinen Vorschlag überdenken</a
           >
         </div>
+        <div class="family-panel" data-family-only hidden>
+          <h2>Was könnte jemand anders sagen?</h2>
+          <dl class="family-compare" id="family-compare"></dl>
+          <p>Wer würde sich darüber freuen? Wer wünscht sich vielleicht etwas anderes?</p>
+          <a class="family-source-link" href="#quellen">Mit jemandem die Quelle anschauen</a>
+        </div>
       </section>
       <section data-stage id="coach" hidden class="chapter">
-        <div class="chapter-head">
+        <div class="chapter-head" data-older-only>
           <div>
             <h2>Dein Argument</h2>
             <p id="argument-guide"></p>
           </div>
         </div>
-        <div class="argument">
+        <div class="argument" data-older-only>
+          <dl id="argument-reminder" class="decision-reminder" hidden>
+            <div id="argument-proposal"><dt>Mein Vorschlag</dt><dd></dd></div>
+            <div id="argument-role"><dt>Meine Rolle</dt><dd></dd></div>
+          </dl>
           <form id="argument-form" novalidate>
             <label for="argument">Meine Begründung</label
             ><textarea
               id="argument"
+              aria-describedby="argument-saving"
               rows="3"
               maxlength="360"
               placeholder="Ich finde diese Regel gerecht, weil …"
               required
             ></textarea>
+            <p id="argument-saving" class="field-note">Dein Text bleibt in diesem Tab und steht auf deinem Arbeitsblatt.</p>
             <div class="form-actions">
               <button class="action" type="submit">
                 Fallfrage anzeigen
@@ -227,6 +288,12 @@
             ><span>16–18 Jahre · bis zu 5 Minuten. Vertritt deine Regel im Gespräch. Die KI fragt nach und bringt einen Einwand aus einer anderen Sicht.</span>
           </div>
           <p id="local-status" role="status"></p>
+        </div>
+        <div class="family-panel" data-family-only hidden>
+          <h2>Darüber sprechen</h2>
+          <p class="family-first" id="family-coach-first"></p>
+          <p>Erzähl, was dir dabei wichtig ist. Du kannst auch zeigen.</p>
+          <a class="family-source-link" href="#quellen">Mit jemandem die Quelle anschauen</a>
         </div>
       </section>
       <section data-stage id="quellen" hidden class="evidence">
@@ -330,7 +397,7 @@
         </div>
       </section>
       <section data-stage id="abschluss" hidden class="finish">
-        <div>
+        <div data-older-only>
           <h2 id="finish-title">Entscheid und Arbeitsblatt</h2>
           <dl id="finish-recap" class="finish-recap" hidden>
             <div id="finish-choice-row" hidden><dt id="finish-choice-label"></dt><dd id="finish-choice"></dd></div>
@@ -338,12 +405,19 @@
           </dl>
           <p id="comparison"></p>
         </div>
-        <div class="finish-actions">
+        <div class="finish-actions" data-older-only>
           <a class="outline" id="finish-edit-rule" href="#regel">Regel überdenken</a>
           <a id="finish-edit-reason" class="text-btn" href="#coach" hidden>Begründung bearbeiten</a>
           <button class="action" id="print-bottom" type="button">
             Arbeitsblatt drucken
           </button>
+        </div>
+        <div class="family-panel" data-family-only hidden>
+          <h2 id="family-final-title">Welche Idee möchtest du mitnehmen?</h2>
+          <p>Du kannst bei deiner Idee bleiben, eine andere wählen oder jemanden fragen.</p>
+          <fieldset class="family-choices" id="family-final" aria-labelledby="family-final-title"></fieldset>
+          <p class="family-first" id="family-final-result" role="status" hidden></p>
+          <button type="button" class="action" id="family-print">Arbeitsblatt drucken</button>
         </div>
       </section>
       <div id="stage-actions"></div>
@@ -354,7 +428,7 @@
           class="outline"
           aria-haspopup="dialog"
         >
-          Alle 12 Fälle
+          Alle 24 Fälle
         </button>
         <button type="button" id="end-next">
           <span>Nächster Fall</span><strong id="end-next-name"></strong
@@ -372,6 +446,14 @@
         >
       </footer>
     </main>
+    <footer class="site-credit wrap"><span>Gemacht mit</span><span class="credit-heart" role="img" aria-label="Liebe">&lt;3</span><span>von</span><a href="https://lerngesellschaft.ch/" rel="noopener noreferrer">lerngesellschaft.ch</a></footer>
+    <dialog id="illustration-viewer" aria-labelledby="illustration-heading">
+      <div class="illustration-toolbar">
+        <h2 id="illustration-heading"></h2>
+        <button class="close" type="button" data-close="illustration-viewer" aria-label="Illustration schliessen" autofocus>×</button>
+      </div>
+      <div id="illustration-square" role="img"></div>
+    </dialog>
     <dialog id="navigation" aria-labelledby="nav-title">
       <div class="dialog-head">
         <div>
@@ -397,7 +479,7 @@
           ><a href="#abschluss">Entscheid und Arbeitsblatt</a>
         </nav>
         <div class="nav-tools">
-          <a href="#willkommen" id="welcome-open">Einführung</a>
+          <a href="#kalender" id="welcome-open">Adventskalender</a>
           <button type="button" data-nav-tool="library-open">
             Fallbibliothek
           </button>
@@ -405,11 +487,10 @@
           <button type="button" id="print-top">Arbeitsblatt drucken</button>
           <button type="button" id="voice-top" data-nav-tool="voice-open" data-live-debate hidden>Sokratisches Streitgespräch</button>
           <a
-            id="worksheet-pack"
-            href="https://citizenlab.ch/arbeitsblaetter.pdf"
+            id="worksheet-pack" hidden
             target="_blank"
             rel="noopener noreferrer"
-            ><span id="pack-label">12 Arbeitsblätter (PDF)</span
+            ><span id="pack-label">24 Arbeitsblätter (PDF)</span
             ><small id="pack-profile"></small></a
           >
         </div>
@@ -638,11 +719,12 @@
           ×
         </button>
       </div>
+      <p id="library-guide"></p>
       <div
         id="case-list"
         class="case-list"
         role="group"
-        aria-label="Zwölf Fälle"
+        aria-label="Offene Fälle"
       ></div>
     </dialog>
     <dialog id="profile" aria-labelledby="profile-title">
@@ -659,16 +741,9 @@
           </button>
         </div>
         <p class="hint">Wähle eine Gemeinde und ein Alter für das Planspiel. Das Alter bestimmt, welche Texte und Aufgaben du siehst.</p>
-        <label for="place">Gemeinde</label
-        ><input
-          id="place"
-          type="search"
-          list="places"
-          autocomplete="off"
-          required
-          placeholder="Gemeinde oder BFS-Nummer"
-        /><label for="age">Alter im Planspiel</label
-        ><select id="age"></select>
+        <label for="age">Alter im Planspiel</label><select id="age"></select>
+        <label for="place">Gemeinde</label>
+        <input id="place" type="search" list="places" autocomplete="off" required placeholder="Gemeinde oder BFS-Nummer" />
         <button type="submit" class="action">Profil übernehmen</button>
         <details class="age-note" id="age-note">
           <summary id="age-name"></summary>
@@ -706,6 +781,25 @@
       <p class="hint" id="debate-intro">Du sprichst mit einer KI von OpenAI über den ausgewählten Fall. Erkläre deine Regel. Die KI stellt eine Gegenfrage. Deine schriftlichen Notizen bleiben auf deinem Gerät.</p>
       <details id="debate-how"><summary>So läuft das Gespräch</summary>
       <ol class="debate-steps"><li>Beginne mit deinem Vorschlag und einem Grund. Sprich zum Beispiel so: «Ich würde …, weil …».</li><li>Antworte auf die Gegenfrage. Hält dein Grund auch dann, wenn sich ein Detail ändert? Du kannst der KI widersprechen oder deine Regel ändern.</li><li>Beende das Gespräch jederzeit. Notiere danach den Einwand, der dich am meisten zum Nachdenken gebracht hat.</li></ol></details>
+      <section id="sponsored" class="sponsored" aria-labelledby="sponsored-title" hidden>
+        <h3 id="sponsored-title">Finanziertes Gespräch</h3>
+        <p id="sponsored-intro">Bis zum 31. Dezember 2026 brauchst du hier keinen eigenen Schlüssel. Alle teilen ein Tagesbudget.</p>
+        <p id="sponsor-state" role="status" aria-live="polite"></p>
+        <form id="sponsor-form" hidden>
+          <p>Cloudflare leitet deine Aufnahme an OpenAI weiter. Die KI antwortet mit Text und einer künstlichen Stimme. Sprich nur über den erfundenen Fall. Lass Namen und persönliche Angaben weg.</p>
+          <details class="sponsor-privacy"><summary>Was geschieht mit meiner Aufnahme?</summary><p>Citizenlab speichert weder Ton noch Abschrift. Beim Beenden verschwindet der letzte Wortwechsel aus diesem Fenster. Für die Verarbeitung durch OpenAI gelten dessen Datenregeln.</p><a href="https://developers.openai.com/api/docs/guides/your-data" target="_blank" rel="noopener noreferrer">Datenverarbeitung bei OpenAI (Englisch)</a></details>
+          <label class="sponsor-consent"><input id="sponsor-consent" type="checkbox" required><span>Ich möchte meine Stimme an OpenAI senden. Wenn ich unter 18 bin, ist meine erziehungsberechtigte Person einverstanden.</span></label>
+          <button class="action" type="submit" id="sponsor-start">Ohne Schlüssel starten</button>
+        </form>
+        <div id="sponsor-live" hidden>
+          <p class="sponsor-clock"><span>Verbleibende Zeit</span> <time id="sponsor-time" aria-live="off">5:00</time></p>
+          <p class="hint">Sprich höchstens 15 Sekunden. Mit «Senden» oder nach 15 Sekunden geht die Aufnahme an den Coach.</p>
+          <div class="sponsor-actions"><button class="action" type="button" id="sponsor-record">Beitrag aufnehmen</button><button class="action" type="button" id="sponsor-send" hidden>Senden</button><button class="outline" type="button" id="sponsor-end">Gespräch beenden</button></div>
+          <div id="sponsor-transcript" hidden><h4>Dein letzter Beitrag</h4><p id="sponsor-words"></p><h4 id="sponsor-reply-heading">Antwort des KI-Coachs</h4><p id="sponsor-reply"></p><audio id="sponsor-audio" aria-labelledby="sponsor-reply-heading" controls preload="none"></audio></div>
+        </div>
+        <button type="button" class="sponsor-written" id="sponsor-written">Schriftlich weiterarbeiten</button>
+      </section>
+      <details id="voice-own"><summary>Eigenen OpenAI-Schlüssel verwenden</summary>
       <p id="voice-state" role="status" aria-live="polite"></p>
       <button class="outline" id="voice-stop" type="button" hidden>
         Gespräch beenden</button
@@ -736,6 +830,7 @@
         </button>
       </form>
       <audio id="audio" autoplay></audio>
+      </details>
     </dialog>
     <section class="print-sheet">
       <div class="print-mast">

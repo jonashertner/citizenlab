@@ -66,6 +66,7 @@ function showVoiceTools() {
   if (!voiceEligible() && $("voice").open) $("voice").close();
 }
 function stopVoice(message = "") {
+  stopSponsoredVoice();
   ++voiceRun;
   clearTimeout(sessionTimer);
   sessionTimer = null;
@@ -108,7 +109,7 @@ $("voice-open").onclick = () => {
     address.hash = "coach";
     link.href = address.href;
   }
-  $("debate-how").open = enabled && matchMedia("(min-width: 720px) and (min-height: 820px)").matches;
+  $("debate-how").open = enabled && !publicEdition && matchMedia("(min-width: 720px) and (min-height: 820px)").matches;
   text("debate-case", uiText(`${active.dossier.short} · 16–18 Jahre · bis zu 5 Minuten`));
   $("voice-form").hidden = !enabled;
   $("api-key").required = !serverKey;
@@ -120,7 +121,10 @@ $("voice-open").onclick = () => {
         ? uiText("Leer lassen, um den auf diesem Rechner eingerichteten Schlüssel zu verwenden. Ein eingegebener Schlüssel gilt nur für dieses Gespräch.")
         : uiText("Der lokale Server tauscht den Schlüssel einmalig gegen eine kurzlebige Berechtigung. Das Labor speichert ihn nicht."),
   );
+  $("voice-own").hidden = !enabled;
+  $("voice-own").open = enabled && !publicEdition;
   $("voice").showModal();
+  openSponsoredVoice();
   $("voice").scrollTop = 0;
 };
 $("voice").addEventListener("cancel", () => stopVoice());
@@ -155,6 +159,7 @@ $("voice-form").onsubmit = async (e) => {
     stopVoice(uiText("Dieser Browser bietet hier keinen Mikrofonzugriff über WebRTC."));
     return;
   }
+  stopSponsoredVoice();
   const run = ++voiceRun;
   const controller = new AbortController();
   voiceAbort = controller;
@@ -277,7 +282,6 @@ async function init() {
   buildLibrary();
   buildResearchLibrary();
   setupNavigation();
-  change();
   if (!localOrigin) return;
   try {
     const r = await fetch("/api/municipalities", { cache: "no-store" });
@@ -298,7 +302,7 @@ async function init() {
     directory = new Map(rows.map((row) => [row[0], row]));
     if (!directory.has(pick.bfs)) {
       pick.bfs = entries[0][0];
-      change();
+      if (!welcomeShowing && canOpenDoor(pick.dossier)) change();
     }
     if (welcomeShowing || $("profile").open) fillPlaces();
     if (newLinkedPlace && directory.has(linked) && !welcomeAccepted && !welcomePlaceEdited) {

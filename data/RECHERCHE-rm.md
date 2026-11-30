@@ -4,10 +4,12 @@ Cumenza cun la dumonda da l’istorgia. Mintga uffant fa ina proposta e dat in m
 
 ## Incumbensas per la classa
 
+- 4–7 onns: prelegia omaduas ideas. Lascha mussar u raquintar l’uffant tge ch’el preferescha. Dumonda a tgi che l’autra idea pudess plaschair.
 - 8–9 onns: Legiai l’istorgia ad auta vusch. Mintga uffant mussa ina pussaivladad e di cun agens pleds a tgi che quella gidass.
 - 10–12 onns: Lavurai en dus. Explitgai in a l’auter vossa tscherna. Legiai ensemen ina frasa da la funtauna e faschai ina dumonda in a l’auter.
 - 13–15 onns: Cumparegliai in detagl dal cas cun la funtauna. Formulai vossa regla. È ella er adattada per la persuna cun l’autra rolla?
 - 16–18 onns: Explitgai il princip sin il qual sa basa vossa regla. Examinai l’objecziun la pli ferma. Tge fatg pudess midar voss giudicat?
+- Persunas creschidas: tge supposiziun è impurtanta per Vossa decisiun? Tge observaziun pudess midar Voss avis?
 
 ### In discurs facultativ a bucca cun in’IA
 
@@ -30,6 +32,7 @@ Da tgi è la saira?
 - [Tribunal federal · 1C_278/2010, cons. 4.4.8 e 4.5](https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F31-01-2011-1C_278-2010&lang=de&type=show_document)
 - [Dumonda en scrit a Basilea-Citad · Resposta da la regenza 20.5237.02, p. 2](https://grosserrat.bs.ch/dokumente/100392/000000392384.pdf)
 - [Fedlex · Art. 11 USG](https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/de#art_11)
+- [Fedlex · Art. 15 USG, valurs limitas per la canera](https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/de#art_15)
 
 ### Per leger dapli
 
@@ -256,6 +259,199 @@ Tgi legia la candidatura?
   - Per cumenzar, fin a 12 onns · Legia l'alinea 2 da l'art. 21 cun insatgi (il text è per tudestg). Tgi è la persuna pertutgada en nossa istorgia, e tge duas chaussas po ella dumandar?
 - **[Co examinescha ins ina software cun exempels?](https://github.com/JoelNiklaus/SwissLegalEvals)** Guarda in pensum da test da SwissLegalEvals. Concepescha tenor il medem model dus cas da test fictivs per tia app. Tge sbagl restass zuppà malgrà omadus tests? SwissLegalEvals (englais) · [IA en Svizra](https://github.com/rnckp/awesome-ai-switzerland)
   - Per cumenzar, fin a 12 onns · Fixescha tia cifra da controllas sin 3. Dà il numer da sort 8 a duas candidaturas inventadas. En l'ina dumonda la persuna in'examinaziun, en l'autra betg. Spetgas ti gea u na? Testa tia app. Fa la dumonda d'examinaziun anc ina differenza cun il numer da sort 2?
+
+## Object chattà
+
+Tge tradescha l’avis?
+
+### Funtaunas originalas
+
+- [Fedlex · Art. 720 CCS, Chat](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_720)
+- [Polizia da Lucerna · Basa legala](https://polizei.lu.ch/organisation/verwaltungspolizei/fundbuero/Gesetzliche_Grundlage)
+
+### Perscrutaziun per il cas
+
+- **[Tgi sto vegnir a savair dal chat?](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_720)** Legia ils al. 1 e 2 ensemen. Tge infurmaziun decida, sche la polizia sto vegnir infurmada? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · En l’art. 720 stat in import en francs. Tschertga quel cun insatgi. Tge rolla ha el per decider sch’ins sto annunziar il chat a la polizia?
+- **[Quant precis duai il lieu dal chat esser?](https://map.geo.admin.ch/)** Tscherna ina via publica. Cumpareglia il num da la via cun il lieu precis dal chat. Tge indicaziun dal lieu gida a tschertgar, tge retegnassas ti? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga sin la charta in lieu che ti enconuschas. Mussa ina via entira ed in singul punct.
+
+## Baccas dal guaud
+
+Quant laschain nus pender?
+
+### Funtaunas originalas
+
+- [Fedlex · Art. 699 CCS, guaud e pastgira](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_699)
+- [UFAM · Temp liber e recreaziun](https://www.bafu.admin.ch/de/freizeit-und-erholung)
+
+### Perscrutaziun per il cas
+
+- **[Tge pled limitescha la quantitad?](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_699)** Cumpareglia il criteri «usità al lieu» da l’al. 1 cun ina reserva fixa. Tge infurmaziun locala ta manca? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Legia l’emprim alinea cun insatgi. Tge pon ins rimnar en il guaud? Tge di la lescha davart la quantitad?
+- **[Tgi arriva tar la chaglia?](https://map.geo.admin.ch/)** Cumpareglia dus accesses al medem guaud. Tge tradescha la charta davart las vias, e tge n’emprendas ti betg ord quai davart la quantitad da baccas? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga sin la charta in toc guaud ed ina via che maina en el.
+
+## Linguas en il museum
+
+Tgi chapescha l’istorgia?
+
+### Funtaunas originalas
+
+- [Fedlex · Art. 4 Cst., Linguas naziunalas](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_4)
+- [Uffizi federal da cultura · Politica da linguas](https://www.bak.admin.ch/rm/linguas)
+
+### Perscrutaziun per il cas
+
+- **[Tge linguas stattan en la constituziun?](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_4)** Cumpareglia l’art. 4 e l’art. 70. Tge noziuns cumparan mo en il segund artitgel? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Tschertgai en l’art. 4 ils nums da las quatter linguas. Tgeninas enconuschas ti?
+- **[Tge nums stattan sin la charta?](https://map.geo.admin.ch/)** Cumpareglia la descripziun da Biel/Bienne cun quella d’in auter lieu. Pertge di in num da lieu sulet pauc davart las linguas da las visitadras e dals visitaders dal museum? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga Biel/Bienne sin la charta. Tge dus nums chattas ti per il lieu?
+
+## Petiziun
+
+Quant ditg tutga il microfon a tai?
+
+### Funtaunas originalas
+
+- [Fedlex · Art. 33 Cst., dretg da petiziun](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_33)
+- [Chanzlia federala · Petiziuns](https://www.bk.admin.ch/de/petitionen)
+
+### Perscrutaziun per il cas
+
+- **[Tgi po inoltrar ina petiziun?](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_33)** Cumpareglia l’al. 1 e 2. Tge dastgan las persunas far? A tge oblighescha il text l’autoritad? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Legi ensemen l’emprima frasa. Stat là ina vegliadetgna minimala?
+- **[Tge giavischs èn vegnids inoltrads?](https://www.parlament.ch/de/suche)** Tschertga «Petition». Avra ina fatschenta concreta. Nota il giavisch e scuvra, sche la pagina mussa er il tractament tras il parlament. [Tschertga dal Parlament svizzer](https://www.parlament.ch/de/suche) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Endatescha «Petition» ensemen cun insatgi. Chattas ti in giavisch che ti chapeschas gia dal titel?
+
+## Glisch da la vaidrina
+
+Quant ditg glischa la vaidrina?
+
+### Funtaunas originalas
+
+- [Fedlex · Art. 11 LPAmb, limitaziun da las emissiuns](https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/de#art_11)
+- [UFAM · Mesiras cunter la polluziun da glisch](https://www.bafu.admin.ch/de/massnahmen-gegen-lichtverschmutzung)
+
+### Perscrutaziun per il cas
+
+- **[Nua duai la limitaziun cumenzar?](https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/de#art_11)** Cumpareglia las premissas en l’al. 2 e 3. Tge indicaziuns mancan en il cas per giuditgar ina consequenza giuridica? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Legia l’emprim alinea cun insatgi. Nua duain las emissiuns vegnir limitadas? Nua nascha la glisch en noss cas?
+- **[Nua pudessan ils percurs da la glisch esser differents?](https://map.geo.admin.ch/)** Cumpareglia duas largezzas da via. Tge indicaziuns davart la glisch e davart las fanestras mancan sin la charta? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga sin la charta ina via da butias u ina plazza. Mussa dus edifizis che stattan in visavi l’auter.
+
+## Rimnada d’apparats electrics
+
+Cura vegn il char da rimnada?
+
+### Funtaunas originalas
+
+- [Fedlex · Art. 5 e 6 VREG, restituziun e reprisa](https://www.fedlex.admin.ch/eli/cc/2021/633/de#art_5)
+- [UFAM · Apparats electrics ed electronics](https://www.bafu.admin.ch/de/elektrische-und-elektronische-geraete)
+
+### Perscrutaziun per il cas
+
+- **[Tgi restituescha, tgi prenda enavos?](https://www.fedlex.admin.ch/eli/cc/2021/633/de#art_5)** Cumpareglia ils art. 5 e 6. Tge obligaziuns han la persuna che consegna e la butia? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Legia l’art. 5 cun insatgi. Nua pon ins consegnar in apparat vegl?
+- **[Tge via fiss difficila cun in apparat?](https://map.geo.admin.ch/)** Tscherna dus puncts da fermada pussaivels per il char. Cumpareglia las vias fin là. Tge stuess ins anc eruir sin il lieu davart l’accessibladad? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga in lieu sin la charta. Mussa ina via che ti na faschessas betg gugent cun in object grev.
+
+## Comic da biblioteca
+
+A tgi tutga l'ultim chapitel?
+
+### Funtaunas originalas
+
+- [PBZ Turitg · Termins d'emprest e prolungaziun](https://www.pbz.ch/agb/)
+- [UST · Bibliotecas en Svizra](https://statistik.admin.ch/de/themen/kultur-medien-informationsgesellschaft-sport/kultur/bibliotheken)
+
+### Perscrutaziun per il cas
+
+- **[Tge po ina biblioteca dumbrar?](https://statistik.admin.ch/de/themen/kultur-medien-informationsgesellschaft-sport/kultur/bibliotheken)** Tscherna in onn e nota in dumber d'emprests cun l'unitad. Tge indicaziun supplementara duvrassas ti per enconuscher il temp da spetga per in tschert comic? [Portal da datas da l'UST](https://data.bfs.admin.ch/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga en las indicaziuns davart bibliotecas in dumber d'emprests.
+- **[Quant lunsch è la via enavos?](https://map.geo.admin.ch/)** Tschertga «Hofwiesenstrasse 379, Zürich», l'adressa da la PBZ Oerlikon. Cumpareglia la via da la staziun cun quella d'in quartier pli lontan. Tge obstachel per ina restituziun ad ura na mussa la charta betg? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga «Zürich Oerlikon». Chatta la staziun sin la charta.
+
+## Scaffa da provisiuns
+
+Tge pachet vegn davantvart?
+
+### Funtaunas originalas
+
+- [Fedlex · Ordinaziun davart l'infurmaziun da victualias](https://www.fedlex.admin.ch/eli/cc/2017/158/de)
+- [USAV · Etichetta da victualias e dataziun](https://www.blv.admin.ch/de/lebensmitteletikette)
+
+### Perscrutaziun per il cas
+
+- **[Tge duas indicaziuns da data datti?](https://www.fedlex.admin.ch/eli/cc/2017/158/de)** Legia l'art. 13 e l'agiunta 8. Per tge gener da victualias è ina data da consum prescritta? Pertge controllescha vossa app exclusivamain provisiuns ch'èn gia vegnidas liberadas? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Guarda cun insatgi l’agiunta 8. Tge duas sorts da datas chattas ti per la durabilitad d’ina victualia?
+- **[Tge vul la politica far cunter il rument da victualias?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista)** Tschertga «Lebensmittelverschwendung». Avra in fatg e distingua la proposta dal stadi da la deliberaziun. Tge consequenza da la mesira stuess ins quantifitgar? [Tschertga dal Parlament svizzer](https://www.parlament.ch/de/suche) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Tschertga cun insatgi «Lebensmittelverschwendung» e tscherna in resultat.
+
+## Plazs per velos en il tren
+
+Tgi po prender cun sai ses velo?
+
+### Funtaunas originalas
+
+- [VFF · Transport da velos e reservaziun da plaz](https://www.sbb.ch/de/reiseinformationen/individuelle-beduerfnisse/reisen-mit-velos/velotransport-zug.html)
+- [OpenTransportData · Datas dal traffic public](https://opentransportdata.swiss/de/)
+
+### Perscrutaziun per il cas
+
+- **[Tge datas da l'urari èn publicas?](https://opentransportdata.swiss/de/)** Avra la descripziun d'ina rimnada da datas d'urari. Tge indicaziuns cuntegna ella davart fermadas u uras? Chattas ti er plazs per velos anc reservabels? [Plattafurma da datas avertas Mobilitad Svizra](https://opentransportdata.swiss/de/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga ensemen cun insatgi «Fahrplan». Chatta ina rimnada da datas davart viadis planisads.
+- **[Tge tratga fa il tren?](https://map.geo.admin.ch/)** Suonda la lingia da viafier da Thalwil en direcziun da Turitg. Tscherna ina fermada, nua ch'in viadi cun velo pudess cumenzar. Tge infurmaziun davart il tren stuessas ti tschertgar insanua auter? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga «Thalwil» e chatta la staziun al Lai da Turitg.
+
+## Excursiun da classa
+
+Reservar oz u spetgar sin daners?
+
+### Funtaunas originalas
+
+- [Tribunal federal · 2C_206/2016, cons. 3.1.3](https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F07-12-2017-2C_206-2016&lang=de&type=show_document)
+- [Fedlex · art. 19 Cst., Instrucziun fundamentala](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_19)
+
+### Perscrutaziun per il cas
+
+- **[Tge ha il tribunal decidì?](https://opencaselaw.ch/search/?q=2C_206%2F2016)** Chatta la cons. 3.1.3 en la sentenzia «2C_206/2016». Tge custs restan tar la scola, sche la participaziun è obligatorica? [OpenCaseLaw](https://opencaselaw.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Tschertga cun insatgi «2C_206/2016». Chattai la data da la sentenzia.
+- **[Tge garantescha la constituziun?](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_19)** Legia l'art. 19 Cst. A tge dumonda dal cas respunda l'artitgel? Tge dumonda sto la scola anc adina decider sezza? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Legia l'art. 19 cun insatgi. Chatta ils dus pleds che descrivan l'instrucziun.
+
+## Tavla da via
+
+Tge istorgia vegn sin la tavla?
+
+### Funtaunas originalas
+
+- [Citad da Turitg · Reglas per la denominaziun da vias](https://www.stadt-zuerich.ch/de/planen-und-bauen/bauberatung-und-dienstleistungen/adressierung/strassenbenennungskommission.html)
+- [swisstopo · Register uffizial da las vias](https://www.swisstopo.admin.ch/de/amtliches-verzeichnis-der-strassen)
+
+### Perscrutaziun per il cas
+
+- **[Co tuna in'adressa univoca?](https://map.geo.admin.ch/)** Tschertga «Bahnhofstrasse» en duas localitads. Tge ulteriuras indicaziuns gidan a chattar senza dubi in'adressa concreta? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga «Bahnhofstrasse, Zürich». Tge lieu tutga tar il num da la via?
+- **[Danunder deriva in num da via da Basilea?](https://data.bs.ch/explore/dataset/100189/information/)** Tscherna duas endataziuns. Tge indicaziuns davart l'origin dals nums chattas ti? Per tge istorgia dovras ti ulteriuras funtaunas? [Portal da datas Basilea-Citad](https://data.bs.ch/explore/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Avra ina via en la collecziun da datas da Basilea e legia ses num a vusch auta.
+
+## Maisa averta
+
+Nua stattan las duas sutgas libras?
+
+### Funtaunas originalas
+
+- [Fedlex · Art. 8 Cst., Egualitad da dretg](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_8)
+- [Tavolata · Idea da la cuminanza da maisa](https://www.tavolata.ch/idee/)
+- [Fedlex · Art. 35 Cst., Realisaziun dals dretgs fundamentals](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_35)
+
+### Perscrutaziun per il cas
+
+- **[Tge vul dir egualitad davant la lescha?](https://www.fedlex.admin.ch/eli/cc/1999/404/rm#art_8)** Legia l'art. 8 al. 1 e l'art. 35 al. 2. Tgi è lià als dretgs fundamentals tar incumbensas statalas? Tge dumonda davart il salid dals giasts resta averta? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Per cumenzar, fin a 12 onns · Legia cun insatgi l'emprima frasa da l'art. 8. Per tgi vala ella?
+- **[Tge di la grondezza da las chasadas?](https://statistik.admin.ch/de/themen/bevoelkerung/familien-haushalte)** Distingua la quota da las chasadas d'ina persuna da la quota da la populaziun che viva suletta. Pertge na tradescha nagina da las duas valurs, sch'insatgi vul seser al mangiar dasper ina persuna da confidenza? [Portal da datas da l'UST](https://data.bfs.admin.ch/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga la grafica davart ils tips da chasadas. Tar tge tip abitescha mo ina persuna en l'abitaziun?
 
 ## Models da lingua en il lavuratori da programmar
 

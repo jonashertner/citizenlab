@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { handle } from "../cloud/voice.mjs";
+import { handle as workerHandle } from "../cloud/voice.mjs";
 import titles from "../cloud/titles.json" with { type: "json" };
+const handle = (request, send) => workerHandle(request, send, Date.parse("2026-12-25T12:00:00Z"));
 const root = "https://worker.example/api/realtime/session?dossier=11&age=16";
 const base = {
   Origin: "https://citizenlab.ch",
@@ -60,18 +61,18 @@ test("voice requires HTTPS and the published classroom origin", async () => {
   );
   assert.equal((await handle(req({ ...base, Origin: "null" }))).status, 403);
   const healthy = await handle(new Request("https://worker.example/health"));
-  assert.equal((await healthy.json()).cases, 12);
+  assert.equal((await healthy.json()).cases, 24);
   assert.match(healthy.headers.get("Strict-Transport-Security"), /max-age=/);
 });
 
 test("the public coach receives the chosen teaching language and localised case", async () => {
   const languages = { de: "Schweizer Hochdeutsch", fr: "Französisch", it: "Italienisch", rm: "Rumantsch Grischun", en: "Englisch" };
   for (const [lang, name] of Object.entries(languages)) {
-    const request = new Request(root + "&lang=" + lang, { method: "POST", headers: base });
+    const request = new Request(root.replace("dossier=11", "dossier=23") + "&lang=" + lang, { method: "POST", headers: base });
     const response = await handle(request, async (_, init) => {
       const instructions = JSON.parse(init.body).session.instructions;
       assert.ok(instructions.includes("auf " + name + "."));
-      assert.ok(instructions.includes("«" + titles[lang][11] + "»"));
+      assert.ok(instructions.includes("«" + titles[lang][23] + "»"));
       return Response.json({ value: "temporary" });
     });
     assert.equal(response.status, 200);

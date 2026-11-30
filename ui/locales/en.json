@@ -4,7 +4,7 @@
       "cycle": "8 to 9 years",
       "headline": "Having a say at home",
       "norm": "Art. 301 para. 2 ZGB",
-      "summary": "When your parents make an important decision about your life, they must listen to what you think and take it into account as far as possible. As you become ready to decide more for yourself, they must give you that freedom."
+      "summary": "When your parents make an important decision about your life, they must listen to what you think and take it into account as far as possible. As you become ready to decide more for yourself, they must give you that freedom. This also applies to younger children."
     },
     {
       "cycle": "10 to 12 years",
@@ -22,7 +22,7 @@
       "cycle": "10 to 12 years",
       "headline": "Being heard in court",
       "norm": "Art. 298 para. 1 ZPO",
-      "summary": "If a court is deciding a family question that affects you, it usually hears what you think in person. Someone chosen by the court may speak with you instead. Your age or another important reason can mean that this conversation does not take place."
+      "summary": "If a court is deciding a family question that affects you, it usually hears what you think in person. Someone chosen by the court may speak with you instead. Your age or another important reason can mean that this conversation does not take place. This also applies to younger children."
     },
     {
       "cycle": "13 to 15 years",
@@ -38,7 +38,7 @@
       "cycle": "13 to 15 years",
       "headline": "Fines in youth criminal law",
       "norm": "Art. 24 para. 1 JStG",
-      "summary": "A court or other responsible authority can impose a fine under youth criminal law if you were at least 15 when you committed the offence. It must take your own circumstances into account."
+      "summary": "A court or other responsible authority can impose a fine under youth criminal law if you were at least 15 when you committed the offence. It must take your own circumstances into account. The maximum fine is 2,000 francs."
     },
     {
       "cycle": "16 to 18 years",
@@ -63,7 +63,7 @@
       "category": "Living together",
       "title": "When should the playground close?",
       "caption": "The last basket on the school playground",
-      "image_alt": "A basketball flies towards a hoop in front of the lit windows of nearby flats.",
+      "image_alt": "A child shoots at the basketball hoop while someone watches from an open window.",
       "slider_label": "What time should the playground close?",
       "unit": ":00",
       "stories": [
@@ -109,6 +109,9 @@
         },
         {
           "label": "Open Legal Commentary · AI commentary on Art. 36 BV"
+        },
+        {
+          "label": "Fedlex · Art. 15 EPA, limits for harmful or disturbing noise"
         }
       ],
       "lit": {
@@ -186,14 +189,15 @@
       ],
       "law_simple": "The judges needed to know how loud the games sounded inside the nearby flats. They sent this case back to be checked again. The judges did not set a closing time for every school playground.",
       "argument_fact": "The court ordered a closer check of the noise in the nearby flats. It set no closing time for other school playgrounds.",
-      "look_closer": "Picture a sign on a playground gate. Which words on it would tell you whether you could play there on a Sunday afternoon?"
+      "look_closer": "Picture a sign on a playground gate. Which words on it would tell you whether you could play there on a Sunday afternoon?",
+      "norm_second": "Art. 15 EPA"
     },
     {
       "short": "Voting age",
       "category": "Political rights",
       "title": "When does your vote count?",
       "caption": "A vote goes into the ballot box",
-      "image_alt": "A hand holds a folded ballot paper above a blue ballot box.",
+      "image_alt": "A young person slips a folded paper into a ballot box.",
       "slider_label": "How old should you have to be to vote on questions for the whole of Switzerland?",
       "unit": " years",
       "stories": [
@@ -324,7 +328,7 @@
         }
       ],
       "law_simple": "For votes on questions for the whole country, Swiss citizens can generally vote once they turn 18. Glarus has a different rule for its own canton and its municipalities. There, Swiss citizens who live in Glarus can generally vote on cantonal and municipal questions from 16.",
-      "argument_fact": "The municipality reports how many people voted yes and how many voted no. It gives no voters’ names and shows no one’s ballot paper.",
+      "argument_fact": "Swiss citizens can vote in federal referendums from age 18. In Glarus the voting age for cantonal and municipal ballots is 16.",
       "look_closer": "Two Swiss friends turn 18 one day apart, one on the Sunday of a federal vote and the other on Monday. Which friend is old enough to vote that Sunday?"
     },
     {
@@ -332,13 +336,13 @@
       "category": "Criminal law and equality",
       "title": "How much should each person pay as a criminal penalty?",
       "caption": "For someone earning less, the same penalty in francs takes a larger share of their pay.",
-      "image_alt": "Two hands compare different-sized piles of coins.",
+      "image_alt": "A child and an older woman look at coins spread across a table.",
       "slider_label": "Choose how many francs each person pays out of every 100 francs of monthly pay. If you would give both the same penalty in francs, say so in your written reason.",
       "stories": [
         "Two adults each damage someone else's bike on purpose. Both are equally to blame. A court orders each to pay money to the state as punishment. One earns four times as much as the other. If both paid 100 francs, that would take more of the smaller pay. In the game, choose how many francs each should pay out of every 100 they earn in a month.",
-        "Two adults each damage someone else's bike on purpose. The court finds them equally to blame and orders each to pay a criminal penalty. One earns 2,000 francs a month and the other earns 8,000. A penalty of 100 francs would cost both the same number of francs. What if both paid the same share of their pay instead? Choose how many francs out of every 100 each should pay.",
-        "Two adults each deliberately damage someone else's bike. A court finds them equally to blame for damage to property and sentences both to a monetary penalty. One earns 2,000 francs a month, the other 8,000. A fixed penalty of 100 francs would take 5% of the lower pay but only 1.25% of the higher pay. A share of 5% would mean 100 francs for one and 400 francs for the other. In the simulation, choose the percentage of a month's pay that each should pay as the whole penalty.",
-        "Two adults each deliberately damage someone else's bike. They are equally to blame. One earns 2,000 francs a month, the other 8,000. A fixed penalty of 100 francs takes a larger share of the lower income. In the simulation, you choose a share of monthly pay for the whole penalty. In a Swiss court, equal blame calls for the same number of day-fines, whose value depends on each person’s circumstances. What would your percentage miss?"
+        "Two adults each damage someone else's bike on purpose. In each case the damage was substantial and intended. The court finds them equally to blame and orders each to pay a criminal penalty. One earns 2,000 francs a month and the other earns 8,000. A penalty of 100 francs would cost both the same number of francs. What if both paid the same share of their pay instead? Choose how many francs out of every 100 each should pay.",
+        "Two adults each deliberately damage someone else's bike. In each case the damage was substantial and intended. A court finds them equally to blame for damage to property and sentences both to a monetary penalty. One earns 2,000 francs a month, the other 8,000. A fixed penalty of 100 francs would take 5% of the lower pay but only 1.25% of the higher pay. A share of 5% would mean 100 francs for one and 400 francs for the other. In the simulation, choose the percentage of a month's pay that each should pay as the whole penalty.",
+        "Two adults each deliberately damage someone else's bike. In each case the damage was substantial and intended. They are equally to blame. One earns 2,000 francs a month, the other 8,000. A fixed penalty of 100 francs takes a larger share of the lower income. In the simulation, you choose a share of monthly pay for the whole penalty. In a Swiss court, equal blame calls for the same number of day-fines, whose value depends on each person’s circumstances. What would your percentage miss?"
       ],
       "roles": [
         {
@@ -363,7 +367,7 @@
       "public_text": "Imagine each person pays 100 francs. How much of each person's monthly pay does that take? Now try 5 francs out of every 100 earned. When pay rises, what happens to the amount paid under each rule?",
       "parl_title": "Same share, same burden?",
       "parl_pro": "Taking the same share of pay could make the penalty matter to both people.",
-      "parl_con": "A fixed share doesn't show how much someone has left to live on after essential expenses.",
+      "parl_con": "A fixed amount makes both people pay the same number of francs for the same offence. It leaves the lower earner with less money to live on.",
       "sources": [
         null,
         {
@@ -471,7 +475,7 @@
       "category": "Public space",
       "title": "Who gets the square?",
       "caption": "A demonstration on the market square",
-      "image_alt": "Young people carry red and blue placards between the houses around a market square.",
+      "image_alt": "Young people carry pale banners past market stalls.",
       "slider_label": "How many hours may the group use this square? Zero means no time here.",
       "unit": " hrs",
       "stories": [
@@ -606,8 +610,8 @@
         "the team photo?"
       ],
       "caption": "The team picture after the tournament",
-      "image_alt": "A camera shows the team on the sports ground.",
-      "slider_label": "For which group of viewers would you ask every player for permission to show the photo?",
+      "image_alt": "A team in blue shirts poses for a photograph with a football.",
+      "slider_label": "If everyone in the photo agrees, who should be able to see it?",
       "options": [
         "Just the team",
         "Team and families",
@@ -615,7 +619,7 @@
         "Public website"
       ],
       "stories": [
-        "Your team takes a photo after a tournament. One player wants to keep the photo but does not want everyone on the internet to see it. Pick one group you would like to show the photo to. What would you ask the players first?",
+        "After the tournament there is a team photo. One player asks who will be able to see it. Who would you like to show it to? Before sharing it, ask everyone in the photo if they agree.",
         "Your club takes a team photo. Some players want to show their grandparents. One player wants to choose where people can see her face. Pick one group of viewers. What would you ask each player before sharing the photo with that group?",
         "The club committee wants a cover photo for the new season. The players posed for a photo to remember a tournament. Before the committee uses it for something new, it needs to think about who would see it. Which use would you ask each player to agree to?",
         "A private sports club wants one team photo for its team chat, its annual report and its public website. So far the players have only discussed taking the tournament photo. Pick one audience. What should a player know about who will see the photo and how the club will use it before agreeing?"
@@ -744,7 +748,7 @@
         "comes first?"
       ],
       "caption": "At the open bus door",
-      "image_alt": "A passenger in a wheelchair is at the open bus door.",
+      "image_alt": "A wheelchair user is on the ramp at the open bus door.",
       "slider_label": "Which bus stop should the town rebuild first?",
       "options": [
         "At the railway station",
@@ -760,7 +764,7 @@
       "roles": [
         {
           "name": "On the way to the early shift",
-          "body": "The bus leaves your neighbourhood just before six. You use a wheelchair. If you miss your connection, you'll be late for work.",
+          "body": "Just before six you change from the train to the bus at the station. If a step stops you boarding in your wheelchair, you miss the bus you need for work.",
           "question": "How would you get to work tomorrow if nobody were there to help you board?"
         },
         {
@@ -781,8 +785,8 @@
       "law_type": "Current law",
       "norm_second": "Art. 12 para. 3 BehiG",
       "docket": "Art. 12 para. 3 and Art. 22 BehiG",
-      "feynman": "The Swiss disability equality law (BehiG) gave existing public transport facilities and vehicles 20 years to make adaptations. In an individual case, an authority or court may decide that removing a barrier would be disproportionate, for example because the cost would be far greater than the benefit. It must then order the company that runs the service or the public authority responsible to offer a suitable alternative. In this case, no stop is left as it is. All three will be rebuilt, so the question is which comes first and what helps people while they wait.",
-      "erwaegung": "The Swiss disability equality law (BehiG) gave existing public transport facilities and vehicles 20 years to make adaptations. In an individual case, an authority or court may decide that removing a barrier would be disproportionate, for example because the cost would be far greater than the benefit. It must then order the company that runs the service or the public authority responsible to offer a suitable alternative. In this case, no stop is left as it is. All three will be rebuilt, so the question is which comes first and what helps people while they wait.",
+      "feynman": "The Swiss disability equality law (BehiG) gave existing public transport facilities and vehicles 20 years to make adaptations. The legal deadline expired at the end of 2023. In an individual case, an authority or court may decide that removing a barrier would be disproportionate, for example because the cost would be far greater than the benefit. It must then order the company that runs the service or the public authority responsible to offer a suitable alternative. In this case, no stop is left as it is. All three will be rebuilt, so the question is which comes first and what helps people while they wait.",
+      "erwaegung": "The Swiss disability equality law (BehiG) gave existing public transport facilities and vehicles 20 years to make adaptations. The legal deadline expired at the end of 2023. In an individual case, an authority or court may decide that removing a barrier would be disproportionate, for example because the cost would be far greater than the benefit. It must then order the company that runs the service or the public authority responsible to offer a suitable alternative. In this case, no stop is left as it is. All three will be rebuilt, so the question is which comes first and what helps people while they wait.",
       "public_label": "Class discussion",
       "public_title": "Which journeys are easy to overlook?",
       "public_text": "For each stop, set out a route from home to the destination. Compare the waiting time, how often you have to change buses or trains, and whether you can travel without help from others.",
@@ -861,7 +865,7 @@
           "first_step": "Look up the name of a bus or railway company where you live."
         }
       ],
-      "law_simple": "People with disabilities must, as a rule, be able to use public transport too. In exceptional cases, the law allows a stop to stay as it is. If so, the transport company or the public authority in charge must offer another suitable way to travel.",
+      "law_simple": "People with disabilities must, as a rule, be able to use public transport too. In exceptional cases, the law allows a stop to stay as it is. If so, the transport company or the public authority in charge must offer another suitable way to travel. The legal deadline expired at the end of 2023.",
       "argument_fact": "While one stop is being rebuilt, people still need to get on the bus at the other two.",
       "look_closer": "Picture a bus pulling up beside the kerb. What would you look for to tell whether a wheelchair could roll from the pavement onto the bus?"
     },
@@ -874,7 +878,7 @@
         "a working day?"
       ],
       "caption": "The first shift at the fruit shop",
-      "image_alt": "Young hands place red apples in a wooden crate.",
+      "image_alt": "Young people pick apples and pack them into wooden crates.",
       "slider_label": "How many hours should Noa work in one day?",
       "unit": " hrs",
       "stories": [
@@ -1002,7 +1006,7 @@
         "the reasons?"
       ],
       "caption": "An application on the table at the municipal office",
-      "image_alt": "Two people discuss an application at a table in the municipal office.",
+      "image_alt": "Two adults talk across a counter with papers between them.",
       "slider_label": "The person gets a private letter. What should the town tell everyone else?",
       "options": [
         "Share nothing more",
@@ -1070,7 +1074,7 @@
       ],
       "workshop": {
         "question": "May this report be published under your rule?",
-        "context": "In the code, vorschlag is 0 for no publication, 1 for yearly figures or 2 for case examples. The first template checks the format and whether the draft names anyone. Its total shows how many checks fail. If you chose 0, try both formats. Otherwise, try your chosen format with and without a name.",
+        "context": "In the code, vorschlag is 0 for no publication, 1 for yearly figures or 2 for case examples. The first template checks the format and whether the draft names anyone. Its total shows how many checks fail. If you chose 0, try both formats. Otherwise, try your chosen format with and without a name. If you choose to publish nothing extra, both rules reject every report.",
         "fields": [
           {
             "label": "Format of the draft (1 = figures, 2 = example)"
@@ -1095,7 +1099,7 @@
             "name": "Example without names"
           },
           {
-            "name": "Example with one name"
+            "name": "Annual totals with one person named"
           }
         ],
         "reflection": "The app can check the format and count names. Which detail could still give someone away in a report with no names? Who should check before it goes out?",
@@ -1140,7 +1144,7 @@
         "in the stream?"
       ],
       "caption": "A stream divided between its bed and the turbine",
-      "image_alt": "A mountain stream divides in front of a small hydropower station.",
+      "image_alt": "A mountain stream flows over rocks beside a small structure with a metal grille.",
       "slider_label": "Of the 500 litres arriving each second, how many should stay in the stream?",
       "stories": [
         "A stream brings 500 litres of water every second. Fish live in the stream. Some water can go through a machine that makes electricity. A rule says that at least 130 litres each second must stay in the stream. How many litres each second would you leave in the stream?",
@@ -1273,7 +1277,7 @@
         "our money go?"
       ],
       "caption": "Two proposals on a neighbourhood map",
-      "image_alt": "Hands place tokens on a neighbourhood map showing trees and a workshop room.",
+      "image_alt": "Children pass wooden discs beside a model with houses, trees and a stream.",
       "slider_label": "You have 20 tokens worth 1,000 francs each. How many go to the shaded meeting place?",
       "stories": [
         "Your neighbourhood wants a shaded place to meet and a workshop for fixing things. You have 20 tokens worth 1,000 francs each. How many would you give the meeting place? The rest go to the workshop.",
@@ -1397,8 +1401,8 @@
         "cloudy sample tell us?"
       ],
       "caption": "Two water samples after the rain",
-      "image_alt": "By a stream, someone compares two water samples. One is clearly cloudier than the other.",
-      "slider_label": "After how many days of testing should the town give its first public update?",
+      "image_alt": "Beside the stream, two people examine jars of water. One sample is clear and the other is cloudy.",
+      "slider_label": "After how many days of measurements should the town give its first public update?",
       "unit": " days",
       "stories": [
         "After the rain, the village stream looks brown. The village council tells the water experts straight away. They check the water every day. Some people want news right away. Others want to wait for more checks. After how many days of checks should the council first tell everyone in the village what it knows?",
@@ -1534,7 +1538,7 @@
         "application?"
       ],
       "caption": "A work sample in the bike workshop",
-      "image_alt": "A young person shows the apprenticeship trainer a repaired wheel. There is a laptop on the workbench.",
+      "image_alt": "Two people examine a bicycle wheel in a workshop. An open laptop sits on the workbench.",
       "slider_label": "Before the shop sends its answers, how many of the ten applications should a person check without waiting for anyone to ask?",
       "unit": " out of 10",
       "stories": [
@@ -1660,6 +1664,1608 @@
       ],
       "argument_fact": "A person can check an application and still decide not to offer the applicant the apprenticeship.",
       "look_closer": "A young person can fix a flat tyre, but an application form only asks for school marks. What could they show the bike shop that the form misses?"
+    },
+    {
+      "short": "Found item",
+      "category": "Property and trust",
+      "title": "What does the notice give away?",
+      "caption": "A bunch of keys with four features and a notice for the lost property office.",
+      "image_alt": "At a counter, a child holds up a bunch of keys with colourful charms.",
+      "slider_label": "How many of the four features should the lost property office put on the notice?",
+      "unit": " features",
+      "read_aloud": "Someone finds a bunch of keys with a colourful charm. A notice at the counter can help return the keys. What would you put on it? The person who comes for the keys should still be able to describe one detail.",
+      "stories": [
+        "A bunch of keys was lying on the footpath. Now it is at the lost property office. Four things about it stand out. Lots of detail on the notice helps people recognise their keys. A detail that is left out can be named later by the right person. How many of the four things should go on the notice?",
+        "The lost property office knows four details about a bunch of keys. It gives no address. The more details on the notice, the easier it is for someone to recognise their keys. How many of the four details would you publish? What could the office still ask when someone comes to collect the keys?",
+        "A notice with only a few details may reach lots of people who are looking for a different bunch of keys. Too many details make it easy to simply describe what was found. Out of four features, choose how many go into the public text. Explain what should be kept back for checking.",
+        "The lost property office is planning a notice without a name, address or photo. Four distinguishable features are available. How would you weigh the information gained by people who are searching against the loss of independent identifying features?"
+      ],
+      "adult_angle": "Design a procedure that treats the notice and the return as two separate decisions. What would show that your notice reduces false claims without shutting out people whose memory is uncertain?",
+      "roles": [
+        {
+          "name": "Searching",
+          "body": "Your bunch of keys is missing. Two notices just say “Keys found”.",
+          "question": "What would help you ask at the right office?"
+        },
+        {
+          "name": "At the counter",
+          "body": "Two people come forward on the same day. Both have read the notice.",
+          "question": "What other question can you ask whose answer is not on the notice?"
+        }
+      ],
+      "prompts": [
+        "Who might recognise the keys from your notice?",
+        "What could someone know even if the keys are not theirs?",
+        "What would you do if two answers both sounded believable?"
+      ],
+      "keywords": [
+        "recogn|search|find",
+        "check|fals|trust"
+      ],
+      "law_type": "Law in force",
+      "norm_primary": "Art. 720 Swiss Civil Code",
+      "norm_second": "Art. 720 para. 1 Swiss Civil Code",
+      "docket": "Art. 720 Swiss Civil Code",
+      "erwaegung": "Art. 720 Swiss Civil Code sets out the duties of a finder. If the owner is unknown, the law names reporting the find to the police or giving public notice and making enquiries as appropriate to the circumstances. If the value clearly exceeds ten francs, reporting to the police is mandatory. The case begins after the item has been handed in and asks what an additional notice should contain.",
+      "feynman": "Art. 720 Swiss Civil Code sets out the duties of a finder. If the owner is unknown, the law names reporting the find to the police or giving public notice and making enquiries as appropriate to the circumstances. If the value clearly exceeds ten francs, reporting to the police is mandatory. The case begins after the item has been handed in and asks what an additional notice should contain.",
+      "law_simple": "If you know who owns a lost item, you must tell them. Otherwise, report the find to the police or take suitable steps to announce it and ask around. If the item is clearly worth more than ten francs, you must tell the police. In the game, the lost property office already has the keys. You decide what goes on the notice.",
+      "public_label": "Question for the group",
+      "public_title": "How do you recognise your keys?",
+      "public_text": "Describe an imaginary bunch of keys. Mark one feature for the notice and one for checking.",
+      "politics_label": "Practice in Lucerne",
+      "politics": {
+        "title": "What rules does the lost property office set out?",
+        "body": "The Lucerne Police publish the duties of a finder. Among other things, they distinguish between finding something while out and about and finding something in a building or business.",
+        "source": {
+          "label": "Lucerne Police · Legal basis"
+        }
+      },
+      "parl_title": "How do you recognise your keys?",
+      "parl_pro": "With more features, people who are searching can rule out a false lead sooner.",
+      "parl_con": "A feature that is kept back helps the office check claims.",
+      "lit": {
+        "author": "Lucerne Police",
+        "work": "Legal basis",
+        "question": "How does reporting a find differ from returning the item later?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 720 Swiss Civil Code, Finding lost property"
+        },
+        {
+          "label": "Lucerne Police · Legal basis"
+        }
+      ],
+      "workshop": {
+        "question": "Can these details go on the notice together?",
+        "context": "Four features stand out on the bunch of keys. Add up the features already mentioned and the new ones. One rule checks your chosen maximum. The other, regardless of that, keeps at least two features back for collection.",
+        "fields": [
+          {
+            "label": "Features already mentioned"
+          },
+          {
+            "label": "Additional features"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Stay within your maximum"
+          },
+          {
+            "label": "Keep two features back"
+          }
+        ],
+        "step_labels": {
+          "offen": "Features mentioned publicly",
+          "verdeckt": "Features remaining out of four"
+        },
+        "trials": [
+          {
+            "name": "A single feature"
+          },
+          {
+            "name": "Exactly your maximum"
+          },
+          {
+            "name": "Three features"
+          }
+        ],
+        "reflection": "When do the two rules allow different notices? What else would help you when returning the keys?"
+      },
+      "thought": {
+        "shared": "The same bunch of keys is at the same office. The notice lists the same features.",
+        "a": "Only one person comes forward.",
+        "b": "Two people come forward, and both know all the published details.",
+        "question": "What extra question would you ask now?"
+      },
+      "research": [
+        {
+          "label": "Who needs to be told about the find?",
+          "first_step": "Art. 720 mentions an amount in francs. Find it with someone. How does it help decide whether the police must be told about a find?",
+          "task": "Read paras. 1 and 2 together. Which piece of information decides whether the police must be informed?"
+        },
+        {
+          "label": "How precise should the place of the find be?",
+          "first_step": "Find a place you know on the map. Point to a whole path and to a single spot.",
+          "task": "Choose a public path. Compare the name of the path with an exact spot where something was found. Which location helps people search, and which would you keep back?"
+        }
+      ],
+      "argument_fact": "Anyone can read the details on the notice. A hidden feature can be described by the person who is searching.",
+      "look_closer": "Two keys look almost the same. How could you recognise one without giving an address?",
+      "display_title": [
+        "What does the",
+        "notice give away?"
+      ]
+    },
+    {
+      "short": "Wild berries",
+      "category": "Common goods",
+      "title": "How many do we leave on the bush?",
+      "caption": "A bush with ripe berries, a small cup and the path to the next group.",
+      "image_alt": "A child picks berries into a cup as other people approach along the woodland path.",
+      "slider_label": "What is the smallest number of cups of berries, out of eight small cups, that your group should leave on the bush?",
+      "unit": " cups",
+      "read_aloud": "There are lots of berries on the bush. Your group would like some for an afternoon snack. Other people will come by later. How can you take some now and still leave some for them?",
+      "stories": [
+        "Imagine a bush with eight small cups' worth of ripe berries. Your group would like to eat some. Other people will come by later. What is the smallest number of cups that should stay on the bush?",
+        "In the game, your group finds a bush with eight cups' worth of berries. Other groups and animals come by too. Choose the smallest amount you will leave on the bush. Who gets a say in this decision today?",
+        "In the model, the bushes carry eight cups of ripe berries. The first group decides for itself how much to leave for animals and for groups that come later. What are the arguments for a fixed reserve, even if you don't know how many will come after you?",
+        "The group introduces a voluntary reserve for one picking spot. It knows how many berries there are today but knows little about other groups and animals. What observation would cast doubt on using a fixed number for the next visit?"
+      ],
+      "adult_angle": "Compare a fixed reserve with a rule that grows with the amount available. Who bears the risk under each rule when the harvest is poor, and how could you take account of the interests of later visitors and of the animals?",
+      "roles": [
+        {
+          "name": "At snack time",
+          "body": "Your group has brought bowls. Everyone wants to try a few berries.",
+          "question": "How could you share the berries you pick today?"
+        },
+        {
+          "name": "In the afternoon",
+          "body": "You come to the same bush later. You were not with the first group.",
+          "question": "What should the first group think about regarding your visit?"
+        }
+      ],
+      "prompts": [
+        "Who needs berries but has no say in your choice?",
+        "How would your rule work out if the harvest were small?",
+        "How could a second group tell what you left on the bush?"
+      ],
+      "keywords": [
+        "share|leav|later",
+        "harvest|stock|animal"
+      ],
+      "law_type": "Law in force",
+      "norm_primary": "Art. 699 para. 1 Swiss Civil Code",
+      "norm_second": "Art. 699 Swiss Civil Code",
+      "docket": "Art. 699 para. 1 Swiss Civil Code",
+      "erwaegung": "Art. 699 para. 1 of the Swiss Civil Code allows people to enter woods and pastures and to pick wild berries to the extent customary in the area. To protect crops, the competent authority may issue specific, clearly defined prohibitions for individual plots of land. Your reserve in cups is a voluntary model for the group.",
+      "feynman": "Art. 699 para. 1 of the Swiss Civil Code allows people to enter woods and pastures and to pick wild berries to the extent customary in the area. To protect crops, the competent authority may issue specific, clearly defined prohibitions for individual plots of land. Your reserve in cups is a voluntary model for the group.",
+      "law_simple": "The law allows people to pick wild berries in the woods in the amounts that are usual in that area. Restrictions may apply in certain places. In the game, the cups are only a suggestion for your own group.",
+      "public_label": "Question for the group",
+      "public_title": "Who comes after you?",
+      "public_text": "Lay out eight counters as portions of berries. Take away your portions. Show which ones will still be there later.",
+      "politics_label": "Woods as a place for recreation",
+      "politics": {
+        "title": "Who may pick in the woods?",
+        "body": "The Federal Office for the Environment explains that picking to the extent customary in the area is also allowed in privately owned woods. It asks visitors to the woods to show consideration for animals and plants.",
+        "source": {
+          "label": "FOEN · Leisure and recreation"
+        }
+      },
+      "parl_title": "Who comes after you?",
+      "parl_pro": "Whoever gets there first can use the ripe berries straight away for their afternoon snack.",
+      "parl_con": "A reserve leaves something for others and for the animals.",
+      "lit": {
+        "author": "FOEN",
+        "work": "Leisure and recreation",
+        "question": "What does \"customary in the area\" («ortsüblich») mean here?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 699 Swiss Civil Code, Woods and pastures"
+        },
+        {
+          "label": "FOEN · Leisure and recreation"
+        }
+      ],
+      "workshop": {
+        "question": "May the group pick this amount under its rule?",
+        "context": "The amount is counted in small cups. Subtract the planned harvest from the amount on the bush. The first rule protects your fixed reserve. The second leaves at least half of today's berries on the bush.",
+        "fields": [
+          {
+            "label": "Ripe berries before picking (cups)"
+          },
+          {
+            "label": "Planned harvest (cups)"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Fixed reserve"
+          },
+          {
+            "label": "Leave half on the bush"
+          }
+        ],
+        "step_labels": {
+          "rest": "Cups left after the planned harvest (a negative number means there are not that many)",
+          "haelfte": "Half of today's berries (cups)"
+        },
+        "trials": [
+          {
+            "name": "Pick a little from a full bush"
+          },
+          {
+            "name": "Pick half"
+          },
+          {
+            "name": "Pick half of a small crop"
+          }
+        ],
+        "reflection": "When does a fixed reserve leave nothing at all to pick? Which rule suits a small harvest better?"
+      },
+      "thought": {
+        "shared": "Today there are eight cups' worth of berries on the bush. Your group is the first to arrive.",
+        "a": "You know that one more group is coming in the afternoon.",
+        "b": "You know that three more groups are coming in the afternoon.",
+        "question": "Would you leave more on the bush now? What remains uncertain in both cases?"
+      },
+      "research": [
+        {
+          "label": "Which word limits the amount?",
+          "first_step": "Read the first paragraph with someone. What can people gather in the woods? What does the law say about how much?",
+          "task": "Compare what is customary in the area under para. 1 with a fixed reserve. What local information are you missing?"
+        },
+        {
+          "label": "Who can reach the bush?",
+          "first_step": "On the map, find a patch of woodland and a path leading into it.",
+          "task": "Compare two ways into the same woods. What does the map tell you about the paths, and what can it not tell you about how many berries there are?"
+        }
+      ],
+      "argument_fact": "If the group picks three cups out of eight, five stay on the bush.",
+      "look_closer": "Along the path, the berries on one side are ripe and on the other side still green. Which ones would you include in today's count?",
+      "display_title": [
+        "How many do we",
+        "leave on the bush?"
+      ]
+    },
+    {
+      "short": "Museum languages",
+      "category": "Language and participation",
+      "title": "Who understands the story?",
+      "caption": "A pair of headphones in front of a display case and a recording plan for twelve short audio texts.",
+      "image_alt": "Two children listen through headphones. Behind them stands an animal skeleton with long, curved horns.",
+      "slider_label": "In how many of the four national languages should the same tour be available?",
+      "unit": " languages",
+      "read_aloud": "In the museum, a pair of headphones hangs in front of an old suitcase. The museum can explain more things, or it can record the same story in more languages. Which would you start with?",
+      "stories": [
+        "A museum can record twelve short audio texts. A story about a suitcase in two languages needs two recordings. Is it better to hear about lots of things in one language, or fewer things in several languages? Choose how many languages the same tour should be in.",
+        "There is enough money for twelve recordings. In two languages, you can explain six objects. In four languages, you can explain three. How many languages should the same tour have? Who does your choice help?",
+        "The museum wants to offer a tour in several national languages. Twelve recordings are possible. Each new language version takes up one slot in the plan. How many languages should visitors be able to choose from for the whole tour?",
+        "For the first edition, twelve recordings are available, each costing the same. One model offers the same content in every chosen national language. Another translates the introduction first and then explores individual objects in more depth in one language. Which kind of access do you want to prioritise?"
+      ],
+      "adult_angle": "Consider whether the same number of recordings per language really allows for an equivalent visit. How would you take into account the wishes of people who never come to the museum at all because of what it currently offers?",
+      "roles": [
+        {
+          "name": "First visit",
+          "body": "There is an old suitcase in the display case. You understand the language of the recording better than the written text.",
+          "question": "Which explanation do you really want to hear?"
+        },
+        {
+          "name": "In the recording studio",
+          "body": "You can record twelve short texts. Each additional language version takes up one slot.",
+          "question": "How could you make a first visit possible in several languages?"
+        }
+      ],
+      "prompts": [
+        "Who does a single story in four languages help?",
+        "When is a longer tour in one language valuable?",
+        "Who would you need to ask before relying on visitor numbers?"
+      ],
+      "keywords": [
+        "language|understand|particip",
+        "object|depth|tour"
+      ],
+      "law_type": "Law in force",
+      "norm_primary": "Art. 4 Federal Constitution",
+      "norm_second": "Art. 70 Federal Constitution",
+      "docket": "Art. 4 Federal Constitution",
+      "erwaegung": "Art. 4 Federal Constitution names the four national languages. Art. 70 Federal Constitution governs, among other things, the official languages of the Confederation and the respective powers of the Confederation and the cantons. The list in Art. 4 alone does not establish a fixed language quota for this fictional tour.",
+      "feynman": "Art. 4 Federal Constitution names the four national languages. Art. 70 Federal Constitution governs, among other things, the official languages of the Confederation and the respective powers of the Confederation and the cantons. The list in Art. 4 alone does not establish a fixed language quota for this fictional tour.",
+      "law_simple": "German, French, Italian and Romansh are Switzerland's four national languages. The Constitution names them. In the game, the museum decides how to use its twelve recordings.",
+      "public_label": "Question for the group",
+      "public_title": "What should everyone be able to hear?",
+      "public_text": "Choose an object. Explain it in one sentence. What would need to be equally easy to understand in every language version?",
+      "politics_label": "Language policy",
+      "politics": {
+        "title": "Who promotes understanding?",
+        "body": "The Federal Office of Culture explains how the Confederation promotes the national languages and understanding between language communities. The page distinguishes between national languages, freedom of language and official languages.",
+        "source": {
+          "label": "Federal Office of Culture · Language policy"
+        }
+      },
+      "parl_title": "What should everyone be able to hear?",
+      "parl_pro": "If you understand the language, you can discover a story for yourself.",
+      "parl_con": "More different stories can spark a wide range of interests.",
+      "lit": {
+        "author": "Federal Office of Culture (FOC)",
+        "work": "Language policy",
+        "question": "What is the difference between a national language and the language of a particular service?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 4 Federal Constitution, National languages"
+        },
+        {
+          "label": "Federal Office of Culture · Language policy"
+        }
+      ],
+      "workshop": {
+        "question": "Are the available recording slots enough for this tour?",
+        "context": "Each stop needs an audio text. Each language version is one recording. Compare two plans: all stops in all chosen languages, or only the first stop in all of them and the rest in one language.",
+        "fields": [
+          {
+            "label": "Stops on the tour"
+          },
+          {
+            "label": "Available recording slots"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Record everything in several languages"
+          },
+          {
+            "label": "Translate the introduction first"
+          }
+        ],
+        "step_labels": {
+          "ganz": "Recordings for all stops in all chosen languages",
+          "einstieg": "Recordings with a multilingual introduction"
+        },
+        "trials": [
+          {
+            "name": "First stop only"
+          },
+          {
+            "name": "Three stops, six slots"
+          },
+          {
+            "name": "Four stops, twelve slots"
+          }
+        ],
+        "reflection": "Both plans can fit the budget. With which plan does the same person also understand the last stop?"
+      },
+      "thought": {
+        "shared": "Twelve recordings are possible. The suitcase is the first stop. The visitor groups are the same size.",
+        "a": "Everyone can read the text next to the suitcase in the language provided.",
+        "b": "One group understands neither the text nor the recording in the language provided.",
+        "question": "Which slot in the recording plan would you offer this group? Why?"
+      },
+      "research": [
+        {
+          "label": "Which languages are in the Constitution?",
+          "first_step": "Look for the names of the four languages in Art. 4. Which ones do you recognise?",
+          "task": "Compare Art. 4 and Art. 70. Which terms appear only in the second article?"
+        },
+        {
+          "label": "Which names are on the map?",
+          "first_step": "Find Biel/Bienne on the map. Which two names do you find for the town?",
+          "task": "Compare the label for Biel/Bienne with the label for another place. Why does a place name on its own tell you little about the languages museum visitors speak?"
+        }
+      ],
+      "argument_fact": "Three objects in four languages need twelve recordings. Six objects in two languages also need twelve.",
+      "look_closer": "On a museum map, there is only a number next to a picture of headphones. Where would you look to find out which languages the story is available in?",
+      "display_title": [
+        "Who understands",
+        "the story?"
+      ]
+    },
+    {
+      "category": "Being heard",
+      "title": "How long is the microphone yours?",
+      "caption": "One microphone, several written requests and 24 minutes for the discussion.",
+      "image_alt": "A woman holding a sheet of paper addresses a group. An hourglass stands on the table.",
+      "slider_label": "How many minutes should each group get for its request?",
+      "read_aloud": "Several groups have brought the council a letter. Every letter gets read. Now they want to tell the council about it. Is it better to listen for longer, or to hear more groups saying a little each?",
+      "stories": [
+        "Every letter with a wish for the municipality gets read. Today there are 24 minutes left so that groups can also tell the council about their wish. How many minutes does each group get? Anyone who can't speak today waits for the next meeting.",
+        "The council has received all the written requests. There are 24 minutes left for a voluntary discussion. Four minutes each is enough for six groups, eight minutes each for three. How much time should each group get?",
+        "In a voluntary hearing, each group presents its written request. There are 24 minutes available. Choose equal speaking times. What do you lose if everyone speaks only briefly, or if only a few groups get their turn today?",
+        "The council takes note of every petition. In addition, it is trying out a hearing with 24 minutes in total and contributions of equal length. Can equal speaking time do justice to requests that need very different amounts of explanation?"
+      ],
+      "adult_angle": "Design a reasoned procedure for allocating scarce speaking time. Compare equal speaking time with a supported short summary followed by questions. How would you check whether the selection systematically disadvantages less organised groups?",
+      "roles": [
+        {
+          "name": "At the microphone",
+          "body": "Your group wants to explain a new route to school. On the map, you can only see where the problem is after a short explanation.",
+          "question": "Which point do you really want to show during your speaking time?"
+        },
+        {
+          "name": "At the back of the queue",
+          "body": "Your group has handed in a letter. Other groups are still waiting ahead of you.",
+          "question": "What should happen today so that your request is heard?"
+        }
+      ],
+      "prompts": [
+        "Whose time runs short if one contribution takes longer?",
+        "How could you do justice to a request that is hard to explain?",
+        "What happens to the letter of a group that can't speak today?"
+      ],
+      "keywords": [
+        "time|minut|finish",
+        "everyone|wait|queue"
+      ],
+      "law_type": "Law in force",
+      "norm_primary": "Art. 33 Federal Constitution",
+      "norm_second": "Art. 33 para. 2 Federal Constitution",
+      "docket": "Art. 33 Federal Constitution",
+      "erwaegung": "Art. 33 Federal Constitution protects every person's right to submit petitions to the authorities without suffering any disadvantage as a result. The authorities must take note of them. The article guarantees neither an oral hearing nor that the request will be granted. The speaking time concerns only the voluntary discussion in the game.",
+      "feynman": "Art. 33 Federal Constitution protects every person's right to submit petitions to the authorities without suffering any disadvantage as a result. The authorities must take note of them. The article guarantees neither an oral hearing nor that the request will be granted. The speaking time concerns only the voluntary discussion in the game.",
+      "law_simple": "Every person may send an authority a request or a complaint. This is called a petition. The authority must take note of it. The game is about an extra discussion on top of that.",
+      "public_label": "Question for the group",
+      "public_title": "When is a follow-up question needed?",
+      "public_text": "Describe a request in one sentence. Ask someone what information is still missing for them to understand it.",
+      "politics_label": "Federal practice",
+      "politics": {
+        "title": "What does the Federal Chancellery do with a petition?",
+        "body": "The Federal Chancellery receives petitions addressed to the Federal Council and forwards the text and the number of signatures to the responsible department. As a rule, the department replies. This is the practice at federal level. The discussion round in this case is invented.",
+        "source": {
+          "label": "Federal Chancellery · Petitions"
+        }
+      },
+      "parl_title": "When is a follow-up question needed?",
+      "parl_pro": "More speaking time makes it possible to explain a request and its consequences clearly.",
+      "parl_con": "Shorter contributions let more groups have their say on the same day.",
+      "lit": {
+        "author": "Federal Chancellery",
+        "work": "Petitions",
+        "question": "What happens after a petition has been submitted to the Federal Council?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 33 Federal Constitution, right of petition"
+        },
+        {
+          "label": "Federal Chancellery · Petitions"
+        }
+      ],
+      "workshop": {
+        "question": "Do all the contributions fit into the discussion time?",
+        "context": "Multiply the number of groups by your speaking time. One rule plans only the contributions. The other adds two more minutes after each contribution for a follow-up question.",
+        "fields": [
+          {
+            "label": "Groups with a contribution"
+          },
+          {
+            "label": "Total discussion time (minutes)"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Count contributions only"
+          },
+          {
+            "label": "Plan in one follow-up question"
+          }
+        ],
+        "step_labels": {
+          "rede": "Minutes for all contributions",
+          "gespraech": "Minutes for all contributions, each with one follow-up question"
+        },
+        "trials": [
+          {
+            "name": "Three groups, plenty of time"
+          },
+          {
+            "name": "Six groups, 24 minutes"
+          },
+          {
+            "name": "Eight groups, little time"
+          }
+        ],
+        "reflection": "Whose request becomes easier to understand when follow-up questions are possible? Who might then have to wait longer?"
+      },
+      "thought": {
+        "shared": "The groups have equal speaking time. One group wants a safe crossing at the stream. Its letter is already with the council.",
+        "a": "The group can explain its proposal with a single, easy-to-read map.",
+        "b": "The map alone isn't enough. The group has to describe two possible routes.",
+        "question": "For the second group, would you change the time rule or offer a different kind of help?"
+      },
+      "research": [
+        {
+          "label": "Who can submit a petition?",
+          "first_step": "Read the first sentence together. Does it mention a minimum age?",
+          "task": "Compare paragraphs 1 and 2. What are people allowed to do? What does the text require the authority to do?"
+        },
+        {
+          "label": "Which requests have been submitted?",
+          "first_step": "Together with someone, type in «Petition». Can you find a request you understand from its title?",
+          "task": "Search for «Petition». Open a specific item of business. Write down what is being asked for and find out whether the page also shows how Parliament dealt with it."
+        }
+      ],
+      "argument_fact": "A group that doesn't get to the microphone today has still submitted its letter.",
+      "look_closer": "In front of you is a blank sheet for a petition. What heading would show the council in just a few words what it is about?",
+      "display_title": [
+        "How long is the",
+        "microphone yours?"
+      ]
+    },
+    {
+      "short": "Shop window light",
+      "category": "Light and quiet at night",
+      "title": "How long should the shop window stay lit?",
+      "caption": "A lit shop window, a bedroom across the street and a separate lamp on the pavement.",
+      "image_alt": "A shop window and a streetlamp light the lane in the evening.",
+      "slider_label": "How long should the shop window light be allowed to stay on after closing time?",
+      "read_aloud": "The shop is closing. Some people like to look at the handmade animals in the window in the evening. Across the street, someone wants to sleep in the dark. Should the window go dark straight away, or stay lit a little longer?",
+      "stories": [
+        "The shop closes at eight o'clock in the evening. There are handmade animals in the window. Some people like to look at them on their way home. Across the street, light shines into a bedroom. The pavement has its own lamp. How long should the window stay lit?",
+        "The light in the shop window is only there so people can look at the display. The pavement stays lit even without it. The shop closes at 8 p.m. For how many hours afterwards should the shop be allowed to light its window?",
+        "The shop closes at 8 p.m. People look into the window on their way home. Across the street, residents complain about light in their bedroom. What length of time after closing would you try out first? Where would you check how much light gets through?",
+        "For a voluntary agreement about the shop window, the options range from zero to four hours after closing. The pavement lighting is separate. When does a fixed time make sense, and when would changing the direction of the light or shielding it be the more effective step?"
+      ],
+      "adult_angle": "Compare a fixed switch-off time with limiting the light that reaches the affected window. What observations would make both the disturbance and the benefit of the lit display verifiable, and who bears the effort?",
+      "roles": [
+        {
+          "name": "At the shop window",
+          "body": "You walk past the shop on your way home from an evening class. The handmade animals in the window change every week.",
+          "question": "How long would the window need to stay lit for you to see it?"
+        },
+        {
+          "name": "In the room across the street",
+          "body": "From your bed you can see the bright shop window. The pavement lamp is on a separate switch.",
+          "question": "What should change in your room?"
+        }
+      ],
+      "prompts": [
+        "Who benefits from the light once the shop has already closed?",
+        "Where would you look to check whether your rule helps?",
+        "Apart from how long the light stays on, what else could be changed?"
+      ],
+      "keywords": [
+        "light|see|sight|window",
+        "dark|sleep|rest|quiet"
+      ],
+      "law_type": "Current law",
+      "norm_primary": "Art. 11 EPA",
+      "norm_second": "Art. 11 para. 1 EPA",
+      "docket": "Art. 11 EPA",
+      "erwaegung": "Art. 11 of the Environmental Protection Act (EPA) requires emissions to be limited at source. As a precaution, this applies as far as is technically and operationally possible and economically acceptable. The FOEN explains how these principles apply to light. This provision alone does not establish a fixed nationwide switch-off time for all shop windows.",
+      "feynman": "Art. 11 of the Environmental Protection Act (EPA) requires emissions to be limited at source. As a precaution, this applies as far as is technically and operationally possible and economically acceptable. The FOEN explains how these principles apply to light. This provision alone does not establish a fixed nationwide switch-off time for all shop windows.",
+      "law_simple": "Light can also reach places where nobody needs it. The Environmental Protection Act requires effects to be limited at their source. In the game, you suggest a time for this shop window.",
+      "public_label": "Question for the group",
+      "public_title": "Where does the light end up?",
+      "public_text": "Draw a window and a lamp. Use an arrow to show where the light should go and where it might disturb someone.",
+      "politics_label": "Federal recommendation",
+      "politics": {
+        "title": "How can unnecessary light be avoided?",
+        "body": "The FOEN describes seven steps. They include asking what the lighting is for, which way it points, when it is on and whether it could be shielded. The recommendation helps when weighing up different solutions.",
+        "source": {
+          "label": "FOEN · Measures against light pollution"
+        }
+      },
+      "parl_title": "Where does the light end up?",
+      "parl_pro": "A lit shop window can still reach people in the evening.",
+      "parl_con": "A shorter lighting time can give affected rooms more hours of darkness.",
+      "lit": {
+        "author": "FOEN",
+        "work": "Measures against light pollution",
+        "question": "What could be changed about the lamp before arguing about the time?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 11 EPA, Limitation of emissions"
+        },
+        {
+          "label": "FOEN · Measures against light pollution"
+        }
+      ],
+      "workshop": {
+        "question": "Under this rule, should the light be on right now?",
+        "context": "A timer counts from closing time. With a duration of two hours, the light goes off exactly two hours later. Compare the plain timetable with a rule that also requires someone to be standing in front of the window. The pavement stays lit.",
+        "fields": [
+          {
+            "label": "Hours since closing"
+          },
+          {
+            "label": "People in front of the window"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Until the chosen time"
+          },
+          {
+            "label": "Only when someone is there"
+          }
+        ],
+        "step_labels": {
+          "rest": "Remaining lighting time according to the timetable (hours)"
+        },
+        "trials": [
+          {
+            "name": "Closing time, nobody there"
+          },
+          {
+            "name": "Two hours after closing, someone is looking"
+          },
+          {
+            "name": "Four hours after the shop closes"
+          }
+        ],
+        "reflection": "If the light only comes on once someone is standing in front of the window, who can see from a distance what is on display?"
+      },
+      "thought": {
+        "shared": "The shop window is lit just as brightly and for just as long. The pavement has its own lighting.",
+        "a": "The light shines straight into the bedroom across the street.",
+        "b": "A shade keeps the light away from the bedroom. The display is still easy to see.",
+        "question": "Would you keep the same switch-off time? Whose experience changes?"
+      },
+      "research": [
+        {
+          "label": "Where should the limit apply?",
+          "first_step": "Read the first paragraph with someone. Where should emissions be limited? In our example, where does the light come from?",
+          "task": "Compare the conditions in paras. 2 and 3. What information is missing from the case to assess a legal consequence?"
+        },
+        {
+          "label": "Where might the paths of light differ?",
+          "first_step": "Find a shopping street or a square on the map. Point to two buildings that face each other.",
+          "task": "Compare two street widths. What information about the light and the windows is missing from the map?"
+        }
+      ],
+      "argument_fact": "A shade can change where the light falls. The number of hours the light is on can stay the same.",
+      "look_closer": "Look at a drawing of a lamp above a display case. Where would a small hood need to go so that the light hits the display and not the other side of the street?",
+      "display_title": [
+        "How long should the",
+        "shop window stay lit?"
+      ]
+    },
+    {
+      "short": "E-waste collection",
+      "category": "Environment and utilities",
+      "title": "When will the collection van come?",
+      "caption": "An old toaster, a list of registered appliances and a collection van.",
+      "image_alt": "A man holds out a toaster to someone standing beside an open van.",
+      "slider_label": "How many small appliances should be registered before the extra collection van sets off?",
+      "unit": " appliances",
+      "read_aloud": "An old toaster needs to go to the collection point. A van can pick it up along with other appliances. Should the van go when it has only a few, so nobody waits long, or should it wait until more can come along?",
+      "stories": [
+        "An old toaster and a broken radio have to be returned. A neighbourhood wants to add a van that picks up appliances. Every trip takes time. Some people can hardly carry their appliances themselves. How many appliances should be registered before the van sets off?",
+        "The usual return points stay open. A new collection van could pick up small appliances in the neighbourhood. Going early shortens the wait. Collecting for longer can save trips. Choose how many registered appliances it takes for the van to set off.",
+        "A neighbourhood is testing a voluntary pick-up service. Each appliance counts as one registration. The model treats a radio the same as a toaster. At what number of appliances should the trip go ahead? Who does a rule based only on quantity overlook?",
+        "Returning appliances to shops and collection points remains possible. A neighbourhood is considering an additional pick-up service that runs once a minimum number of appliances is registered. What second measure would be needed to test the rule for people with reduced mobility?"
+      ],
+      "adult_angle": "Design an evaluation for a time-limited pick-up trial. Compare bundled trips, individual trips avoided, and the waiting time of those who cannot reach a return point on their own. Which of these measures is missing from the simple counting rule?",
+      "roles": [
+        {
+          "name": "With the old toaster",
+          "body": "The return point is on the other side of the hill. Walking there with the appliance is too much of a struggle for you.",
+          "question": "How long would it be reasonable for you to wait for the pick-up?"
+        },
+        {
+          "name": "At the wheel",
+          "body": "You pick up the appliances. Even with an almost empty van, each trip means driving the same full round.",
+          "question": "When would you drive even though only a few appliances are registered?"
+        }
+      ],
+      "prompts": [
+        "Who saves time if the van goes earlier?",
+        "Which trips can be saved by driving together?",
+        "What would your rule do if no more appliances were added for weeks?"
+      ],
+      "keywords": [
+        "wait|access|carry",
+        "trip|collect|route"
+      ],
+      "law_type": "Law in force",
+      "norm_primary": "Art. 5 and 6 VREG",
+      "norm_second": "Art. 6 VREG",
+      "docket": "Art. 5 and 6 VREG",
+      "erwaegung": "Article 5 of the Swiss ordinance on electrical equipment (VREG) covers returning equipment. Article 6 covers taking it back. Retailers must take back, free of charge, equipment of the types they stock. Taking it back does not depend on buying something new. The threshold for a voluntary pick-up trip in the neighbourhood does not change these ways of returning equipment.",
+      "feynman": "Article 5 of the Swiss ordinance on electrical equipment (VREG) covers returning equipment. Article 6 covers taking it back. Retailers must take back, free of charge, equipment of the types they stock. Taking it back does not depend on buying something new. The threshold for a voluntary pick-up trip in the neighbourhood does not change these ways of returning equipment.",
+      "law_simple": "Old electrical appliances must be returned. A shop that sells appliances of that type takes them back for free, even if you do not buy a new one. The pick-up in the game is an extra service.",
+      "public_label": "Question for the group",
+      "public_title": "Wait or save trips?",
+      "public_text": "Lay down five cards as registered appliances. One appliance has already been waiting a long time. Explain to the person next to you whether the van should go today.",
+      "politics_label": "Returning appliances in Switzerland",
+      "politics": {
+        "title": "Where do old electrical appliances go?",
+        "body": "The FOEN explains how separate collection works. Electrical appliances belong neither in the rubbish bag nor with bulky waste. Even if you are not buying a new appliance, you can return an old one to a shop that sells that kind of product.",
+        "source": {
+          "label": "FOEN · Electrical and electronic equipment"
+        }
+      },
+      "parl_title": "Wait or save trips?",
+      "parl_pro": "An early trip helps people who cannot take an appliance to a return point themselves.",
+      "parl_con": "One bundled trip can replace several individual ones.",
+      "lit": {
+        "author": "FOEN",
+        "work": "Electrical and electronic equipment",
+        "question": "Which ways of returning appliances are already available today, without waiting for the van?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Arts. 5 and 6 of the Swiss ordinance on returning electrical equipment (VREG)"
+        },
+        {
+          "label": "FOEN · Electrical and electronic equipment"
+        }
+      ],
+      "workshop": {
+        "question": "Should the van set off today?",
+        "context": "The first rule sends the van as soon as your minimum number is reached. The second also lets the van go earlier if the oldest registration has been waiting at least three weeks. With no appliance registered, there is no trip.",
+        "fields": [
+          {
+            "label": "Registered appliances"
+          },
+          {
+            "label": "Waiting time of the oldest registration (full weeks)"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Collect enough appliances"
+          },
+          {
+            "label": "Pick up after three weeks"
+          }
+        ],
+        "step_labels": {
+          "fehlen": "Appliances still missing to reach the chosen number"
+        },
+        "trials": [
+          {
+            "name": "One appliance, registered today"
+          },
+          {
+            "name": "One appliance after three weeks"
+          },
+          {
+            "name": "Exactly the chosen number"
+          }
+        ],
+        "reflection": "Which rule could leave people waiting a very long time when there are few registrations? What data would you need to compare the trips?"
+      },
+      "thought": {
+        "shared": "Four appliances have been registered for two weeks. The van has room for all of them.",
+        "a": "The households could also drop off the appliances the way they usually do.",
+        "b": "None of these households can take the appliances to the return point themselves.",
+        "question": "Should the van come just as soon in both situations? What would you need to know to decide?"
+      },
+      "research": [
+        {
+          "label": "Who returns, who takes back?",
+          "first_step": "Read Art. 5 with someone. Where can someone return an old appliance?",
+          "task": "Compare Art. 5 and 6. What duties do the person returning the appliance and the shop have?"
+        },
+        {
+          "label": "Which route would be hard with an appliance?",
+          "first_step": "Find a place on the map. Show a route you would not want to walk carrying something heavy.",
+          "task": "Choose two possible stops for the van. Compare the routes to each one. What would you still need to find out on site about accessibility?"
+        }
+      ],
+      "argument_fact": "With a threshold of six appliances, four registrations are still two short. That says nothing about how long the four have already been waiting.",
+      "look_closer": "On the pavement, a switched-off toaster stands next to a rubbish bag. Which place could explain where it can be returned?",
+      "display_title": [
+        "When will the",
+        "collection van come?"
+      ]
+    },
+    {
+      "short": "Library comic",
+      "category": "Sharing time",
+      "title": "Who gets the last chapter?",
+      "caption": "An open comic, a bookmark before the last chapter and a pickup slip.",
+      "image_alt": "Two people hold the same book at a counter in front of bookshelves.",
+      "slider_label": "How long may someone keep the comic after the return date if another person is waiting for it?",
+      "options": [
+        "No extra days",
+        "Up to three extra days",
+        "Up to seven extra days"
+      ],
+      "read_aloud": "The book has to go back today. The child who has it wants to see how it ends. Another child is really looking forward to it. Do you pass the book on today, or do you let the first child finish reading?",
+      "stories": [
+        "Mila is on the last chapter. She is supposed to bring the comic back today. Noa is waiting for the only copy. The library in our story is thinking about giving a bit more reading time. How long would you make Noa wait?",
+        "Mila needs three more days to reach the end. Noa has reserved the comic and wants to read it at the weekend. The library has to make one rule for everyone. Which deadline also helps people who read differently from you?",
+        "The library is considering a short grace period for books that someone has reserved. Some people read slowly. Others make plans around the return date they were given. What promise should the library be able to make?",
+        "A fixed return date makes the waiting list predictable. A grace period makes it easier to finish a book. The library has no reliable data on how fast people read. Would you choose a general grace period or exceptions that need a reason?"
+      ],
+      "adult_angle": "What observations would show whether a grace period improves access for slow readers? Longer waiting times can also be caused by especially popular titles. How would you tell the two apart?",
+      "roles": [
+        {
+          "name": "With the bookmark",
+          "body": "You still have the last chapter to read. By the time the book is free again, you may have forgotten how it started.",
+          "question": "What can you offer the person who is waiting?"
+        },
+        {
+          "name": "With the pickup slip",
+          "body": "You reserved the comic to read on the train. Your trip starts soon.",
+          "question": "What promise do you need from the library?"
+        }
+      ],
+      "prompts": [
+        "Who bears the cost of extra reading time?",
+        "Does your reason still hold if someone wants a second extension?",
+        "What other solution could help both of them?"
+      ],
+      "keywords": [
+        "deadline|time|read",
+        "wait|reserv|cop"
+      ],
+      "law_type": "Library rule",
+      "norm_primary": "PBZ Zürich · Loan periods",
+      "norm_second": "PBZ · General Terms and Conditions",
+      "docket": "PBZ Zürich · Loan periods",
+      "feynman": "PBZ gives four weeks as its standard loan period. A loan can be extended twice, by four weeks each time, as long as no one has reserved the item. Some services have different loan periods. The short grace periods in this case are proposals for the made-up library.",
+      "erwaegung": "PBZ gives four weeks as its standard loan period. A loan can be extended twice, by four weeks each time, as long as no one has reserved the item. Some services have different loan periods. The short grace periods in this case are proposals for the made-up library.",
+      "public_label": "For discussion",
+      "public_title": "Whose time counts?",
+      "public_text": "Put a bookmark and a pickup slip side by side. Who needs which date to be able to plan?",
+      "politics_label": "Public libraries",
+      "politics": {
+        "title": "What does a loan measure?",
+        "body": "The Federal Statistical Office publishes loan figures from its surveys up to 2023. A loan count alone cannot tell you whether someone finished reading a book.",
+        "source": {
+          "label": "FSO · Libraries in Switzerland"
+        }
+      },
+      "parl_title": "Whose time counts?",
+      "parl_pro": "A grace period gives people with little time to read a chance to finish the book.",
+      "parl_con": "A reliable date also lets the next person make plans with the book.",
+      "lit": {
+        "work": "General Terms and Conditions",
+        "question": "What exceptions to the standard loan period does PBZ list?"
+      },
+      "sources": [
+        {
+          "label": "PBZ Zürich · Loan periods and extensions"
+        },
+        {
+          "label": "FSO · Libraries in Switzerland"
+        }
+      ],
+      "workshop": {
+        "question": "Can you keep the comic for all the extra days you asked for?",
+        "context": "The first rule checks the chosen grace period. The second allows more time if a second copy of the comic is ready straight away for the person waiting.",
+        "fields": [
+          {
+            "label": "Extra days requested"
+          },
+          {
+            "label": "Second copy available straight away (0 = no, 1 = yes)"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Only consider the grace period"
+          },
+          {
+            "label": "Take a second copy into account"
+          }
+        ],
+        "step_labels": {
+          "frist": "Grace period allowed (days)",
+          "fehlt": "Days requested beyond the grace period"
+        },
+        "trials": [
+          {
+            "name": "Three extra days, only one copy"
+          },
+          {
+            "name": "Eight days, one copy"
+          },
+          {
+            "name": "Eight days, second copy ready"
+          }
+        ],
+        "reflection": "What does a second copy change about your reason for a fixed deadline?"
+      },
+      "thought": {
+        "shared": "Mila needs three more days. Noa has reserved this very comic.",
+        "a": "There is no second copy on the shelf.",
+        "b": "A second copy is ready for Noa.",
+        "question": "Would your rule give Mila the same amount of time in both cases? Why?"
+      },
+      "research": [
+        {
+          "label": "What can a library count?",
+          "first_step": "Find a figure on loans in the data about libraries.",
+          "task": "Choose a year and write down a loan figure with its unit. What extra information would you need to know the waiting time for a particular comic?"
+        },
+        {
+          "label": "How far is the way back?",
+          "first_step": "Search for “Zürich Oerlikon”. Find the station on the map.",
+          "task": "Search for “Hofwiesenstrasse 379, Zürich”, the address of PBZ Oerlikon. Compare the route from the station with the route from a district further away. What obstacle to returning a book on time does the map not show?"
+        }
+      ],
+      "law_simple": "At PBZ in Zürich, you can extend the loan period for many books as long as no one has reserved them. Our library is making up its own rule.",
+      "argument_fact": "If a second copy of the comic is ready straight away, Noa can start reading while Mila finishes.",
+      "look_closer": "A return slip shows a date. What information would help the next person?",
+      "display_title": [
+        "Who gets the",
+        "last chapter?"
+      ]
+    },
+    {
+      "short": "Pantry shelf",
+      "category": "Choice and responsibility",
+      "title": "Which pack goes to the front?",
+      "caption": "Two sealed packs of rice with best-before dates at different distances away.",
+      "image_alt": "Four people stand by open cardboard boxes. Two of them examine tins of food.",
+      "slider_label": "How many days before the best-before date should the distribution point offer a checked pack first?",
+      "options": [
+        "One day before",
+        "Three days before",
+        "Seven days before"
+      ],
+      "read_aloud": "Here are two closed packs of rice. One should go into the cooking pot soon. The other can stay in the cupboard longer. Do you show the first pack first, or do you first ask when the person wants to cook?",
+      "stories": [
+        "People can take rice for free at the neighbourhood shop. Two unopened packs have been checked. One has an earlier best-before date. When should the shop start offering that pack first: seven days, three days or one day before the date? Each person can still choose either pack.",
+        "A food distribution point wants to stop rice from being left on the shelf. Some people pick up supplies for tomorrow, others for later. Both packs have been checked and are still before their best-before date. When should the team offer the pack with the earlier date first?",
+        "Whoever sees the pack with the earlier date first may well take it. That can reduce waste. Someone who wants to store rice for a long time has a good reason to want the other one. From what point should the team change the order, and how can it keep the choice visible?",
+        "The team proposes a fixed point in time from which short-dated supplies are offered first. Packs that get thrown away can be counted. How would you find out whether people wanted a different pack but did not dare to ask?"
+      ],
+      "adult_angle": "A trial reduces the number of packs thrown away on site. How would you check whether less rice is thrown away overall, or whether some of the waste simply moves into households? How can freedom of choice be assessed without questioning visitors?",
+      "roles": [
+        {
+          "name": "On the distribution team",
+          "body": "You stock the shelf. Last time, the pack with the earlier date was left over.",
+          "question": "How do you make both packs visible?"
+        },
+        {
+          "name": "Picking up food",
+          "body": "You only want to cook next week. You barely know the team.",
+          "question": "How can you tell that you are allowed to take the other pack too?"
+        }
+      ],
+      "prompts": [
+        "What does the date tell you about the person's plan?",
+        "What would make you reach for the pack that keeps longer?",
+        "How could the team check whether its idea makes a difference?"
+      ],
+      "keywords": [
+        "choice|ask|plan",
+        "waste|date|stor"
+      ],
+      "law_type": "Food labelling",
+      "norm_primary": "LIV · Art. 13 and Annex 8",
+      "norm_second": "FDHA Ordinance on Food Information",
+      "docket": "LIV · Art. 13 and Annex 8",
+      "feynman": "The Swiss ordinance on food information (LIV, SR 817.022.16) distinguishes between the best-before date and the use-by date. The FSVO explains the conditions under which food that has been checked for safety and quality may still be passed on after its best-before date. Once the use-by date has passed, food may not be passed on. This lesson only covers unopened, already checked packs before their best-before date.",
+      "erwaegung": "The Swiss ordinance on food information (LIV, SR 817.022.16) distinguishes between the best-before date and the use-by date. The FSVO explains the conditions under which food that has been checked for safety and quality may still be passed on after its best-before date. Once the use-by date has passed, food may not be passed on. This lesson only covers unopened, already checked packs before their best-before date.",
+      "public_label": "For discussion",
+      "public_title": "How can the choice stay open?",
+      "public_text": "Place two packs side by side. Try out a sentence that lets you offer the pack with the earlier date first while leaving the choice open.",
+      "politics_label": "Information on the pack",
+      "politics": {
+        "title": "Two dates with different jobs",
+        "body": "The Federal Food Safety and Veterinary Office explains the information on food packaging. A best-before date is not an instruction to throw a pack away on that day.",
+        "source": {
+          "label": "FSVO · Food labels and date marking"
+        }
+      },
+      "parl_title": "How can the choice stay open?",
+      "parl_pro": "Showing the earlier date first can stop good rice from being left on the shelf.",
+      "parl_con": "Asking about cooking plans first tells you which pack suits the person.",
+      "lit": {
+        "author": "FSVO",
+        "work": "The Food Label",
+        "question": "Where does the FSVO explain the difference between the two dates?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · FDHA Ordinance on Food Information"
+        },
+        {
+          "label": "FSVO · Food labels and date marking"
+        }
+      ],
+      "workshop": {
+        "question": "Should the team offer the pack with the earlier date first?",
+        "context": "Both packs have already been checked. Everyone is free to choose. Try the rule using only the date, then with a known cooking plan. Zero days means the best-before date is today.",
+        "fields": [
+          {
+            "label": "Days until the best-before date"
+          },
+          {
+            "label": "Person wants to cook the rice soon (0 = no, 1 = yes)"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Offer by date"
+          },
+          {
+            "label": "Consider date and cooking plan"
+          }
+        ],
+        "step_labels": {
+          "grenze": "Chosen number of days before the date",
+          "abstand": "Days outside the chosen time window"
+        },
+        "trials": [
+          {
+            "name": "Date is today, cooking later"
+          },
+          {
+            "name": "Date is today, cooking soon"
+          },
+          {
+            "name": "Four days until the date, planning to cook soon"
+          }
+        ],
+        "reflection": "What should the team do if someone does not want to share their cooking plan?"
+      },
+      "thought": {
+        "shared": "The checked packs are the same. The earlier best-before date is in three days.",
+        "a": "The person wants to cook rice tomorrow.",
+        "b": "The person wants supplies for next month.",
+        "question": "Should the team offer the packs the same way in both cases?"
+      },
+      "research": [
+        {
+          "label": "What two kinds of date are there?",
+          "first_step": "Look through Annex 8 with someone. Which two kinds of dates tell us how long a food can be kept?",
+          "task": "Read Art. 13 and Annex 8. For what kind of food is a use-by date required? Why does your app only check supplies that have already been approved?"
+        },
+        {
+          "label": "What do politicians want to do about food waste?",
+          "first_step": "With someone's help, search for “Lebensmittelverschwendung” and pick one result.",
+          "task": "Search for “Lebensmittelverschwendung”. Open one parliamentary item and tell the proposal apart from how far deliberations have got. What effect of the measure would need to be measured?"
+        }
+      ],
+      "law_simple": "“Best before” describes quality when food is stored correctly. “Use by” applies to food that spoils especially easily. The adult helpers check safety before food is handed out.",
+      "argument_fact": "The same pack may suit a meal tomorrow better than supplies for next month.",
+      "look_closer": "A pack says “best before”. How would you tell this apart from “use by”?",
+      "display_title": [
+        "Which pack goes",
+        "to the front?"
+      ]
+    },
+    {
+      "short": "Bike spaces on the train",
+      "category": "Planning and freedom",
+      "title": "Who can bring their bike?",
+      "caption": "Six bike hooks on a train, a bike on the platform and a seat reservation.",
+      "image_alt": "A child with a bicycle stands by an open train door. Bicycles already hang inside the carriage.",
+      "slider_label": "In the game, how many of the six bike spaces should the railway allocate in advance?",
+      "options": [
+        "Two in advance, four on the platform",
+        "Three in advance, three on the platform",
+        "Four in advance, two on the platform"
+      ],
+      "read_aloud": "On the train, you can hang up six bikes. Some people want to book their hook from home. Others just turn up at the station with their bike. Who would you keep more hooks for?",
+      "stories": [
+        "The little railway in the game has six bike hooks. If you book from home, you know whether your bike can come along. If you only ask at the station, you need a free hook. How many of the six would you let people book ahead?",
+        "One person has to catch a connection with their bike. Another only decides on the day whether to ride, depending on the weather. Six bikes fit on the train. How many spaces would you release in advance?",
+        "The railway is trying out a way to split the spaces. Some of the six hooks can be booked in advance, and the rest are available on the platform. A full booking list does not prove that nobody else will turn up on the platform. Which split would you test?",
+        "How would you split the six hooks if the railway only counted successful bookings? People who travel differently because there are no advance spaces, or who are turned away on the platform, may be missing from the figures."
+      ],
+      "adult_angle": "What data would you collect on different days of the week before introducing a fixed quota? Explain how you would tell refused requests apart from unused reservations without tracking individual people across several journeys.",
+      "roles": [
+        {
+          "name": "Catching a connection",
+          "body": "After the train ride, you have to keep going by bike. Before you leave, you want to know whether you can take it with you.",
+          "question": "What would you do without a confirmed space?"
+        },
+        {
+          "name": "Last-minute decision",
+          "body": "Only today do you know whether your trip is possible. At the station, you can see free hooks.",
+          "question": "When should the railway offer you a space?"
+        }
+      ],
+      "prompts": [
+        "Who benefits from a guarantee before the journey?",
+        "Who is overlooked by the number of reservations sold?",
+        "When would you change the split?"
+      ],
+      "keywords": [
+        "book|reserv|connect",
+        "spontan|platform|free"
+      ],
+      "law_type": "Conditions of a transport company",
+      "norm_primary": "SBB · Bike space reservation",
+      "norm_second": "SBB · Taking bikes on the train",
+      "docket": "SBB · Bike space reservation",
+      "feynman": "SBB distinguishes between connections where a bike space reservation is compulsory and trains without the bike reservation symbol, for which no such reservation can be bought. For a specific journey, what counts is the information shown for the chosen connection. The proposed mix of bookable and free spaces belongs to the made-up railway.",
+      "erwaegung": "SBB distinguishes between connections where a bike space reservation is compulsory and trains without the bike reservation symbol, for which no such reservation can be bought. For a specific journey, what counts is the information shown for the chosen connection. The proposed mix of bookable and free spaces belongs to the made-up railway.",
+      "public_label": "Up for discussion",
+      "public_title": "Which demand stays invisible?",
+      "public_text": "Lay out six coins as hooks. Cover the hooks allocated in advance. What can you promise the next people on the platform?",
+      "politics_label": "Open timetable data",
+      "politics": {
+        "title": "What does a timetable line tell you?",
+        "body": "The System Tasks Customer Information business office provides public transport data. A published departure time on its own says nothing about how many bike spaces are still free on that journey.",
+        "source": {
+          "label": "OpenTransportData · Public transport data"
+        }
+      },
+      "parl_title": "Which demand stays invisible?",
+      "parl_pro": "An early guarantee helps when planning a journey with a connection.",
+      "parl_con": "Free hooks on the platform make a journey possible even without an early booking.",
+      "lit": {
+        "work": "Taking bikes on the train",
+        "question": "Where in the SBB timetable does it say whether a bike needs a reservation?"
+      },
+      "sources": [
+        {
+          "label": "SBB · Bike transport and space reservation"
+        },
+        {
+          "label": "OpenTransportData · Public transport data"
+        }
+      ],
+      "workshop": {
+        "question": "Can you reserve a space for every bike in this request?",
+        "context": "There are six hooks. Compare your split with a railway that allocates all remaining free hooks in advance. Hooks that are already booked are taken in both cases.",
+        "fields": [
+          {
+            "label": "Bike spaces already booked"
+          },
+          {
+            "label": "Bike spaces newly requested"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Keep some on the platform"
+          },
+          {
+            "label": "Offer all free hooks in advance"
+          }
+        ],
+        "step_labels": {
+          "quote": "Maximum spaces bookable in advance under your split",
+          "buchbar": "Spaces still bookable under the chosen rule"
+        },
+        "trials": [
+          {
+            "name": "Three bikes, no spaces booked yet"
+          },
+          {
+            "name": "Five bikes, train still empty"
+          },
+          {
+            "name": "Two more bikes, two spaces already booked"
+          }
+        ],
+        "reflection": "What do you promise five people with bikes if only one of them can book today?"
+      },
+      "thought": {
+        "shared": "A train has six hooks. Four people each want to book one bike space in advance.",
+        "a": "The next train leaves in ten minutes.",
+        "b": "The next train only leaves in two hours.",
+        "question": "Whose risk changes with the gap until the next train? Would you change your split?"
+      },
+      "research": [
+        {
+          "label": "Which timetable data are public?",
+          "first_step": "With someone, search for «Fahrplan». Find a dataset about scheduled journeys.",
+          "task": "Open the description of a timetable dataset. What information does it contain about stops or times? Can you also find bike spaces that are still bookable?"
+        },
+        {
+          "label": "Which route does the train take?",
+          "first_step": "Search for «Thalwil» and find the station on Lake Zurich.",
+          "task": "Follow the railway line from Thalwil towards Zurich. Choose a stop where a bike ride could begin. What information about the train would you have to get elsewhere?"
+        }
+      ],
+      "law_simple": "With SBB, the timetable shows which trains need a bike space reservation. The six hooks and how they are split belong to our game.",
+      "argument_fact": "If you allocate four of the six hooks in advance, you can still plan for two free hooks on the platform.",
+      "look_closer": "In the timetable, a train has a bike symbol next to it. What information would you check before relying on a space?",
+      "display_title": [
+        "Who can bring",
+        "their bike?"
+      ]
+    },
+    {
+      "short": "Class trip",
+      "category": "Education for all",
+      "title": "Book today or wait for the money?",
+      "caption": "A confirmed date at the local museum and a letter about a grant that is still pending.",
+      "image_alt": "A group looks at photographs of mountain landscapes, animals and a waterfall.",
+      "slider_label": "How long should the class wait for a grant before firmly booking the paid-for trip nearby?",
+      "options": [
+        "Book the nearby trip now",
+        "Wait up to one week",
+        "Wait up to two weeks",
+        "Wait up to three weeks"
+      ],
+      "read_aloud": "The class can go to the museum in the village. Everyone can come along. Farther away, there is a real old loom to look at. But there isn't enough money for the bus yet. Would you book the trip in the village, or wait to hear about the money?",
+      "stories": [
+        "The whole class is going to find out about looms. The visit to the local museum is already paid for. At the other museum, the class could watch a weaver at work. But the trip there is still 300 francs short. How long should the class wait to hear about the money?",
+        "At the local museum, the class can examine fabrics. At the museum farther away, it can watch a weaver at the loom. The nearby trip is funded. The municipality is considering a grant of 300 francs for the longer journey. When would you stop waiting?",
+        "Both museum visits are part of compulsory lessons, and everyone goes. The local museum can be booked. The visit to the working loom costs 300 francs more in travel. The decision on the grant is still open. How long is the extra learning opportunity worth waiting for?",
+        "The teacher can start preparing the nearby visit with the class right away. Booking later leaves less time for this preparation. The visit to the weaver is still 300 francs short in public funding. When would you decide, and what would you need to secure for both options?"
+      ],
+      "adult_angle": "The two visits meet the learning objective in different ways. What evidence of additional learning benefit would justify waiting? Also consider who carries the extra workload if the school only commits to a plan shortly before the date.",
+      "roles": [
+        {
+          "name": "With the local museum",
+          "body": "The guided tour is paid for. Booking early leaves more time to prepare the class's own questions about the fabrics.",
+          "question": "What would the class learn especially well on this visit?"
+        },
+        {
+          "name": "With the weaver",
+          "body": "The class could see how single threads turn into fabric. The money for the journey is still missing.",
+          "question": "How long can you hold the date for the class?"
+        }
+      ],
+      "prompts": [
+        "What does the class gain by booking early?",
+        "What can it only observe at a working loom?",
+        "How would you decide if the grant were only something people hoped for, promised verbally at best?"
+      ],
+      "keywords": [
+        "learn|weav|fabric",
+        "time|grant|secur"
+      ],
+      "law_type": "Federal Supreme Court decision",
+      "norm_primary": "BGE 144 I 1, consid. 3.1.3",
+      "norm_second": "Art. 19 Cst.",
+      "docket": "BGE 144 I 1, consid. 3.1.3",
+      "feynman": "According to BGE 144 I 1, consid. 3.1.3, the necessary costs of compulsory excursions and camps are covered by free basic education. For compulsory camps, parents may be charged no more than the food costs they save at home. In this case, only the travel costs are missing. Both proposed trips are open to the whole class with no contribution from families.",
+      "erwaegung": "According to BGE 144 I 1, consid. 3.1.3, the necessary costs of compulsory excursions and camps are covered by free basic education. For compulsory camps, parents may be charged no more than the food costs they save at home. In this case, only the travel costs are missing. Both proposed trips are open to the whole class with no contribution from families.",
+      "public_label": "For discussion",
+      "public_title": "What is a confirmed date worth?",
+      "public_text": "Place one card on the table for each week of waiting. What preparation is possible for both visits during that week?",
+      "politics_label": "Constitution",
+      "politics": {
+        "title": "What are all children entitled to?",
+        "body": "Art. 19 of the Federal Constitution guarantees an adequate and free basic education. The article does not decide which of the two museums the class visits.",
+        "source": {
+          "label": "Fedlex · Art. 19 Cst., Right to basic education"
+        }
+      },
+      "parl_title": "What is a confirmed date worth?",
+      "parl_pro": "With the confirmed visit, the class can start planning straight away.",
+      "parl_con": "A little waiting could make possible a special look at a working loom.",
+      "lit": {
+        "author": "Federal Supreme Court",
+        "work": "BGE 144 I 1",
+        "question": "Which costs does the court distinguish in consid. 3.1.3?"
+      },
+      "sources": [
+        {
+          "label": "Federal Supreme Court · 2C_206/2016, consid. 3.1.3"
+        },
+        {
+          "label": "Fedlex · Art. 19 Cst., Right to basic education"
+        }
+      ],
+      "workshop": {
+        "question": "Should the class book the nearby visit now?",
+        "context": "The nearby visit can be booked under both rules. The farther one starts out 300 francs short. Count only money that has been firmly committed. Compare waiting until the deadline with booking the nearby visit straight away as long as money is missing.",
+        "fields": [
+          {
+            "label": "Weeks since the request"
+          },
+          {
+            "label": "Firmly committed grant (francs)"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Wait until the chosen deadline"
+          },
+          {
+            "label": "Book the nearby visit if money is missing"
+          }
+        ],
+        "step_labels": {
+          "fehlt": "Francs still missing for the farther trip",
+          "restzeit": "Weeks remaining until the chosen deadline"
+        },
+        "trials": [
+          {
+            "name": "Just requested, no money committed yet"
+          },
+          {
+            "name": "One week, only 100 francs promised"
+          },
+          {
+            "name": "Four weeks, all 300 francs committed"
+          }
+        ],
+        "reflection": "If the grant arrives the day after booking, does that make the decision taken the day before wrong?"
+      },
+      "thought": {
+        "shared": "The nearby visit is paid for. The farther one needs an extra 300 francs. The local museum is holding the date for three more weeks.",
+        "a": "Someone hopes the municipality will provide 300 francs.",
+        "b": "The municipality has committed the 300 francs in writing.",
+        "question": "Which reason for waiting no longer applies in the second situation?"
+      },
+      "research": [
+        {
+          "label": "What did the court decide?",
+          "first_step": "Search for «2C_206/2016» with someone. Find the date of the judgment.",
+          "task": "Find consideration 3.1.3 («E. 3.1.3») in judgment «2C_206/2016». Which costs remain with the school when participation is compulsory?"
+        },
+        {
+          "label": "What does the Constitution guarantee?",
+          "first_step": "Read Art. 19 with someone. Find the two words that describe the education.",
+          "task": "Read Art. 19 Cst. Which question in the case does the article answer? Which question does the school still have to decide for itself?"
+        }
+      ],
+      "law_simple": "A compulsory trip at a state primary school must be possible for everyone. The school may not make families pay the travel costs for it.",
+      "argument_fact": "A hope doesn't pay for the journey yet. If only 100 of the 300 francs have been committed, 200 francs are still missing.",
+      "look_closer": "A trip plan says «requested». What information would you look for before telling everyone the date is confirmed?",
+      "display_title": [
+        "Book today or wait",
+        "for the money?"
+      ]
+    },
+    {
+      "short": "Street sign",
+      "category": "Public memory",
+      "title": "Which story goes on the sign?",
+      "caption": "A blank street sign, an old map of a meadow and a midwife's bag.",
+      "image_alt": "Someone points to a blue plaque on a wall. Children and adults look up at it.",
+      "slider_label": "What should the new lane's name recall first?",
+      "options": [
+        "The former meadow",
+        "The village's former midwife"
+      ],
+      "read_aloud": "A new lane needs a sign. There used to be a meadow here. A long time ago, a midwife helped here when babies were born. Only one name fits on the sign. What should it help us remember?",
+      "stories": [
+        "In a made-up village, there is a new lane. An old map shows what the meadow there was called. A letter tells of the midwife who helped families in the village. Both names suit the place. Which one would you write on the sign?",
+        "Hardly anyone uses the meadow's old name any more. And no sign yet recalls the village midwife, who died long ago. There is evidence for both. The new lane can only get one official name. What should people still be able to see in the future?",
+        "A map documents the old field name, while a letter and the municipal archive document the midwife's work. Neither name is in use yet. What kind of local history should the municipal council make visible in everyday life?",
+        "The new lane needs an unambiguous address. Both proposals are distinct from existing names and historically documented. One preserves a word from the former landscape, the other recalls work that has so far received little recognition. If the sources are equally strong, what should tip the balance?"
+      ],
+      "adult_angle": "Whose stories end up in maps and official records, and whose work tends to survive only in private letters? How do you insist on verifiable evidence without mistaking gaps in the archive for a lack of significance?",
+      "roles": [
+        {
+          "name": "In the local archive",
+          "body": "Your map shows the meadow's old name. If nobody says it any more, its story could be lost.",
+          "question": "How can you show what it means to people today?"
+        },
+        {
+          "name": "Holding the letter",
+          "body": "An old letter tells of the village midwife. Many people do not know about her work.",
+          "question": "What does the letter prove, and what do you need a second source for?"
+        }
+      ],
+      "prompts": [
+        "What should visitors learn from the name?",
+        "How would you recognise a well-documented proposal?",
+        "Where could the other story still find a place?"
+      ],
+      "keywords": [
+        "meadow|landscape|field",
+        "midwi|work|person"
+      ],
+      "law_type": "Example from a city",
+      "norm_primary": "City of Zurich · Street Naming Commission",
+      "norm_second": "swisstopo · Official Directory of Streets",
+      "docket": "City of Zurich · Street Naming Commission",
+      "feynman": "In Zurich, proposals need a justification and a connection to the neighbourhood. Among other things, the commission checks whether a name could be confused with another or duplicates an existing one. For names of people, Zurich requires that the person died at least five years earlier. The city executive makes the decision. The two proposals in the made-up village are not Zurich decisions.",
+      "erwaegung": "In Zurich, proposals need a justification and a connection to the neighbourhood. Among other things, the commission checks whether a name could be confused with another or duplicates an existing one. For names of people, Zurich requires that the person died at least five years earlier. The city executive makes the decision. The two proposals in the made-up village are not Zurich decisions.",
+      "public_label": "For discussion",
+      "public_title": "What does a name tell us?",
+      "public_text": "Picture both signs. Explain to a visitor in one sentence why one of them belongs in exactly this place.",
+      "politics_label": "Official addresses",
+      "politics": {
+        "title": "Where can you find existing names?",
+        "body": "swisstopo publishes the Official Directory of Streets. Anyone proposing a new name can search it for existing streets. Whether a municipality would rather recall a meadow or a person is not something the directory can tell you.",
+        "source": {
+          "label": "swisstopo · Official Directory of Streets"
+        }
+      },
+      "parl_title": "What does a name tell us?",
+      "parl_pro": "The field name links a present-day address to the landscape of the past.",
+      "parl_con": "The midwife's name recalls work that street names easily overlook.",
+      "lit": {
+        "author": "City of Zurich",
+        "work": "Principles of Street Naming",
+        "question": "What distinction does the city draw between a proposal and the decision?"
+      },
+      "sources": [
+        {
+          "label": "City of Zurich · Street naming rules"
+        },
+        {
+          "label": "swisstopo · Official Directory of Streets"
+        }
+      ],
+      "workshop": {
+        "question": "Does this documented name make the shortlist?",
+        "context": "Both kinds of name have a documented link to the place. The first rule only accepts your preferred kind. The second accepts both. Both rules set a name aside if it could be confused with another.",
+        "fields": [
+          {
+            "label": "Name proposal (0 = meadow, 1 = midwife)"
+          },
+          {
+            "label": "Existing names that could easily be confused"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Only consider the preferred kind"
+          },
+          {
+            "label": "Consider both kinds"
+          }
+        ],
+        "step_labels": {
+          "abweichung": "Different kind from your first choice (0 = no, 1 = yes)",
+          "offen": "Points to clarify before adding it to the list"
+        },
+        "trials": [
+          {
+            "name": "Meadow, no similar name"
+          },
+          {
+            "name": "Midwife, no similar name"
+          },
+          {
+            "name": "Meadow, one name it could be confused with"
+          }
+        ],
+        "reflection": "When would it be too strict to allow only one kind of name even at the shortlist stage?"
+      },
+      "thought": {
+        "shared": "The map and the letter tell the same stories. Both names suit the village.",
+        "a": "Neither name sounds like any other address.",
+        "b": "The proposed meadow name sounds almost like the name of an existing lane.",
+        "question": "What else would you check before the decision?"
+      },
+      "research": [
+        {
+          "label": "What does an unambiguous address sound like?",
+          "first_step": "Search for \"Bahnhofstrasse, Zürich\". Which place does the street name belong to?",
+          "task": "Search for \"Bahnhofstrasse\" in two different towns. What other details help you find one specific address without any doubt?"
+        },
+        {
+          "label": "Where does a Basel street name come from?",
+          "first_step": "Open one street in the Basel dataset and read its name aloud.",
+          "task": "Choose two entries. What information do you find about where the names come from? Which story would need further sources?"
+        }
+      ],
+      "law_simple": "In the City of Zurich, people can propose a name and give their reasons. The commission advises the city executive. The city executive decides. Names should not be easy to confuse with other street names.",
+      "argument_fact": "A name can suit the local history well and still be confused with another address over the phone.",
+      "look_closer": "Imagine you had to tell apart two similar-sounding street names over the phone. What follow-up question would help?",
+      "display_title": [
+        "Which story",
+        "goes on the sign?"
+      ]
+    },
+    {
+      "short": "Open table",
+      "category": "Belonging",
+      "title": "Where do the two empty chairs go?",
+      "caption": "Two laid tables, two empty chairs and a soup tureen.",
+      "image_alt": "Two children look towards a long table set outdoors. A man is seated at the other end.",
+      "slider_label": "How should the team first offer the two empty chairs?",
+      "options": [
+        "Side by side at one table",
+        "One at each table"
+      ],
+      "read_aloud": "Two children arrive together for a soup lunch. They feel comfortable sitting side by side. At each table, someone would also like to get to know a new child. Do you put both chairs at one table, or one at each?",
+      "stories": [
+        "At a meal in the municipal hall, two chairs are kept free. Two new guests arrive together. Side by side, they already know someone at the table. At two different tables, they could meet different neighbours. How would you offer them the chairs first?",
+        "A neighbourhood is sharing a soup meal. At two tables sit people who like meeting new neighbours. Two new guests arrive as a couple and would like to stay together at first. How should the team offer the empty chairs without making the choice for the guests?",
+        "The municipality is hosting an open meal. Arriving together can make it easier to join in. A seat at each table can open up new conversations. This is about the first offer. Anyone who wants a different seat may ask for one. What would you make the general rule?",
+        "The team wants to encourage neighbours to meet. At the same time, a familiar person should be able to make a first visit easier. Nobody should have to give a personal reason for wanting a particular seat. Which seating arrangement would you offer first, and how would you notice that it isn't working?"
+      ],
+      "adult_angle": "A full room can be a sign of successful encounters or of a lack of alternatives. How would you find out whether guests really have a say in where they sit, including those who never come after being invited?",
+      "roles": [
+        {
+          "name": "First time here",
+          "body": "You are coming with someone you know. You would like to sit next to that person at first.",
+          "question": "Which offer would make it easier for you to join in?"
+        },
+        {
+          "name": "Already at the table",
+          "body": "You come often. Today you would like to get to know someone who has never eaten here before.",
+          "question": "How can you invite them and still leave them the choice?"
+        }
+      ],
+      "prompts": [
+        "For whom are two separate seats hard to use?",
+        "How can a new conversation still start at a full table?",
+        "What would you ask before moving the chairs?"
+      ],
+      "keywords": [
+        "together|familiar|next|beside",
+        "new|conversation|meet|know"
+      ],
+      "law_type": "Constitutional principle",
+      "norm_primary": "Art. 8 para. 1 Cst.",
+      "norm_second": "Art. 35 para. 2 of the Federal Constitution",
+      "docket": "Art. 8 para. 1 Cst.",
+      "feynman": "Art. 8 para. 1 of the Federal Constitution establishes equality before the law. Under Art. 35 para. 2 Cst., anyone who performs a state task is bound by fundamental rights. In this case, the municipality organises the meal itself. These provisions do not prescribe any particular arrangement of chairs. A public service can, however, be checked for whom the actual choice of seats reaches.",
+      "erwaegung": "Art. 8 para. 1 of the Federal Constitution establishes equality before the law. Under Art. 35 para. 2 Cst., anyone who performs a state task is bound by fundamental rights. In this case, the municipality organises the meal itself. These provisions do not prescribe any particular arrangement of chairs. A public service can, however, be checked for whom the actual choice of seats reaches.",
+      "public_label": "For discussion",
+      "public_title": "What does welcome mean?",
+      "public_text": "Put two cups at two different tables, one each. Try out a sentence to greet the new guests and ask where they would like to sit.",
+      "politics_label": "Shared meals in Switzerland",
+      "politics": {
+        "title": "Who shapes the table group?",
+        "body": "Tavolata describes table communities that organise themselves. Members help with gatherings as far as they are able. This real example does not set a seating plan for the fictional municipality.",
+        "source": {
+          "label": "Tavolata · The idea of the table community"
+        }
+      },
+      "parl_title": "What does welcome mean?",
+      "parl_pro": "Two seats together can make it easier to come along for the first time.",
+      "parl_con": "One seat at each table can make conversations with different people possible.",
+      "lit": {
+        "work": "The idea of the table community",
+        "question": "Who organises a gathering at Tavolata, and who can contribute to it?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 8 Cst., Equality before the law"
+        },
+        {
+          "label": "Tavolata · The idea of the table community"
+        },
+        {
+          "label": "Fedlex · Art. 35 Cst., Implementation of fundamental rights"
+        }
+      ],
+      "workshop": {
+        "question": "Can two guests sit in the way that was offered?",
+        "context": "Enter the number of empty chairs at each table. Two empty chairs at the same table are next to each other. The first rule checks your seating offer. The second only counts the total number of empty chairs. The guests decide for themselves.",
+        "fields": [
+          {
+            "label": "Empty chairs at the left table"
+          },
+          {
+            "label": "Empty chairs at the right table"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Take the seating arrangement into account"
+          },
+          {
+            "label": "Count only the empty chairs"
+          }
+        ],
+        "step_labels": {
+          "gesamt": "Empty chairs at both tables combined",
+          "passend": "Seats usable for the offered arrangement (at most two)"
+        },
+        "trials": [
+          {
+            "name": "One seat at each table"
+          },
+          {
+            "name": "Two seats on the left, none on the right"
+          },
+          {
+            "name": "Only one seat in the room"
+          }
+        ],
+        "reflection": "When does the second rule show two empty chairs even though the promised seating offer is not possible?"
+      },
+      "thought": {
+        "shared": "Two new guests arrive together. Two chairs are free. All other seats remain taken.",
+        "a": "The chairs are next to each other at the same table.",
+        "b": "There is only one empty chair at each table.",
+        "question": "What would you like to ask the guests before you show them the seats?"
+      },
+      "research": [
+        {
+          "label": "What does equality before the law mean?",
+          "first_step": "Read the first sentence of Art. 8 with someone. Who does it apply to?",
+          "task": "Read Art. 8 para. 1 and Art. 35 para. 2. Who is bound by fundamental rights when performing state tasks? Which question about welcoming the guests remains open?"
+        },
+        {
+          "label": "What does household size tell us?",
+          "first_step": "Find the chart on household types. In which type does only one person live in the home?",
+          "task": "Distinguish the share of one-person households from the share of the population living alone. Why does neither figure reveal whether someone wants to sit next to a familiar person at a meal?"
+        }
+      ],
+      "law_simple": "A municipality must treat people equally before the law. In the game, the guests have a say in where they sit. The Constitution does not prescribe a seating plan for a shared meal.",
+      "argument_fact": "Two empty chairs do not yet mean that two guests can sit next to each other.",
+      "look_closer": "Set up two chairs a little apart. How could you invite someone without deciding the seat for them?",
+      "display_title": [
+        "Where do the two",
+        "empty chairs go?"
+      ]
     }
   ],
   "collections": {

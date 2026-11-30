@@ -6,16 +6,11 @@ from urllib.parse import parse_qs, urlsplit
 
 from playwright.sync_api import expect, sync_playwright
 from smoke import server
-from pupil_navigation import start_lesson, open_stage
+from pupil_navigation import classroom_page, enter_door, start_lesson, open_stage
 
 ROOT = Path(__file__).resolve().parents[1]
 FAKE_AUDIO = """() => {
   window.calls = {microphones: 0, stopped: 0, connections: 0, closed: 0};
-  const realTimer = window.setTimeout.bind(window);
-  window.setTimeout = (callback, ms, ...args) => {
-    if (ms === 300000) window.expireDebate = callback;
-    return realTimer(callback, ms, ...args);
-  };
   navigator.mediaDevices.getUserMedia = async () => {
     calls.microphones++;
     const track = { stop() { calls.stopped++; } };
@@ -36,7 +31,7 @@ FAKE_AUDIO = """() => {
 def run(browser, base):
     with browser.new_context(locale='en', reduced_motion='reduce') as context:
         context.add_init_script('(' + FAKE_AUDIO + ')()')
-        page = context.new_page()
+        page = classroom_page(context, advance_clock=True)
         errors = []
         page.on('pageerror', lambda e: errors.append(str(e)))
         tokens, audio = [], []
@@ -55,7 +50,9 @@ def run(browser, base):
             for age in (8,15,16,17,18):
                 page.goto(f'{base}/?lang={lang}&dossier=2&age={age}')
                 if lang == 'de' and age == 8:
-                    start_lesson(page,8)
+                    start_lesson(page,8,door=3)
+                else:
+                    enter_door(page, 3)
                 expect(page.locator('#mode')).to_have_text(local)
                 open_stage(page, 'coach')
                 assert page.locator('#voice-open').is_visible() == (age >= 16)
@@ -95,7 +92,7 @@ def run(browser, base):
             elif ending=='close':
                 page.keyboard.press('Escape')
             elif ending=='timeout':
-                page.evaluate('expireDebate()')
+                page.clock.fast_forward(300_001)
                 assert 'microphone' in page.locator('#voice-state').inner_text().lower()
                 page.keyboard.press('Escape')
             elif ending=='disconnect':
@@ -113,6 +110,7 @@ def run(browser, base):
                 expect(page.locator('#voice-open')).to_be_hidden()
             assert page.evaluate("calls.stopped === calls.microphones && calls.closed === calls.connections")
         page.goto(f'{base}/?lang=en&age=17&dossier=2')
+        enter_door(page, 3)
         expect(page.locator('#mode')).to_have_text('Local C11 server')
         open_stage(page, 'coach')
         page.evaluate("""() => {

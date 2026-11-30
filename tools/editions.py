@@ -5,6 +5,7 @@ import json
 import re
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
+from audiences import attach_audiences
 from localize_ui import MARKED, EXPRESSION, SLOT, translate_markup
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -67,15 +68,20 @@ def editions(master):
     books = {}
     for lang in NAMES:
         if lang == 'de':
-            books[lang] = master
+            books[lang] = deepcopy(master)
+            attach_audiences(books[lang], lang)
             continue
         book = merge(master, json.loads((LOCALES/f'{lang}.json').read_text()))
         for age in book['ages']:
             age['olc_url'] = primary(age['olc_url'], lang)
         for case in book['dossiers']:
-            # Research exercises retain the original document and its search terms.
             for source in [*case['sources'], case['politics']['source']]:
                 source['url'] = primary(source['url'], lang)
+            for exercise in case['research']:
+                url = exercise.get('url', '')
+                if urlsplit(url).hostname == 'www.fedlex.admin.ch':
+                    exercise['url'] = primary(url, lang)
+        attach_audiences(book, lang)
         books[lang] = book
     return books
 
@@ -134,10 +140,11 @@ def translated_interface(template, program):
             body = body.replace('citizenlab.ch/arbeitsblaetter.pdf',f'citizenlab.ch/arbeitsblaetter-{lang}.pdf')
         templates.append(f'<template id="edition-{lang}" data-title="{title}" data-brand="{html.escape(brand, quote=True)}">{body}</template>')
     body = template.split('<body>',1)[1].split(delimiter,1)[0]
+    book_adults = {'de':'Erwachsene', 'fr':'Adultes', 'it':'Adulti', 'rm':'Creschids', 'en':'Adults'}
     links = []
     for lang, name in NAMES.items():
         base = 'arbeitsblaetter' if lang == 'de' else f'arbeitsblaetter-{lang}'
-        tiers = [('8–9', '-8-9'), ('10–12', ''), ('13–15', '-13-15'), ('16–18', '-16-18')]
+        tiers = [('4–7', '-4-7'), ('8–9', '-8-9'), ('10–12', ''), ('13–15', '-13-15'), ('16–18', '-16-18'), (book_adults[lang], '-adult')]
         downloads = ' · '.join(f'<a href="https://citizenlab.ch/{base}{suffix}.pdf">{label}</a>' for label, suffix in tiers)
         links.append(f'<li lang="{lang}">{BRANDS[lang]} · {name} · {WORKSHEETS[lang]} (PDF): {downloads}</li>')
     fallback = '<noscript><main class="wrap"><h1>Citizenlab</h1><ul>' + ''.join(links) + '</ul></main></noscript>'

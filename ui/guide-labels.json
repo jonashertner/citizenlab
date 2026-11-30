@@ -16,7 +16,9 @@
     "16–18 Jahre: Legt das Prinzip hinter eurer Regel offen. Prüft den stärksten Einwand. Welche Tatsache würde euer Urteil ändern?",
     "Das freiwillige Streitgespräch mit KI",
     "In der Altersstufe 16–18 kann eine Person den eigenen Vorschlag laut vertreten. Die KI kennt den Fall und stellt jeweils eine Frage. Danach hält die Person fest, welcher Einwand sie zum Nachdenken gebracht hat.",
-    "Zum Start braucht es einen Schlüssel für ein autorisiertes OpenAI-API-Projekt und die Freigabe des Mikrofons. Wer spricht, bestätigt das Mindestalter von 16 Jahren und die Erlaubnis, das Projekt zu nutzen. Unter 18 braucht es das Einverständnis einer erziehungsberechtigten Person. OpenAI verarbeitet den Ton und stellt die Kosten dem Projekt in Rechnung. Das Gespräch lässt sich jederzeit beenden und endet nach fünf Minuten automatisch."
+    "Zum Start braucht es einen Schlüssel für ein autorisiertes OpenAI-API-Projekt und die Freigabe des Mikrofons. Wer spricht, bestätigt das Mindestalter von 16 Jahren und die Erlaubnis, das Projekt zu nutzen. Unter 18 braucht es das Einverständnis einer erziehungsberechtigten Person. OpenAI verarbeitet den Ton und stellt die Kosten dem Projekt in Rechnung. Das Gespräch lässt sich jederzeit beenden und endet nach fünf Minuten automatisch.",
+    "4–7 Jahre: Lies beide Ideen vor. Lass das Kind zuerst zeigen oder erzählen. Frage dann, wer sich über die andere Idee freuen könnte.",
+    "Erwachsene: Nennt eine Annahme, die für euren Entscheid wichtig ist. Welche Beobachtung würde euch zu einer Änderung bewegen?"
   ],
   "fr": [
     "Sources pour la classe",
@@ -35,7 +37,9 @@
     "16–18 ans : Formulez le principe qui guide votre règle. Examinez l’objection la plus forte. Quel fait pourrait changer votre avis ?",
     "Un débat facultatif à voix haute avec une IA",
     "Avec le profil 16–18 ans, une personne peut défendre sa proposition à voix haute. L’IA connaît le cas et pose une question à la fois. Demandez ensuite à la personne de noter l’objection qui l’a fait réfléchir.",
-    "Il faut une connexion internet, une clé pour un projet API OpenAI autorisé et donner accès au micro. La personne qui parle confirme avoir au moins 16 ans et avoir le droit d’utiliser le projet. Avant 18 ans, l’accord d’un parent ou du représentant légal est nécessaire. OpenAI traite le son et facture l’utilisation au projet. On peut arrêter à tout moment. Le débat se termine automatiquement au bout de cinq minutes."
+    "Il faut une connexion internet, une clé pour un projet API OpenAI autorisé et donner accès au micro. La personne qui parle confirme avoir au moins 16 ans et avoir le droit d’utiliser le projet. Avant 18 ans, l’accord d’un parent ou du représentant légal est nécessaire. OpenAI traite le son et facture l’utilisation au projet. On peut arrêter à tout moment. Le débat se termine automatiquement au bout de cinq minutes.",
+    "4–7 ans : lisez les deux idées à voix haute. Laissez l’enfant montrer ou raconter son choix. Demandez à qui l’autre idée pourrait faire plaisir.",
+    "Adultes : quelle hypothèse compte pour votre décision ? Quelle observation vous amènerait à la revoir ?"
   ],
   "it": [
     "Fonti per la classe",
@@ -54,7 +58,9 @@
     "16–18 anni: Spiegate quale principio guida la vostra regola. Esaminate l’obiezione più forte. Quale fatto potrebbe farvi cambiare idea?",
     "Un dialogo facoltativo a voce con un’IA",
     "Con il profilo 16–18 anni, una persona può difendere a voce la propria proposta. L’IA conosce il caso e pone una domanda alla volta. Chiedete poi alla persona di annotare l’obiezione che l’ha fatta riflettere.",
-    "Per iniziare occorrono una connessione internet, una chiave per un progetto API OpenAI autorizzato e l’accesso al microfono. Chi parla conferma di avere almeno 16 anni e l’autorizzazione a usare il progetto. Sotto i 18 anni serve il consenso di un genitore o del rappresentante legale. OpenAI elabora l’audio e addebita il costo al progetto. Si può terminare in qualunque momento. Il dialogo si chiude automaticamente dopo cinque minuti."
+    "Per iniziare occorrono una connessione internet, una chiave per un progetto API OpenAI autorizzato e l’accesso al microfono. Chi parla conferma di avere almeno 16 anni e l’autorizzazione a usare il progetto. Sotto i 18 anni serve il consenso di un genitore o del rappresentante legale. OpenAI elabora l’audio e addebita il costo al progetto. Si può terminare in qualunque momento. Il dialogo si chiude automaticamente dopo cinque minuti.",
+    "4–7 anni: leggi ad alta voce le due idee. Lascia che il bambino indichi o racconti la sua scelta. A chi potrebbe piacere l’altra idea?",
+    "Adulti: quale ipotesi conta per la vostra decisione? Quale osservazione vi porterebbe a rivederla?"
   ],
   "rm": [
     "Funtaunas per l’instrucziun",
@@ -73,7 +79,9 @@
     "16–18 onns: Explitgai il princip sin il qual sa basa vossa regla. Examinai l’objecziun la pli ferma. Tge fatg pudess midar voss giudicat?",
     "In discurs facultativ a bucca cun in’IA",
     "Cun il profil da 16–18 onns po ina persuna defender sia proposta a bucca. L’IA enconuscha il cas e fa mintgamai ina dumonda. Dumandai suenter a la persuna da nudar l’objecziun che l’ha fatg ponderar.",
-    "Per cumenzar dovri ina connexiun cun l’internet, ina clav per in project API dad OpenAI autorisà e l’access al microfon. La persuna che discurra conferma ch’ella haja almain 16 onns e dastgia duvrar il project. Sut 18 onns dovri il consentiment d’in genitur u da la represchentanza legala. OpenAI elavura il tun e metta ils custs a quint al project. Ins po terminar il discurs da tut temp. Suenter tschintg minutas finescha el automaticamain."
+    "Per cumenzar dovri ina connexiun cun l’internet, ina clav per in project API dad OpenAI autorisà e l’access al microfon. La persuna che discurra conferma ch’ella haja almain 16 onns e dastgia duvrar il project. Sut 18 onns dovri il consentiment d’in genitur u da la represchentanza legala. OpenAI elavura il tun e metta ils custs a quint al project. Ins po terminar il discurs da tut temp. Suenter tschintg minutas finescha el automaticamain.",
+    "4–7 onns: prelegia omaduas ideas. Lascha mussar u raquintar l’uffant tge ch’el preferescha. Dumonda a tgi che l’autra idea pudess plaschair.",
+    "Persunas creschidas: tge supposiziun è impurtanta per Vossa decisiun? Tge observaziun pudess midar Voss avis?"
   ],
   "en": [
     "Sources for the classroom",
@@ -92,6 +100,8 @@
     "Ages 16–18: State the principle behind your rule. Consider the strongest objection. What fact could change your judgment?",
     "An optional spoken debate with AI",
     "With the 16–18 profile, a pupil can argue for their proposal aloud. The AI knows the case and asks one question at a time. Afterwards, ask the pupil to write down the objection that made them reconsider or clarify their position.",
-    "Starting requires internet access, a key for an authorised OpenAI API project and microphone access. The speaker confirms they are at least 16 and have permission to use the project. Speakers under 18 also need a parent’s or legal guardian’s agreement. OpenAI processes the audio and bills the project. The speaker can stop at any time. The debate ends automatically after five minutes."
+    "Starting requires internet access, a key for an authorised OpenAI API project and microphone access. The speaker confirms they are at least 16 and have permission to use the project. Speakers under 18 also need a parent’s or legal guardian’s agreement. OpenAI processes the audio and bills the project. The speaker can stop at any time. The debate ends automatically after five minutes.",
+    "Ages 4–7: Read both ideas aloud. Let the child point or tell you which they prefer. Ask who might be pleased by the other idea.",
+    "Adults: Name an assumption your decision rests on. What observation would make you revise it?"
   ]
 }

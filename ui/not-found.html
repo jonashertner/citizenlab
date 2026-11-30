@@ -1,0 +1,8 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Citizenlab</title>
+<p><a href="/">Citizenlab · Adventskalender / Calendrier / Calendario / Chalender / Calendar</a></p>
+<script>
+const name = location.pathname.slice(1);
+if (/^arbeitsblaetter(?:-(?:fr|it|rm|en))?(?:-(?:4-7|8-9|13-15|16-18|adult))?\.pdf$/.test(name)) {
+  location.replace("https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/" + name);
+}
+</script></html>

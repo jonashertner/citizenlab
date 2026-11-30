@@ -4,5 +4,8 @@
   "compatibility_date": "2026-11-29",
   "workers_dev": true,
   "preview_urls": false,
+  "vars": { "SPONSOR_ENABLED": "1" },
+  "durable_objects": { "bindings": [{ "name": "SPONSOR_LEDGER", "class_name": "SponsoredVoiceLedger" }] },
+  "migrations": [{ "tag": "sponsor-ledger-v1", "new_sqlite_classes": ["SponsoredVoiceLedger"] }],
   "observability": { "enabled": false }
 }

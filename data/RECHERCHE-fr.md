@@ -4,10 +4,12 @@ Commencez par la question du récit. Chaque élève fait une proposition et donn
 
 ## Consignes à donner en classe
 
+- 4–7 ans : lisez les deux idées à voix haute. Laissez l’enfant montrer ou raconter son choix. Demandez à qui l’autre idée pourrait faire plaisir.
 - 8–9 ans : Lisez l’histoire à voix haute. Chaque enfant montre une possibilité et explique avec ses mots à qui elle serait utile.
 - 10–12 ans : Par deux, expliquez votre choix. Lisez ensemble une phrase de la source. Quelle question voulez-vous poser à votre partenaire ?
 - 13–15 ans : Comparez un détail du cas avec la source. Formulez votre règle. Convient-elle aussi à la personne qui tient l’autre rôle ?
 - 16–18 ans : Formulez le principe qui guide votre règle. Examinez l’objection la plus forte. Quel fait pourrait changer votre avis ?
+- Adultes : quelle hypothèse compte pour votre décision ? Quelle observation vous amènerait à la revoir ?
 
 ### Un débat facultatif à voix haute avec une IA
 
@@ -30,6 +32,7 @@ Il faut une connexion internet, une clé pour un projet API OpenAI autorisé et 
 - [Tribunal fédéral · 1C_278/2010, consid. 4.4.8 et 4.5](https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F31-01-2011-1C_278-2010&lang=de&type=show_document)
 - [Conseil d’État de Bâle-Ville · Réponse 20.5237.02, p. 2 (en allemand)](https://grosserrat.bs.ch/dokumente/100392/000000392384.pdf)
 - [Fedlex · Art. 11 LPE](https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/fr#art_11)
+- [Fedlex · Art. 15 LPE, valeurs limites pour le bruit](https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/fr#art_15)
 
 ### Pour approfondir
 
@@ -128,7 +131,7 @@ Qui peut voir la photo d’équipe ?
 
 ### Mène ta propre recherche
 
-- **[Qui peut décider seul d’une photo ?](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_16)** Lis ce que la loi entend par capacité de discernement. Que devrait savoir une joueuse sur le cercle de destinataires de sa photo avant de décider ? [Fedlex](https://www.fedlex.admin.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
+- **[Qui peut décider seul d’une photo ?](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/fr#art_16)** Lis ce que la loi entend par capacité de discernement. Que devrait savoir une joueuse sur le cercle de destinataires de sa photo avant de décider ? [Fedlex](https://www.fedlex.admin.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Pour commencer, jusqu’à 12 ans · Lis l’art. 16 CC avec quelqu’un. Que devrait savoir un enfant sur la photo pour dire oui ou non lui-même ?
 - **[Qu’est-ce qui rend une personne reconnaissable ?](https://opencaselaw.ch/search/?q=Recht+am+eigenen+Bild)** Cherche une décision sur le droit à l’image. Compare le but de la publication avec la photo de votre équipe. [OpenCaseLaw](https://opencaselaw.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Pour commencer, jusqu’à 12 ans · Cherchez « Recht am eigenen Bild » (droit à l’image). Qui voulait montrer une image, et qui y figurait ?
@@ -252,10 +255,203 @@ Qui examine les candidatures ?
 
 ### Mène ta propre recherche
 
-- **[Que peut exiger la personne concernée ?](https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_21)** Lis les al. 1 et 2. Quelles conditions déclenchent ces droits ? Compare avec la loi les deux situations de l’expérience de pensée. [Fedlex](https://www.fedlex.admin.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
+- **[Que peut exiger la personne concernée ?](https://www.fedlex.admin.ch/eli/cc/2022/491/fr#art_21)** Lis les al. 1 et 2. Quelles conditions déclenchent ces droits ? Compare avec la loi les deux situations de l’expérience de pensée. [Fedlex](https://www.fedlex.admin.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Pour commencer, jusqu’à 12 ans · Avec quelqu’un, lis l’al. 2 de l’art. 21 LPD. Qui peut demander qu’une personne réexamine une décision prise par un programme ?
 - **[Comment tester un logiciel avec des exemples ?](https://github.com/JoelNiklaus/SwissLegalEvals)** Regarde une tâche de test de SwissLegalEvals. Sur le même modèle, imagine deux cas de test fictifs pour ton app. Quelle erreur resterait cachée malgré ces deux tests ? SwissLegalEvals (en anglais) · [IA en Suisse](https://github.com/rnckp/awesome-ai-switzerland)
   - Pour commencer, jusqu’à 12 ans · Choisis de faire relire cinq dossiers sur dix. Garde le numéro 8 pour les deux essais. Prédis d’abord la réponse de l’app, puis teste le dossier sans demande de réexamen. Recommence avec une demande. Quelle règle change de réponse ? Avec un adulte, compare ton test à un exemple de SwissLegalEvals.
+
+## Objet trouvé
+
+Que révèle l’avis affiché ?
+
+### Sources originales
+
+- [Fedlex · Art. 720 CC, Choses trouvées](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/fr#art_720)
+- [Police lucernoise · Base légale](https://polizei.lu.ch/organisation/verwaltungspolizei/fundbuero/Gesetzliche_Grundlage)
+
+### Mène ta propre recherche
+
+- **[Qui doit être informé de la trouvaille ?](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/fr#art_720)** Lis les al. 1 et 2 ensemble. Quelle information détermine s’il faut aviser la police ? [Fedlex](https://www.fedlex.admin.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Pour commencer, jusqu’à 12 ans · Un montant en francs figure à l’art. 720. Cherche-le avec quelqu’un. Quel rôle joue-t-il pour savoir s’il faut avertir la police ?
+- **[Avec quelle précision indiquer le lieu de la trouvaille ?](https://map.geo.admin.ch/)** Choisis un chemin public. Compare le nom du chemin avec l’endroit exact de la trouvaille. Quelle indication de lieu aide à chercher, laquelle garderais-tu pour toi ? [Géoportail de la Confédération](https://www.geo.admin.ch/de/home.html) · [Données ouvertes](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Pour commencer, jusqu’à 12 ans · Cherche sur la carte un endroit que tu connais. Montre un chemin entier et un point précis.
+
+## Baies sauvages
+
+Combien en laissons-nous sur le buisson ?
+
+### Sources originales
+
+- [Fedlex · art. 699 CC, forêts et pâturages](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/fr#art_699)
+- [OFEV · Loisirs et détente](https://www.bafu.admin.ch/fr/loisirs-et-detente-en-foret)
+
+### Mène ta propre recherche
+
+- **[Quel mot limite la quantité ?](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/fr#art_699)** Compare l’usage local mentionné à l’al. 1 avec une réserve fixe. Quelle information locale vous manque ? [Fedlex](https://www.fedlex.admin.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Pour commencer, jusqu’à 12 ans · Lis le premier alinéa avec quelqu’un. Que peut-on ramasser dans la forêt ? Que dit la loi sur la quantité ?
+- **[Qui peut atteindre le buisson ?](https://map.geo.admin.ch/)** Compare deux accès à la même forêt. Que révèle la carte sur les chemins, et que ne t’apprend-elle pas sur la quantité de baies ? [Géoportail de la Confédération](https://www.geo.admin.ch/de/home.html) · [Données ouvertes](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Pour commencer, jusqu’à 12 ans · Sur la carte, trouve un bout de forêt et un chemin qui y mène.
+
+## Langues au musée
+
+Qui comprend l’histoire ?
+
+### Sources originales
+
+- [Fedlex · Art. 4 Cst., Langues nationales](https://www.fedlex.admin.ch/eli/cc/1999/404/fr#art_4)
+- [Office fédéral de la culture · Politique des langues](https://www.bak.admin.ch/fr/langues)
+
+### Mène ta propre recherche
+
+- **[Quelles langues figurent dans la Constitution ?](https://www.fedlex.admin.ch/eli/cc/1999/404/fr#art_4)** Compare l’art. 4 et l’art. 70. Quels termes n’apparaissent que dans le second article ? [Fedlex](https://www.fedlex.admin.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Pour commencer, jusqu’à 12 ans · Cherchez à l’art. 4 les noms des quatre langues. Lesquelles reconnais-tu ?
+- **[Quels noms figurent sur la carte ?](https://map.geo.admin.ch/)** Compare l’inscription de Biel/Bienne avec celle d’une autre localité. Pourquoi un nom de lieu, à lui seul, en dit-il peu sur les langues des visiteuses et visiteurs du musée ? [Géoportail de la Confédération](https://www.geo.admin.ch/de/home.html) · [Données ouvertes](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Pour commencer, jusqu’à 12 ans · Cherche Biel/Bienne sur la carte. Quels deux noms trouves-tu pour cette localité ?
+
+## Pétition
+
+Le micro est à toi pour combien de temps ?
+
+### Sources originales
+
+- [Fedlex · art. 33 Cst., droit de pétition](https://www.fedlex.admin.ch/eli/cc/1999/404/fr#art_33)
+- [Chancellerie fédérale · Pétitions](https://www.bk.admin.ch/fr/petitions)
+
+### Mène ta propre recherche
+
+- **[Qui peut déposer une pétition ?](https://www.fedlex.admin.ch/eli/cc/1999/404/fr#art_33)** Compare les al. 1 et 2. Qu’est-ce que les personnes ont le droit de faire ? À quoi le texte oblige-t-il l’autorité ? [Fedlex](https://www.fedlex.admin.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Pour commencer, jusqu’à 12 ans · Lisez ensemble la première phrase. Y trouve-t-on un âge minimum ?
+- **[Quelles demandes ont été déposées ?](https://www.parlament.ch/de/suche)** Cherche « Petition ». Ouvre un objet précis. Note le souhait exprimé et vérifie si la page montre aussi le traitement par le Parlement. [Recherche du Parlement suisse](https://www.parlament.ch/de/suche) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Pour commencer, jusqu’à 12 ans · Avec quelqu’un, tape « Petition ». Trouves-tu une demande que tu comprends grâce à son titre ?
+
+## Lumière de vitrine
+
+Combien de temps la vitrine reste-t-elle allumée ?
+
+### Sources originales
+
+- [Fedlex · Art. 11 LPE, limitation des émissions](https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/fr#art_11)
+- [OFEV · Mesures contre la pollution lumineuse](https://www.bafu.admin.ch/fr/limitation-des-emissions-lumineuses)
+
+### Mène ta propre recherche
+
+- **[Où la limitation doit-elle intervenir ?](https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/fr#art_11)** Compare les conditions des al. 2 et 3. Quelles informations manquent dans ce cas pour juger d’une conséquence juridique ? [Fedlex](https://www.fedlex.admin.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Pour commencer, jusqu’à 12 ans · Lis le premier alinéa avec quelqu’un. À quel endroit faut-il limiter les émissions ? D’où vient la lumière dans notre cas ?
+- **[Où les trajets de la lumière pourraient-ils être différents ?](https://map.geo.admin.ch/)** Compare deux largeurs de rue. Quelles informations sur la lumière et sur les fenêtres manquent sur la carte ? [Géoportail de la Confédération](https://www.geo.admin.ch/de/home.html) · [Données ouvertes](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Pour commencer, jusqu’à 12 ans · Trouve sur la carte une rue commerçante ou une place. Montre deux bâtiments qui se font face.
+
+## Collecte d’appareils
+
+Quand passe la camionnette de collecte ?
+
+### Sources originales
+
+- [Fedlex · Art. 5 et 6 OREA, restitution et reprise](https://www.fedlex.admin.ch/eli/cc/2021/633/fr#art_5)
+- [OFEV · Appareils électriques et électroniques](https://www.bafu.admin.ch/fr/equipements-electriques-ou-electroniques)
+
+### Mène ta propre recherche
+
+- **[Qui restitue, qui reprend ?](https://www.fedlex.admin.ch/eli/cc/2021/633/fr#art_5)** Compare les art. 5 et 6. Quelles obligations ont la personne qui remet l’appareil et le commerce ? [Fedlex](https://www.fedlex.admin.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Pour commencer, jusqu’à 12 ans · Lis l’art. 5 avec quelqu’un. Où peut-on rapporter un vieil appareil ?
+- **[Quel trajet serait difficile avec un appareil ?](https://map.geo.admin.ch/)** Choisis deux arrêts possibles pour la camionnette. Compare les chemins pour s’y rendre. Que faudrait-il encore vérifier sur place concernant l’accessibilité ? [Géoportail de la Confédération](https://www.geo.admin.ch/de/home.html) · [Données ouvertes](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Pour commencer, jusqu’à 12 ans · Cherche un lieu sur la carte. Montre un chemin que tu n’aimerais pas parcourir avec un objet lourd.
+
+## BD de bibliothèque
+
+À qui appartient le dernier chapitre ?
+
+### Sources originales
+
+- [PBZ Zurich · Durées de prêt et prolongation](https://www.pbz.ch/agb/)
+- [OFS · Bibliothèques en Suisse](https://statistik.admin.ch/de/themen/kultur-medien-informationsgesellschaft-sport/kultur/bibliotheken)
+
+### Mène ta propre recherche
+
+- **[Que peut compter une bibliothèque ?](https://statistik.admin.ch/de/themen/kultur-medien-informationsgesellschaft-sport/kultur/bibliotheken)** Choisis une année et note un nombre de prêts avec son unité. De quelle information supplémentaire aurais-tu besoin pour connaître le temps d’attente d’une BD précise ? [Portail de données de l’OFS](https://data.bfs.admin.ch/) · [Données ouvertes](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Pour commencer, jusqu’à 12 ans · Trouve, dans les données sur les bibliothèques, un chiffre concernant les prêts.
+- **[Le chemin du retour est-il long ?](https://map.geo.admin.ch/)** Cherche « Hofwiesenstrasse 379, Zürich », l’adresse de la PBZ Oerlikon. Compare le trajet depuis la gare avec celui depuis un quartier plus éloigné. Quel obstacle à un retour dans les délais la carte ne montre-t-elle pas ? [Géoportail de la Confédération](https://www.geo.admin.ch/de/home.html) · [Données ouvertes](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Pour commencer, jusqu’à 12 ans · Cherche « Zürich Oerlikon ». Trouve la gare sur la carte.
+
+## Étagère des provisions
+
+Quel paquet mettre devant ?
+
+### Sources originales
+
+- [Fedlex · Ordonnance concernant l’information sur les denrées alimentaires](https://www.fedlex.admin.ch/eli/cc/2017/158/fr)
+- [OSAV · Étiquetage et datage des denrées alimentaires](https://www.blv.admin.ch/fr/etiquette-des-aliments)
+
+### Mène ta propre recherche
+
+- **[Quelles sont les deux dates possibles ?](https://www.fedlex.admin.ch/eli/cc/2017/158/fr)** Lis l’art. 13 et l’annexe 8. Pour quel type de denrées une date limite de consommation est-elle obligatoire ? Pourquoi votre application vérifie-t-elle uniquement des provisions déjà validées ? [Fedlex](https://www.fedlex.admin.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Pour commencer, jusqu’à 12 ans · Regarde l’annexe 8 avec quelqu’un. Quels sont les deux types de dates qui indiquent combien de temps se conserve une denrée alimentaire ?
+- **[Que veut faire la politique contre le gaspillage alimentaire ?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista)** Cherche « Lebensmittelverschwendung ». Ouvre un objet parlementaire et distingue la proposition de l’état des délibérations. Quel effet de la mesure faudrait-il mesurer ? [Recherche du Parlement suisse](https://www.parlament.ch/de/suche) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Pour commencer, jusqu’à 12 ans · Cherche avec quelqu’un « Lebensmittelverschwendung » et choisis un résultat.
+
+## Places vélo dans le train
+
+Qui peut emporter son vélo ?
+
+### Sources originales
+
+- [CFF · Transport de vélos et réservation de place](https://www.sbb.ch/de/reiseinformationen/individuelle-beduerfnisse/reisen-mit-velos/velotransport-zug.html)
+- [OpenTransportData · Données des transports publics](https://opentransportdata.swiss/de/)
+
+### Mène ta propre recherche
+
+- **[Quelles données d’horaire sont publiques ?](https://opentransportdata.swiss/de/)** Ouvre la description d’un jeu de données d’horaire. Quelles indications contient-il sur les arrêts ou les heures ? Y trouves-tu aussi les places vélo encore réservables ? [Plateforme Open Data Mobilité Suisse](https://opentransportdata.swiss/de/) · [Données ouvertes](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Pour commencer, jusqu’à 12 ans · Avec quelqu’un, cherche « Fahrplan ». Trouve un jeu de données sur les trajets prévus.
+- **[Quel trajet le train parcourt-il ?](https://map.geo.admin.ch/)** Suis la ligne de chemin de fer de Thalwil en direction de Zurich. Choisis un arrêt où une balade à vélo pourrait commencer. Quelle information sur le train devrais-tu chercher ailleurs ? [Géoportail de la Confédération](https://www.geo.admin.ch/de/home.html) · [Données ouvertes](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Pour commencer, jusqu’à 12 ans · Cherche « Thalwil » et trouve la gare au bord du lac de Zurich.
+
+## Sortie de classe
+
+Réserver aujourd’hui ou attendre l’argent ?
+
+### Sources originales
+
+- [Tribunal fédéral · 2C_206/2016, consid. 3.1.3](https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F07-12-2017-2C_206-2016&lang=de&type=show_document)
+- [Fedlex · Art. 19 Cst., Droit à un enseignement de base](https://www.fedlex.admin.ch/eli/cc/1999/404/fr#art_19)
+
+### Mène ta propre recherche
+
+- **[Qu’a décidé le tribunal ?](https://opencaselaw.ch/search/?q=2C_206%2F2016)** Trouve le considérant 3.1.3 (« E. 3.1.3 » dans le texte allemand) de l’arrêt « 2C_206/2016 ». Quels frais restent à la charge de l’école quand la participation est obligatoire ? [OpenCaseLaw](https://opencaselaw.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Pour commencer, jusqu’à 12 ans · Cherche avec quelqu’un « 2C_206/2016 ». Trouvez la date de l’arrêt.
+- **[Que garantit la Constitution ?](https://www.fedlex.admin.ch/eli/cc/1999/404/fr#art_19)** Lis l’art. 19 Cst. À quelle question du cas l’article répond-il ? Quelle question l’école doit-elle continuer à trancher elle-même ? [Fedlex](https://www.fedlex.admin.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Pour commencer, jusqu’à 12 ans · Lis l’art. 19 avec quelqu’un. Trouve les deux mots qui décrivent l’enseignement.
+
+## Plaque de rue
+
+Quelle histoire mettre sur la plaque ?
+
+### Sources originales
+
+- [Ville de Zurich · Règles de dénomination des rues](https://www.stadt-zuerich.ch/de/planen-und-bauen/bauberatung-und-dienstleistungen/adressierung/strassenbenennungskommission.html)
+- [swisstopo · Répertoire officiel des rues](https://www.swisstopo.admin.ch/fr/repertoire-officiel-des-rues)
+
+### Mène ta propre recherche
+
+- **[À quoi ressemble une adresse univoque ?](https://map.geo.admin.ch/)** Cherche « Bahnhofstrasse » dans deux localités. Quelles autres indications aident à trouver une adresse précise sans ambiguïté ? [Géoportail de la Confédération](https://www.geo.admin.ch/de/home.html) · [Données ouvertes](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Pour commencer, jusqu’à 12 ans · Cherche « Bahnhofstrasse, Zürich ». Quel lieu va avec ce nom de rue ?
+- **[D'où vient un nom de rue bâlois ?](https://data.bs.ch/explore/dataset/100189/information/)** Choisis deux entrées. Quelles indications sur l'origine des noms trouves-tu ? Pour quelle histoire as-tu besoin d'autres sources ? [Portail de données de Bâle-Ville (en allemand)](https://data.bs.ch/explore/) · [Données ouvertes](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Pour commencer, jusqu’à 12 ans · Ouvre une rue dans le jeu de données bâlois et lis son nom à voix haute.
+
+## Table ouverte
+
+Où placer les deux chaises libres ?
+
+### Sources originales
+
+- [Fedlex · Art. 8 Cst., Égalité](https://www.fedlex.admin.ch/eli/cc/1999/404/fr#art_8)
+- [Tavolata · L'idée des tablées](https://www.tavolata.ch/idee/)
+- [Fedlex · Art. 35 Cst., Réalisation des droits fondamentaux](https://www.fedlex.admin.ch/eli/cc/1999/404/fr#art_35)
+
+### Mène ta propre recherche
+
+- **[Que veut dire égalité devant la loi ?](https://www.fedlex.admin.ch/eli/cc/1999/404/fr#art_8)** Lis l'art. 8, al. 1, et l'art. 35, al. 2. Qui est tenu de respecter les droits fondamentaux lorsqu'il assume des tâches de l'État ? Quelle question sur l'accueil des invités reste ouverte ? [Fedlex](https://www.fedlex.admin.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Pour commencer, jusqu’à 12 ans · Lis avec quelqu'un la première phrase de l'art. 8. Pour qui vaut-elle ?
+- **[Que raconte la taille des ménages ?](https://statistik.admin.ch/de/themen/bevoelkerung/familien-haushalte)** Distingue la part des ménages d'une personne de la part de la population qui vit seule. Pourquoi aucune de ces deux valeurs ne révèle-t-elle si quelqu'un veut s'asseoir à côté d'une personne qu'il connaît bien pendant le repas ? [Portail de données de l’OFS](https://data.bfs.admin.ch/) · [Données ouvertes](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Pour commencer, jusqu’à 12 ans · Trouve le graphique sur les types de ménages. Dans quel type une seule personne habite-t-elle le logement ?
 
 ## Les modèles de langage dans l’atelier de programmation
 

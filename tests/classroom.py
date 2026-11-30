@@ -6,14 +6,14 @@ import tempfile
 
 from playwright.sync_api import sync_playwright
 from pypdf import PdfReader
-from pupil_navigation import start_lesson, choose_case, open_stage
+from pupil_navigation import classroom_page, enter_door, start_lesson, choose_case, open_stage
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 def run(browser, tmp):
     context = browser.new_context(locale='de-CH', offline=True, reduced_motion='reduce', accept_downloads=True)
-    page = context.new_page()
+    page = classroom_page(context)
     errors, remote = [], []
     page.on('pageerror', lambda err: errors.append(str(err)))
     page.on('request', lambda req: remote.append(req.url) if req.url.startswith('http') else None)
@@ -169,6 +169,7 @@ def run(browser, tmp):
         app.close()
         page.locator('#workshop [data-close]').click()
         page.reload()
+        enter_door(page, index + 1)
         open_stage(page, 'quellen')
         page.locator('#inquiry > summary').click()
         assert page.locator('#own-question').input_value() == own_question
@@ -203,4 +204,5 @@ if __name__ == '__main__':
             run(browser, Path(directory))
         finally:
             browser.close()
-    print('Passed 12 thought experiments, 36 predictions, 12 offline apps, saved drafts and 12 full A4 worksheets.')
+    total = len(json.loads((ROOT/'data/labor.json').read_text())['dossiers'])
+    print(f'Passed {total} thought experiments, {3 * total} predictions, {total} offline apps, saved drafts and {total} full A4 worksheets.')

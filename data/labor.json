@@ -6,7 +6,7 @@
       "headline": "Mitreden zu Hause",
       "norm": "Art. 301 Abs. 2 ZGB",
       "olc_url": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_301",
-      "summary": "Wenn es zu Hause um eine wichtige Frage für dich geht, hören deine Eltern dir zu. Sie berücksichtigen deine Meinung, soweit das möglich ist. Je mehr du selbst beurteilen kannst, desto mehr darfst du selbst entscheiden."
+      "summary": "Wenn es zu Hause um eine wichtige Frage für dich geht, hören deine Eltern dir zu. Sie berücksichtigen deine Meinung, soweit das möglich ist. Je mehr du selbst beurteilen kannst, desto mehr darfst du selbst entscheiden. Das gilt auch für jüngere Kinder."
     },
     {
       "age": 10,
@@ -54,7 +54,7 @@
       "headline": "Bussen im Jugendstrafrecht",
       "norm": "Art. 24 Abs. 1 JStG",
       "olc_url": "https://www.fedlex.admin.ch/eli/cc/2006/551/de#art_24",
-      "summary": "Warst du bei der Tat mindestens 15 Jahre alt, kann im Jugendstrafrecht eine Busse infrage kommen. Die Behörde berücksichtigt dabei auch deine persönlichen Verhältnisse."
+      "summary": "Warst du bei der Tat mindestens 15 Jahre alt, kann im Jugendstrafrecht eine Busse infrage kommen. Die Behörde berücksichtigt dabei auch deine persönlichen Verhältnisse. Die Busse beträgt höchstens 2 000 Franken."
     },
     {
       "age": 16,
@@ -88,7 +88,7 @@
       "category": "Zusammenleben",
       "title": "Wem gehört der Abend?",
       "caption": "Der letzte Korb auf dem Pausenplatz",
-      "image_alt": "Ein Basketball fliegt vor beleuchteten Wohnungsfenstern auf einen Korb zu.",
+      "image_alt": "Ein Kind wirft auf den Basketballkorb. Eine Person schaut vom offenen Fenster zu.",
       "slider_label": "Um wie viel Uhr soll der Platz schliessen?",
       "slider_min": 17,
       "slider_max": 22,
@@ -119,7 +119,7 @@
         "Welche andere Massnahme könnte den Abend für beide Seiten leichter machen?"
       ],
       "norm_primary": "Art. 11 USG",
-      "norm_second": "Art. 36 BV",
+      "norm_second": "Art. 15 USG",
       "docket": "BGer 1C_278/2010, E. 4.4.8 und 4.5",
       "feynman": "Beim Luzerner Schulhaus Moosmatt fehlte eine verlässliche Beurteilung des Balllärms in den nahen Wohnungen. Das Bundesgericht wies die Sache zur neuen Prüfung zurück. Eine allgemeine Schlusszeit legte es nicht fest.",
       "public_title": "Wen würde die Gemeinde anhören?",
@@ -149,6 +149,10 @@
           "label": "Open Legal Commentary · KI-Kommentar zu Art. 36 BV",
           "url": "https://openlegalcommentary.ch/de/bv/art-36/",
           "kind": "context"
+        },
+        {
+          "label": "Fedlex · Art. 15 USG, Immissionsgrenzwerte für Lärm",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/de#art_15"
         }
       ],
       "lit": {
@@ -253,7 +257,8 @@
         }
       ],
       "law_refs": [
-        0
+        0,
+        5
       ],
       "law_simple": "Das Gericht wusste zu wenig darüber, wie laut es in den Wohnungen neben dem Platz war. Das musste nochmals geprüft werden. Das Gericht hat keine Schliesszeit für alle Pausenplätze bestimmt.",
       "argument_fact": "Das Gericht verlangte, den Lärm genauer zu prüfen. Es legte keine Schliesszeit für alle Pausenplätze fest.",
@@ -265,7 +270,7 @@
       "category": "Politische Rechte",
       "title": "Wann zählt deine Stimme?",
       "caption": "Eine Stimme wandert in die Urne",
-      "image_alt": "Eine Hand hält einen gefalteten Stimmzettel über eine blaue Urne.",
+      "image_alt": "Eine junge Person steckt einen gefalteten Zettel in eine Urne.",
       "slider_label": "Ab welchem Geburtstag soll man bei einer Abstimmung des Bundes mitstimmen dürfen?",
       "slider_min": 14,
       "slider_max": 20,
@@ -446,7 +451,7 @@
       ],
       "public_ref": 6,
       "law_simple": "Wenn die ganze Schweiz abstimmt, dürfen Schweizerinnen und Schweizer in der Regel ab 18 mitstimmen. Bei Abstimmungen des Kantons Glarus oder seiner Gemeinden dürfen dort wohnhafte Schweizerinnen und Schweizer in der Regel schon ab 16 mitstimmen.",
-      "argument_fact": "Das Ergebnis deiner Gemeinde zählt die gültigen Ja- und Nein-Stimmen. Die Namen der einzelnen Abstimmenden stehen nicht darin.",
+      "argument_fact": "Bei eidgenössischen Abstimmungen dürfen Schweizerinnen und Schweizer ab 18 mitstimmen. In Glarus gilt für kantonale und kommunale Abstimmungen ein Stimmrechtsalter von 16 Jahren.",
       "look_closer": "Zwei Schweizer Jugendliche werden 18. Eine Person hat am Sonntag Geburtstag, an dem die ganze Schweiz abstimmt. Die andere hat am Montag Geburtstag. Wer ist an diesem Sonntag alt genug, um mitzustimmen?"
     },
     {
@@ -455,7 +460,7 @@
       "category": "Strafrecht und Gleichheit",
       "title": "Wie hoch soll die Geldstrafe sein?",
       "caption": "Eine Geldstrafe trifft zwei Einkommen unterschiedlich.",
-      "image_alt": "Zwei Hände vergleichen unterschiedlich grosse Mengen Münzen.",
+      "image_alt": "Ein Kind und eine ältere Frau betrachten Münzen auf einem Tisch.",
       "slider_label": "Wähle für beide denselben Anteil. 5 Prozent sind 5 Franken von je 100 Franken Lohn. Möchtest du für beide denselben Geldbetrag? Schreib diesen Vorschlag bei «Dein Argument» auf.",
       "slider_min": 0,
       "slider_max": 50,
@@ -464,9 +469,9 @@
       "format": "percent",
       "stories": [
         "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das Gericht hält beide für gleich schuldig. Zur Strafe müssen sie Geld an den Staat zahlen. Eine Person verdient 2 000 Franken im Monat, die andere 8 000. Wie viel soll jede Person pro 100 Franken Lohn zahlen?",
-        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das Gericht verurteilt beide wegen Sachbeschädigung zu einer Geldstrafe. Ihre Schuld ist gleich. Eine Person verdient 2 000 Franken im Monat, die andere 8 000. Im Spiel bestimmst du die Strafe pro 100 Franken Monatslohn.",
-        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das Gericht hält ihre Schuld für gleich und verhängt Geldstrafen. Eine Person verdient 2 000 Franken im Monat, die andere 8 000. Im Modell zahlen beide denselben Anteil am Monatslohn. Welchen Anteil würdest du wählen?",
-        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das Gericht verurteilt beide zu einer Geldstrafe. Weil es ihre Schuld für gleich hält, setzt es gleich viele Tagessätze fest. Eine Person verdient monatlich 2 000 Franken, die andere 8 000. Im Modell wählst du für die ganze Strafe einen Anteil am Monatslohn. Was erfährst du aus diesem Anteil über die Belastung der beiden?"
+        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Der Schaden war bei beiden gross und beabsichtigt. Das Gericht verurteilt beide wegen Sachbeschädigung zu einer Geldstrafe. Ihre Schuld ist gleich. Eine Person verdient 2 000 Franken im Monat, die andere 8 000. Im Spiel bestimmst du die Strafe pro 100 Franken Monatslohn.",
+        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Der Schaden war bei beiden gross und beabsichtigt. Das Gericht hält ihre Schuld für gleich und verhängt Geldstrafen. Eine Person verdient 2 000 Franken im Monat, die andere 8 000. Im Modell zahlen beide denselben Anteil am Monatslohn. Welchen Anteil würdest du wählen?",
+        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Der Schaden war bei beiden gross und beabsichtigt. Das Gericht verurteilt beide zu einer Geldstrafe. Weil es ihre Schuld für gleich hält, setzt es gleich viele Tagessätze fest. Eine Person verdient monatlich 2 000 Franken, die andere 8 000. Im Modell wählst du für die ganze Strafe einen Anteil am Monatslohn. Was erfährst du aus diesem Anteil über die Belastung der beiden?"
       ],
       "roles": [
         {
@@ -493,7 +498,7 @@
       "public_text": "Vergleicht in der Klasse einen festen Betrag mit einem festen Anteil am Lohn. Beschreibt je eine erfundene Person, für die das einen spürbaren Unterschied macht.",
       "parl_title": "Gleicher Anteil, gleiche Belastung?",
       "parl_pro": "Derselbe Anteil am Einkommen kann dafür sorgen, dass die Strafe für beide spürbar ist.",
-      "parl_con": "Ein fester Anteil lässt offen, wie viel jemand nach den notwendigen Ausgaben zum Leben hat.",
+      "parl_con": "Für denselben Geldbetrag spricht, dass beide für dieselbe Tat gleich viele Franken zahlen. Wer weniger verdient, hat danach aber weniger Geld zum Leben.",
       "sources": [
         {
           "label": "Fedlex · Art. 34 StGB",
@@ -657,7 +662,7 @@
       "category": "Öffentlicher Raum",
       "title": "Wer bekommt den Platz?",
       "caption": "Eine Kundgebung auf dem Marktplatz",
-      "image_alt": "Jugendliche tragen rote und blaue Plakate zwischen den Häusern eines Marktplatzes.",
+      "image_alt": "Jugendliche tragen helle Transparente an Marktständen vorbei.",
       "slider_label": "Wie viele Stunden darf die Gruppe auf dem Marktplatz bleiben?",
       "slider_min": 0,
       "slider_max": 6,
@@ -847,8 +852,8 @@
         "das Teamfoto?"
       ],
       "caption": "Das Mannschaftsbild nach dem Turnier",
-      "image_alt": "Eine Kamera zeigt die Mannschaft auf dem Sportplatz.",
-      "slider_label": "Wer soll das Foto sehen dürfen, wenn alle auf dem Bild damit einverstanden sind?",
+      "image_alt": "Ein Team in blauen Trikots posiert mit einem Fussball für ein Foto.",
+      "slider_label": "Wer soll das Foto sehen dürfen, wenn alle auf dem Bild einverstanden sind?",
       "format": "options",
       "slider_min": 0,
       "slider_max": 3,
@@ -862,7 +867,7 @@
         "Öffentliche Website"
       ],
       "stories": [
-        "Nach dem Turnier gibt es ein Foto von deinem Team. Ein Kind sagt: «Im Teamchat ist es für mich in Ordnung. Auf der Website möchte ich mein Foto nicht sehen.» Wem möchtest du das Bild zeigen? Bevor du es teilst, fragst du alle auf dem Foto.",
+        "Nach dem Turnier gibt es ein Teamfoto. Ein Kind fragt: «Wer kann das Foto sehen?» Wem würdest du es gerne zeigen? Bevor du es teilst, fragst du jede Person auf dem Bild, ob das für sie passt.",
         "Nach dem Turnier möchten einige Kinder das Teamfoto ihren Familien zeigen. Eine Spielerin will wissen, wer es sehen kann, bevor sie Ja sagt. Für welche Verwendung würdest du alle auf dem Foto um ihr Einverständnis bitten?",
         "Der Verein möchte das Teamfoto für die neue Saison nutzen. Die Spielerinnen hatten bisher nur für ein Erinnerungsfoto posiert. Wem soll das Bild gezeigt werden? Wähle die Verwendung, für die du jede abgebildete Person um Zustimmung bitten würdest.",
         "Ein privater Sportverein hat beim Turnier ein Teamfoto gemacht. Jetzt erwägt er dafür den Teamchat, den Jahresbericht oder die öffentliche Website. Wähle eine Verwendung. Was müssten die Abgebildeten wissen, bevor sie sich dafür oder dagegen entscheiden?"
@@ -1042,7 +1047,7 @@
         "der Zugang?"
       ],
       "caption": "An der offenen Bustür",
-      "image_alt": "Ein Fahrgast im Rollstuhl steht an der geöffneten Bustür.",
+      "image_alt": "Eine Person im Rollstuhl ist auf der Rampe vor der offenen Bustür.",
       "slider_label": "Welche Haltestelle soll das Bauteam zuerst umbauen?",
       "format": "options",
       "slider_min": 0,
@@ -1064,7 +1069,7 @@
       "roles": [
         {
           "name": "Auf dem Weg zur Frühschicht",
-          "body": "Im Quartier fährt dein Bus kurz vor sechs. Wenn du mit dem Rollstuhl den Anschluss verpasst, kommst du zu spät zur Arbeit.",
+          "body": "Am Bahnhof steigst du kurz vor sechs vom Zug in den Bus um. Wenn du mit dem Rollstuhl nicht stufenfrei einsteigen kannst, verpasst du den Anschluss zur Arbeit.",
           "question": "Wie kommst du morgen zur Arbeit, wenn gerade niemand beim Einsteigen helfen kann?"
         },
         {
@@ -1086,8 +1091,8 @@
       "norm_primary": "Art. 22 BehiG",
       "norm_second": "Art. 12 Abs. 3 BehiG",
       "docket": "Art. 12 Abs. 3 und Art. 22 BehiG",
-      "feynman": "Für bestehende Anlagen und Fahrzeuge des öffentlichen Verkehrs galt eine Anpassungsfrist von 20 Jahren. Gerichte und Behörden wägen die Interessen ab. Wäre ein Umbau unverhältnismässig, verpflichten sie das konzessionierte Unternehmen oder das Gemeinwesen zu einer angemessenen Ersatzlösung.",
-      "erwaegung": "Für bestehende Anlagen und Fahrzeuge des öffentlichen Verkehrs galt eine Anpassungsfrist von 20 Jahren. Gerichte und Behörden wägen die Interessen ab. Wäre ein Umbau unverhältnismässig, verpflichten sie das konzessionierte Unternehmen oder das Gemeinwesen zu einer angemessenen Ersatzlösung.",
+      "feynman": "Für bestehende Anlagen und Fahrzeuge des öffentlichen Verkehrs galt eine Anpassungsfrist von 20 Jahren. Die gesetzliche Frist endete Ende 2023. Gerichte und Behörden wägen die Interessen ab. Wäre ein Umbau unverhältnismässig, verpflichten sie das konzessionierte Unternehmen oder das Gemeinwesen zu einer angemessenen Ersatzlösung.",
+      "erwaegung": "Für bestehende Anlagen und Fahrzeuge des öffentlichen Verkehrs galt eine Anpassungsfrist von 20 Jahren. Die gesetzliche Frist endete Ende 2023. Gerichte und Behörden wägen die Interessen ab. Wäre ein Umbau unverhältnismässig, verpflichten sie das konzessionierte Unternehmen oder das Gemeinwesen zu einer angemessenen Ersatzlösung.",
       "public_label": "Frage an die Klasse",
       "public_title": "Welche Wege fehlen auf dem Plan?",
       "public_text": "Legt für jede Haltestelle einen Weg vom Zuhause bis zum Ziel fest. Vergleicht Wartezeit, Umsteigen und die Möglichkeit, ohne fremde Hilfe zu fahren.",
@@ -1210,7 +1215,7 @@
         1,
         0
       ],
-      "law_simple": "Menschen mit Behinderungen sollen Bus und Bahn benutzen können. Darf der Umbau ausnahmsweise entfallen, muss das Verkehrsunternehmen oder die zuständige öffentliche Stelle eine geeignete andere Lösung anbieten.",
+      "law_simple": "Menschen mit Behinderungen sollen Bus und Bahn benutzen können. Darf der Umbau ausnahmsweise entfallen, muss das Verkehrsunternehmen oder die zuständige öffentliche Stelle eine geeignete andere Lösung anbieten. Die gesetzliche Frist endete Ende 2023.",
       "argument_fact": "Während eine Haltestelle umgebaut wird, müssen die Fahrgäste an den beiden anderen weiterhin in den Bus kommen.",
       "look_closer": "Ein Bus hält an der Haltestellenkante. Worauf würdest du achten, um zu sehen, ob jemand mit einem Rollstuhl vom Trottoir in den Bus kommt?"
     },
@@ -1224,7 +1229,7 @@
         "ein Arbeitstag?"
       ],
       "caption": "Die erste Schicht im Obstladen",
-      "image_alt": "Junge Hände legen rote Äpfel in eine Holzkiste.",
+      "image_alt": "Junge Leute pflücken Äpfel und legen sie in Holzkisten.",
       "slider_label": "Wie viele Stunden soll Noa an einem Tag arbeiten?",
       "format": "workhours",
       "slider_min": 1,
@@ -1406,7 +1411,7 @@
         "die Gründe?"
       ],
       "caption": "Ein Gesuch auf dem Gemeindetisch",
-      "image_alt": "Zwei Personen besprechen ein Gesuch an einem Gemeindetisch.",
+      "image_alt": "Zwei Erwachsene sprechen an einem Schalter miteinander. Vor ihnen liegen Papiere.",
       "slider_label": "Den Brief erhält nur die betroffene Person. Was soll die Gemeinde zusätzlich öffentlich zeigen?",
       "format": "options",
       "slider_min": 0,
@@ -1495,7 +1500,7 @@
       "temporal_status": null,
       "workshop": {
         "question": "Darf dieser Bericht nach deiner Regel erscheinen?",
-        "context": "1 steht für Jahreszahlen, 2 für einen Beispielfall. Die erste Vorlage prüft, ob das Format zu deiner Wahl passt und der Text frei von Namen ist. Jede nicht erfüllte Bedingung zählt als ein offener Punkt. Auch ein Text mit null offenen Punkten kann eine Person erkennbar machen.",
+        "context": "1 steht für die Jahresstatistik, 2 für einen Beispielfall. Die erste Vorlage prüft, ob das Format zu deiner Wahl passt und der Text frei von Namen ist. Jede nicht erfüllte Bedingung zählt als ein offener Punkt. Auch ein Text mit null offenen Punkten kann eine Person erkennbar machen. Wenn du nichts zusätzlich veröffentlichen willst, lehnen beide Vorlagen jeden Bericht ab.",
         "fields": [
           {
             "name": "format",
@@ -1540,9 +1545,9 @@
             ]
           },
           {
-            "name": "Beispiel mit einem Namen",
+            "name": "Jährliche Zahlen mit einem Namen",
             "values": [
-              2,
+              1,
               1
             ]
           }
@@ -1597,7 +1602,7 @@
         "im Bach?"
       ],
       "caption": "Ein Bach zwischen Flussbett und Turbine",
-      "image_alt": "Ein Bergbach teilt sich vor einem kleinen Wasserkraftwerk.",
+      "image_alt": "Ein Bergbach fliesst über Steine. Am Ufer steht ein kleines Bauwerk mit Metallgitter.",
       "slider_label": "Wie viele der 500 Liter pro Sekunde sollen im Bach bleiben?",
       "format": "water",
       "slider_min": 130,
@@ -1790,7 +1795,7 @@
         "unser Geld?"
       ],
       "caption": "Zwei Vorschläge auf einem Quartierplan",
-      "image_alt": "Hände verteilen Marken auf einem Quartierplan mit Bäumen und einem Werkraum.",
+      "image_alt": "Kinder verteilen Holzscheiben neben einem Modell mit Häusern, Bäumen und einem Bach.",
       "slider_label": "Wie viel von den 20 000 Franken gibst du dem Treffpunkt im Schatten?",
       "format": "budget",
       "slider_min": 0,
@@ -1971,8 +1976,8 @@
         "trübe Probe?"
       ],
       "caption": "Zwei Wasserproben nach dem Regen",
-      "image_alt": "Am Bach vergleicht eine Person zwei Wasserproben. Eine ist deutlich trüber als die andere.",
-      "slider_label": "An welchem Messtag soll die Gemeinde zum ersten Mal öffentlich berichten?",
+      "image_alt": "Am Bach betrachten zwei Personen zwei Gläser Wasser. Eines ist klar, das andere trüb.",
+      "slider_label": "Nach wie vielen Messtagen soll die Gemeinde zum ersten Mal öffentlich berichten?",
       "format": "days",
       "slider_min": 1,
       "slider_max": 5,
@@ -2061,7 +2066,7 @@
       ],
       "workshop": {
         "question": "Ist der Zwischenbericht nach deiner Regel fällig?",
-        "context": "Die Fachstelle weiss schon Bescheid. Die App prüft, ob die Gemeinde ihren ersten Bericht veröffentlichen soll. Gib zwei Messtage ein. Was ändert eine zweite Messstelle flussaufwärts, wenn du den zweiten Tag für den Bericht gewählt hast?",
+        "context": "Die Fachstelle misst bereits täglich. Die App prüft, ob die Gemeinde ihren ersten Bericht veröffentlichen soll. Gib zwei Messtage ein. Was ändert eine zweite Messstelle flussaufwärts, wenn du den zweiten Tag für den Bericht gewählt hast?",
         "fields": [
           {
             "name": "tage",
@@ -2152,7 +2157,7 @@
           "first_step": "Suche mit jemandem Diepoldsau am Rhein. Zeige zwei Stellen, an denen du das Wasser vergleichen möchtest."
         }
       ],
-      "law_simple": "Braunes Wasser allein erklärt die Ursache nicht. Die Behörde muss handeln, wenn das Wasser die verlangte Qualität verfehlt oder man es nicht mehr wie vorgesehen nutzen kann. Sie sucht die Ursache und prüft, was hilft. Im Spiel wissen die Fachleute schon Bescheid. Du wählst den Zeitpunkt des Berichts an das Dorf.",
+      "law_simple": "Braunes Wasser allein erklärt die Ursache nicht. Die Behörde muss handeln, wenn das Wasser die verlangte Qualität verfehlt oder man es nicht mehr wie vorgesehen nutzen kann. Sie sucht die Ursache und prüft, was hilft. Im Spiel misst die Fachstelle bereits. Sie kennt die Ursache noch nicht. Du wählst den Zeitpunkt des Berichts an das Dorf.",
       "argument_fact": "Eine Messung zeigt, wie trüb das Wasser ist. Sie verrät dir allein noch nicht, woher die Trübung kommt.",
       "look_closer": "Ein Foto von einer Brücke aus zeigt braunes Wasser. Wo würdest du ein zweites Foto machen, um zu sehen, ob der Bach schon vor der Brücke braun war?"
     },
@@ -2166,7 +2171,7 @@
         "Bewerbung?"
       ],
       "caption": "Eine Arbeitsprobe in der Velowerkstatt",
-      "image_alt": "Eine junge Person zeigt der Berufsbildnerin ein repariertes Rad. Auf der Werkbank steht ein Laptop.",
+      "image_alt": "In einer Werkstatt betrachten zwei Personen ein Velorad. Auf der Werkbank steht ein offener Laptop.",
       "slider_label": "Wie viele der zehn Absagen soll ein Mensch vor dem Verschicken von sich aus prüfen?",
       "format": "files",
       "slider_min": 0,
@@ -2341,6 +2346,2132 @@
       ],
       "argument_fact": "Wer eine Bewerbung prüft, kann sich anschliessend für oder gegen ein Angebot entscheiden.",
       "look_closer": "Eine junge Person kann einen platten Velopneu flicken. Im Bewerbungsformular ist nur Platz für Schulnoten. Was könnte sie der Velowerkstatt zeigen, das im Formular fehlt?"
+    },
+    {
+      "slug": "fundsache",
+      "short": "Fundsache",
+      "category": "Eigentum und Vertrauen",
+      "title": "Was verrät der Aushang?",
+      "display_title": [
+        "Was verrät",
+        "der Aushang?"
+      ],
+      "caption": "Ein Schlüsselbund mit vier Merkmalen und ein Zettel für das Fundbüro.",
+      "image_alt": "Ein Kind hält am Schalter einen Schlüsselbund mit bunten Anhängern hoch.",
+      "slider_label": "Wie viele der vier Merkmale soll das Fundbüro auf den Aushang schreiben?",
+      "format": "quantity",
+      "slider_min": 1,
+      "slider_max": 3,
+      "slider_default": 3,
+      "unit": " Merkmale",
+      "step": 1,
+      "options": null,
+      "read_aloud": "Jemand findet einen Schlüsselbund mit einem bunten Anhänger. Am Schalter soll ein Zettel helfen, die Schlüssel zurückzugeben. Was schreibst du auf den Zettel? Wer die Schlüssel abholt, soll noch etwas beschreiben können.",
+      "stories": [
+        "Auf dem Fussweg lag ein Schlüsselbund. Jetzt ist er beim Fundbüro. Vier Dinge daran fallen auf. Viel auf dem Aushang hilft beim Erkennen. Eine Einzelheit, die fehlt, kann die richtige Person später selbst nennen. Wie viele der vier Dinge sollen auf den Zettel?",
+        "Das Fundbüro kennt vier Merkmale eines Schlüsselbunds. Es nennt keine Adresse. Je mehr Merkmale auf dem Aushang stehen, desto leichter erkennt jemand die eigenen Schlüssel. Wie viele der vier Merkmale sollen auf den Aushang? Was kann das Fundbüro bei der Abholung noch fragen?",
+        "Ein Aushang mit wenigen Angaben erreicht vielleicht viele Menschen, die einen anderen Schlüsselbund suchen. Zu viele Angaben machen es leicht, den Fund einfach zu beschreiben. Wähle aus vier Merkmalen die Zahl für den öffentlichen Text. Begründe, was für die Prüfung übrig bleiben soll.",
+        "Das Fundbüro plant einen Aushang ohne Namen, Adresse oder Foto. Vier unterscheidbare Merkmale stehen zur Wahl. Wie würdest du den Informationsgewinn für Suchende gegen den Verlust unabhängiger Erkennungsmerkmale abwägen?"
+      ],
+      "adult_angle": "Entwirf ein Verfahren für Hinweis und Rückgabe als zwei getrennte Entscheidungen. Was würde zeigen, dass dein Aushang Fehlmeldungen senkt, ohne Menschen mit unsicherer Erinnerung auszuschliessen?",
+      "roles": [
+        {
+          "name": "Auf der Suche",
+          "body": "Dir fehlt ein Schlüsselbund. Auf zwei Zetteln steht nur «Schlüssel gefunden».",
+          "question": "Was würde dir helfen, beim richtigen Büro nachzufragen?"
+        },
+        {
+          "name": "Am Schalter",
+          "body": "Zwei Personen melden sich am selben Tag. Beide haben den Aushang gelesen.",
+          "question": "Welche Frage kannst du noch stellen, deren Antwort nicht auf dem Zettel steht?"
+        }
+      ],
+      "prompts": [
+        "Wer könnte die Schlüssel auf deinem Aushang wiedererkennen?",
+        "Was kann auch jemand wissen, dem der Bund nicht gehört?",
+        "Was würdest du bei zwei glaubhaften Antworten tun?"
+      ],
+      "keywords": [
+        "erkenn|such|find",
+        "prüf|falsch|vertra"
+      ],
+      "law_type": "Geltendes Recht",
+      "norm_primary": "Art. 720 ZGB",
+      "norm_second": "Art. 720 Abs. 1 ZGB",
+      "docket": "Art. 720 ZGB",
+      "erwaegung": "Art. 720 ZGB regelt die Pflichten beim Fund. Ist die Eigentümerin oder der Eigentümer unbekannt, nennt das Gesetz die Anzeige bei der Polizei oder eine den Umständen angemessene Bekanntmachung und Nachfrage. Übersteigt der Wert offensichtlich zehn Franken, ist die Anzeige bei der Polizei Pflicht. Der Fall beginnt nach der Abgabe und fragt nach dem Inhalt eines zusätzlichen Aushangs.",
+      "feynman": "Art. 720 ZGB regelt die Pflichten beim Fund. Ist die Eigentümerin oder der Eigentümer unbekannt, nennt das Gesetz die Anzeige bei der Polizei oder eine den Umständen angemessene Bekanntmachung und Nachfrage. Übersteigt der Wert offensichtlich zehn Franken, ist die Anzeige bei der Polizei Pflicht. Der Fall beginnt nach der Abgabe und fragt nach dem Inhalt eines zusätzlichen Aushangs.",
+      "law_simple": "Wenn du weisst, wem etwas Verlorenes gehört, musst du die Person benachrichtigen. Sonst meldest du den Fund der Polizei oder fragst auf passende Weise nach. Ist die Sache offensichtlich mehr als zehn Franken wert, musst du die Polizei informieren. Im Spiel hat das Fundbüro die Schlüssel schon. Du entscheidest, was auf dem Zettel steht.",
+      "public_label": "Frage an die Gruppe",
+      "public_title": "Woran erkennst du deinen Schlüssel?",
+      "public_text": "Beschreibt einen erfundenen Schlüsselbund. Markiert ein Merkmal für den Zettel und eines für die Nachfrage.",
+      "politics_label": "Praxis in Luzern",
+      "politics": {
+        "title": "Welche Regeln nennt das Fundbüro?",
+        "body": "Die Luzerner Polizei veröffentlicht die Pflichten beim Fund. Sie unterscheidet unter anderem zwischen einem Fund unterwegs und einem Fund in einem Gebäude oder Betrieb.",
+        "source": {
+          "label": "Luzerner Polizei · Gesetzliche Grundlage",
+          "url": "https://polizei.lu.ch/organisation/verwaltungspolizei/fundbuero/Gesetzliche_Grundlage"
+        }
+      },
+      "parl_title": "Woran erkennst du deinen Schlüssel?",
+      "parl_pro": "Mit mehr Merkmalen können Suchende eine falsche Spur früher ausschliessen.",
+      "parl_con": "Ein zurückbehaltenes Merkmal hilft dem Büro bei der Prüfung.",
+      "lit": {
+        "author": "Luzerner Polizei",
+        "work": "Gesetzliche Grundlage",
+        "question": "Wo unterscheiden sich eine Fundmeldung und die spätere Rückgabe?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 720 ZGB, Fund",
+          "url": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_720"
+        },
+        {
+          "label": "Luzerner Polizei · Gesetzliche Grundlage",
+          "url": "https://polizei.lu.ch/organisation/verwaltungspolizei/fundbuero/Gesetzliche_Grundlage"
+        }
+      ],
+      "ocl_url": "",
+      "olc_url": "",
+      "court_value": null,
+      "temporal_status": null,
+      "law_refs": [
+        0
+      ],
+      "workshop": {
+        "question": "Dürfen diese Angaben gemeinsam auf den Aushang?",
+        "context": "Am Schlüsselbund fallen vier Merkmale auf. Addiere die bereits genannten und die neuen Angaben. Eine Regel prüft deine gewählte Höchstzahl. Die andere lässt unabhängig davon mindestens zwei Merkmale für die Abholung übrig.",
+        "fields": [
+          {
+            "name": "schon",
+            "label": "Schon genannte Merkmale",
+            "min": 0,
+            "max": 3,
+            "value": 1
+          },
+          {
+            "name": "neu",
+            "label": "Zusätzliche Merkmale",
+            "min": 0,
+            "max": 3,
+            "value": 2
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Deine Höchstzahl beachten",
+            "code": "const offen = schon + neu;\nconst verdeckt = Math.max(0, 4 - offen);\nreturn offen <= vorschlag;"
+          },
+          {
+            "label": "Zwei Merkmale zurückbehalten",
+            "code": "const offen = schon + neu;\nconst verdeckt = Math.max(0, 4 - offen);\nreturn verdeckt >= 2;"
+          }
+        ],
+        "step_labels": {
+          "offen": "Öffentlich genannte Merkmale",
+          "verdeckt": "Verbleibende Merkmale bei vier insgesamt"
+        },
+        "trials": [
+          {
+            "name": "Ein einzelnes Merkmal",
+            "values": [
+              1,
+              0
+            ]
+          },
+          {
+            "name": "Genau deine Höchstzahl",
+            "values": [
+              0,
+              "vorschlag"
+            ]
+          },
+          {
+            "name": "Drei Merkmale",
+            "values": [
+              1,
+              2
+            ]
+          }
+        ],
+        "reflection": "Wann lassen die beiden Regeln unterschiedliche Aushänge zu? Was würde dir bei der Rückgabe zusätzlich helfen?"
+      },
+      "thought": {
+        "shared": "Der gleiche Schlüsselbund liegt im gleichen Büro. Der Aushang nennt dieselben Merkmale.",
+        "a": "Nur eine Person meldet sich.",
+        "b": "Zwei Personen melden sich und kennen alle veröffentlichten Angaben.",
+        "question": "Welche zusätzliche Frage würdest du jetzt stellen?"
+      },
+      "research": [
+        {
+          "portal": "fedlex",
+          "label": "Wer muss vom Fund erfahren?",
+          "url": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_720",
+          "first_step": "In Art. 720 steht ein Betrag in Franken. Suche ihn mit jemandem. Wovon hängt es hier ab, ob der Fund der Polizei gemeldet werden muss?",
+          "task": "Lies Abs. 1 und 2 zusammen. Welche Information entscheidet, ob die Polizei benachrichtigt werden muss?"
+        },
+        {
+          "portal": "geo",
+          "label": "Wie genau soll der Fundort sein?",
+          "url": "https://map.geo.admin.ch/",
+          "first_step": "Suche einen dir bekannten Ort auf der Karte. Zeige einen ganzen Weg und einen einzelnen Punkt.",
+          "task": "Wähle einen öffentlichen Weg. Vergleiche den Wegnamen mit einer genauen Fundstelle. Welche Ortsangabe hilft beim Suchen, welche würdest du zurückbehalten?"
+        }
+      ],
+      "argument_fact": "Die Angaben auf dem Aushang können alle lesen. Ein verborgenes Merkmal kann die suchende Person selbst beschreiben.",
+      "look_closer": "Zwei Schlüssel sehen fast gleich aus. Woran könntest du einen erkennen, ohne eine Adresse zu nennen?"
+    },
+    {
+      "slug": "waldbeeren",
+      "short": "Waldbeeren",
+      "category": "Gemeinsame Güter",
+      "title": "Wie viel lassen wir hängen?",
+      "display_title": [
+        "Wie viel lassen",
+        "wir hängen?"
+      ],
+      "caption": "Ein Strauch mit reifen Beeren, eine kleine Tasse und der Weg zur nächsten Gruppe.",
+      "image_alt": "Ein Kind pflückt Beeren in einen Becher. Auf dem Waldweg nähern sich weitere Menschen.",
+      "slider_label": "Wie viele von acht kleinen Tassen Beeren soll eure Gruppe mindestens am Strauch lassen?",
+      "format": "quantity",
+      "slider_min": 1,
+      "slider_max": 7,
+      "slider_default": 4,
+      "unit": " Tassen",
+      "step": 1,
+      "options": null,
+      "read_aloud": "Am Strauch hängen viele Beeren. Eure Gruppe möchte welche für ein Zvieri. Später kommen andere vorbei. Wie könnt ihr jetzt etwas nehmen und ihnen auch etwas lassen?",
+      "stories": [
+        "Stell dir vor, am Strauch wachsen acht kleine Tassen voll reifer Beeren. Eure Gruppe möchte davon naschen. Später kommen andere vorbei. Wie viele Tassen sollen mindestens hängen bleiben?",
+        "Eure Gruppe entdeckt im Spiel einen Strauch mit acht Tassen voll Beeren. Auch andere Gruppen und Tiere kommen vorbei. Wählt, was ihr mindestens hängen lasst. Wer kann heute bei dieser Entscheidung mitreden?",
+        "Im Modell tragen die Sträucher acht Tassen reife Beeren. Die erste Gruppe legt selbst fest, wie viel sie für Tiere und spätere Gruppen stehen lässt. Was spricht für eine feste Reserve, auch wenn ihr nicht wisst, wie viele nach euch kommen?",
+        "Die Gruppe führt eine freiwillige Reserve für einen Sammelort ein. Sie kennt den heutigen Bestand, weiss aber wenig über weitere Gruppen und Tiere. Welche Beobachtung würde eine feste Zahl für den nächsten Besuch fragwürdig machen?"
+      ],
+      "adult_angle": "Vergleiche eine feste Reserve mit einer Regel, die mit dem verfügbaren Bestand wächst. Wer trägt bei einer schlechten Ernte das Risiko beider Regeln, und wie könntest du die Interessen späterer Besucher und der Tiere berücksichtigen?",
+      "roles": [
+        {
+          "name": "Beim Zvieri",
+          "body": "Eure Gruppe hat Schalen mitgebracht. Alle möchten einige Beeren probieren.",
+          "question": "Wie könntet ihr die Beeren teilen, die ihr heute pflückt?"
+        },
+        {
+          "name": "Am Nachmittag",
+          "body": "Du kommst später zum selben Strauch. Bei der ersten Gruppe warst du nicht dabei.",
+          "question": "Was sollte die erste Gruppe über deinen Besuch bedenken?"
+        }
+      ],
+      "prompts": [
+        "Wer braucht Beeren und kann bei eurer Wahl nicht mitreden?",
+        "Wie würde sich deine Regel bei einer kleinen Ernte auswirken?",
+        "Woran könnte eine zweite Gruppe erkennen, was ihr stehen gelassen habt?"
+      ],
+      "keywords": [
+        "teil|lass|spät",
+        "ernte|bestand|tier"
+      ],
+      "law_type": "Geltendes Recht",
+      "norm_primary": "Art. 699 Abs. 1 ZGB",
+      "norm_second": "Art. 699 ZGB",
+      "docket": "Art. 699 Abs. 1 ZGB",
+      "erwaegung": "Art. 699 Abs. 1 ZGB erlaubt das Betreten von Wald und Weide und das Sammeln wildwachsender Beeren im ortsüblichen Umfang. Zum Schutz der Kulturen kann die zuständige Behörde für einzelne Grundstücke bestimmt umgrenzte Verbote erlassen. Eure Reserve in Tassen ist ein freiwilliges Modell für die Gruppe.",
+      "feynman": "Art. 699 Abs. 1 ZGB erlaubt das Betreten von Wald und Weide und das Sammeln wildwachsender Beeren im ortsüblichen Umfang. Zum Schutz der Kulturen kann die zuständige Behörde für einzelne Grundstücke bestimmt umgrenzte Verbote erlassen. Eure Reserve in Tassen ist ein freiwilliges Modell für die Gruppe.",
+      "law_simple": "Das Gesetz erlaubt das Sammeln wilder Beeren im Wald in dem Umfang, der am Ort üblich ist. Für bestimmte Orte können Einschränkungen gelten. Im Spiel gelten die Tassen nur als Vorschlag für eure eigene Gruppe.",
+      "public_label": "Frage an die Gruppe",
+      "public_title": "Wer kommt nach euch?",
+      "public_text": "Legt acht Spielsteine als Beerenportionen hin. Nehmt eure Portionen weg. Zeigt, welche später noch da sind.",
+      "politics_label": "Wald als Erholungsraum",
+      "politics": {
+        "title": "Wer darf im Wald sammeln?",
+        "body": "Das Bundesamt für Umwelt erklärt, dass das Sammeln im ortsüblichen Umfang auch in privaten Wäldern möglich ist. Es bittet Waldbesuchende, auf Tiere und Pflanzen Rücksicht zu nehmen.",
+        "source": {
+          "label": "BAFU · Freizeit und Erholung",
+          "url": "https://www.bafu.admin.ch/de/freizeit-und-erholung"
+        }
+      },
+      "parl_title": "Wer kommt nach euch?",
+      "parl_pro": "Wer zuerst ankommt, kann die reifen Beeren gleich für sein Zvieri nutzen.",
+      "parl_con": "Eine Reserve lässt anderen und den Tieren etwas übrig.",
+      "lit": {
+        "author": "BAFU",
+        "work": "Freizeit und Erholung",
+        "question": "Was bedeutet hier «ortsüblich»?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 699 ZGB, Wald und Weide",
+          "url": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_699"
+        },
+        {
+          "label": "BAFU · Freizeit und Erholung",
+          "url": "https://www.bafu.admin.ch/de/freizeit-und-erholung"
+        }
+      ],
+      "ocl_url": "",
+      "olc_url": "",
+      "court_value": null,
+      "temporal_status": null,
+      "law_refs": [
+        0
+      ],
+      "workshop": {
+        "question": "Darf die Gruppe diese Menge nach ihrer Regel pflücken?",
+        "context": "Die Menge wird in kleinen Tassen gezählt. Ziehe die geplante Ernte vom Bestand ab. Die erste Regel schützt deine feste Reserve. Die zweite lässt mindestens die Hälfte des heutigen Bestands stehen.",
+        "fields": [
+          {
+            "name": "bestand",
+            "label": "Reife Beeren vor dem Pflücken (Tassen)",
+            "min": 1,
+            "max": 16,
+            "value": 8
+          },
+          {
+            "name": "ernte",
+            "label": "Geplante Ernte (Tassen)",
+            "min": 0,
+            "max": 16,
+            "value": 3
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Feste Reserve",
+            "code": "const rest = bestand - ernte;\nconst haelfte = bestand / 2;\nreturn rest >= vorschlag;"
+          },
+          {
+            "label": "Die Hälfte stehen lassen",
+            "code": "const rest = bestand - ernte;\nconst haelfte = bestand / 2;\nreturn rest >= haelfte;"
+          }
+        ],
+        "step_labels": {
+          "rest": "Tassen nach der geplanten Ernte (negativ bedeutet: so viel gibt es nicht)",
+          "haelfte": "Hälfte des heutigen Bestands (Tassen)"
+        },
+        "trials": [
+          {
+            "name": "Vom vollen Strauch wenig pflücken",
+            "values": [
+              8,
+              1
+            ]
+          },
+          {
+            "name": "Die Hälfte pflücken",
+            "values": [
+              8,
+              4
+            ]
+          },
+          {
+            "name": "Die Hälfte eines kleinen Bestands pflücken",
+            "values": [
+              4,
+              2
+            ]
+          }
+        ],
+        "reflection": "Wann lässt eine feste Reserve das Pflücken gar nicht zu? Welche Regel passt eher zu einer kleinen Ernte?"
+      },
+      "thought": {
+        "shared": "Heute hängen acht Tassen Beeren am Strauch. Eure Gruppe ist zuerst dort.",
+        "a": "Ihr wisst, dass nachmittags eine weitere Gruppe kommt.",
+        "b": "Ihr wisst, dass nachmittags drei weitere Gruppen kommen.",
+        "question": "Würdest du jetzt mehr hängen lassen? Was bleibt in beiden Fällen ungewiss?"
+      },
+      "research": [
+        {
+          "portal": "fedlex",
+          "label": "Welches Wort begrenzt die Menge?",
+          "url": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_699",
+          "first_step": "Lies den ersten Absatz mit jemandem. Welche Dinge darf man im Wald sammeln? Was steht im Gesetz über die Menge?",
+          "task": "Vergleiche die Ortsüblichkeit in Abs. 1 mit einer festen Reserve. Welche örtliche Information fehlt euch?"
+        },
+        {
+          "portal": "geo",
+          "label": "Wer erreicht den Strauch?",
+          "url": "https://map.geo.admin.ch/",
+          "first_step": "Finde auf der Karte ein Waldstück und einen Weg, der hineinführt.",
+          "task": "Vergleiche zwei Zugänge zum selben Wald. Was verrät die Karte über Wege und was erfährst du daraus nicht über den Beerenbestand?"
+        }
+      ],
+      "argument_fact": "Von acht Tassen bleiben fünf am Strauch, wenn die Gruppe drei Tassen pflückt.",
+      "look_closer": "Am Wegrand sind die Beeren auf der einen Seite reif, auf der anderen noch grün. Welche würdest du bei der heutigen Zählung mitrechnen?"
+    },
+    {
+      "slug": "museumssprachen",
+      "short": "Museumssprachen",
+      "category": "Sprache und Teilhabe",
+      "title": "Wer versteht die Geschichte?",
+      "display_title": [
+        "Wer versteht",
+        "die Geschichte?"
+      ],
+      "caption": "Ein Kopfhörer vor einer Vitrine und ein Aufnahmeplan für zwölf kurze Hörtexte.",
+      "image_alt": "Zwei Kinder hören mit Kopfhörern zu. Hinter ihnen steht ein Tierskelett mit langen, gebogenen Hörnern.",
+      "slider_label": "In wie vielen der vier Landessprachen soll der gleiche Rundgang zu hören sein?",
+      "format": "quantity",
+      "slider_min": 1,
+      "slider_max": 4,
+      "slider_default": 3,
+      "unit": " Sprachen",
+      "step": 1,
+      "options": null,
+      "read_aloud": "Vor dem alten Koffer im Museum hängt ein Kopfhörer. Das Museum kann mehr Dinge erklären oder dieselbe Geschichte in mehr Sprachen aufnehmen. Womit würdest du anfangen?",
+      "stories": [
+        "Ein Museum kann zwölf kurze Hörtexte aufnehmen. Eine Koffergeschichte in zwei Sprachen braucht zwei Aufnahmen. Soll man viele Dinge in einer Sprache hören oder weniger Dinge in mehreren Sprachen? Wähle, in wie vielen Sprachen derselbe Rundgang erklingt.",
+        "Für zwölf Aufnahmen reicht das Geld. In zwei Sprachen lassen sich sechs Dinge erklären, in vier Sprachen drei Dinge. Wie viele Sprachen bekommt derselbe Rundgang? Wem hilft deine Wahl?",
+        "Das Museum möchte einen Rundgang in mehreren Landessprachen anbieten. Zwölf Aufnahmen sind möglich. Jede neue Sprachfassung kostet einen Platz im Plan. Wie viele Sprachen sollen Besucherinnen und Besucher beim ganzen Rundgang wählen können?",
+        "Für die erste Ausgabe stehen zwölf gleich teure Aufnahmen bereit. Ein Modell bietet denselben Inhalt in jeder gewählten Landessprache an. Ein anderes übersetzt zuerst die Einführung und vertieft einzelne Objekte in einer Sprache. Welche Form des Zugangs willst du vorrangig ermöglichen?"
+      ],
+      "adult_angle": "Prüfe, ob eine gleiche Zahl von Aufnahmen pro Sprache tatsächlich einen gleichwertigen Besuch ermöglicht. Wie würdest du Anfragen von Menschen einbeziehen, die wegen des bisherigen Angebots gar nie im Museum auftauchen?",
+      "roles": [
+        {
+          "name": "Beim ersten Besuch",
+          "body": "Vor der Vitrine liegt ein alter Koffer. Du verstehst die Sprache der Aufnahme besser als den geschriebenen Text.",
+          "question": "Welche Erklärung möchtest du unbedingt hören?"
+        },
+        {
+          "name": "Im Aufnahmestudio",
+          "body": "Du kannst zwölf kurze Texte aufnehmen. Für jede weitere Sprachfassung brauchst du einen Platz.",
+          "question": "Wie könntest du einen ersten Besuch in mehreren Sprachen ermöglichen?"
+        }
+      ],
+      "prompts": [
+        "Wem hilft eine einzige Geschichte in vier Sprachen?",
+        "Wann ist ein längerer Rundgang in einer Sprache wertvoll?",
+        "Wen müsstest du fragen, bevor du dich auf Besucherzahlen verlässt?"
+      ],
+      "keywords": [
+        "sprach|versteh|teil",
+        "ding|tief|rundgang"
+      ],
+      "law_type": "Geltendes Recht",
+      "norm_primary": "Art. 4 BV",
+      "norm_second": "Art. 70 BV",
+      "docket": "Art. 4 BV",
+      "erwaegung": "Art. 4 BV nennt die vier Landessprachen. Art. 70 BV regelt unter anderem die Amtssprachen des Bundes und die Zuständigkeiten von Bund und Kantonen. Aus der Aufzählung in Art. 4 allein ergibt sich keine feste Sprachquote für diesen erfundenen Rundgang.",
+      "feynman": "Art. 4 BV nennt die vier Landessprachen. Art. 70 BV regelt unter anderem die Amtssprachen des Bundes und die Zuständigkeiten von Bund und Kantonen. Aus der Aufzählung in Art. 4 allein ergibt sich keine feste Sprachquote für diesen erfundenen Rundgang.",
+      "law_simple": "Deutsch, Französisch, Italienisch und Rätoromanisch sind die vier Landessprachen der Schweiz. Die Verfassung nennt sie. Im Spiel entscheidet das Museum über seine zwölf Aufnahmen.",
+      "public_label": "Frage an die Gruppe",
+      "public_title": "Was soll jede Person hören können?",
+      "public_text": "Wählt einen Gegenstand. Erklärt ihn in einem Satz. Was müsste in jeder Sprachfassung gleich gut verständlich sein?",
+      "politics_label": "Sprachenpolitik",
+      "politics": {
+        "title": "Wer fördert die Verständigung?",
+        "body": "Das Bundesamt für Kultur erklärt, wie der Bund die Landessprachen und die Verständigung zwischen Sprachgemeinschaften fördert. Die Seite unterscheidet Landessprachen, Sprachenfreiheit und Amtssprachen.",
+        "source": {
+          "label": "Bundesamt für Kultur · Sprachenpolitik",
+          "url": "https://www.bak.admin.ch/de/sprachen"
+        }
+      },
+      "parl_title": "Was soll jede Person hören können?",
+      "parl_pro": "Wer die Sprache versteht, kann eine Geschichte selbst entdecken.",
+      "parl_con": "Mehr verschiedene Geschichten können ganz unterschiedliche Interessen wecken.",
+      "lit": {
+        "author": "Bundesamt für Kultur",
+        "work": "Sprachenpolitik",
+        "question": "Was unterscheidet eine Landessprache von der Sprache eines einzelnen Angebots?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 4 BV, Landessprachen",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_4"
+        },
+        {
+          "label": "Bundesamt für Kultur · Sprachenpolitik",
+          "url": "https://www.bak.admin.ch/de/sprachen"
+        }
+      ],
+      "ocl_url": "",
+      "olc_url": "",
+      "court_value": null,
+      "temporal_status": null,
+      "law_refs": [
+        0
+      ],
+      "workshop": {
+        "question": "Reichen die freien Aufnahmen für diesen Rundgang?",
+        "context": "Jede Station braucht einen Hörtext. Jede Sprachfassung ist eine Aufnahme. Vergleiche zwei Pläne: alle Stationen in allen gewählten Sprachen oder nur die erste in allen und die übrigen in einer Sprache.",
+        "fields": [
+          {
+            "name": "stationen",
+            "label": "Stationen im Rundgang",
+            "min": 1,
+            "max": 12,
+            "value": 4
+          },
+          {
+            "name": "plaetze",
+            "label": "Freie Aufnahmeplätze",
+            "min": 1,
+            "max": 48,
+            "value": 12
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Alles mehrsprachig aufnehmen",
+            "code": "const ganz = stationen * vorschlag;\nconst einstieg = vorschlag + stationen - 1;\nreturn ganz <= plaetze;"
+          },
+          {
+            "label": "Zuerst den Einstieg übersetzen",
+            "code": "const ganz = stationen * vorschlag;\nconst einstieg = vorschlag + stationen - 1;\nreturn einstieg <= plaetze;"
+          }
+        ],
+        "step_labels": {
+          "ganz": "Aufnahmen für alle Stationen in allen gewählten Sprachen",
+          "einstieg": "Aufnahmen mit mehrsprachigem Einstieg"
+        },
+        "trials": [
+          {
+            "name": "Nur die erste Station",
+            "values": [
+              1,
+              4
+            ]
+          },
+          {
+            "name": "Drei Stationen, sechs Plätze",
+            "values": [
+              3,
+              6
+            ]
+          },
+          {
+            "name": "Vier Stationen, zwölf Plätze",
+            "values": [
+              4,
+              12
+            ]
+          }
+        ],
+        "reflection": "Beide Pläne können ins Budget passen. Bei welchem Plan versteht dieselbe Person auch die letzte Station?"
+      },
+      "thought": {
+        "shared": "Zwölf Aufnahmen sind möglich. Der Koffer ist die erste Station. Die Besuchergruppen sind gleich gross.",
+        "a": "Alle können den Text neben dem Koffer in der vorhandenen Sprache lesen.",
+        "b": "Eine Gruppe versteht weder den Text noch die Aufnahme in der vorhandenen Sprache.",
+        "question": "Welchen Platz im Aufnahmeplan würdest du dieser Gruppe anbieten? Warum?"
+      },
+      "research": [
+        {
+          "portal": "fedlex",
+          "label": "Welche Sprachen stehen in der Verfassung?",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_4",
+          "first_step": "Sucht in Art. 4 die Namen der vier Sprachen. Welche erkennst du?",
+          "task": "Vergleiche Art. 4 und Art. 70. Welche Begriffe kommen nur im zweiten Artikel vor?"
+        },
+        {
+          "portal": "geo",
+          "label": "Welche Namen stehen auf der Karte?",
+          "url": "https://map.geo.admin.ch/",
+          "first_step": "Suche Biel/Bienne auf der Karte. Welche zwei Namen findest du für den Ort?",
+          "task": "Vergleiche die Beschriftung von Biel/Bienne mit der eines anderen Ortes. Weshalb sagt ein Ortsname allein wenig über die Sprachen der Museumsbesuchenden?"
+        }
+      ],
+      "argument_fact": "Drei Dinge in vier Sprachen brauchen zwölf Aufnahmen. Sechs Dinge in zwei Sprachen brauchen ebenfalls zwölf.",
+      "look_closer": "Auf einem Museumsplan steht nur eine Zahl neben dem Bild eines Kopfhörers. Wo würdest du nachsehen, in welchen Sprachen die Geschichte zu hören ist?"
+    },
+    {
+      "slug": "petition",
+      "short": "Petition",
+      "category": "Gehört werden",
+      "title": "Wie lange gehört dir das Mikrofon?",
+      "display_title": [
+        "Wie lange gehört",
+        "dir das Mikrofon?"
+      ],
+      "caption": "Ein Mikrofon, mehrere schriftliche Anliegen und 24 Minuten für das Gespräch.",
+      "image_alt": "Eine Frau spricht mit einem Blatt in der Hand zu einer Gruppe. Auf dem Tisch steht eine Sanduhr.",
+      "slider_label": "Wie viele Minuten soll jede Gruppe für ihr Anliegen bekommen?",
+      "format": "quantity",
+      "slider_min": 2,
+      "slider_max": 8,
+      "slider_default": 4,
+      "unit": " min",
+      "step": 1,
+      "options": null,
+      "read_aloud": "Mehrere Gruppen haben dem Rat einen Brief gebracht. Alle Briefe werden gelesen. Jetzt wollen die Gruppen auch etwas erzählen. Soll jede lange reden dürfen oder sollen heute mehr Gruppen kurz drankommen?",
+      "stories": [
+        "Alle Briefe mit Wünschen an die Gemeinde werden gelesen. Heute bleiben 24 Minuten, damit Gruppen ihren Wunsch auch erzählen können. Wie viele Minuten bekommt jede Gruppe? Wer heute nicht sprechen kann, wartet auf den nächsten Termin.",
+        "Der Rat hat alle schriftlichen Anliegen erhalten. Für ein freiwilliges Gespräch bleiben 24 Minuten. Vier Minuten reichen für sechs Gruppen, acht für drei. Wie viel Zeit soll jede bekommen?",
+        "In einer freiwilligen Anhörung stellt jede Gruppe ihr schriftliches Anliegen vor. Es stehen 24 Minuten zur Verfügung. Wähle gleiche Redezeiten. Was verlierst du, wenn alle nur kurz sprechen oder wenn heute nur wenige Gruppen drankommen?",
+        "Der Rat nimmt jede Petition zur Kenntnis. Zusätzlich erprobt er eine Anhörung mit 24 Minuten Gesamtzeit und gleich langen Beiträgen. Kann gleiche Redezeit Anliegen mit sehr unterschiedlichem Erklärungsbedarf gerecht werden?"
+      ],
+      "adult_angle": "Entwirf ein begründetes Verfahren für knappe mündliche Redezeit. Vergleiche gleiche Redezeit mit einer unterstützten Kurzfassung und Folgefragen. Wie kontrollierst du, ob die Auswahl wenig organisierte Gruppen systematisch benachteiligt?",
+      "roles": [
+        {
+          "name": "Am Mikrofon",
+          "body": "Deine Gruppe möchte einen neuen Schulweg erklären. Auf dem Plan sieht man erst nach einer kurzen Erklärung, wo das Problem liegt.",
+          "question": "Welchen Punkt möchtest du in deiner Redezeit unbedingt zeigen?"
+        },
+        {
+          "name": "Am Ende der Reihe",
+          "body": "Deine Gruppe hat einen Brief abgegeben. Vor euch warten noch andere Gruppen.",
+          "question": "Was sollte heute geschehen, damit euer Anliegen gehört wird?"
+        }
+      ],
+      "prompts": [
+        "Wessen Zeit wird knapp, wenn ein Beitrag länger dauert?",
+        "Wie könntest du einem schwer erklärbaren Anliegen gerecht werden?",
+        "Was passiert mit dem Brief einer Gruppe, die heute nicht sprechen kann?"
+      ],
+      "keywords": [
+        "zeit|minut|ausred",
+        "alle|wart|reihe"
+      ],
+      "law_type": "Geltendes Recht",
+      "norm_primary": "Art. 33 BV",
+      "norm_second": "Art. 33 Abs. 2 BV",
+      "docket": "Art. 33 BV",
+      "erwaegung": "Art. 33 BV schützt das Recht jeder Person, Petitionen an Behörden zu richten, ohne dass daraus Nachteile entstehen. Die Behörden müssen sie zur Kenntnis nehmen. Der Artikel garantiert weder eine mündliche Anhörung noch die Erfüllung der Bitte. Die Redezeit betrifft nur das freiwillige Gespräch im Spiel.",
+      "feynman": "Art. 33 BV schützt das Recht jeder Person, Petitionen an Behörden zu richten, ohne dass daraus Nachteile entstehen. Die Behörden müssen sie zur Kenntnis nehmen. Der Artikel garantiert weder eine mündliche Anhörung noch die Erfüllung der Bitte. Die Redezeit betrifft nur das freiwillige Gespräch im Spiel.",
+      "law_simple": "Jede Person darf einer Behörde eine Bitte oder Beschwerde schicken. Das nennt man eine Petition. Die Behörde muss sie zur Kenntnis nehmen. Im Spiel geht es um ein zusätzliches Gespräch.",
+      "public_label": "Frage an die Gruppe",
+      "public_title": "Wann braucht es eine Rückfrage?",
+      "public_text": "Beschreibt ein Anliegen in einem Satz. Fragt jemanden, welche Information noch fehlt, um es zu verstehen.",
+      "politics_label": "Praxis des Bundes",
+      "politics": {
+        "title": "Was macht die Bundeskanzlei mit einer Petition?",
+        "body": "Die Bundeskanzlei nimmt Petitionen an den Bundesrat entgegen und übermittelt Text und Anzahl Unterschriften dem zuständigen Departement. In der Regel antwortet das Departement. Das ist die Praxis beim Bund. Die Gesprächsrunde im Fall ist erfunden.",
+        "source": {
+          "label": "Bundeskanzlei · Petitionen",
+          "url": "https://www.bk.admin.ch/de/petitionen"
+        }
+      },
+      "parl_title": "Wann braucht es eine Rückfrage?",
+      "parl_pro": "Mehr Redezeit erlaubt es, ein Anliegen und seine Folgen verständlich zu erklären.",
+      "parl_con": "Kürzere Beiträge lassen mehr Gruppen am gleichen Tag zu Wort kommen.",
+      "lit": {
+        "author": "Bundeskanzlei",
+        "work": "Petitionen",
+        "question": "Was geschieht nach der Einreichung einer Petition an den Bundesrat?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 33 BV, Petitionsrecht",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_33"
+        },
+        {
+          "label": "Bundeskanzlei · Petitionen",
+          "url": "https://www.bk.admin.ch/de/petitionen"
+        }
+      ],
+      "ocl_url": "",
+      "olc_url": "",
+      "court_value": null,
+      "temporal_status": null,
+      "law_refs": [
+        0
+      ],
+      "workshop": {
+        "question": "Passen alle Beiträge in die Gesprächszeit?",
+        "context": "Multipliziere die Zahl der Gruppen mit deiner Redezeit. Eine Regel plant nur die Beiträge. Die andere nimmt nach jedem Beitrag zwei weitere Minuten für eine Rückfrage hinzu.",
+        "fields": [
+          {
+            "name": "gruppen",
+            "label": "Gruppen mit einem Beitrag",
+            "min": 1,
+            "max": 12,
+            "value": 5
+          },
+          {
+            "name": "zeit",
+            "label": "Gesprächszeit insgesamt (Minuten)",
+            "min": 6,
+            "max": 120,
+            "value": 24
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Nur Beiträge zählen",
+            "code": "const rede = gruppen * vorschlag;\nconst gespraech = rede + gruppen * 2;\nreturn rede <= zeit;"
+          },
+          {
+            "label": "Eine Rückfrage einplanen",
+            "code": "const rede = gruppen * vorschlag;\nconst gespraech = rede + gruppen * 2;\nreturn gespraech <= zeit;"
+          }
+        ],
+        "step_labels": {
+          "rede": "Minuten für alle Beiträge",
+          "gespraech": "Minuten für alle Beiträge mit je einer Rückfrage"
+        },
+        "trials": [
+          {
+            "name": "Drei Gruppen, viel Zeit",
+            "values": [
+              3,
+              36
+            ]
+          },
+          {
+            "name": "Sechs Gruppen, 24 Minuten",
+            "values": [
+              6,
+              24
+            ]
+          },
+          {
+            "name": "Acht Gruppen, wenig Zeit",
+            "values": [
+              8,
+              12
+            ]
+          }
+        ],
+        "reflection": "Wessen Anliegen wird verständlicher, wenn Rückfragen möglich sind? Wer wartet dann vielleicht länger?"
+      },
+      "thought": {
+        "shared": "Die Gruppen haben gleich lange Redezeit. Eine Gruppe möchte einen sicheren Übergang am Bach. Ihr Brief liegt dem Rat vor.",
+        "a": "Die Gruppe kann ihren Vorschlag mit einem einzigen gut lesbaren Plan erklären.",
+        "b": "Der Plan allein reicht nicht. Die Gruppe muss zwei mögliche Wege beschreiben.",
+        "question": "Würdest du für die zweite Gruppe die Zeitregel ändern oder eine andere Hilfe anbieten?"
+      },
+      "research": [
+        {
+          "portal": "fedlex",
+          "label": "Wer kann eine Petition einreichen?",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_33",
+          "first_step": "Lest zusammen den ersten Satz. Steht dort ein Mindestalter?",
+          "task": "Vergleiche Abs. 1 und 2. Was dürfen Personen tun? Wozu verpflichtet der Text die Behörde?"
+        },
+        {
+          "portal": "parlament",
+          "label": "Welche Anliegen wurden eingereicht?",
+          "url": "https://www.parlament.ch/de/suche",
+          "first_step": "Gib mit jemandem «Petition» ein. Findest du ein Anliegen, das du aus dem Titel verstehst?",
+          "task": "Suche nach «Petition». Öffne ein konkretes Geschäft. Notiere den Wunsch und finde heraus, ob die Seite auch die Behandlung durch das Parlament zeigt."
+        }
+      ],
+      "argument_fact": "Eine Gruppe, die heute nicht ans Mikrofon kommt, hat ihren Brief trotzdem eingereicht.",
+      "look_closer": "Vor dir liegt ein leerer Zettel für eine Petition. Welche Überschrift würde dem Rat in wenigen Worten zeigen, worum es geht?"
+    },
+    {
+      "slug": "schaufensterlicht",
+      "short": "Schaufensterlicht",
+      "category": "Licht und Nachtruhe",
+      "title": "Wie lange leuchtet die Auslage?",
+      "display_title": [
+        "Wie lange leuchtet",
+        "die Auslage?"
+      ],
+      "caption": "Ein beleuchtetes Schaufenster, ein Schlafzimmer gegenüber und eine eigene Lampe am Gehweg.",
+      "image_alt": "Ein Schaufenster und eine Strassenlaterne erhellen die Gasse am Abend.",
+      "slider_label": "Wie lange soll das Licht in der Auslage nach Ladenschluss leuchten dürfen?",
+      "format": "quantity",
+      "slider_min": 0,
+      "slider_max": 4,
+      "slider_default": 2,
+      "unit": " h",
+      "step": 1,
+      "options": null,
+      "read_aloud": "Der Laden schliesst. Manche schauen abends gern die gebastelten Tiere im Fenster an. Gegenüber möchte jemand im Dunkeln schlafen. Soll das Schaufenster gleich dunkel werden oder noch ein bisschen leuchten?",
+      "stories": [
+        "Der Laden schliesst um acht Uhr abends. In der Auslage stehen gebastelte Tiere. Manche schauen sie auf dem Heimweg gern an. Gegenüber fällt Licht ins Schlafzimmer. Der Gehweg hat seine eigene Lampe. Wie lange soll die Auslage noch leuchten?",
+        "Die Beleuchtung in der Auslage ist nur zum Anschauen da. Der Gehweg bleibt auch ohne sie beleuchtet. Um 20 Uhr schliesst der Laden. Wie viele Stunden soll der Laden die Auslage danach beleuchten dürfen?",
+        "Der Laden schliesst um 20 Uhr. Leute schauen auf dem Heimweg ins Fenster. Gegenüber klagen Menschen über Licht im Schlafzimmer. Welche Dauer nach Ladenschluss würdest du zunächst erproben? Wo würdest du prüfen, wie viel Licht ankommt?",
+        "Für eine freiwillige Vereinbarung über die Auslage stehen null bis vier Stunden nach Ladenschluss zur Wahl. Die Gehwegbeleuchtung ist unabhängig. Wann ist eine feste Zeit sinnvoll, wann wären Ausrichtung oder Abschirmung der wirksamere Eingriff?"
+      ],
+      "adult_angle": "Vergleiche eine feste Ausschaltzeit mit einer Begrenzung des Lichts am betroffenen Fenster. Welche Beobachtungen machen die Belastung und den Nutzen der beleuchteten Auslage überprüfbar, und wer trägt den Aufwand?",
+      "roles": [
+        {
+          "name": "Am Schaufenster",
+          "body": "Auf dem Weg vom Abendkurs kommst du am Laden vorbei. In der Auslage wechseln die gebastelten Tiere jede Woche.",
+          "question": "Wie lange müsste die Auslage für deinen Besuch noch hell sein?"
+        },
+        {
+          "name": "Im Zimmer gegenüber",
+          "body": "Du siehst vom Bett aus das helle Schaufenster. Die Lampe am Gehweg ist getrennt geschaltet.",
+          "question": "Was sollte sich bei dir im Zimmer verändern?"
+        }
+      ],
+      "prompts": [
+        "Wem nützt das Licht, wenn der Laden schon geschlossen ist?",
+        "Wo würdest du hinschauen, um zu prüfen, ob deine Regel hilft?",
+        "Was könnte man ausser der Leuchtdauer verändern?"
+      ],
+      "keywords": [
+        "licht|seh|fenster",
+        "dunkel|schlaf|ruh"
+      ],
+      "law_type": "Geltendes Recht",
+      "norm_primary": "Art. 11 USG",
+      "norm_second": "Art. 11 Abs. 1 USG",
+      "docket": "Art. 11 USG",
+      "erwaegung": "Art. 11 USG verlangt Emissionsbegrenzungen an der Quelle. Im Rahmen der Vorsorge gilt, was technisch und betrieblich möglich und wirtschaftlich tragbar ist. Das BAFU erläutert diese Grundsätze für Licht. Eine feste landesweite Ausschaltzeit für alle Auslagen folgt aus dieser Vorschrift allein nicht.",
+      "feynman": "Art. 11 USG verlangt Emissionsbegrenzungen an der Quelle. Im Rahmen der Vorsorge gilt, was technisch und betrieblich möglich und wirtschaftlich tragbar ist. Das BAFU erläutert diese Grundsätze für Licht. Eine feste landesweite Ausschaltzeit für alle Auslagen folgt aus dieser Vorschrift allein nicht.",
+      "law_simple": "Licht kann auch dort ankommen, wo niemand es braucht. Das Umweltschutzgesetz verlangt, Einwirkungen an ihrer Quelle zu begrenzen. Im Spiel schlagt ihr für dieses Schaufenster eine Zeit vor.",
+      "public_label": "Frage an die Gruppe",
+      "public_title": "Wo landet das Licht?",
+      "public_text": "Zeichnet ein Fenster und eine Lampe. Zeigt mit einem Pfeil, wo das Licht hin soll und wo es stören könnte.",
+      "politics_label": "Empfehlung des Bundes",
+      "politics": {
+        "title": "Wie lässt sich unnötiges Licht vermeiden?",
+        "body": "Das BAFU beschreibt sieben Schritte. Dazu gehören die Frage nach dem Zweck einer Beleuchtung, ihre Ausrichtung, die Zeiten und eine mögliche Abschirmung. Die Empfehlung hilft beim Prüfen verschiedener Lösungen.",
+        "source": {
+          "label": "BAFU · Massnahmen gegen Lichtverschmutzung",
+          "url": "https://www.bafu.admin.ch/de/massnahmen-gegen-lichtverschmutzung"
+        }
+      },
+      "parl_title": "Wo landet das Licht?",
+      "parl_pro": "Eine beleuchtete Auslage kann am Abend noch Menschen erreichen.",
+      "parl_con": "Eine kürzere Leuchtdauer kann betroffenen Zimmern mehr dunkle Zeit geben.",
+      "lit": {
+        "author": "BAFU",
+        "work": "Massnahmen gegen Lichtverschmutzung",
+        "question": "Was lässt sich an der Lampe ändern, bevor man über die Uhrzeit streitet?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 11 USG, Emissionsbegrenzungen",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/de#art_11"
+        },
+        {
+          "label": "BAFU · Massnahmen gegen Lichtverschmutzung",
+          "url": "https://www.bafu.admin.ch/de/massnahmen-gegen-lichtverschmutzung"
+        }
+      ],
+      "ocl_url": "",
+      "olc_url": "",
+      "court_value": null,
+      "temporal_status": null,
+      "law_refs": [
+        0
+      ],
+      "workshop": {
+        "question": "Soll das Licht nach dieser Regel jetzt brennen?",
+        "context": "Eine Zeitschaltuhr zählt ab Ladenschluss. Bei einer Dauer von zwei Stunden endet das Licht genau zwei Stunden danach. Vergleiche den reinen Zeitplan mit einer Regel, die zusätzlich jemanden vor der Auslage verlangt. Der Gehweg bleibt beleuchtet.",
+        "fields": [
+          {
+            "name": "vergangen",
+            "label": "Stunden seit Ladenschluss",
+            "min": 0,
+            "max": 8,
+            "value": 1
+          },
+          {
+            "name": "leute",
+            "label": "Menschen vor der Auslage",
+            "min": 0,
+            "max": 10,
+            "value": 0
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Bis zur gewählten Zeit",
+            "code": "const rest = Math.max(0, vorschlag - vergangen);\nreturn rest > 0;"
+          },
+          {
+            "label": "Nur wenn jemand da ist",
+            "code": "const rest = Math.max(0, vorschlag - vergangen);\nreturn rest > 0 && leute > 0;"
+          }
+        ],
+        "step_labels": {
+          "rest": "Verbleibende Leuchtdauer laut Zeitplan (Stunden)"
+        },
+        "trials": [
+          {
+            "name": "Ladenschluss, niemand davor",
+            "values": [
+              0,
+              0
+            ]
+          },
+          {
+            "name": "Zwei Stunden nach Ladenschluss, jemand schaut",
+            "values": [
+              2,
+              1
+            ]
+          },
+          {
+            "name": "Vier Stunden nach Ladenschluss",
+            "values": [
+              4,
+              1
+            ]
+          }
+        ],
+        "reflection": "Wer kann von weitem schon sehen, was im Fenster steht, wenn das Licht erst angeht, sobald jemand davorsteht?"
+      },
+      "thought": {
+        "shared": "Die Auslage leuchtet gleich hell und gleich lange. Der Gehweg hat eine eigene Beleuchtung.",
+        "a": "Das Licht fällt direkt ins gegenüberliegende Schlafzimmer.",
+        "b": "Eine Blende hält das Licht vom Schlafzimmer fern. Die Auslage ist noch gut zu sehen.",
+        "question": "Würdest du bei derselben Ausschaltzeit bleiben? Wessen Erfahrung ändert sich?"
+      },
+      "research": [
+        {
+          "portal": "fedlex",
+          "label": "Wo soll die Begrenzung ansetzen?",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122/de#art_11",
+          "first_step": "Lies den ersten Absatz mit jemandem. Wo soll eine störende Einwirkung begrenzt werden? Wo entsteht das Licht in unserem Fall?",
+          "task": "Vergleiche die Voraussetzungen in Abs. 2 und 3. Welche Angaben fehlen im Fall, um eine rechtliche Folge zu beurteilen?"
+        },
+        {
+          "portal": "geo",
+          "label": "Wo könnten sich Lichtwege unterscheiden?",
+          "url": "https://map.geo.admin.ch/",
+          "first_step": "Finde auf der Karte eine Ladenstrasse oder einen Platz. Zeige zwei Gebäude, die sich gegenüberstehen.",
+          "task": "Vergleiche zwei Strassenbreiten. Welche Angaben zum Licht und zu den Fenstern fehlen auf der Karte?"
+        }
+      ],
+      "argument_fact": "Eine Blende kann verändern, wohin das Licht fällt. Die Zahl der Leuchtstunden kann dabei gleich bleiben.",
+      "look_closer": "Schau auf eine Zeichnung einer Lampe über einer Vitrine. Wo müsste ein kleines Dach sitzen, damit das Licht die Auslage trifft und nicht die andere Strassenseite?"
+    },
+    {
+      "slug": "elektrosammlung",
+      "short": "Elektrosammlung",
+      "category": "Umwelt und Versorgung",
+      "title": "Wann kommt der Sammelwagen?",
+      "display_title": [
+        "Wann kommt der",
+        "Sammelwagen?"
+      ],
+      "caption": "Ein alter Toaster, eine Liste angemeldeter Geräte und ein Sammelwagen.",
+      "image_alt": "Ein Mann reicht jemandem vor einem offenen Lieferwagen einen Toaster.",
+      "slider_label": "Ab wie vielen angemeldeten kleinen Geräten soll der zusätzliche Sammelwagen fahren?",
+      "format": "quantity",
+      "slider_min": 2,
+      "slider_max": 10,
+      "slider_default": 6,
+      "unit": " Geräte",
+      "step": 1,
+      "options": null,
+      "read_aloud": "Ein alter Toaster soll zur Sammelstelle. Ein Wagen kann ihn und andere Geräte abholen. Soll er schon mit wenigen Geräten fahren, damit niemand lange wartet, oder warten, bis mehr mitfahren?",
+      "stories": [
+        "Ein alter Toaster und ein kaputtes Radio gehören zur Rückgabe. Ein Quartier will zusätzlich Geräte mit einem Wagen abholen. Jede Fahrt kostet Zeit. Manche können ihre Geräte kaum selbst tragen. Wie viele Geräte sollen angemeldet sein, bevor der Wagen fährt?",
+        "Die gewöhnlichen Rückgabestellen bleiben offen. Neu könnte ein Sammelwagen kleine Geräte im Quartier abholen. Früh fahren verkürzt die Wartezeit. Länger sammeln kann Wege sparen. Wähle, ab wie vielen angemeldeten Geräten der Wagen losfährt.",
+        "Ein Quartier testet eine freiwillige Abholung. Pro Gerät zählt eine Anmeldung. Das Modell behandelt ein Radio wie einen Toaster. Ab welcher Zahl von Geräten soll die Fahrt stattfinden? Wen übersieht eine reine Mengenregel?",
+        "Die Rückgabe über Handel und Sammelstellen bleibt möglich. Ein Quartier erwägt einen zusätzlichen Abholdienst mit einer Mindestzahl angemeldeter Geräte. Welche zweite Grösse wäre nötig, um die Regel für Menschen mit eingeschränkter Mobilität zu prüfen?"
+      ],
+      "adult_angle": "Entwirf eine Auswertung für einen befristeten Abholversuch. Vergleiche gebündelte Fahrten, vermiedene Einzelfahrten und die Wartezeit jener, die selbst keine Rückgabestelle erreichen können. Welche dieser Grössen fehlt in der einfachen Zählregel?",
+      "roles": [
+        {
+          "name": "Mit dem alten Toaster",
+          "body": "Die Rückgabestelle liegt jenseits des Hügels. Zu Fuss ist dir der Weg mit dem Gerät zu beschwerlich.",
+          "question": "Wie lange wäre es für dich vertretbar, auf die Abholung zu warten?"
+        },
+        {
+          "name": "Am Steuer",
+          "body": "Du holst die Geräte ab. Für eine Fahrt musst du auch mit einem fast leeren Wagen dieselbe Runde fahren.",
+          "question": "Wann würdest du fahren, obwohl nur wenige Geräte angemeldet sind?"
+        }
+      ],
+      "prompts": [
+        "Wer gewinnt Zeit, wenn der Wagen früher fährt?",
+        "Welche Wege lassen sich bei einer gemeinsamen Fahrt sparen?",
+        "Was würde deine Regel tun, wenn wochenlang kein weiteres Gerät dazukommt?"
+      ],
+      "keywords": [
+        "wart|zugang|trag",
+        "fahrt|sammel|weg"
+      ],
+      "law_type": "Geltendes Recht",
+      "norm_primary": "Art. 5 und 6 VREG",
+      "norm_second": "Art. 6 VREG",
+      "docket": "Art. 5 und 6 VREG",
+      "erwaegung": "Art. 5 VREG regelt die Rückgabe, Art. 6 die Rücknahme. Händler müssen Geräte der Art, die sie im Sortiment führen, unentgeltlich zurücknehmen. Die Rücknahme ist nicht an einen Neukauf gebunden. Die Schwelle für eine freiwillige Abholfahrt im Quartier ändert diese Rückgabewege nicht.",
+      "feynman": "Art. 5 VREG regelt die Rückgabe, Art. 6 die Rücknahme. Händler müssen Geräte der Art, die sie im Sortiment führen, unentgeltlich zurücknehmen. Die Rücknahme ist nicht an einen Neukauf gebunden. Die Schwelle für eine freiwillige Abholfahrt im Quartier ändert diese Rückgabewege nicht.",
+      "law_simple": "Alte elektrische Geräte gehören zur Rückgabe. Ein Geschäft, das Geräte dieser Art verkauft, nimmt sie kostenlos zurück, auch ohne Neukauf. Die Abholung im Spiel ist ein zusätzliches Angebot.",
+      "public_label": "Frage an die Gruppe",
+      "public_title": "Warten oder Wege sparen?",
+      "public_text": "Legt fünf Karten als angemeldete Geräte hin. Ein Gerät wartet schon lange. Erklärt eurem Nachbarn, ob der Wagen heute fahren soll.",
+      "politics_label": "Rückgabe in der Schweiz",
+      "politics": {
+        "title": "Wohin mit ausgedienten Elektrogeräten?",
+        "body": "Das BAFU erklärt, wie die getrennte Sammlung funktioniert. Elektrogeräte gehören weder in den Kehrichtsack noch zum Sperrgut. Auch wer kein neues Gerät kauft, kann ein altes Gerät im passenden Handel zurückgeben.",
+        "source": {
+          "label": "BAFU · Elektrische und elektronische Geräte",
+          "url": "https://www.bafu.admin.ch/de/elektrische-und-elektronische-geraete"
+        }
+      },
+      "parl_title": "Warten oder Wege sparen?",
+      "parl_pro": "Eine frühe Fahrt hilft Menschen, die ein Gerät nicht selbst zur Rückgabe bringen können.",
+      "parl_con": "Eine gebündelte Fahrt kann mehrere einzelne Wege ersetzen.",
+      "lit": {
+        "author": "BAFU",
+        "work": "Elektrische und elektronische Geräte",
+        "question": "Welche Rückgabe ist heute schon möglich, ohne auf den Wagen zu warten?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 5 und 6 VREG, Rückgabe und Rücknahme",
+          "url": "https://www.fedlex.admin.ch/eli/cc/2021/633/de#art_5"
+        },
+        {
+          "label": "BAFU · Elektrische und elektronische Geräte",
+          "url": "https://www.bafu.admin.ch/de/elektrische-und-elektronische-geraete"
+        }
+      ],
+      "ocl_url": "",
+      "olc_url": "",
+      "court_value": null,
+      "temporal_status": null,
+      "law_refs": [
+        0
+      ],
+      "workshop": {
+        "question": "Soll der Wagen heute losfahren?",
+        "context": "Die erste Regel fährt, sobald deine Mindestzahl erreicht ist. Die zweite lässt den Wagen auch früher fahren, wenn die älteste Anmeldung mindestens drei Wochen wartet. Ohne angemeldetes Gerät gibt es keine Fahrt.",
+        "fields": [
+          {
+            "name": "geraete",
+            "label": "Angemeldete Geräte",
+            "min": 0,
+            "max": 20,
+            "value": 4
+          },
+          {
+            "name": "wochen",
+            "label": "Wartezeit der ältesten Anmeldung (volle Wochen)",
+            "min": 0,
+            "max": 10,
+            "value": 3
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Genug Geräte sammeln",
+            "code": "const fehlen = Math.max(0, vorschlag - geraete);\nreturn fehlen === 0;"
+          },
+          {
+            "label": "Nach drei Wochen abholen",
+            "code": "const fehlen = Math.max(0, vorschlag - geraete);\nreturn fehlen === 0 || (geraete > 0 && wochen >= 3);"
+          }
+        ],
+        "step_labels": {
+          "fehlen": "Noch fehlende Geräte bis zur gewählten Zahl"
+        },
+        "trials": [
+          {
+            "name": "Ein Gerät, erst seit heute",
+            "values": [
+              1,
+              0
+            ]
+          },
+          {
+            "name": "Ein Gerät nach drei Wochen",
+            "values": [
+              1,
+              3
+            ]
+          },
+          {
+            "name": "Genau die gewählte Zahl",
+            "values": [
+              "vorschlag",
+              1
+            ]
+          }
+        ],
+        "reflection": "Welche Regel könnte bei wenigen Anmeldungen sehr lange warten lassen? Welche Daten bräuchtest du, um die Fahrten zu vergleichen?"
+      },
+      "thought": {
+        "shared": "Vier Geräte sind seit zwei Wochen angemeldet. Der Wagen hat Platz für alle.",
+        "a": "Die Haushalte können die Geräte auch auf ihrem üblichen Weg abgeben.",
+        "b": "Keiner dieser Haushalte kann die Geräte selbst zur Rückgabestelle bringen.",
+        "question": "Soll der Wagen in beiden Situationen gleich bald kommen? Was müsstest du dafür wissen?"
+      },
+      "research": [
+        {
+          "portal": "fedlex",
+          "label": "Wer gibt zurück, wer nimmt zurück?",
+          "url": "https://www.fedlex.admin.ch/eli/cc/2021/633/de#art_5",
+          "first_step": "Lies Art. 5 mit jemandem. Wo darf man ein altes Gerät abgeben?",
+          "task": "Vergleiche Art. 5 und 6. Welche Pflichten haben die abgebende Person und das Geschäft?"
+        },
+        {
+          "portal": "geo",
+          "label": "Welcher Weg wäre mit einem Gerät schwierig?",
+          "url": "https://map.geo.admin.ch/",
+          "first_step": "Suche einen Ort auf der Karte. Zeige einen Weg, den du mit einem schweren Gegenstand ungern gehen würdest.",
+          "task": "Wähle zwei mögliche Haltepunkte für den Wagen. Vergleiche die Wege dorthin. Was müsste man vor Ort noch über die Zugänglichkeit herausfinden?"
+        }
+      ],
+      "argument_fact": "Mit einer Grenze von sechs Geräten fehlen bei vier Anmeldungen noch zwei. Das sagt nichts darüber, wie lange die vier schon warten.",
+      "look_closer": "Auf dem Gehweg steht ein ausgeschalteter Toaster neben einem Kehrichtsack. Welche Stelle könnte erklären, wo er zurückgegeben werden kann?"
+    },
+    {
+      "slug": "buecherfrist",
+      "short": "Bibliothekscomic",
+      "category": "Zeit teilen",
+      "title": "Wem gehört das letzte Kapitel?",
+      "display_title": [
+        "Wem gehört das",
+        "letzte Kapitel?"
+      ],
+      "caption": "Ein offener Comic, ein Lesezeichen vor dem letzten Kapitel und ein Abholzettel.",
+      "image_alt": "Zwei Personen halten am Schalter vor den Bücherregalen dasselbe Buch.",
+      "slider_label": "Wie lange darf jemand den Comic nach dem Rückgabetag noch behalten, wenn eine andere Person darauf wartet?",
+      "format": "options",
+      "slider_min": 0,
+      "slider_max": 2,
+      "slider_default": 0,
+      "unit": "",
+      "step": 1,
+      "options": [
+        "Keinen zusätzlichen Tag",
+        "Bis zu drei zusätzliche Tage",
+        "Bis zu sieben zusätzliche Tage"
+      ],
+      "read_aloud": "Das Buch soll heute zurück. Das Kind mit dem Buch möchte noch das Ende sehen. Ein anderes Kind freut sich schon darauf. Gibst du das Buch heute weiter oder lässt du das erste Kind noch fertig lesen?",
+      "stories": [
+        "Mila ist beim letzten Kapitel. Heute soll sie den Comic zurückbringen. Noa wartet auf das einzige Exemplar. Die Bibliothek in unserer Geschichte überlegt, ob sie etwas mehr Lesezeit geben soll. Wie lange würdest du Noa warten lassen?",
+        "Mila braucht für das Ende noch drei Tage. Noa hat den Comic reserviert und will ihn am Wochenende lesen. Die Bibliothek soll eine Regel für alle machen. Welche Frist hilft auch Menschen, die anders lesen als du?",
+        "Die Bibliothek überlegt, bei vorbestellten Büchern eine kurze Nachfrist zu erlauben. Manche lesen langsam. Andere planen mit dem angekündigten Rückgabetag. Welche Zusage sollte die Bibliothek machen können?",
+        "Eine feste Rückgabe macht die Warteliste berechenbar. Eine Nachfrist erleichtert es, ein Buch zu beenden. Die Bibliothek hat keine verlässlichen Angaben zur Lesegeschwindigkeit. Würdest du eine allgemeine Nachfrist oder begründete Ausnahmen wählen?"
+      ],
+      "adult_angle": "Welche Beobachtungen würden zeigen, ob eine Nachfrist den Zugang für langsam Lesende verbessert? Eine gestiegene Wartezeit kann auch an besonders gefragten Titeln liegen. Wie würdest du beides unterscheiden?",
+      "roles": [
+        {
+          "name": "Mit dem Lesezeichen",
+          "body": "Dir fehlt das letzte Kapitel. Bis das Buch wieder frei ist, hast du den Anfang vielleicht vergessen.",
+          "question": "Was kannst du der wartenden Person anbieten?"
+        },
+        {
+          "name": "Mit dem Abholzettel",
+          "body": "Du hast den Comic für den Zug reserviert. Deine Reise beginnt bald.",
+          "question": "Welche Zusage brauchst du von der Bibliothek?"
+        }
+      ],
+      "prompts": [
+        "Wer trägt die Kosten zusätzlicher Lesezeit?",
+        "Gilt dein Grund noch, wenn jemand zum zweiten Mal verlängern möchte?",
+        "Welche zweite Lösung könnte beiden helfen?"
+      ],
+      "keywords": [
+        "frist|zeit|les",
+        "wart|reserv|exemplar"
+      ],
+      "law_type": "Regel einer Bibliothek",
+      "norm_primary": "PBZ Zürich · Ausleihfristen",
+      "norm_second": "PBZ · Allgemeine Geschäftsbedingungen",
+      "docket": "PBZ Zürich · Ausleihfristen",
+      "feynman": "Die PBZ nennt als übliche Leihfrist vier Wochen. Zweimal ist eine Verlängerung um je vier Wochen möglich, sofern keine Reservation vorliegt. Für einzelne Angebote gelten andere Fristen. Die kurzen Nachfristen im Fall sind Vorschläge für die erfundene Bibliothek.",
+      "erwaegung": "Die PBZ nennt als übliche Leihfrist vier Wochen. Zweimal ist eine Verlängerung um je vier Wochen möglich, sofern keine Reservation vorliegt. Für einzelne Angebote gelten andere Fristen. Die kurzen Nachfristen im Fall sind Vorschläge für die erfundene Bibliothek.",
+      "public_label": "Zur Diskussion",
+      "public_title": "Wessen Zeit zählt?",
+      "public_text": "Lege ein Lesezeichen und einen Abholzettel nebeneinander. Wer braucht welches Datum, um planen zu können?",
+      "politics_label": "Öffentliche Bibliotheken",
+      "politics": {
+        "title": "Was misst eine Ausleihe?",
+        "body": "Das Bundesamt für Statistik veröffentlicht Ausleihzahlen aus seinen Erhebungen bis 2023. Aus der Zahl der Ausleihen allein erfährt man nicht, ob jemand ein Buch zu Ende gelesen hat.",
+        "source": {
+          "label": "BFS · Bibliotheken in der Schweiz",
+          "url": "https://statistik.admin.ch/de/themen/kultur-medien-informationsgesellschaft-sport/kultur/bibliotheken"
+        }
+      },
+      "parl_title": "Wessen Zeit zählt?",
+      "parl_pro": "Eine Nachfrist gibt Menschen mit wenig Lesezeit die Chance, das Buch zu beenden.",
+      "parl_con": "Ein verlässlicher Termin ermöglicht es auch der nächsten Person, mit dem Buch zu planen.",
+      "lit": {
+        "author": "PBZ Zürich",
+        "work": "Allgemeine Geschäftsbedingungen",
+        "question": "Welche Ausnahmen von der normalen Leihfrist nennt die PBZ?"
+      },
+      "sources": [
+        {
+          "label": "PBZ Zürich · Leihfristen und Verlängerung",
+          "url": "https://www.pbz.ch/agb/"
+        },
+        {
+          "label": "BFS · Bibliotheken in der Schweiz",
+          "url": "https://statistik.admin.ch/de/themen/kultur-medien-informationsgesellschaft-sport/kultur/bibliotheken"
+        }
+      ],
+      "ocl_url": "",
+      "olc_url": "",
+      "court_value": null,
+      "temporal_status": null,
+      "law_refs": [
+        0
+      ],
+      "workshop": {
+        "question": "Kannst du den Comic so viele Tage länger behalten?",
+        "context": "Die erste Regel prüft die gewählte Nachfrist. Die zweite lässt mehr Zeit, wenn für die wartende Person sofort ein zweiter Comic bereitliegt.",
+        "fields": [
+          {
+            "name": "wunsch",
+            "label": "Gewünschte zusätzliche Tage",
+            "min": 0,
+            "max": 8,
+            "value": 3
+          },
+          {
+            "name": "zweites",
+            "label": "Zweiter Comic sofort verfügbar (0 = nein, 1 = ja)",
+            "min": 0,
+            "max": 1,
+            "value": 0
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Nur die Frist beachten",
+            "code": "const frist = vorschlag === 0 ? 0 : (vorschlag === 1 ? 3 : 7);\nconst fehlt = Math.max(0, wunsch - frist);\nreturn fehlt === 0;"
+          },
+          {
+            "label": "Zweites Exemplar berücksichtigen",
+            "code": "const frist = vorschlag === 0 ? 0 : (vorschlag === 1 ? 3 : 7);\nconst fehlt = Math.max(0, wunsch - frist);\nreturn fehlt === 0 || zweites === 1;"
+          }
+        ],
+        "step_labels": {
+          "frist": "Erlaubte Nachfrist (Tage)",
+          "fehlt": "Gewünschte Tage über der Nachfrist"
+        },
+        "trials": [
+          {
+            "name": "Drei zusätzliche Tage, ein Exemplar",
+            "values": [
+              3,
+              0
+            ]
+          },
+          {
+            "name": "Acht Tage, ein Exemplar",
+            "values": [
+              8,
+              0
+            ]
+          },
+          {
+            "name": "Acht Tage, zweites Exemplar bereit",
+            "values": [
+              8,
+              1
+            ]
+          }
+        ],
+        "reflection": "Was ändert ein zweites Exemplar an deinem Grund für eine feste Frist?"
+      },
+      "thought": {
+        "shared": "Mila braucht noch drei Tage. Noa hat genau diesen Comic reserviert.",
+        "a": "Im Regal gibt es kein zweites Exemplar.",
+        "b": "Ein zweites Exemplar liegt für Noa bereit.",
+        "question": "Würde deine Regel Mila in beiden Fällen gleich viel Zeit geben? Warum?"
+      },
+      "research": [
+        {
+          "portal": "bfs",
+          "label": "Was kann eine Bibliothek zählen?",
+          "url": "https://statistik.admin.ch/de/themen/kultur-medien-informationsgesellschaft-sport/kultur/bibliotheken",
+          "first_step": "Finde in den Angaben zu Bibliotheken eine Zahl zu Ausleihen.",
+          "task": "Wähle ein Jahr und notiere eine Ausleihzahl samt Einheit. Welche zusätzliche Angabe bräuchtest du, um die Wartezeit für einen bestimmten Comic zu kennen?"
+        },
+        {
+          "portal": "geo",
+          "label": "Wie weit ist der Rückweg?",
+          "url": "https://map.geo.admin.ch/",
+          "first_step": "Suche «Zürich Oerlikon». Finde den Bahnhof auf der Karte.",
+          "task": "Suche «Hofwiesenstrasse 379, Zürich», die Adresse der PBZ Oerlikon. Vergleiche den Weg vom Bahnhof mit dem aus einem weiter entfernten Quartier. Welche Hürde einer rechtzeitigen Rückgabe zeigt die Karte nicht?"
+        }
+      ],
+      "law_simple": "Bei der PBZ in Zürich kann man die Leihfrist vieler Bücher verlängern, solange niemand sie reserviert hat. Unsere Bibliothek erfindet ihre eigene Regel.",
+      "argument_fact": "Wenn sofort ein zweiter Comic bereitliegt, kann Noa anfangen, während Mila zu Ende liest.",
+      "look_closer": "Auf einem Rückgabezettel steht ein Datum. Welche Information würde der nächsten Person helfen?"
+    },
+    {
+      "slug": "vorratsregal",
+      "short": "Vorratsregal",
+      "category": "Wahl und Verantwortung",
+      "title": "Welche Packung kommt nach vorn?",
+      "display_title": [
+        "Welche Packung",
+        "kommt nach vorn?"
+      ],
+      "caption": "Zwei verschlossene Packungen Reis mit unterschiedlich weit entfernten Mindesthaltbarkeitsdaten.",
+      "image_alt": "Vier Personen stehen vor offenen Kartons. Zwei von ihnen betrachten Konservendosen.",
+      "slider_label": "Wie viele Tage vor dem Mindesthaltbarkeitsdatum soll die Ausgabestelle eine geprüfte Packung zuerst anbieten?",
+      "format": "options",
+      "slider_min": 0,
+      "slider_max": 2,
+      "slider_default": 0,
+      "unit": "",
+      "step": 1,
+      "options": [
+        "Einen Tag vorher",
+        "Drei Tage vorher",
+        "Sieben Tage vorher"
+      ],
+      "read_aloud": "Hier stehen zwei geschlossene Packungen Reis. Eine soll bald in den Kochtopf. Die andere kann länger im Schrank bleiben. Zeigst du zuerst die erste Packung oder fragst du zuerst, wann die Person kochen möchte?",
+      "stories": [
+        "Im Quartierladen darf man Reis gratis mitnehmen. Zwei ungeöffnete Packungen wurden geprüft. Auf einer Packung steht ein früheres Mindesthaltbarkeitsdatum. Soll das Team sie schon sieben Tage vorher zuerst anbieten, drei Tage vorher oder erst einen Tag vorher? Alle dürfen weiterhin frei wählen.",
+        "Eine Ausgabestelle möchte vermeiden, dass Reis liegen bleibt. Manche holen Vorrat für morgen, andere für später. Beide Packungen sind geprüft und noch vor dem Mindesthaltbarkeitsdatum. Wann soll das Team die kürzer datierte zuerst anbieten?",
+        "Wer die kürzer datierte Packung zuerst sieht, nimmt sie vielleicht mit. Das kann Abfall verringern. Wer lange lagern möchte, hat einen guten Grund für die andere. Ab wann soll das Team die Reihenfolge ändern und wie bleibt die Auswahl erkennbar?",
+        "Das Team schlägt einen festen Zeitpunkt für das bevorzugte Angebot kurz datierter Vorräte vor. Weggeworfene Packungen sind zählbar. Wie würdest du erkennen, ob Menschen eine andere Packung wollten, sich aber nicht zu fragen trauten?"
+      ],
+      "adult_angle": "Ein Versuch senkt die Zahl der entsorgten Packungen vor Ort. Wie würdest du prüfen, ob weniger Reis insgesamt weggeworfen wird oder ein Teil des Abfalls in die Haushalte wandert? Wie lässt sich Wahlfreiheit prüfen, ohne Besuchende auszufragen?",
+      "roles": [
+        {
+          "name": "Im Ausgabeteam",
+          "body": "Du räumst das Regal ein. Letztes Mal blieb die kürzer datierte Packung übrig.",
+          "question": "Wie machst du beide Packungen sichtbar?"
+        },
+        {
+          "name": "Beim Einkauf",
+          "body": "Du möchtest erst nächste Woche kochen. Du kennst das Team kaum.",
+          "question": "Woran merkst du, dass du auch die andere Packung nehmen darfst?"
+        }
+      ],
+      "prompts": [
+        "Was verrät das Datum über den Plan der Person?",
+        "Was würde dich zur länger haltbaren Packung greifen lassen?",
+        "Wie könnte das Team prüfen, ob seine Idee etwas bringt?"
+      ],
+      "keywords": [
+        "wahl|frag|plan",
+        "abfall|datum|lager"
+      ],
+      "law_type": "Lebensmittelkennzeichnung",
+      "norm_primary": "LIV · Art. 13 und Anhang 8",
+      "norm_second": "Lebensmittelinformationsverordnung",
+      "docket": "LIV · Art. 13 und Anhang 8",
+      "feynman": "Die Lebensmittelinformationsverordnung (LIV, SR 817.022.16) unterscheidet Mindesthaltbarkeits- und Verbrauchsdatum. Das BLV erklärt, unter welchen Voraussetzungen sicherheits- und qualitätsgeprüfte Lebensmittel auch nach dem Mindesthaltbarkeitsdatum abgegeben werden können. Nach Ablauf des Verbrauchsdatums ist eine Abgabe nicht zulässig. Hier geht es nur um ungeöffnete, bereits geprüfte Packungen vor dem Mindesthaltbarkeitsdatum.",
+      "erwaegung": "Die Lebensmittelinformationsverordnung (LIV, SR 817.022.16) unterscheidet Mindesthaltbarkeits- und Verbrauchsdatum. Das BLV erklärt, unter welchen Voraussetzungen sicherheits- und qualitätsgeprüfte Lebensmittel auch nach dem Mindesthaltbarkeitsdatum abgegeben werden können. Nach Ablauf des Verbrauchsdatums ist eine Abgabe nicht zulässig. Hier geht es nur um ungeöffnete, bereits geprüfte Packungen vor dem Mindesthaltbarkeitsdatum.",
+      "public_label": "Zur Diskussion",
+      "public_title": "Wie bleibt die Wahl offen?",
+      "public_text": "Stell zwei Packungen nebeneinander. Probiere einen Satz, mit dem du die kürzer datierte zuerst anbieten und die Wahl offenlassen kannst.",
+      "politics_label": "Information auf der Packung",
+      "politics": {
+        "title": "Zwei Angaben mit verschiedenen Aufgaben",
+        "body": "Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen erklärt die Angaben auf Lebensmittelpackungen. Ein Mindesthaltbarkeitsdatum ist keine Aufforderung, eine Packung an diesem Tag wegzuwerfen.",
+        "source": {
+          "label": "BLV · Lebensmitteletikette und Datierung",
+          "url": "https://www.blv.admin.ch/de/lebensmitteletikette"
+        }
+      },
+      "parl_title": "Wie bleibt die Wahl offen?",
+      "parl_pro": "Wer zuerst das frühere Datum zeigt, kann verhindern, dass guter Reis im Regal liegen bleibt.",
+      "parl_con": "Wer zuerst nach dem Kochplan fragt, erfährt, welche Packung für die Person passt.",
+      "lit": {
+        "author": "BLV",
+        "work": "Die Lebensmitteletikette",
+        "question": "Wo erklärt das BLV den Unterschied zwischen den beiden Datumsangaben?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Lebensmittelinformationsverordnung",
+          "url": "https://www.fedlex.admin.ch/eli/cc/2017/158/de"
+        },
+        {
+          "label": "BLV · Lebensmitteletikette und Datierung",
+          "url": "https://www.blv.admin.ch/de/lebensmitteletikette"
+        }
+      ],
+      "ocl_url": "",
+      "olc_url": "",
+      "court_value": null,
+      "temporal_status": null,
+      "law_refs": [
+        0
+      ],
+      "workshop": {
+        "question": "Soll das Team die kürzer datierte Packung zuerst anbieten?",
+        "context": "Beide Packungen sind bereits geprüft. Alle dürfen frei wählen. Probiere die Regel nur mit dem Datum und dann mit dem bekannten Kochplan. Null Tage bedeutet, dass das Mindesthaltbarkeitsdatum heute ist.",
+        "fields": [
+          {
+            "name": "tage",
+            "label": "Tage bis zum Mindesthaltbarkeitsdatum",
+            "min": 0,
+            "max": 14,
+            "value": 2
+          },
+          {
+            "name": "passt",
+            "label": "Person möchte den Reis bald kochen (0 = nein, 1 = ja)",
+            "min": 0,
+            "max": 1,
+            "value": 0
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Nach Datum anbieten",
+            "code": "const grenze = vorschlag === 0 ? 1 : (vorschlag === 1 ? 3 : 7);\nconst abstand = Math.max(0, tage - grenze);\nreturn abstand === 0;"
+          },
+          {
+            "label": "Datum und Kochplan beachten",
+            "code": "const grenze = vorschlag === 0 ? 1 : (vorschlag === 1 ? 3 : 7);\nconst abstand = Math.max(0, tage - grenze);\nreturn abstand === 0 && passt === 1;"
+          }
+        ],
+        "step_labels": {
+          "grenze": "Gewählte Zahl von Tagen vor dem Datum",
+          "abstand": "Tage ausserhalb des gewählten Zeitfensters"
+        },
+        "trials": [
+          {
+            "name": "Datum heute, erst später kochen",
+            "values": [
+              0,
+              0
+            ]
+          },
+          {
+            "name": "Datum heute, bald kochen",
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "name": "Noch vier Tage bis zum Datum, bald kochen",
+            "values": [
+              4,
+              1
+            ]
+          }
+        ],
+        "reflection": "Was sollte das Team tun, wenn jemand seinen Kochplan nicht sagen möchte?"
+      },
+      "thought": {
+        "shared": "Die geprüften Packungen sind dieselben. Das frühere Mindesthaltbarkeitsdatum ist in drei Tagen.",
+        "a": "Die Person möchte morgen Reis kochen.",
+        "b": "Die Person möchte Vorrat für den nächsten Monat.",
+        "question": "Sollte das Team die Packungen in beiden Fällen gleich anbieten?"
+      },
+      "research": [
+        {
+          "portal": "fedlex",
+          "label": "Welche zwei Datumsangaben gibt es?",
+          "url": "https://www.fedlex.admin.ch/eli/cc/2017/158/de",
+          "first_step": "Schau mit jemandem in Anhang 8 nach. Wie heissen die beiden Angaben dazu, wie lange ein Lebensmittel haltbar ist?",
+          "task": "Lies Art. 13 und Anhang 8. Für welche Art von Lebensmittel ist ein Verbrauchsdatum vorgeschrieben? Warum prüft eure App ausschliesslich bereits freigegebene Vorräte?"
+        },
+        {
+          "portal": "parlament",
+          "label": "Was möchte die Politik gegen Lebensmittelabfälle tun?",
+          "url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista",
+          "first_step": "Suche mit jemandem «Lebensmittelverschwendung» und wähle einen Treffer.",
+          "task": "Suche «Lebensmittelverschwendung». Öffne ein Geschäft und unterscheide den Vorschlag vom Stand der Beratung. Welche Folge der Massnahme müsste man messen?"
+        }
+      ],
+      "law_simple": "«Mindestens haltbar bis» beschreibt die Qualität bei richtiger Lagerung. «Zu verbrauchen bis» gilt für besonders leicht verderbliche Lebensmittel. Die erwachsenen Helferinnen und Helfer prüfen die Sicherheit vor der Abgabe.",
+      "argument_fact": "Die gleiche Packung kann zu einem Essen morgen besser passen als zum Vorrat für nächsten Monat.",
+      "look_closer": "Auf einer Packung steht «mindestens haltbar bis». Wie würdest du diesen Hinweis von «zu verbrauchen bis» unterscheiden?"
+    },
+    {
+      "slug": "veloplatz",
+      "short": "Veloplätze im Zug",
+      "category": "Planung und Freiheit",
+      "title": "Wer kann sein Velo mitnehmen?",
+      "display_title": [
+        "Wer kann sein",
+        "Velo mitnehmen?"
+      ],
+      "caption": "Sechs Velohaken im Zug, ein Velo am Perron und eine Platzreservation.",
+      "image_alt": "Ein Kind steht mit einem Velo an der offenen Zugtür. Im Wagen hängen bereits Velos.",
+      "slider_label": "Wie viele der sechs Veloplätze soll die Bahn im Spiel vorab vergeben?",
+      "format": "options",
+      "slider_min": 0,
+      "slider_max": 2,
+      "slider_default": 0,
+      "unit": "",
+      "step": 1,
+      "options": [
+        "Zwei vorab, vier am Perron",
+        "Drei vorab, drei am Perron",
+        "Vier vorab, zwei am Perron"
+      ],
+      "read_aloud": "Im Zug kannst du sechs Velos aufhängen. Einige Leute möchten ihren Haken schon zu Hause buchen. Andere kommen mit ihrem Velo einfach zum Bahnhof. Für wen würdest du mehr Haken aufheben?",
+      "stories": [
+        "Die kleine Bahn im Spiel hat sechs Velohaken. Wer schon von zu Hause bucht, weiss, ob das Velo mitkann. Wer erst am Bahnhof fragt, braucht einen freien Haken. Wie viele der sechs machst du vorher buchbar?",
+        "Eine Person muss mit ihrem Velo einen Anschluss erreichen. Eine andere entscheidet erst bei gutem Wetter, ob sie fahren kann. Sechs Velos passen in den Zug. Wie viele Plätze gibst du im Voraus frei?",
+        "Die Bahn probiert eine Platzaufteilung aus. Ein Teil der sechs Haken lässt sich vorab buchen, der Rest steht am Perron zur Verfügung. Eine volle Buchungsliste beweist noch nicht, dass am Perron niemand mehr kommt. Welche Aufteilung würdest du erproben?",
+        "Wie würdest du die sechs Haken aufteilen, wenn die Bahn nur erfolgreiche Buchungen zählt? Wer wegen fehlender Vorabplätze anders reist oder am Perron abgewiesen wird, fehlt möglicherweise in den Zahlen."
+      ],
+      "adult_angle": "Welche Daten würdest du an verschiedenen Wochentagen erheben, bevor du eine feste Quote einführst? Erkläre, wie du abgewiesene Anfragen und nicht genutzte Reservationen unterscheidest, ohne einzelne Personen über mehrere Reisen zu verfolgen.",
+      "roles": [
+        {
+          "name": "Mit Anschluss",
+          "body": "Du musst nach der Zugfahrt mit deinem Velo weiter. Vor der Abfahrt möchtest du wissen, ob du es mitnehmen kannst.",
+          "question": "Was würdest du ohne bestätigten Platz tun?"
+        },
+        {
+          "name": "Kurz entschlossen",
+          "body": "Erst heute weisst du, ob deine Fahrt möglich ist. Am Bahnhof siehst du freie Haken.",
+          "question": "Wann sollte die Bahn dir einen Platz anbieten?"
+        }
+      ],
+      "prompts": [
+        "Wem hilft die Zusage vor der Fahrt?",
+        "Wen übersieht die Zahl der verkauften Reservationen?",
+        "Wann würdest du die Aufteilung ändern?"
+      ],
+      "keywords": [
+        "buch|reserv|anschluss",
+        "spontan|bahnsteig|frei"
+      ],
+      "law_type": "Bedingungen eines Transportunternehmens",
+      "norm_primary": "SBB · Veloplatzreservation",
+      "norm_second": "SBB · Velotransport im Zug",
+      "docket": "SBB · Veloplatzreservation",
+      "feynman": "Die SBB unterscheiden Verbindungen mit obligatorischer Veloplatzreservation von Zügen ohne Veloreservationssignet, für die keine solche Reservation gekauft werden kann. Für eine konkrete Reise zählt die Angabe zur gewählten Verbindung. Die vorgeschlagene Mischung aus reservierbaren und freien Plätzen gehört zur erfundenen Bahn.",
+      "erwaegung": "Die SBB unterscheiden Verbindungen mit obligatorischer Veloplatzreservation von Zügen ohne Veloreservationssignet, für die keine solche Reservation gekauft werden kann. Für eine konkrete Reise zählt die Angabe zur gewählten Verbindung. Die vorgeschlagene Mischung aus reservierbaren und freien Plätzen gehört zur erfundenen Bahn.",
+      "public_label": "Zur Diskussion",
+      "public_title": "Welche Nachfrage bleibt unsichtbar?",
+      "public_text": "Lege sechs Münzen als Haken hin. Decke die vorab vergebenen Haken ab. Was kannst du den nächsten Personen am Perron versprechen?",
+      "politics_label": "Offene Fahrplandaten",
+      "politics": {
+        "title": "Was verrät eine Fahrplanzeile?",
+        "body": "Die Geschäftsstelle Systemaufgaben Kundeninformation stellt Daten zum öffentlichen Verkehr bereit. Eine veröffentlichte Abfahrtszeit allein sagt nichts darüber, wie viele Veloplätze für diese Fahrt noch frei sind.",
+        "source": {
+          "label": "OpenTransportData · Daten zum öffentlichen Verkehr",
+          "url": "https://opentransportdata.swiss/de/"
+        }
+      },
+      "parl_title": "Welche Nachfrage bleibt unsichtbar?",
+      "parl_pro": "Eine frühe Zusage hilft, eine Reise mit Anschluss zu planen.",
+      "parl_con": "Freie Haken am Perron lassen eine Reise auch ohne frühe Buchung zu.",
+      "lit": {
+        "author": "SBB",
+        "work": "Velotransport im Zug",
+        "question": "Wo steht im SBB-Fahrplan, ob für ein Velo eine Reservation nötig ist?"
+      },
+      "sources": [
+        {
+          "label": "SBB · Velotransport und Platzreservation",
+          "url": "https://www.sbb.ch/de/reiseinformationen/individuelle-beduerfnisse/reisen-mit-velos/velotransport-zug.html"
+        },
+        {
+          "label": "OpenTransportData · Daten zum öffentlichen Verkehr",
+          "url": "https://opentransportdata.swiss/de/"
+        }
+      ],
+      "ocl_url": "",
+      "olc_url": "",
+      "court_value": null,
+      "temporal_status": null,
+      "law_refs": [
+        0
+      ],
+      "workshop": {
+        "question": "Gibt es nach dieser Buchungsregel für alle angefragten Velos einen Platz?",
+        "context": "Es gibt sechs Haken. Vergleiche deine Aufteilung mit einer Bahn, die alle noch freien Haken vorab vergibt. Bereits gebuchte Haken sind in beiden Fällen belegt.",
+        "fields": [
+          {
+            "name": "gebucht",
+            "label": "Bereits gebuchte Veloplätze",
+            "min": 0,
+            "max": 6,
+            "value": 1
+          },
+          {
+            "name": "velos",
+            "label": "Neu angefragte Veloplätze",
+            "min": 1,
+            "max": 6,
+            "value": 2
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Einen Teil am Perron lassen",
+            "code": "const quote = vorschlag + 2;\nconst buchbar = Math.max(0, quote - gebucht);\nreturn velos <= buchbar;"
+          },
+          {
+            "label": "Alle freien Haken vorab anbieten",
+            "code": "const quote = vorschlag + 2;\nconst buchbar = 6 - gebucht;\nreturn velos <= buchbar;"
+          }
+        ],
+        "step_labels": {
+          "quote": "Höchstens vorab buchbare Plätze nach deiner Aufteilung",
+          "buchbar": "Nach der gewählten Regel noch buchbare Plätze"
+        },
+        "trials": [
+          {
+            "name": "Drei Velos, noch kein Platz gebucht",
+            "values": [
+              0,
+              3
+            ]
+          },
+          {
+            "name": "Fünf Velos, Zug noch leer",
+            "values": [
+              0,
+              5
+            ]
+          },
+          {
+            "name": "Zwei weitere Velos, zwei Plätze schon gebucht",
+            "values": [
+              2,
+              2
+            ]
+          }
+        ],
+        "reflection": "Was versprichst du fünf Personen mit Velos, wenn erst eine von ihnen heute buchen kann?"
+      },
+      "thought": {
+        "shared": "Ein Zug hat sechs Haken. Vier Personen möchten vorab je einen Veloplatz buchen.",
+        "a": "Der nächste Zug fährt in zehn Minuten.",
+        "b": "Der nächste Zug fährt erst in zwei Stunden.",
+        "question": "Wessen Risiko verändert der Abstand zum nächsten Zug? Änderst du deine Aufteilung?"
+      },
+      "research": [
+        {
+          "portal": "mobil",
+          "label": "Welche Fahrplandaten sind öffentlich?",
+          "url": "https://opentransportdata.swiss/de/",
+          "first_step": "Suche mit jemandem «Fahrplan». Finde einen Datensatz zu geplanten Fahrten.",
+          "task": "Öffne die Beschreibung eines Fahrplandatensatzes. Welche Angaben enthält er zu Halten oder Zeiten? Findest du auch noch buchbare Veloplätze?"
+        },
+        {
+          "portal": "geo",
+          "label": "Welche Strecke fährt der Zug?",
+          "url": "https://map.geo.admin.ch/",
+          "first_step": "Suche «Thalwil» und finde den Bahnhof am Zürichsee.",
+          "task": "Verfolge die Bahnstrecke von Thalwil Richtung Zürich. Wähle einen Halt, an dem eine Velofahrt beginnen könnte. Welche Auskunft über den Zug müsstest du woanders holen?"
+        }
+      ],
+      "law_simple": "Bei den SBB zeigt der Fahrplan, für welche Züge man einen Veloplatz reservieren muss. Die sechs Haken und ihre Aufteilung gehören zu unserem Spiel.",
+      "argument_fact": "Wer vier der sechs Haken im Voraus vergibt, kann am Perron noch zwei freie Haken einplanen.",
+      "look_closer": "Im Fahrplan steht bei einem Zug ein Velosymbol. Welche Information würdest du prüfen, bevor du dich auf einen Platz verlässt?"
+    },
+    {
+      "slug": "schulausflug",
+      "short": "Klassenausflug",
+      "category": "Bildung für alle",
+      "title": "Heute buchen oder auf Geld warten?",
+      "display_title": [
+        "Heute buchen oder",
+        "auf Geld warten?"
+      ],
+      "caption": "Ein bestätigter Termin im Ortsmuseum und ein Brief über einen noch offenen Zuschuss.",
+      "image_alt": "Eine Gruppe betrachtet Fotos von Berglandschaften, Tieren und einem Wasserfall.",
+      "slider_label": "Wie lange soll die Klasse auf einen Zuschuss warten, bevor sie den bezahlten Ausflug in der Nähe fest bucht?",
+      "format": "options",
+      "slider_min": 0,
+      "slider_max": 3,
+      "slider_default": 1,
+      "unit": "",
+      "step": 1,
+      "options": [
+        "Den nahen Ausflug sofort buchen",
+        "Bis zu einer Woche warten",
+        "Bis zu zwei Wochen warten",
+        "Bis zu drei Wochen warten"
+      ],
+      "read_aloud": "Die Klasse kann ins Museum im Dorf gehen. Alle können mit. Weiter weg gibt es einen echten alten Webstuhl zum Anschauen. Für den Bus fehlt noch Geld. Buchst du den Ausflug im Dorf oder wartest du auf die Antwort wegen des Geldes?",
+      "stories": [
+        "Die ganze Klasse soll einen Webstuhl kennenlernen. Der Besuch im Ortsmuseum ist bezahlt. Im anderen Museum darf die Klasse eine Weberin bei der Arbeit sehen. Für die Fahrt fehlen 300 Franken. Wie lange soll die Klasse auf die Antwort wegen des Geldes warten?",
+        "Im Ortsmuseum kann die Klasse Stoffe untersuchen. Im weiter entfernten Museum kann sie eine Weberin am Webstuhl beobachten. Der nahe Ausflug ist finanziert. Die Gemeinde prüft einen Zuschuss von 300 Franken für die längere Fahrt. Wann würdest du das Warten beenden?",
+        "Beide Museumsbesuche gehören zum obligatorischen Unterricht und alle gehen mit. Das Ortsmuseum kann gebucht werden. Der Besuch am arbeitenden Webstuhl kostet für die Fahrt 300 Franken mehr. Die Antwort auf den Zuschuss ist offen. Wie lange ist die zusätzliche Lernmöglichkeit das Warten wert?",
+        "Die Lehrperson kann den nahen Besuch sofort mit der Klasse vorbereiten. Eine spätere Buchung lässt für diese Vorbereitung weniger Zeit. Für den Besuch bei der Weberin fehlen noch 300 Franken aus öffentlichen Mitteln. Wann würdest du entscheiden und was müsstest du für beide Wege absichern?"
+      ],
+      "adult_angle": "Die beiden Besuche erfüllen das Lernziel auf unterschiedliche Weise. Welche Belege für den zusätzlichen Lerngewinn rechtfertigen das Warten? Prüfe auch, wer den Aufwand trägt, wenn die Schule erst kurz vor dem Termin verbindlich plant.",
+      "roles": [
+        {
+          "name": "Mit dem Ortsmuseum",
+          "body": "Die Führung ist bezahlt. Wer früh bucht, hat mehr Zeit, eigene Fragen zu den Stoffen vorzubereiten.",
+          "question": "Was würde die Klasse bei diesem Besuch besonders gut lernen?"
+        },
+        {
+          "name": "Mit der Weberin",
+          "body": "Die Klasse könnte sehen, wie aus einzelnen Fäden Stoff entsteht. Das Geld für die Fahrt fehlt noch.",
+          "question": "Wie lange kannst du der Klasse den Termin freihalten?"
+        }
+      ],
+      "prompts": [
+        "Was gewinnt die Klasse durch frühes Buchen?",
+        "Was kann sie nur am laufenden Webstuhl beobachten?",
+        "Wie würdest du bei einer bloss mündlich erhofften Zusage entscheiden?"
+      ],
+      "keywords": [
+        "lern|web|stoff",
+        "zeit|zuschuss|sicher"
+      ],
+      "law_type": "Bundesgerichtsentscheid",
+      "norm_primary": "BGE 144 I 1, E. 3.1.3",
+      "norm_second": "Art. 19 BV",
+      "docket": "BGE 144 I 1, E. 3.1.3",
+      "feynman": "Nach BGE 144 I 1, E. 3.1.3, fallen notwendige Kosten obligatorischer Exkursionen und Lager unter den unentgeltlichen Grundschulunterricht. Bei obligatorischen Lagern dürfen Eltern höchstens die zu Hause eingesparten Verpflegungskosten tragen. Im Fall fehlen allein Reisekosten. Beide vorgeschlagenen Ausflüge stehen der ganzen Klasse ohne Beitrag der Familien offen.",
+      "erwaegung": "Nach BGE 144 I 1, E. 3.1.3, fallen notwendige Kosten obligatorischer Exkursionen und Lager unter den unentgeltlichen Grundschulunterricht. Bei obligatorischen Lagern dürfen Eltern höchstens die zu Hause eingesparten Verpflegungskosten tragen. Im Fall fehlen allein Reisekosten. Beide vorgeschlagenen Ausflüge stehen der ganzen Klasse ohne Beitrag der Familien offen.",
+      "public_label": "Zur Diskussion",
+      "public_title": "Wie viel ist ein sicheres Datum wert?",
+      "public_text": "Lege für jede Woche des Wartens eine Karte auf den Tisch. Welche Vorbereitung ist in dieser Woche für beide Besuche möglich?",
+      "politics_label": "Verfassung",
+      "politics": {
+        "title": "Was steht allen Kindern zu?",
+        "body": "Art. 19 der Bundesverfassung gewährleistet einen ausreichenden und unentgeltlichen Grundschulunterricht. Der Artikel entscheidet nicht, welches der beiden Museen die Klasse besucht.",
+        "source": {
+          "label": "Fedlex · Art. 19 BV, Grundschulunterricht",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_19"
+        }
+      },
+      "parl_title": "Wie viel ist ein sicheres Datum wert?",
+      "parl_pro": "Mit dem sicheren Besuch kann die Klasse gleich anfangen zu planen.",
+      "parl_con": "Etwas Warten kann einen besonderen Einblick am arbeitenden Webstuhl ermöglichen.",
+      "lit": {
+        "author": "Bundesgericht",
+        "work": "BGE 144 I 1",
+        "question": "Welche Kosten unterscheidet das Gericht in E. 3.1.3?"
+      },
+      "sources": [
+        {
+          "label": "Bundesgericht · 2C_206/2016, E. 3.1.3",
+          "url": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F07-12-2017-2C_206-2016&lang=de&type=show_document"
+        },
+        {
+          "label": "Fedlex · Art. 19 BV, Grundschulunterricht",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_19"
+        }
+      ],
+      "ocl_url": "",
+      "olc_url": "",
+      "court_value": null,
+      "temporal_status": null,
+      "law_refs": [
+        0
+      ],
+      "workshop": {
+        "question": "Soll die Klasse den nahen Ausflug jetzt fest buchen?",
+        "context": "Der nahe Besuch bleibt in beiden Regeln buchbar. Für den weiteren fehlen anfangs 300 Franken. Zähle nur verbindlich zugesagtes Geld. Vergleiche Warten bis zur Frist mit sofortiger Buchung des nahen Besuchs, solange Geld fehlt.",
+        "fields": [
+          {
+            "name": "wochen",
+            "label": "Seit der Anfrage vergangene Wochen",
+            "min": 0,
+            "max": 4,
+            "value": 1
+          },
+          {
+            "name": "zuschuss",
+            "label": "Verbindlich zugesagter Zuschuss (Franken)",
+            "min": 0,
+            "max": 300,
+            "value": 100
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Bis zur gewählten Frist warten",
+            "code": "const fehlt = 300 - zuschuss;\nconst restzeit = Math.max(0, vorschlag - wochen);\nreturn fehlt > 0 && restzeit === 0;"
+          },
+          {
+            "label": "Bei Geldlücke den nahen Besuch buchen",
+            "code": "const fehlt = 300 - zuschuss;\nconst restzeit = Math.max(0, vorschlag - wochen);\nreturn fehlt > 0;"
+          }
+        ],
+        "step_labels": {
+          "fehlt": "Noch fehlende Franken für den weiteren Ausflug",
+          "restzeit": "Verbleibende Wochen bis zur gewählten Frist"
+        },
+        "trials": [
+          {
+            "name": "Frisch angefragt, noch kein Geld zugesagt",
+            "values": [
+              0,
+              0
+            ]
+          },
+          {
+            "name": "Eine Woche, erst 100 Franken zugesagt",
+            "values": [
+              1,
+              100
+            ]
+          },
+          {
+            "name": "Vier Wochen, alle 300 Franken zugesagt",
+            "values": [
+              4,
+              300
+            ]
+          }
+        ],
+        "reflection": "Wenn der Zuschuss einen Tag nach der Buchung kommt, war die Entscheidung am Vortag deswegen falsch?"
+      },
+      "thought": {
+        "shared": "Der nahe Besuch ist bezahlt. Für den weiteren werden 300 Franken zusätzlich gebraucht. Das Ortsmuseum hält den Termin noch drei Wochen frei.",
+        "a": "Jemand hofft, dass die Gemeinde 300 Franken geben wird.",
+        "b": "Die Gemeinde hat die 300 Franken schriftlich zugesagt.",
+        "question": "Welcher Grund für das Warten fällt in der zweiten Situation weg?"
+      },
+      "research": [
+        {
+          "portal": "caselaw",
+          "label": "Was entschied das Gericht?",
+          "url": "https://opencaselaw.ch/search/?q=2C_206%2F2016",
+          "first_step": "Suche mit jemandem nach «2C_206/2016». Findet das Datum des Urteils.",
+          "task": "Finde E. 3.1.3 im Urteil «2C_206/2016». Welche Kosten bleiben bei der Schule, wenn die Teilnahme obligatorisch ist?"
+        },
+        {
+          "portal": "fedlex",
+          "label": "Was garantiert die Verfassung?",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_19",
+          "first_step": "Lies Art. 19 mit jemandem. Finde die zwei Wörter, die den Unterricht beschreiben.",
+          "task": "Lies Art. 19 BV. Welche Frage des Falls beantwortet der Artikel? Welche Frage muss die Schule weiterhin selbst entscheiden?"
+        }
+      ],
+      "law_simple": "Ein obligatorischer Ausflug der öffentlichen Grundschule muss für alle möglich sein. Die Schule darf den Familien die Reisekosten dafür nicht auferlegen.",
+      "argument_fact": "Eine Hoffnung zahlt die Fahrt noch nicht. Sind erst 100 von 300 Franken zugesagt, fehlen noch 200 Franken.",
+      "look_closer": "Auf einem Ausflugsplan steht «angefragt». Welche Angabe würdest du suchen, bevor du den Termin allen als sicher nennst?"
+    },
+    {
+      "slug": "strassenname",
+      "short": "Strassenschild",
+      "category": "Öffentliche Erinnerung",
+      "title": "Welche Geschichte kommt aufs Schild?",
+      "display_title": [
+        "Welche Geschichte",
+        "kommt aufs Schild?"
+      ],
+      "caption": "Ein leeres Strassenschild, ein alter Wiesenplan und die Tasche einer Hebamme.",
+      "image_alt": "Eine Person zeigt auf ein blaues Schild an einer Hauswand. Kinder und Erwachsene schauen hin.",
+      "slider_label": "Woran soll der Name der neuen Gasse zuerst erinnern?",
+      "format": "options",
+      "slider_min": 0,
+      "slider_max": 1,
+      "slider_default": 0,
+      "unit": "",
+      "step": 1,
+      "options": [
+        "An die frühere Wiese",
+        "An die frühere Dorfhebamme"
+      ],
+      "read_aloud": "Eine neue Gasse braucht ein Schild. Hier war früher eine Wiese. Hier half vor langer Zeit eine Hebamme, wenn Babys zur Welt kamen. Auf das Schild passt ein Name. Woran soll es erinnern?",
+      "stories": [
+        "Im erfundenen Dorf gibt es eine neue Gasse. Eine alte Karte zeigt, wie die Wiese dort hiess. Ein Brief erzählt von der Hebamme, die im Dorf Familien half. Beide Namen passen zum Ort. Welchen würdest du auf das Schild schreiben?",
+        "Der alte Name der Wiese wird kaum noch gebraucht. Auch an die vor langer Zeit verstorbene Dorfhebamme erinnert noch kein Schild. Für beides gibt es Belege. Die neue Gasse kann nur einen amtlichen Namen bekommen. Was soll später noch sichtbar sein?",
+        "Eine Karte belegt den alten Flurnamen, ein Brief und das Gemeindearchiv die Arbeit der Hebamme. Beide Namen sind bisher frei. Welche Art von Ortsgeschichte soll der Gemeinderat im Alltag sichtbar machen?",
+        "Die neue Gasse braucht eine eindeutige Adresse. Beide Vorschläge sind unterscheidbar und historisch belegt. Der eine bewahrt ein Wort aus der früheren Landschaft, der andere erinnert an bisher wenig sichtbare Arbeit. Was sollte bei gleich guter Quellenlage den Ausschlag geben?"
+      ],
+      "adult_angle": "Wessen Geschichten landen in Karten und Amtsakten, wessen Arbeit eher in privaten Briefen? Wie verlangst du überprüfbare Belege, ohne die Lücken im Archiv mit fehlender Bedeutung zu verwechseln?",
+      "roles": [
+        {
+          "name": "Im Ortsarchiv",
+          "body": "Auf deiner Karte steht der alte Wiesenname. Wenn ihn niemand mehr sagt, könnte seine Geschichte verloren gehen.",
+          "question": "Wie kannst du seine Bedeutung für heutige Menschen zeigen?"
+        },
+        {
+          "name": "Mit dem Brief",
+          "body": "Ein alter Brief erzählt von der Dorfhebamme. Viele kennen ihre Arbeit nicht.",
+          "question": "Was belegt der Brief, und wofür suchst du einen zweiten Beleg?"
+        }
+      ],
+      "prompts": [
+        "Was sollen Fremde aus dem Namen erfahren?",
+        "Woran würdest du einen gut belegten Vorschlag erkennen?",
+        "Wo könnte die andere Geschichte trotzdem Platz finden?"
+      ],
+      "keywords": [
+        "wiese|landschaft|flur",
+        "hebamm|arbeit|person"
+      ],
+      "law_type": "Beispiel einer Stadt",
+      "norm_primary": "Stadt Zürich · Strassenbenennungskommission",
+      "norm_second": "swisstopo · Amtliches Verzeichnis der Strassen",
+      "docket": "Stadt Zürich · Strassenbenennungskommission",
+      "feynman": "Zürcher Vorschläge brauchen eine Begründung und einen Bezug zum Quartier. Die Kommission prüft unter anderem mögliche Verwechslungen und Wiederholungen. Bei Personennamen setzt Zürich einen Tod vor mindestens fünf Jahren voraus. Der Stadtrat entscheidet. Die beiden Vorschläge im erfundenen Dorf sind keine Zürcher Beschlüsse.",
+      "erwaegung": "Zürcher Vorschläge brauchen eine Begründung und einen Bezug zum Quartier. Die Kommission prüft unter anderem mögliche Verwechslungen und Wiederholungen. Bei Personennamen setzt Zürich einen Tod vor mindestens fünf Jahren voraus. Der Stadtrat entscheidet. Die beiden Vorschläge im erfundenen Dorf sind keine Zürcher Beschlüsse.",
+      "public_label": "Zur Diskussion",
+      "public_title": "Was erzählt ein Name?",
+      "public_text": "Stell dir beide Schilder vor. Erkläre einem Gast in einem Satz, warum eines der Schilder an genau diesen Ort gehört.",
+      "politics_label": "Amtliche Adressen",
+      "politics": {
+        "title": "Wo findet man bestehende Namen?",
+        "body": "swisstopo veröffentlicht das amtliche Verzeichnis der Strassen. Wer einen neuen Namen vorschlägt, kann nach bestehenden Strassen suchen. Ob eine Gemeinde damit lieber an eine Wiese oder eine Person erinnern möchte, steht nicht im Verzeichnis.",
+        "source": {
+          "label": "swisstopo · Amtliches Verzeichnis der Strassen",
+          "url": "https://www.swisstopo.admin.ch/de/amtliches-verzeichnis-der-strassen"
+        }
+      },
+      "parl_title": "Was erzählt ein Name?",
+      "parl_pro": "Der Flurname verbindet eine heutige Adresse mit der früheren Landschaft.",
+      "parl_con": "Der Name der Hebamme erinnert an Arbeit, die in Strassennamen leicht übersehen wird.",
+      "lit": {
+        "author": "Stadt Zürich",
+        "work": "Grundsätze der Strassenbenennung",
+        "question": "Welchen Unterschied macht die Stadt zwischen einem Vorschlag und dem Entscheid?"
+      },
+      "sources": [
+        {
+          "label": "Stadt Zürich · Regeln der Strassenbenennung",
+          "url": "https://www.stadt-zuerich.ch/de/planen-und-bauen/bauberatung-und-dienstleistungen/adressierung/strassenbenennungskommission.html"
+        },
+        {
+          "label": "swisstopo · Amtliches Verzeichnis der Strassen",
+          "url": "https://www.swisstopo.admin.ch/de/amtliches-verzeichnis-der-strassen"
+        }
+      ],
+      "ocl_url": "",
+      "olc_url": "",
+      "court_value": null,
+      "temporal_status": null,
+      "law_refs": [
+        0
+      ],
+      "workshop": {
+        "question": "Kommt dieser belegte Name auf die Auswahlliste?",
+        "context": "Beide Arten von Namen haben einen belegten Ortsbezug. Die erste Regel nimmt nur deine bevorzugte Art auf. Die zweite lässt beide zu. Beide legen einen Namen zurück, wenn eine Verwechslung droht.",
+        "fields": [
+          {
+            "name": "art",
+            "label": "Namensvorschlag (0 = Wiese, 1 = Hebamme)",
+            "min": 0,
+            "max": 1,
+            "value": 0
+          },
+          {
+            "name": "aehnlich",
+            "label": "Leicht verwechselbare bestehende Namen",
+            "min": 0,
+            "max": 3,
+            "value": 0
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Nur die bevorzugte Art berücksichtigen",
+            "code": "const abweichung = art === vorschlag ? 0 : 1;\nconst offen = aehnlich + abweichung;\nreturn offen === 0;"
+          },
+          {
+            "label": "Beide Arten berücksichtigen",
+            "code": "const abweichung = art === vorschlag ? 0 : 1;\nconst offen = aehnlich;\nreturn offen === 0;"
+          }
+        ],
+        "step_labels": {
+          "abweichung": "Andere Art als deine erste Wahl (0 = nein, 1 = ja)",
+          "offen": "Punkte, die vor der Aufnahme zu klären sind"
+        },
+        "trials": [
+          {
+            "name": "Wiese, kein ähnlicher Name",
+            "values": [
+              0,
+              0
+            ]
+          },
+          {
+            "name": "Hebamme, kein ähnlicher Name",
+            "values": [
+              1,
+              0
+            ]
+          },
+          {
+            "name": "Wiese, ein verwechselbarer Name",
+            "values": [
+              0,
+              1
+            ]
+          }
+        ],
+        "reflection": "Wann wäre es zu streng, schon auf der Auswahlliste nur eine Art von Namen zuzulassen?"
+      },
+      "thought": {
+        "shared": "Karte und Brief belegen beide Geschichten gleich gut. Beide Namen passen zum Dorf.",
+        "a": "Keiner der zwei Namen klingt wie eine andere Adresse.",
+        "b": "Der vorgeschlagene Wiesenname klingt fast wie der einer bestehenden Gasse.",
+        "question": "Was würdest du vor dem Entscheid zusätzlich prüfen?"
+      },
+      "research": [
+        {
+          "portal": "geo",
+          "label": "Wie klingt eine eindeutige Adresse?",
+          "url": "https://map.geo.admin.ch/",
+          "first_step": "Suche «Bahnhofstrasse, Zürich». Welcher Ort gehört zum Strassennamen?",
+          "task": "Suche «Bahnhofstrasse» in zwei Ortschaften. Welche weiteren Angaben helfen, eine konkrete Adresse eindeutig zu finden?"
+        },
+        {
+          "portal": "basel",
+          "label": "Woher stammt ein Basler Strassenname?",
+          "url": "https://data.bs.ch/explore/dataset/100189/information/",
+          "first_step": "Öffne eine Strasse im Basler Datensatz und lies ihren Namen laut.",
+          "task": "Wähle zwei Einträge. Welche Angaben zum Ursprung der Namen findest du? Für welche Geschichte brauchst du weitere Quellen?"
+        }
+      ],
+      "law_simple": "In der Stadt Zürich können Menschen einen Namen vorschlagen und begründen. Die Kommission berät den Stadtrat. Der Stadtrat entscheidet. Namen sollen nicht mit anderen Strassennamen verwechselt werden können.",
+      "argument_fact": "Ein Name kann gut zur Geschichte passen und sich trotzdem am Telefon mit einer anderen Adresse verwechseln lassen.",
+      "look_closer": "Stell dir vor, du müsstest zwei ähnlich klingende Strassennamen am Telefon auseinanderhalten. Welche Rückfrage würde helfen?"
+    },
+    {
+      "slug": "offener-tisch",
+      "short": "Offener Tisch",
+      "category": "Zugehörigkeit",
+      "title": "Wo stehen die zwei freien Stühle?",
+      "display_title": [
+        "Wo stehen die zwei",
+        "freien Stühle?"
+      ],
+      "caption": "Zwei gedeckte Tische, zwei freie Stühle und eine Suppenschüssel.",
+      "image_alt": "Zwei Kinder schauen auf einen langen, gedeckten Tisch im Freien. Am anderen Ende sitzt ein Mann.",
+      "slider_label": "Wie soll das Team die zwei freien Stühle zuerst anbieten?",
+      "format": "options",
+      "slider_min": 0,
+      "slider_max": 1,
+      "slider_default": 0,
+      "unit": "",
+      "step": 1,
+      "options": [
+        "Nebeneinander an einem Tisch",
+        "Je einen an beiden Tischen"
+      ],
+      "read_aloud": "Zwei Kinder kommen zusammen zum Suppenessen. Nebeneinander fühlen sie sich wohl. An jedem Tisch möchte auch jemand ein neues Kind kennenlernen. Stellst du beide Stühle an einen Tisch oder einen an jeden?",
+      "stories": [
+        "Beim Essen im Gemeindehaus werden zwei Stühle frei gehalten. Zwei neue Gäste kommen zusammen. Sitzen sie nebeneinander, ist eine vertraute Person dabei. An zwei Tischen könnten sie verschiedene Nachbarn kennenlernen. Wie würdest du ihnen die Stühle zuerst anbieten?",
+        "Ein Quartier isst gemeinsam Suppe. An zwei Tischen sitzen Leute, die gern neue Nachbarn kennenlernen. Zwei neue Gäste kommen zu zweit und möchten zunächst beieinanderbleiben. Wie soll das Team die freien Stühle anbieten, ohne den Gästen die Wahl abzunehmen?",
+        "Die Gemeinde richtet ein offenes Essen aus. Zusammen ankommen kann den Einstieg erleichtern. Ein Platz an jedem Tisch kann neue Gespräche ermöglichen. Es geht um das erste Angebot. Wer mag, darf um einen anderen Platz bitten. Was würdest du zum Grundsatz machen?",
+        "Das Team möchte Begegnungen zwischen Nachbarn fördern. Zugleich soll ein vertrauter Mensch den ersten Besuch erleichtern können. Niemand soll einen persönlichen Grund für einen Sitzwunsch nennen müssen. Welche Platzaufteilung würdest du zuerst anbieten und woran würdest du merken, dass sie nicht passt?"
+      ],
+      "adult_angle": "Ein voll besetzter Raum kann für eine gelungene Begegnung stehen oder für fehlende Alternativen. Wie würdest du feststellen, ob Gäste bei der Platzwahl tatsächlich mitreden, einschliesslich derer, die nach einer Einladung gar nicht erst kommen?",
+      "roles": [
+        {
+          "name": "Zum ersten Mal dabei",
+          "body": "Du kommst mit jemandem, den du kennst. Du würdest dich gern erst neben diese Person setzen.",
+          "question": "Welches Angebot würde dir den Einstieg erleichtern?"
+        },
+        {
+          "name": "Schon am Tisch",
+          "body": "Du kommst öfter. Heute würdest du gern eine Person kennenlernen, die noch nie hier gegessen hat.",
+          "question": "Wie kannst du sie einladen und ihr die Wahl lassen?"
+        }
+      ],
+      "prompts": [
+        "Für wen sind zwei einzelne Plätze schwer zu nutzen?",
+        "Wie kann an einem vollen Tisch trotzdem ein neues Gespräch entstehen?",
+        "Was würdest du vor dem Verschieben der Stühle fragen?"
+      ],
+      "keywords": [
+        "zusammen|vertraut|neben",
+        "neu|gespräch|kenn"
+      ],
+      "law_type": "Verfassungsgrundsatz",
+      "norm_primary": "Art. 8 Abs. 1 BV",
+      "norm_second": "Art. 35 Abs. 2 BV",
+      "docket": "Art. 8 Abs. 1 BV",
+      "feynman": "Art. 8 Abs. 1 BV verankert die Rechtsgleichheit. Wer staatliche Aufgaben wahrnimmt, ist nach Art. 35 Abs. 2 BV an die Grundrechte gebunden. Die Gemeinde im Fall organisiert das Essen selbst. Aus den Bestimmungen folgt keine feste Anordnung der Stühle. Ein öffentliches Angebot lässt sich darauf prüfen, wen die tatsächliche Platzwahl erreicht.",
+      "erwaegung": "Art. 8 Abs. 1 BV verankert die Rechtsgleichheit. Wer staatliche Aufgaben wahrnimmt, ist nach Art. 35 Abs. 2 BV an die Grundrechte gebunden. Die Gemeinde im Fall organisiert das Essen selbst. Aus den Bestimmungen folgt keine feste Anordnung der Stühle. Ein öffentliches Angebot lässt sich darauf prüfen, wen die tatsächliche Platzwahl erreicht.",
+      "public_label": "Zur Diskussion",
+      "public_title": "Was heisst willkommen?",
+      "public_text": "Stell je eine Tasse an zwei Tische. Probiere einen Satz, mit dem du die neuen Gäste begrüsst und nach ihrem Sitzwunsch fragst.",
+      "politics_label": "Gemeinsames Essen in der Schweiz",
+      "politics": {
+        "title": "Wer gestaltet die Tischrunde?",
+        "body": "Tavolata beschreibt Tischgemeinschaften, die sich selbst organisieren. Die Mitglieder helfen bei Treffen nach ihren Möglichkeiten. Dieses echte Beispiel gibt der erfundenen Gemeinde keinen Sitzplan vor.",
+        "source": {
+          "label": "Tavolata · Idee der Tischgemeinschaft",
+          "url": "https://www.tavolata.ch/idee/"
+        }
+      },
+      "parl_title": "Was heisst willkommen?",
+      "parl_pro": "Zwei Plätze zusammen können es leichter machen, zum ersten Mal mitzukommen.",
+      "parl_con": "Ein Platz an jedem Tisch kann Gespräche mit verschiedenen Menschen ermöglichen.",
+      "lit": {
+        "author": "Tavolata",
+        "work": "Die Idee der Tischgemeinschaft",
+        "question": "Wer organisiert bei Tavolata ein Treffen, und wer kann etwas dazu beitragen?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 8 BV, Rechtsgleichheit",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_8"
+        },
+        {
+          "label": "Tavolata · Idee der Tischgemeinschaft",
+          "url": "https://www.tavolata.ch/idee/"
+        },
+        {
+          "label": "Fedlex · Art. 35 BV, Verwirklichung der Grundrechte",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_35"
+        }
+      ],
+      "ocl_url": "",
+      "olc_url": "",
+      "court_value": null,
+      "temporal_status": null,
+      "law_refs": [
+        0,
+        2
+      ],
+      "workshop": {
+        "question": "Können zwei Gäste auf die angebotene Weise sitzen?",
+        "context": "Gib für jeden Tisch die Zahl freier Stühle ein. Zwei freie Stühle am selben Tisch stehen nebeneinander. Die erste Regel prüft dein Platzangebot, die zweite zählt nur die freien Stühle insgesamt. Die Gäste entscheiden selbst.",
+        "fields": [
+          {
+            "name": "links",
+            "label": "Freie Stühle am linken Tisch",
+            "min": 0,
+            "max": 2,
+            "value": 1
+          },
+          {
+            "name": "rechts",
+            "label": "Freie Stühle am rechten Tisch",
+            "min": 0,
+            "max": 2,
+            "value": 1
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Die Sitzweise berücksichtigen",
+            "code": "const gesamt = links + rechts;\nconst passend = vorschlag === 0 ? Math.max(links, rechts) : 2 * Math.min(1, Math.min(links, rechts));\nreturn passend >= 2;"
+          },
+          {
+            "label": "Nur die freien Stühle zählen",
+            "code": "const gesamt = links + rechts;\nconst passend = vorschlag === 0 ? Math.max(links, rechts) : 2 * Math.min(1, Math.min(links, rechts));\nreturn gesamt >= 2;"
+          }
+        ],
+        "step_labels": {
+          "gesamt": "Freie Stühle an beiden Tischen zusammen",
+          "passend": "Für die angebotene Sitzweise nutzbare Plätze (höchstens zwei)"
+        },
+        "trials": [
+          {
+            "name": "Je ein Platz an beiden Tischen",
+            "values": [
+              1,
+              1
+            ]
+          },
+          {
+            "name": "Zwei Plätze links, keiner rechts",
+            "values": [
+              2,
+              0
+            ]
+          },
+          {
+            "name": "Nur ein Platz im Raum",
+            "values": [
+              0,
+              1
+            ]
+          }
+        ],
+        "reflection": "Wann zeigt die zweite Regel zwei freie Stühle an, obwohl das versprochene Platzangebot nicht möglich ist?"
+      },
+      "thought": {
+        "shared": "Zwei neue Gäste kommen zusammen. Zwei Stühle sind frei. Alle anderen Plätze bleiben belegt.",
+        "a": "Die Stühle stehen nebeneinander am selben Tisch.",
+        "b": "An jedem Tisch steht nur ein freier Stuhl.",
+        "question": "Was möchtest du die Gäste fragen, bevor du ihnen die Plätze zeigst?"
+      },
+      "research": [
+        {
+          "portal": "fedlex",
+          "label": "Was heisst Gleichheit vor dem Gesetz?",
+          "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_8",
+          "first_step": "Lies mit jemandem den ersten Satz von Art. 8. Für wen gilt er?",
+          "task": "Lies Art. 8 Abs. 1 und Art. 35 Abs. 2. Wer ist bei staatlichen Aufgaben an Grundrechte gebunden? Welche Frage zur Begrüssung der Gäste bleibt offen?"
+        },
+        {
+          "portal": "bfs",
+          "label": "Was erzählt die Haushaltsgrösse?",
+          "url": "https://statistik.admin.ch/de/themen/bevoelkerung/familien-haushalte",
+          "first_step": "Finde die Grafik zu den Haushaltstypen. Bei welchem Typ wohnt nur eine Person in der Wohnung?",
+          "task": "Unterscheide den Anteil der Einpersonenhaushalte vom Anteil der alleinlebenden Bevölkerung. Warum verrät keiner der beiden Werte, ob jemand beim Essen neben einer vertrauten Person sitzen will?"
+        }
+      ],
+      "law_simple": "Eine Gemeinde muss die Menschen vor dem Gesetz gleich behandeln. Im Spiel entscheiden die Gäste mit, wo sie sitzen. Die Verfassung schreibt keinen Sitzplan für ein gemeinsames Essen vor.",
+      "argument_fact": "Zwei freie Stühle bedeuten noch nicht, dass zwei Gäste nebeneinander sitzen können.",
+      "look_closer": "Stell zwei Stühle mit etwas Abstand auf. Wie könntest du jemanden einladen, ohne den Platz für diese Person zu bestimmen?"
     }
   ],
   "collections": {

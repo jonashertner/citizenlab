@@ -22,7 +22,7 @@
       "cycle": "10 à 12 ans",
       "headline": "Être entendu par le tribunal",
       "norm": "art. 298, al. 1, CPC",
-      "summary": "Un tribunal doit prendre une décision sur ta famille qui te concerne aussi. En principe, le juge ou une personne qu’il a désignée t’écoute en personne. Ton âge ou d’autres raisons importantes peuvent exceptionnellement s’y opposer."
+      "summary": "Un tribunal doit prendre une décision sur ta famille qui te concerne aussi. En principe, le juge ou une personne qu’il a désignée t’écoute en personne. Ton âge ou d’autres raisons importantes peuvent exceptionnellement s’y opposer. Cela vaut aussi pour les plus jeunes."
     },
     {
       "cycle": "13 à 15 ans",
@@ -40,7 +40,7 @@
       "cycle": "13 à 15 ans",
       "headline": "Amendes en droit pénal des mineurs",
       "norm": "art. 24, al. 1, DPMin",
-      "summary": "Si tu avais au moins 15 ans au moment des faits, une amende peut être prononcée en droit pénal des mineurs. L’autorité compétente tient compte de ta situation personnelle."
+      "summary": "Si tu avais au moins 15 ans au moment des faits, une amende peut être prononcée en droit pénal des mineurs. L’autorité compétente tient compte de ta situation personnelle. L’amende est de 2 000 francs au maximum."
     },
     {
       "cycle": "16 à 18 ans",
@@ -67,7 +67,7 @@
       "category": "Vivre ensemble",
       "title": "À qui appartient la soirée ?",
       "caption": "Le dernier panier dans le préau",
-      "image_alt": "Un ballon de basket vole vers un panier, devant des fenêtres d’appartements éclairées.",
+      "image_alt": "Un enfant lance le ballon vers le panier. Une personne regarde depuis une fenêtre ouverte.",
       "slider_label": "À quelle heure voudrais-tu fermer le portail du terrain ?",
       "unit": " h",
       "stories": [
@@ -94,7 +94,7 @@
         "Quelle autre mesure pourrait rendre la soirée plus facile pour les deux côtés ?"
       ],
       "norm_primary": "Art. 11 LPE",
-      "norm_second": "Art. 36 Cst.",
+      "norm_second": "Art. 15 LPE",
       "docket": "TF 1C_278/2010, consid. 4.4.8 et 4.5",
       "feynman": "À l’école de Moosmatt, à Lucerne, il manquait une évaluation fiable du bruit des ballons dans les appartements proches. Le Tribunal fédéral a renvoyé l’affaire pour un nouvel examen. Il n’a pas fixé d’heure de fermeture générale.",
       "public_title": "Qui la commune écouterait-elle ?",
@@ -117,6 +117,9 @@
         },
         {
           "label": "Open Legal Commentary · Commentaire IA de l’art. 36 Cst."
+        },
+        {
+          "label": "Fedlex · Art. 15 LPE, valeurs limites pour le bruit"
         }
       ],
       "lit": {
@@ -202,7 +205,7 @@
       "category": "Droits politiques",
       "title": "À quel âge devrait-on voter ?",
       "caption": "Une voix glisse dans l’urne",
-      "image_alt": "Une main tient un bulletin de vote plié au-dessus d’une urne bleue.",
+      "image_alt": "Une jeune personne glisse un bulletin plié dans une urne.",
       "slider_label": "À partir de quel âge devrait-on pouvoir voter sur les questions qui concernent toute la Suisse ?",
       "unit": " ans",
       "stories": [
@@ -337,7 +340,7 @@
         "À quel âge",
         "devrait-on voter ?"
       ],
-      "argument_fact": "Lors d’une votation fédérale, le résultat de la commune indique combien de voix il y a eu pour le oui et pour le non. Les noms des personnes qui ont voté ne figurent pas dans ce résultat.",
+      "argument_fact": "Les Suisses peuvent voter dès 18 ans au niveau fédéral. À Glaris, on peut déjà voter dès 16 ans aux scrutins cantonaux et communaux.",
       "look_closer": "Deux amies suisses fêtent leurs 18 ans à un jour d’intervalle. L’une les fête le dimanche d’une votation fédérale, l’autre le lundi. Laquelle a l’âge de voter ce dimanche-là ?"
     },
     {
@@ -345,13 +348,13 @@
       "category": "Droit pénal et égalité",
       "title": "Quelle peine pécuniaire fixer ?",
       "caption": "Une peine pécuniaire ne pèse pas de la même façon sur deux revenus différents.",
-      "image_alt": "Deux mains comparent des tas de pièces de tailles différentes.",
+      "image_alt": "Un enfant et une femme âgée regardent des pièces de monnaie sur une table.",
       "slider_label": "Combien ferais-tu payer par tranche de 100 francs de salaire mensuel ? 5 % veut dire 5 francs sur 100. Si tu préfères que les deux paient la même somme en francs, explique pourquoi dans ta réponse écrite.",
       "stories": [
         "Deux adultes ont chacun abîmé exprès le vélo de quelqu’un d’autre. Le tribunal juge leurs fautes aussi graves. Pour punir cette infraction, il les condamne à verser de l’argent à l’État. Cela s’appelle une peine pécuniaire. Chaque mois, l’un gagne quatre fois le salaire de l’autre. Dans le jeu, combien ferais-tu payer à chacun sur 100 francs de salaire ?",
-        "Deux adultes ont chacun abîmé exprès le vélo d’une autre personne. Le tribunal les condamne à une peine pécuniaire pour dommages à la propriété. Il estime que leur faute est aussi grave dans les deux cas. L’un gagne 2 000 francs par mois, l’autre 8 000. Dans la simulation, quelle part de son salaire mensuel chacun devrait-il payer pour cette peine ?",
-        "Deux adultes ont chacun endommagé volontairement le vélo de quelqu’un d’autre. Pour ces dommages à la propriété, le tribunal les condamne à une peine pécuniaire. Leur faute est aussi grave. L’un gagne 2 000 francs par mois, l’autre 8 000. Un même montant prendrait une plus grande part du salaire du premier. Dans le modèle, quelle part du salaire mensuel choisirais-tu pour leur peine ?",
-        "Deux adultes ont chacun endommagé volontairement le vélo d’autrui. Le tribunal les condamne à des peines pécuniaires pour dommages à la propriété. Il juge leurs fautes aussi graves et fixe le même nombre de jours-amende. L’un gagne 2 000 francs par mois, l’autre 8 000. Dans le modèle, quelle part de leur salaire mensuel retiendrais-tu pour la peine totale ? À quelles conditions cette part pèserait-elle réellement autant sur les deux personnes ?"
+        "Deux adultes ont chacun abîmé exprès le vélo d’une autre personne. Dans les deux cas, les dégâts sont importants et voulus. Le tribunal les condamne à une peine pécuniaire pour dommages à la propriété. Il estime que leur faute est aussi grave dans les deux cas. L’un gagne 2 000 francs par mois, l’autre 8 000. Dans la simulation, quelle part de son salaire mensuel chacun devrait-il payer pour cette peine ?",
+        "Deux adultes ont chacun endommagé volontairement le vélo de quelqu’un d’autre. Dans les deux cas, les dégâts sont importants et voulus. Pour ces dommages à la propriété, le tribunal les condamne à une peine pécuniaire. Leur faute est aussi grave. L’un gagne 2 000 francs par mois, l’autre 8 000. Un même montant prendrait une plus grande part du salaire du premier. Dans le modèle, quelle part du salaire mensuel choisirais-tu pour leur peine ?",
+        "Deux adultes ont chacun endommagé volontairement le vélo d’autrui. Dans les deux cas, les dégâts sont importants et voulus. Le tribunal les condamne à des peines pécuniaires pour dommages à la propriété. Il juge leurs fautes aussi graves et fixe le même nombre de jours-amende. L’un gagne 2 000 francs par mois, l’autre 8 000. Dans le modèle, quelle part de leur salaire mensuel retiendrais-tu pour la peine totale ? À quelles conditions cette part pèserait-elle réellement autant sur les deux personnes ?"
       ],
       "roles": [
         {
@@ -378,7 +381,7 @@
       "public_text": "En classe, comparez un montant fixe avec une part fixe du salaire. Décrivez chaque fois une personne inventée pour qui cela fait une nette différence.",
       "parl_title": "Montant ou charge ?",
       "parl_pro": "La même part du revenu peut faire en sorte que la peine se fasse sentir pour les deux personnes.",
-      "parl_con": "Une part fixe ne dit pas combien il reste à quelqu’un pour vivre après les dépenses nécessaires.",
+      "parl_con": "Demander la même somme aux deux personnes, c’est leur faire payer le même nombre de francs pour le même acte. Mais celle qui gagne moins aura ensuite moins d’argent pour vivre.",
       "sources": [
         {
           "label": "Fedlex · art. 34 CP"
@@ -492,7 +495,7 @@
       "category": "Espace public",
       "title": "À qui revient la place ?",
       "caption": "Une manifestation sur la place du marché",
-      "image_alt": "Des jeunes portent des pancartes rouges et bleues entre les maisons d’une place du marché.",
+      "image_alt": "Des jeunes portent des banderoles claires devant les stands d’un marché.",
       "slider_label": "Combien d’heures au maximum accorderais-tu à la manifestation sur cette place du marché ?",
       "unit": " h",
       "stories": [
@@ -629,8 +632,8 @@
       "category": "Personnalité",
       "title": "Qui peut voir la photo d’équipe ?",
       "caption": "La photo d’équipe après le tournoi",
-      "image_alt": "Un appareil photo montre l’équipe sur le terrain de sport.",
-      "slider_label": "À qui proposerais-tu de montrer la photo de l’équipe ?",
+      "image_alt": "Une équipe en maillots bleus pose pour une photo avec un ballon de football.",
+      "slider_label": "Si toutes les personnes sur la photo sont d’accord, à qui aimerais-tu la montrer ?",
       "options": [
         "Seulement l’équipe",
         "Équipe et familles",
@@ -638,7 +641,7 @@
         "Site web public"
       ],
       "stories": [
-        "Ton équipe a joué un tournoi. Tout le monde sourit pour la photo. Un enfant veut garder l’image en souvenir, mais ne veut pas la voir sur Internet. À qui aimerais-tu la montrer ?",
+        "Après le tournoi, il y a une photo de l’équipe. Un enfant demande qui pourra la voir. À qui aimerais-tu la montrer ? Avant de la partager, demande à chaque personne sur la photo si elle est d’accord.",
         "Après le tournoi, le club prend une photo de l’équipe. Certains voudraient la montrer à leurs grands-parents. Une joueuse veut savoir où son visage apparaîtra. À qui proposerais-tu de montrer la photo, avec l’accord des personnes photographiées ?",
         "Les joueuses ont accepté de poser pour une photo souvenir. Le club voudrait l’utiliser en couverture de son rapport annuel. Qui pourrait alors la voir ? Pour quel usage demanderais-tu leur accord ?",
         "Un club sportif privé hésite entre plusieurs usages d’une photo d’équipe. Elle pourrait rester dans le groupe de discussion de l’équipe, être montrée aux familles, figurer dans le rapport annuel destiné aux membres ou être publiée en ligne. Les joueuses avaient seulement accepté de poser pour une photo souvenir. Quel usage leur proposerais-tu ? Que devraient-elles savoir pour se prononcer ?"
@@ -775,7 +778,7 @@
       "category": "Participation",
       "title": "Quel arrêt aménager en premier ?",
       "caption": "Devant la porte ouverte du bus",
-      "image_alt": "Une passagère en fauteuil roulant se trouve devant la porte ouverte du bus.",
+      "image_alt": "Une personne en fauteuil roulant se trouve sur la rampe devant la porte ouverte du bus.",
       "slider_label": "À quel arrêt les travaux doivent-ils commencer ?",
       "options": [
         "Près de la gare",
@@ -791,7 +794,7 @@
       "roles": [
         {
           "name": "Pour aller travailler tôt le matin",
-          "body": "Dans le quartier, ton bus part peu avant six heures. Si, avec ton fauteuil roulant, tu rates la correspondance, tu arrives en retard au travail.",
+          "body": "À la gare, un peu avant six heures, tu passes du train au bus. Si une marche t’empêche de monter avec ton fauteuil roulant, tu rates le bus pour aller travailler.",
           "question": "Demain matin, pourrais-tu prendre le bus sans devoir demander de l’aide à la dernière minute ?"
         },
         {
@@ -813,8 +816,8 @@
       "norm_primary": "Art. 22 LHand",
       "norm_second": "Art. 12 al. 3 LHand",
       "docket": "Art. 12 al. 3 et art. 22 LHand",
-      "feynman": "Pour les installations et les véhicules existants des transports publics, un délai d’adaptation de 20 ans s’appliquait. Si l’autorité ou le tribunal renonce, pour des raisons de proportionnalité, à éliminer une inégalité, il ordonne à l’entreprise concessionnaire ou à la collectivité publique concernée de prévoir une solution de rechange appropriée.",
-      "erwaegung": "Pour les installations et les véhicules existants des transports publics, un délai d’adaptation de 20 ans s’appliquait. Si l’autorité ou le tribunal renonce, pour des raisons de proportionnalité, à éliminer une inégalité, il ordonne à l’entreprise concessionnaire ou à la collectivité publique concernée de prévoir une solution de rechange appropriée.",
+      "feynman": "Pour les installations et les véhicules existants des transports publics, un délai d’adaptation de 20 ans s’appliquait. Ce délai légal a pris fin en 2023. Si l’autorité ou le tribunal renonce, pour des raisons de proportionnalité, à éliminer une inégalité, il ordonne à l’entreprise concessionnaire ou à la collectivité publique concernée de prévoir une solution de rechange appropriée.",
+      "erwaegung": "Pour les installations et les véhicules existants des transports publics, un délai d’adaptation de 20 ans s’appliquait. Ce délai légal a pris fin en 2023. Si l’autorité ou le tribunal renonce, pour des raisons de proportionnalité, à éliminer une inégalité, il ordonne à l’entreprise concessionnaire ou à la collectivité publique concernée de prévoir une solution de rechange appropriée.",
       "public_label": "Question à la classe",
       "public_title": "Quels trajets manquent sur le plan ?",
       "public_text": "Pour chaque arrêt, définissez un trajet de la maison jusqu’à la destination. Comparez le temps d’attente, les changements et la possibilité de voyager sans l’aide de quelqu’un.",
@@ -898,7 +901,7 @@
           "first_step": "Cherche dans le registre le nom de l’entreprise qui fait rouler un bus ou un train près de chez toi. Son nom seul te permet-il de savoir si on peut monter sans marche ?"
         }
       ],
-      "law_simple": "Une personne en fauteuil roulant doit aussi pouvoir prendre le bus. Dans des cas exceptionnels, les travaux peuvent coûter trop cher par rapport à ce qu’ils apportent. Si l’autorité ou le tribunal accepte qu’ils ne soient pas faits, l’entreprise de transport ou la collectivité publique responsable doit proposer un autre moyen adapté de faire le trajet.",
+      "law_simple": "Une personne en fauteuil roulant doit aussi pouvoir prendre le bus. Dans des cas exceptionnels, les travaux peuvent coûter trop cher par rapport à ce qu’ils apportent. Si l’autorité ou le tribunal accepte qu’ils ne soient pas faits, l’entreprise de transport ou la collectivité publique responsable doit proposer un autre moyen adapté de faire le trajet. Ce délai légal a pris fin en 2023.",
       "display_title": [
         "Quel arrêt aménager",
         "en premier ?"
@@ -911,7 +914,7 @@
       "category": "Monde du travail",
       "title": "Combien de temps dure une journée de travail ?",
       "caption": "Une première journée de travail au magasin de fruits",
-      "image_alt": "De jeunes mains déposent des pommes rouges dans une caisse en bois.",
+      "image_alt": "Des jeunes cueillent des pommes et les déposent dans des cagettes en bois.",
       "slider_label": "Combien d’heures par jour proposerais-tu pour le travail de Noa pendant les vacances ?",
       "unit": " h",
       "stories": [
@@ -1046,7 +1049,7 @@
       "category": "Droit de cité",
       "title": "Qui peut connaître les motifs du refus ?",
       "caption": "Une demande sur la table de la commune",
-      "image_alt": "Deux personnes discutent d’une demande à une table de la commune.",
+      "image_alt": "Deux adultes discutent de part et d’autre d’un guichet. Des papiers sont posés entre eux.",
       "slider_label": "Après la lettre à la personne concernée, que devrait pouvoir lire le reste du village ?",
       "options": [
         "Aucune autre information",
@@ -1120,7 +1123,7 @@
       ],
       "workshop": {
         "question": "Selon ta règle, ce rapport peut-il être publié ?",
-        "context": "Un texte donne les chiffres de l’année (format 1) ou un exemple (format 2). Choisis son format et indique combien de noms il contient. La première règle vérifie si le format est celui que tu as choisi et si le texte est sans nom. Elle compte les conditions non remplies. Même sans nom, un détail peut faire reconnaître quelqu’un.",
+        "context": "Un texte donne les chiffres de l’année (format 1) ou un exemple (format 2). Choisis son format et indique combien de noms il contient. La première règle vérifie si le format est celui que tu as choisi et si le texte est sans nom. Elle compte les conditions non remplies. Même sans nom, un détail peut faire reconnaître quelqu’un. Si tu choisis de ne rien publier de plus, les deux règles refusent tout rapport.",
         "fields": [
           {
             "label": "Format du projet (1 = chiffres, 2 = exemple)"
@@ -1145,7 +1148,7 @@
             "name": "Exemple sans nom"
           },
           {
-            "name": "Exemple avec un nom"
+            "name": "Chiffres annuels avec un nom"
           }
         ],
         "reflection": "Même sans son nom, à quel détail pourrait-on reconnaître quelqu’un ? Qui devrait relire l’exemple avant sa publication ?",
@@ -1190,7 +1193,7 @@
       "category": "Protection des eaux",
       "title": "Que reste-t-il dans le ruisseau ?",
       "caption": "Un ruisseau entre son lit et la turbine",
-      "image_alt": "Un torrent de montagne se divise devant une petite centrale hydroélectrique.",
+      "image_alt": "Un torrent coule entre les pierres. Sur la rive se trouve une petite construction munie d’une grille métallique.",
       "slider_label": "Sur les 500 litres qui arrivent chaque seconde, combien au minimum veux-tu laisser dans le ruisseau ?",
       "stories": [
         "Aujourd’hui, 500 litres d’eau arrivent chaque seconde dans le ruisseau. Une partie peut faire tourner une roue appelée turbine pour produire de l’électricité. Pour les poissons, au moins 130 litres par seconde doivent rester dans le ruisseau. Combien y laisserais-tu ?",
@@ -1330,7 +1333,7 @@
       "category": "Politique communale",
       "title": "Que pouvons-nous payer avec notre argent ?",
       "caption": "Deux propositions sur un plan du quartier",
-      "image_alt": "Des mains répartissent des jetons sur un plan du quartier avec des arbres et un atelier.",
+      "image_alt": "Des enfants se passent des jetons en bois près d’une maquette avec des maisons, des arbres et un ruisseau.",
       "slider_label": "Combien d’argent donnes-tu au coin à l’ombre ? Le reste des 20 000 francs va à l’atelier.",
       "stories": [
         "Ton quartier a vingt jetons à partager entre deux projets. Chaque jeton vaut mille francs. Un projet crée un coin à l’ombre pour se retrouver. L’autre ouvre un atelier où l’on peut réparer des objets. Combien de jetons donnes-tu au coin à l’ombre ? Le reste va à l’atelier.",
@@ -1457,8 +1460,8 @@
       "category": "Environnement et information du public",
       "title": "Que révèle l’échantillon trouble ?",
       "caption": "Deux échantillons d’eau après la pluie",
-      "image_alt": "Au bord du ruisseau, une personne compare deux échantillons d’eau. L’un est nettement plus trouble que l’autre.",
-      "slider_label": "Après combien de jours de mesure la commune devrait-elle donner les premières nouvelles aux habitants ?",
+      "image_alt": "Au bord du ruisseau, deux personnes examinent deux bocaux d’eau. L’eau de l’un est claire, celle de l’autre trouble.",
+      "slider_label": "Après combien de jours de mesures la commune devrait-elle informer la population pour la première fois ?",
       "unit": " jours",
       "stories": [
         "Après la pluie, l’eau du ruisseau est brune près du pont. La commune prévient tout de suite l’équipe qui vérifie l’eau. L’équipe fait une mesure par jour. Des gens veulent savoir vite ce qui se passe. D’autres veulent attendre d’avoir plus de mesures. Après combien de jours de mesure la commune devrait-elle donner les premières nouvelles ?",
@@ -1596,7 +1599,7 @@
       "category": "Travail et protection des données",
       "title": "Qui examine les candidatures ?",
       "caption": "Un travail pratique à l’atelier de vélos",
-      "image_alt": "Une jeune personne montre une roue réparée à la formatrice. Un ordinateur portable est posé sur l’établi.",
+      "image_alt": "Dans un atelier, deux personnes examinent une roue de vélo. Un ordinateur portable est ouvert sur l’établi.",
       "slider_label": "Avant d’envoyer dix refus proposés par le programme, combien de dossiers une personne de l’atelier devrait-elle relire d’elle-même ?",
       "unit": " sur 10",
       "stories": [
@@ -1730,6 +1733,1611 @@
       ],
       "argument_fact": "Une personne de l’atelier peut lire la candidature et décider quand même de ne pas proposer la place d’apprentissage.",
       "look_closer": "Une candidate sait réparer un pneu crevé, mais le formulaire de candidature demande seulement ses notes scolaires. Que pourrait-elle montrer à l’atelier de vélos pour faire connaître ce savoir-faire ?"
+    },
+    {
+      "short": "Objet trouvé",
+      "category": "Propriété et confiance",
+      "title": "Que révèle l’avis affiché ?",
+      "caption": "Un trousseau de clés avec quatre caractéristiques et une feuille pour le bureau des objets trouvés.",
+      "image_alt": "Au guichet, un enfant montre un trousseau de clés avec des breloques de couleur.",
+      "slider_label": "Combien des quatre caractéristiques le bureau des objets trouvés doit-il inscrire sur l’avis ?",
+      "unit": " caractéristiques",
+      "read_aloud": "Quelqu’un trouve un trousseau avec un porte-clés de couleur. Au guichet, une affichette aidera à rendre les clés. Que mets-tu sur l’affichette ? La personne qui vient les chercher doit encore pouvoir décrire un détail.",
+      "stories": [
+        "Un trousseau de clés traînait sur le chemin. Maintenant, il est au bureau des objets trouvés. On y remarque quatre choses. Si l’avis en dit beaucoup, on reconnaît plus facilement les clés. Un détail qui manque, la bonne personne pourra le donner elle-même plus tard. Combien de ces quatre choses faut-il écrire sur la feuille ?",
+        "Le bureau des objets trouvés connaît quatre détails d’un trousseau de clés. Il n’indique aucune adresse. Plus l’affichette donne de détails, plus il est facile de reconnaître ses clés. Combien des quatre détails y mettrais-tu ? Que reste-t-il à demander à la personne qui vient chercher les clés ?",
+        "Un avis avec peu d’indications atteindra peut-être beaucoup de personnes qui cherchent un autre trousseau. Trop d’indications rendent la description de l’objet trop facile. Parmi les quatre caractéristiques, choisis combien en publier dans le texte public. Justifie ce qui devrait rester pour la vérification.",
+        "Le bureau des objets trouvés prévoit un avis sans nom, sans adresse ni photo. Quatre caractéristiques bien distinctes sont à choix. Comment mettrais-tu en balance l’information gagnée par les personnes qui cherchent et la perte de signes de reconnaissance indépendants ?"
+      ],
+      "adult_angle": "Conçois une procédure qui traite l’avis et la restitution comme deux décisions distinctes. Qu’est-ce qui montrerait que ton avis réduit les réclamations erronées sans exclure les personnes dont le souvenir est incertain ?",
+      "roles": [
+        {
+          "name": "À la recherche",
+          "body": "Tu as perdu un trousseau de clés. Sur deux avis, il est seulement écrit « Clés trouvées ».",
+          "question": "Qu’est-ce qui t’aiderait à te renseigner auprès du bon bureau ?"
+        },
+        {
+          "name": "Au guichet",
+          "body": "Deux personnes se présentent le même jour. Toutes deux ont lu l’avis.",
+          "question": "Quelle question peux-tu encore poser dont la réponse ne figure pas sur la feuille ?"
+        }
+      ],
+      "prompts": [
+        "Qui pourrait reconnaître les clés grâce à ton avis ?",
+        "Qu’est-ce que même une personne à qui le trousseau n’appartient pas peut savoir ?",
+        "Que ferais-tu face à deux réponses crédibles ?"
+      ],
+      "keywords": [
+        "reconn|cherch|trouv",
+        "vérif|faux|fausse|confi"
+      ],
+      "law_type": "Droit en vigueur",
+      "norm_primary": "Art. 720 CC",
+      "norm_second": "Art. 720, al. 1, CC",
+      "docket": "Art. 720 CC",
+      "erwaegung": "L’art. 720 CC règle les obligations en cas de trouvaille. Si la personne propriétaire est inconnue, la loi prévoit d’aviser la police ou de prendre les mesures de publicité et de faire les recherches commandées par les circonstances. Si la valeur dépasse manifestement dix francs, aviser la police est obligatoire. Le cas commence après la remise de l’objet et porte sur le contenu d’un avis supplémentaire.",
+      "feynman": "L’art. 720 CC règle les obligations en cas de trouvaille. Si la personne propriétaire est inconnue, la loi prévoit d’aviser la police ou de prendre les mesures de publicité et de faire les recherches commandées par les circonstances. Si la valeur dépasse manifestement dix francs, aviser la police est obligatoire. Le cas commence après la remise de l’objet et porte sur le contenu d’un avis supplémentaire.",
+      "law_simple": "Si tu sais à qui appartient un objet trouvé, tu dois prévenir cette personne. Sinon, il faut avertir la police ou faire connaître la trouvaille et se renseigner de façon adaptée. Si l’objet vaut manifestement plus de dix francs, il faut avertir la police. Dans le jeu, les clés sont déjà aux objets trouvés. Tu décides quoi écrire sur l’affichette.",
+      "public_label": "Question au groupe",
+      "public_title": "À quoi reconnais-tu ta clé ?",
+      "public_text": "Décrivez un trousseau de clés imaginaire. Marquez une caractéristique pour la feuille et une pour les questions au guichet.",
+      "politics_label": "Pratique à Lucerne",
+      "politics": {
+        "title": "Quelles règles le bureau des objets trouvés indique-t-il ?",
+        "body": "La Police lucernoise publie les obligations en cas de trouvaille. Elle distingue notamment une trouvaille faite en chemin d’une trouvaille faite dans un bâtiment ou une entreprise.",
+        "source": {
+          "label": "Police lucernoise · Base légale"
+        }
+      },
+      "parl_title": "À quoi reconnais-tu ta clé ?",
+      "parl_pro": "Avec davantage de caractéristiques, les personnes qui cherchent peuvent écarter plus tôt une fausse piste.",
+      "parl_con": "Une caractéristique gardée en réserve aide le bureau lors de la vérification.",
+      "lit": {
+        "author": "Police lucernoise",
+        "work": "Base légale",
+        "question": "En quoi un avis de trouvaille diffère-t-il de la restitution qui suit ?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 720 CC, Choses trouvées"
+        },
+        {
+          "label": "Police lucernoise · Base légale"
+        }
+      ],
+      "workshop": {
+        "question": "Ces indications peuvent-elles figurer ensemble sur l’avis ?",
+        "context": "Quatre caractéristiques du trousseau sautent aux yeux. Additionne les indications déjà données et les nouvelles. Une règle vérifie le nombre maximal que tu as choisi. L’autre laisse, quel que soit ce choix, au moins deux caractéristiques pour le retrait.",
+        "fields": [
+          {
+            "label": "Caractéristiques déjà mentionnées"
+          },
+          {
+            "label": "Caractéristiques supplémentaires"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Respecter ton nombre maximal"
+          },
+          {
+            "label": "Garder deux caractéristiques en réserve"
+          }
+        ],
+        "step_labels": {
+          "offen": "Caractéristiques publiées",
+          "verdeckt": "Caractéristiques restantes sur quatre au total"
+        },
+        "trials": [
+          {
+            "name": "Une seule caractéristique"
+          },
+          {
+            "name": "Exactement ton nombre maximal"
+          },
+          {
+            "name": "Trois caractéristiques"
+          }
+        ],
+        "reflection": "Quand les deux règles autorisent-elles des avis différents ? Qu’est-ce qui t’aiderait en plus lors de la restitution ?"
+      },
+      "thought": {
+        "shared": "Le même trousseau se trouve au même bureau. L’avis mentionne les mêmes caractéristiques.",
+        "a": "Une seule personne se présente.",
+        "b": "Deux personnes se présentent et connaissent toutes les indications publiées.",
+        "question": "Quelle question supplémentaire poserais-tu maintenant ?"
+      },
+      "research": [
+        {
+          "label": "Qui doit être informé de la trouvaille ?",
+          "first_step": "Un montant en francs figure à l’art. 720. Cherche-le avec quelqu’un. Quel rôle joue-t-il pour savoir s’il faut avertir la police ?",
+          "task": "Lis les al. 1 et 2 ensemble. Quelle information détermine s’il faut aviser la police ?"
+        },
+        {
+          "label": "Avec quelle précision indiquer le lieu de la trouvaille ?",
+          "first_step": "Cherche sur la carte un endroit que tu connais. Montre un chemin entier et un point précis.",
+          "task": "Choisis un chemin public. Compare le nom du chemin avec l’endroit exact de la trouvaille. Quelle indication de lieu aide à chercher, laquelle garderais-tu pour toi ?"
+        }
+      ],
+      "argument_fact": "Tout le monde peut lire les indications de l’avis. Une caractéristique cachée, la personne qui cherche peut la décrire elle-même.",
+      "look_closer": "Deux clés se ressemblent presque. À quoi pourrais-tu en reconnaître une sans donner d’adresse ?",
+      "display_title": [
+        "Que révèle",
+        "l’avis affiché ?"
+      ]
+    },
+    {
+      "short": "Baies sauvages",
+      "category": "Biens communs",
+      "title": "Combien en laissons-nous sur le buisson ?",
+      "caption": "Un buisson chargé de baies mûres, une petite tasse et le chemin vers le groupe suivant.",
+      "image_alt": "Un enfant cueille des baies et les met dans un gobelet. D’autres personnes approchent sur le chemin forestier.",
+      "slider_label": "Sur huit petites tasses de baies, combien votre groupe devrait-il en laisser au minimum sur le buisson ?",
+      "unit": " tasses",
+      "read_aloud": "Sur le buisson, il y a plein de baies. Votre groupe aimerait en cueillir pour le goûter. Plus tard, d’autres personnes passeront par là. Comment pouvez-vous en prendre maintenant et leur en laisser aussi ?",
+      "stories": [
+        "Imagine un buisson qui porte huit petites tasses de baies mûres. Votre groupe a envie d’en grignoter. Plus tard, d’autres personnes passeront par là. Combien de tasses faut-il laisser au minimum sur le buisson ?",
+        "Dans le jeu, votre groupe découvre un buisson qui porte huit tasses de baies. D’autres groupes et des animaux passent aussi par là. Choisissez ce que vous laissez au minimum. Qui peut donner son avis sur cette décision aujourd’hui ?",
+        "Dans le modèle, les buissons portent huit tasses de baies mûres. Le premier groupe décide lui-même combien il en laisse pour les animaux et les groupes suivants. Qu’est-ce qui plaide pour une réserve fixe, même si vous ne savez pas combien de groupes viendront après vous ?",
+        "Le groupe instaure une réserve volontaire pour un lieu de cueillette. Il connaît la quantité disponible aujourd’hui, mais sait peu de choses sur les autres groupes et sur les animaux. Quelle observation rendrait discutable un nombre fixe pour la prochaine visite ?"
+      ],
+      "adult_angle": "Compare une réserve fixe avec une règle qui évolue avec la quantité disponible. En cas de mauvaise récolte, qui supporte le risque de chacune des deux règles, et comment pourrais-tu tenir compte des intérêts des visiteurs suivants et des animaux ?",
+      "roles": [
+        {
+          "name": "Au goûter",
+          "body": "Votre groupe a apporté des bols. Tout le monde aimerait goûter quelques baies.",
+          "question": "Comment pourriez-vous partager les baies que vous cueillez aujourd’hui ?"
+        },
+        {
+          "name": "L’après-midi",
+          "body": "Tu arrives plus tard au même buisson. Tu n’étais pas avec le premier groupe.",
+          "question": "À quoi le premier groupe devrait-il penser en vue de ta visite ?"
+        }
+      ],
+      "prompts": [
+        "Qui a besoin de baies sans pouvoir donner son avis sur votre choix ?",
+        "Quel effet aurait ta règle en cas de petite récolte ?",
+        "À quoi un deuxième groupe pourrait-il voir ce que vous avez laissé ?"
+      ],
+      "keywords": [
+        "partag|laiss|tard",
+        "récolt|quantit|anim"
+      ],
+      "law_type": "Droit en vigueur",
+      "norm_primary": "Art. 699, al. 1, CC",
+      "norm_second": "Art. 699 CC",
+      "docket": "Art. 699, al. 1, CC",
+      "erwaegung": "L’art. 699, al. 1, CC autorise l’accès aux forêts et pâturages ainsi que la cueillette de baies sauvages conformément à l’usage local. Dans l’intérêt des cultures, l’autorité compétente peut édicter des défenses spéciales limitées à des fonds déterminés. Votre réserve en tasses est un modèle volontaire pour le groupe.",
+      "feynman": "L’art. 699, al. 1, CC autorise l’accès aux forêts et pâturages ainsi que la cueillette de baies sauvages conformément à l’usage local. Dans l’intérêt des cultures, l’autorité compétente peut édicter des défenses spéciales limitées à des fonds déterminés. Votre réserve en tasses est un modèle volontaire pour le groupe.",
+      "law_simple": "La loi permet de cueillir des baies sauvages en forêt dans la mesure de ce qui se fait habituellement sur place. Des restrictions peuvent s’appliquer à certains endroits. Dans le jeu, les tasses ne sont qu’une proposition pour votre propre groupe.",
+      "public_label": "Question au groupe",
+      "public_title": "Qui vient après vous ?",
+      "public_text": "Posez huit jetons qui représentent des portions de baies. Retirez vos portions. Montrez lesquelles seront encore là plus tard.",
+      "politics_label": "La forêt, espace de détente",
+      "politics": {
+        "title": "Qui a le droit de cueillir en forêt ?",
+        "body": "L’Office fédéral de l’environnement explique que la cueillette conforme à l’usage local est aussi possible dans les forêts privées. Il demande aux personnes qui se rendent en forêt d’avoir des égards pour les animaux et les plantes.",
+        "source": {
+          "label": "OFEV · Loisirs et détente"
+        }
+      },
+      "parl_title": "Qui vient après vous ?",
+      "parl_pro": "Qui arrive en premier peut tout de suite profiter des baies mûres pour son goûter.",
+      "parl_con": "Une réserve laisse quelque chose aux autres et aux animaux.",
+      "lit": {
+        "author": "OFEV",
+        "work": "Loisirs et détente",
+        "question": "Que veut dire ici « usage local » ?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · art. 699 CC, forêts et pâturages"
+        },
+        {
+          "label": "OFEV · Loisirs et détente"
+        }
+      ],
+      "workshop": {
+        "question": "Selon sa règle, le groupe peut-il cueillir cette quantité ?",
+        "context": "La quantité se compte en petites tasses. Soustrais la récolte prévue de la quantité disponible. La première règle protège ta réserve fixe. La seconde laisse au moins la moitié de la quantité disponible aujourd’hui.",
+        "fields": [
+          {
+            "label": "Baies mûres avant la cueillette (tasses)"
+          },
+          {
+            "label": "Récolte prévue (tasses)"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Réserve fixe"
+          },
+          {
+            "label": "Laisser la moitié"
+          }
+        ],
+        "step_labels": {
+          "rest": "Tasses après la récolte prévue (négatif : il n’y en a pas autant)",
+          "haelfte": "Moitié de la quantité disponible aujourd’hui (tasses)"
+        },
+        "trials": [
+          {
+            "name": "Cueillir peu sur un buisson plein"
+          },
+          {
+            "name": "Cueillir la moitié"
+          },
+          {
+            "name": "Cueillir la moitié d’une petite récolte"
+          }
+        ],
+        "reflection": "Quand une réserve fixe empêche-t-elle toute cueillette ? Quelle règle convient mieux à une petite récolte ?"
+      },
+      "thought": {
+        "shared": "Aujourd’hui, le buisson porte huit tasses de baies. Votre groupe arrive en premier.",
+        "a": "Vous savez qu’un autre groupe viendra l’après-midi.",
+        "b": "Vous savez que trois autres groupes viendront l’après-midi.",
+        "question": "En laisserais-tu davantage maintenant ? Qu’est-ce qui reste incertain dans les deux cas ?"
+      },
+      "research": [
+        {
+          "label": "Quel mot limite la quantité ?",
+          "first_step": "Lis le premier alinéa avec quelqu’un. Que peut-on ramasser dans la forêt ? Que dit la loi sur la quantité ?",
+          "task": "Compare l’usage local mentionné à l’al. 1 avec une réserve fixe. Quelle information locale vous manque ?"
+        },
+        {
+          "label": "Qui peut atteindre le buisson ?",
+          "first_step": "Sur la carte, trouve un bout de forêt et un chemin qui y mène.",
+          "task": "Compare deux accès à la même forêt. Que révèle la carte sur les chemins, et que ne t’apprend-elle pas sur la quantité de baies ?"
+        }
+      ],
+      "argument_fact": "Sur huit tasses, cinq restent sur le buisson si le groupe en cueille trois.",
+      "look_closer": "Au bord du chemin, les baies sont mûres d’un côté et encore vertes de l’autre. Lesquelles compterais-tu dans le décompte d’aujourd’hui ?",
+      "display_title": [
+        "Combien en laissons-nous",
+        "sur le buisson ?"
+      ]
+    },
+    {
+      "short": "Langues au musée",
+      "category": "Langue et participation",
+      "title": "Qui comprend l’histoire ?",
+      "caption": "Un casque audio devant une vitrine et un plan d’enregistrement pour douze courts textes audio.",
+      "image_alt": "Deux enfants écoutent avec des casques. Derrière eux se dresse un squelette d’animal aux longues cornes recourbées.",
+      "slider_label": "Dans combien des quatre langues nationales doit-on pouvoir écouter le même parcours ?",
+      "unit": " langues",
+      "read_aloud": "Devant la vieille valise du musée, il y a un casque. Le musée peut expliquer plus d’objets ou enregistrer la même histoire dans plus de langues. Par quoi commencerais-tu ?",
+      "stories": [
+        "Un musée peut enregistrer douze courts textes audio. L’histoire d’une valise en deux langues demande deux enregistrements. Vaut-il mieux écouter beaucoup d’objets dans une seule langue ou moins d’objets dans plusieurs langues ? Choisis dans combien de langues le même parcours se fait entendre.",
+        "L’argent suffit pour douze enregistrements. En deux langues, on peut expliquer six objets ; en quatre langues, trois objets. Dans combien de langues le même parcours sera-t-il proposé ? À qui ton choix est-il utile ?",
+        "Le musée souhaite proposer un parcours dans plusieurs langues nationales. Douze enregistrements sont possibles. Chaque nouvelle version linguistique occupe une place dans le plan. Entre combien de langues les visiteuses et visiteurs doivent-ils pouvoir choisir pour l’ensemble du parcours ?",
+        "Pour la première édition, douze enregistrements au coût identique sont disponibles. Un modèle propose le même contenu dans chaque langue nationale choisie. Un autre traduit d’abord l’introduction et approfondit certains objets dans une seule langue. Quelle forme d’accès veux-tu rendre possible en priorité ?"
+      ],
+      "adult_angle": "Vérifie si un nombre égal d’enregistrements par langue permet réellement une visite équivalente. Comment intégrerais-tu les demandes de personnes qui, en raison de l’offre actuelle, ne viennent jamais au musée ?",
+      "roles": [
+        {
+          "name": "Lors de la première visite",
+          "body": "Devant la vitrine, il y a une vieille valise. Tu comprends mieux la langue de l’enregistrement que le texte écrit.",
+          "question": "Quelle explication veux-tu absolument entendre ?"
+        },
+        {
+          "name": "Au studio d’enregistrement",
+          "body": "Tu peux enregistrer douze courts textes. Chaque version linguistique supplémentaire te demande une place.",
+          "question": "Comment pourrais-tu rendre une première visite possible en plusieurs langues ?"
+        }
+      ],
+      "prompts": [
+        "À qui une seule histoire en quatre langues est-elle utile ?",
+        "Quand un parcours plus long dans une seule langue a-t-il de la valeur ?",
+        "Qui devrais-tu interroger avant de te fier aux chiffres de fréquentation ?"
+      ],
+      "keywords": [
+        "langu|compren|particip",
+        "objet|approfond|parcours"
+      ],
+      "law_type": "Droit en vigueur",
+      "norm_primary": "Art. 4 Cst.",
+      "norm_second": "Art. 70 Cst.",
+      "docket": "Art. 4 Cst.",
+      "erwaegung": "L’art. 4 Cst. énumère les quatre langues nationales. L’art. 70 Cst. règle notamment les langues officielles de la Confédération et les compétences de la Confédération et des cantons. L’énumération de l’art. 4, à elle seule, ne permet pas de déduire un quota linguistique fixe pour ce parcours fictif.",
+      "feynman": "L’art. 4 Cst. énumère les quatre langues nationales. L’art. 70 Cst. règle notamment les langues officielles de la Confédération et les compétences de la Confédération et des cantons. L’énumération de l’art. 4, à elle seule, ne permet pas de déduire un quota linguistique fixe pour ce parcours fictif.",
+      "law_simple": "L’allemand, le français, l’italien et le romanche sont les quatre langues nationales de la Suisse. La Constitution les nomme. Dans le jeu, c’est le musée qui décide de ses douze enregistrements.",
+      "public_label": "Question au groupe",
+      "public_title": "Qu’est-ce que chaque personne doit pouvoir entendre ?",
+      "public_text": "Choisissez un objet. Expliquez-le en une phrase. Qu’est-ce qui devrait être aussi bien compréhensible dans chaque version linguistique ?",
+      "politics_label": "Politique des langues",
+      "politics": {
+        "title": "Qui encourage la compréhension mutuelle ?",
+        "body": "L’Office fédéral de la culture explique comment la Confédération encourage les langues nationales et la compréhension entre les communautés linguistiques. La page distingue langues nationales, liberté de la langue et langues officielles.",
+        "source": {
+          "label": "Office fédéral de la culture · Politique des langues"
+        }
+      },
+      "parl_title": "Qu’est-ce que chaque personne doit pouvoir entendre ?",
+      "parl_pro": "Qui comprend la langue peut découvrir une histoire par soi-même.",
+      "parl_con": "Davantage d’histoires différentes peuvent éveiller des intérêts très variés.",
+      "lit": {
+        "author": "Office fédéral de la culture",
+        "work": "Politique des langues",
+        "question": "Qu’est-ce qui distingue une langue nationale de la langue d’une offre particulière ?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 4 Cst., Langues nationales"
+        },
+        {
+          "label": "Office fédéral de la culture · Politique des langues"
+        }
+      ],
+      "workshop": {
+        "question": "Les places d’enregistrement libres suffisent-elles pour ce parcours ?",
+        "context": "Chaque étape a besoin d’un texte audio. Chaque version linguistique correspond à un enregistrement. Compare deux plans : toutes les étapes dans toutes les langues choisies, ou seulement la première dans toutes les langues et les autres dans une seule langue.",
+        "fields": [
+          {
+            "label": "Étapes du parcours"
+          },
+          {
+            "label": "Places d’enregistrement libres"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Tout enregistrer en plusieurs langues"
+          },
+          {
+            "label": "Traduire d’abord l’introduction"
+          }
+        ],
+        "step_labels": {
+          "ganz": "Enregistrements pour toutes les étapes dans toutes les langues choisies",
+          "einstieg": "Enregistrements avec une introduction multilingue"
+        },
+        "trials": [
+          {
+            "name": "Seulement la première étape"
+          },
+          {
+            "name": "Trois étapes, six places"
+          },
+          {
+            "name": "Quatre étapes, douze places"
+          }
+        ],
+        "reflection": "Les deux plans peuvent tenir dans le budget. Avec quel plan la même personne comprend-elle aussi la dernière étape ?"
+      },
+      "thought": {
+        "shared": "Douze enregistrements sont possibles. La valise est la première étape. Les groupes de visiteurs sont de même taille.",
+        "a": "Tout le monde peut lire le texte à côté de la valise dans la langue disponible.",
+        "b": "Un groupe ne comprend ni le texte ni l’enregistrement dans la langue disponible.",
+        "question": "Quelle place du plan d’enregistrement proposerais-tu à ce groupe ? Pourquoi ?"
+      },
+      "research": [
+        {
+          "label": "Quelles langues figurent dans la Constitution ?",
+          "first_step": "Cherchez à l’art. 4 les noms des quatre langues. Lesquelles reconnais-tu ?",
+          "task": "Compare l’art. 4 et l’art. 70. Quels termes n’apparaissent que dans le second article ?"
+        },
+        {
+          "label": "Quels noms figurent sur la carte ?",
+          "first_step": "Cherche Biel/Bienne sur la carte. Quels deux noms trouves-tu pour cette localité ?",
+          "task": "Compare l’inscription de Biel/Bienne avec celle d’une autre localité. Pourquoi un nom de lieu, à lui seul, en dit-il peu sur les langues des visiteuses et visiteurs du musée ?"
+        }
+      ],
+      "argument_fact": "Trois objets en quatre langues demandent douze enregistrements. Six objets en deux langues en demandent aussi douze.",
+      "look_closer": "Sur un plan du musée, il n’y a qu’un chiffre à côté de l’image d’un casque. Où regarderais-tu pour savoir dans quelles langues on peut écouter l’histoire ?",
+      "display_title": [
+        "Qui comprend",
+        "l’histoire ?"
+      ]
+    },
+    {
+      "short": "Pétition",
+      "category": "Se faire entendre",
+      "title": "Le micro est à toi pour combien de temps ?",
+      "caption": "Un micro, plusieurs demandes écrites et 24 minutes pour la discussion.",
+      "image_alt": "Une femme s’adresse à un groupe, une feuille à la main. Un sablier est posé sur la table.",
+      "slider_label": "Combien de minutes chaque groupe devrait-il recevoir pour présenter sa demande ?",
+      "read_aloud": "Plusieurs groupes ont apporté une lettre au conseil. Toutes les lettres sont lues. Maintenant, ils aimeraient raconter quelque chose. Vaut-il mieux écouter plus longtemps, ou entendre plus de groupes qui parlent juste un petit moment ?",
+      "stories": [
+        "Toutes les lettres avec des souhaits pour la commune sont lues. Aujourd’hui, il reste 24 minutes pour que des groupes puissent aussi raconter leur souhait. Combien de minutes chaque groupe reçoit-il ? Les groupes qui ne peuvent pas parler aujourd’hui attendent la prochaine séance.",
+        "Le conseil a reçu toutes les demandes écrites. Il reste 24 minutes pour un échange facultatif. Quatre minutes suffisent pour six groupes, huit pour trois. Combien de temps chaque groupe devrait-il recevoir ?",
+        "Lors d’une audition facultative, chaque groupe présente sa demande écrite. On dispose de 24 minutes. Choisis des temps de parole égaux. Que perds-tu si tout le monde ne parle que brièvement, ou si seuls quelques groupes passent aujourd’hui ?",
+        "Le conseil prend connaissance de chaque pétition. En plus, il teste une audition de 24 minutes au total, avec des interventions de même durée. Un temps de parole égal peut-il rendre justice à des demandes qui exigent des explications très différentes ?"
+      ],
+      "adult_angle": "Conçois une procédure motivée pour répartir un temps de parole oral limité. Compare le temps de parole égal avec une version courte préparée avec un accompagnement, suivie de questions. Comment vérifies-tu si la sélection désavantage systématiquement les groupes peu organisés ?",
+      "roles": [
+        {
+          "name": "Au micro",
+          "body": "Ton groupe veut expliquer un nouveau chemin de l’école. Sur le plan, on ne voit où se trouve le problème qu’après une courte explication.",
+          "question": "Quel point veux-tu absolument montrer pendant ton temps de parole ?"
+        },
+        {
+          "name": "En bout de file",
+          "body": "Ton groupe a remis une lettre. D’autres groupes attendent encore avant vous.",
+          "question": "Que faudrait-il qu’il se passe aujourd’hui pour que votre demande soit entendue ?"
+        }
+      ],
+      "prompts": [
+        "Qui risque de manquer de temps quand une intervention dure plus longtemps ?",
+        "Comment pourrais-tu rendre justice à une demande difficile à expliquer ?",
+        "Que devient la lettre d’un groupe qui ne peut pas parler aujourd’hui ?"
+      ],
+      "keywords": [
+        "temps|minut|fin",
+        "tous|attend|file"
+      ],
+      "law_type": "Droit en vigueur",
+      "norm_primary": "Art. 33 Cst.",
+      "norm_second": "Art. 33, al. 2, Cst.",
+      "docket": "Art. 33 Cst.",
+      "erwaegung": "L’art. 33 Cst. protège le droit de toute personne d’adresser des pétitions aux autorités sans encourir de préjudice. Les autorités doivent en prendre connaissance. L’article ne garantit ni une audition orale ni la satisfaction de la demande. Le temps de parole concerne uniquement l’échange facultatif du jeu.",
+      "feynman": "L’art. 33 Cst. protège le droit de toute personne d’adresser des pétitions aux autorités sans encourir de préjudice. Les autorités doivent en prendre connaissance. L’article ne garantit ni une audition orale ni la satisfaction de la demande. Le temps de parole concerne uniquement l’échange facultatif du jeu.",
+      "law_simple": "Toute personne peut envoyer une demande ou une plainte à une autorité. On appelle cela une pétition. L’autorité doit en prendre connaissance. Dans le jeu, il s’agit d’un échange en plus.",
+      "public_label": "Question au groupe",
+      "public_title": "Quand faut-il poser une question de suivi ?",
+      "public_text": "Décrivez une demande en une phrase. Demandez à quelqu’un quelle information manque encore pour la comprendre.",
+      "politics_label": "Pratique de la Confédération",
+      "politics": {
+        "title": "Que fait la Chancellerie fédérale d’une pétition ?",
+        "body": "La Chancellerie fédérale réceptionne les pétitions adressées au Conseil fédéral et transmet le texte et le nombre de signatures au département compétent. En règle générale, c’est le département qui répond. C’est la pratique de la Confédération. La séance de discussion décrite dans le cas est fictive.",
+        "source": {
+          "label": "Chancellerie fédérale · Pétitions"
+        }
+      },
+      "parl_title": "Quand faut-il poser une question de suivi ?",
+      "parl_pro": "Plus de temps de parole permet d’expliquer clairement une demande et ses conséquences.",
+      "parl_con": "Des interventions plus courtes permettent à davantage de groupes de prendre la parole le même jour.",
+      "lit": {
+        "author": "Chancellerie fédérale",
+        "work": "Pétitions",
+        "question": "Que se passe-t-il après le dépôt d’une pétition adressée au Conseil fédéral ?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · art. 33 Cst., droit de pétition"
+        },
+        {
+          "label": "Chancellerie fédérale · Pétitions"
+        }
+      ],
+      "workshop": {
+        "question": "Toutes les interventions tiennent-elles dans le temps prévu pour l’échange ?",
+        "context": "Multiplie le nombre de groupes par ton temps de parole. Une règle ne planifie que les interventions. L’autre ajoute deux minutes après chaque intervention pour une question de suivi.",
+        "fields": [
+          {
+            "label": "Groupes avec une intervention"
+          },
+          {
+            "label": "Durée totale de l’échange (minutes)"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Ne compter que les interventions"
+          },
+          {
+            "label": "Prévoir une question de suivi"
+          }
+        ],
+        "step_labels": {
+          "rede": "Minutes pour toutes les interventions",
+          "gespraech": "Minutes pour toutes les interventions, avec une question de suivi chacune"
+        },
+        "trials": [
+          {
+            "name": "Trois groupes, beaucoup de temps"
+          },
+          {
+            "name": "Six groupes, 24 minutes"
+          },
+          {
+            "name": "Huit groupes, peu de temps"
+          }
+        ],
+        "reflection": "Quelle demande devient plus claire quand on peut poser des questions de suivi ? Qui risque alors d’attendre plus longtemps ?"
+      },
+      "thought": {
+        "shared": "Les groupes ont le même temps de parole. Un groupe souhaite un passage sûr pour traverser le ruisseau. Sa lettre est entre les mains du conseil.",
+        "a": "Le groupe peut expliquer sa proposition avec un seul plan facile à lire.",
+        "b": "Le plan seul ne suffit pas. Le groupe doit décrire deux chemins possibles.",
+        "question": "Pour le deuxième groupe, changerais-tu la règle du temps de parole ou proposerais-tu une autre aide ?"
+      },
+      "research": [
+        {
+          "label": "Qui peut déposer une pétition ?",
+          "first_step": "Lisez ensemble la première phrase. Y trouve-t-on un âge minimum ?",
+          "task": "Compare les al. 1 et 2. Qu’est-ce que les personnes ont le droit de faire ? À quoi le texte oblige-t-il l’autorité ?"
+        },
+        {
+          "label": "Quelles demandes ont été déposées ?",
+          "first_step": "Avec quelqu’un, tape « Petition ». Trouves-tu une demande que tu comprends grâce à son titre ?",
+          "task": "Cherche « Petition ». Ouvre un objet précis. Note le souhait exprimé et vérifie si la page montre aussi le traitement par le Parlement."
+        }
+      ],
+      "argument_fact": "Un groupe qui ne passe pas au micro aujourd’hui a tout de même déposé sa lettre.",
+      "look_closer": "Devant toi, il y a une feuille vide pour une pétition. Quel titre montrerait au conseil, en quelques mots, de quoi il s’agit ?",
+      "display_title": [
+        "Le micro est à toi",
+        "pour combien de temps ?"
+      ]
+    },
+    {
+      "short": "Lumière de vitrine",
+      "category": "Lumière et repos nocturne",
+      "title": "Combien de temps la vitrine reste-t-elle allumée ?",
+      "caption": "Une vitrine éclairée, une chambre à coucher en face et un lampadaire propre au trottoir.",
+      "image_alt": "Une vitrine et un lampadaire éclairent la ruelle le soir.",
+      "slider_label": "Combien de temps la vitrine devrait-elle pouvoir rester éclairée après la fermeture du magasin ?",
+      "read_aloud": "Le magasin ferme. Le soir, des gens aiment regarder les petits animaux faits à la main dans la vitrine. En face, quelqu’un aimerait dormir dans le noir. Éteindrais-tu la vitrine tout de suite ou un peu plus tard ?",
+      "stories": [
+        "Le magasin ferme à huit heures du soir. Dans la vitrine, il y a des animaux bricolés. Certaines personnes aiment les regarder en rentrant chez elles. En face, la lumière entre dans une chambre à coucher. Le trottoir a son propre lampadaire. Combien de temps la vitrine doit-elle encore rester allumée ?",
+        "L’éclairage de la vitrine sert seulement à regarder. Le trottoir reste éclairé même sans lui. Le magasin ferme à 20 h. Pendant combien d’heures le magasin devrait-il ensuite pouvoir éclairer sa vitrine ?",
+        "Le magasin ferme à 20 h. En rentrant chez eux, des passants regardent la vitrine. En face, des gens se plaignent de la lumière dans leur chambre. Quelle durée après la fermeture testerais-tu d’abord ? Où vérifierais-tu la quantité de lumière qui arrive ?",
+        "Pour un accord volontaire sur la vitrine, on peut choisir entre zéro et quatre heures après la fermeture. L’éclairage du trottoir est indépendant. Quand une heure fixe a-t-elle du sens, et quand l’orientation ou un écran seraient-ils une intervention plus efficace ?"
+      ],
+      "adult_angle": "Compare une heure d’extinction fixe avec une limitation de la lumière à la fenêtre concernée. Quelles observations permettent de vérifier la gêne et l’utilité de la vitrine éclairée, et qui en supporte la charge ?",
+      "roles": [
+        {
+          "name": "Devant la vitrine",
+          "body": "En rentrant de ton cours du soir, tu passes devant le magasin. Dans la vitrine, les animaux bricolés changent chaque semaine.",
+          "question": "Combien de temps la vitrine devrait-elle encore être éclairée pour que tu puisses la regarder ?"
+        },
+        {
+          "name": "Dans la chambre d’en face",
+          "body": "Depuis ton lit, tu vois la vitrine éclairée. Le lampadaire du trottoir s’allume et s’éteint séparément.",
+          "question": "Qu’est-ce qui devrait changer dans ta chambre ?"
+        }
+      ],
+      "prompts": [
+        "À qui sert la lumière quand le magasin est déjà fermé ?",
+        "Où regarderais-tu pour vérifier si ta règle aide ?",
+        "À part la durée d’éclairage, que pourrait-on changer ?"
+      ],
+      "keywords": [
+        "lumi|voi|vitrin|fenêtr",
+        "obscur|noir|sommeil|dorm|repos"
+      ],
+      "law_type": "Droit en vigueur",
+      "norm_primary": "Art. 11 LPE",
+      "norm_second": "Art. 11 al. 1 LPE",
+      "docket": "Art. 11 LPE",
+      "erwaegung": "L’art. 11 LPE exige que les émissions soient limitées par des mesures prises à la source. À titre préventif, il importe de les limiter dans la mesure que permettent l’état de la technique et les conditions d’exploitation et pour autant que cela soit économiquement supportable. L’OFEV explique ces principes pour la lumière. Cette disposition ne suffit pas à elle seule à imposer une heure d’extinction fixe, valable dans tout le pays, pour toutes les vitrines.",
+      "feynman": "L’art. 11 LPE exige que les émissions soient limitées par des mesures prises à la source. À titre préventif, il importe de les limiter dans la mesure que permettent l’état de la technique et les conditions d’exploitation et pour autant que cela soit économiquement supportable. L’OFEV explique ces principes pour la lumière. Cette disposition ne suffit pas à elle seule à imposer une heure d’extinction fixe, valable dans tout le pays, pour toutes les vitrines.",
+      "law_simple": "La lumière peut aussi arriver là où personne n’en a besoin. La loi sur la protection de l’environnement demande de limiter les atteintes à leur source. Dans le jeu, vous proposez une durée pour cette vitrine.",
+      "public_label": "Question au groupe",
+      "public_title": "Où va la lumière ?",
+      "public_text": "Dessinez une fenêtre et une lampe. Montrez avec une flèche où la lumière doit aller et où elle pourrait déranger.",
+      "politics_label": "Recommandation de la Confédération",
+      "politics": {
+        "title": "Comment éviter la lumière inutile ?",
+        "body": "L’OFEV décrit sept étapes. On y trouve la question du but d’un éclairage, son orientation, les horaires et un éventuel écran. La recommandation aide à examiner différentes solutions.",
+        "source": {
+          "label": "OFEV · Mesures contre la pollution lumineuse"
+        }
+      },
+      "parl_title": "Où va la lumière ?",
+      "parl_pro": "Une vitrine éclairée peut encore attirer l’attention des gens le soir.",
+      "parl_con": "Une durée d’éclairage plus courte peut offrir plus de temps d’obscurité aux chambres concernées.",
+      "lit": {
+        "author": "OFEV",
+        "work": "Mesures contre la pollution lumineuse",
+        "question": "Que peut-on changer à la lampe avant de se disputer sur l’heure ?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 11 LPE, limitation des émissions"
+        },
+        {
+          "label": "OFEV · Mesures contre la pollution lumineuse"
+        }
+      ],
+      "workshop": {
+        "question": "Selon cette règle, la lumière doit-elle être allumée maintenant ?",
+        "context": "Une minuterie compte à partir de la fermeture du magasin. Avec une durée de deux heures, la lumière s’éteint exactement deux heures plus tard. Compare le simple horaire avec une règle qui exige en plus que quelqu’un se trouve devant la vitrine. Le trottoir reste éclairé.",
+        "fields": [
+          {
+            "label": "Heures depuis la fermeture"
+          },
+          {
+            "label": "Personnes devant la vitrine"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Jusqu’à l’heure choisie"
+          },
+          {
+            "label": "Seulement si quelqu’un est là"
+          }
+        ],
+        "step_labels": {
+          "rest": "Durée d’éclairage restante selon l’horaire (heures)"
+        },
+        "trials": [
+          {
+            "name": "Fermeture, personne devant"
+          },
+          {
+            "name": "Deux heures après la fermeture, une personne regarde"
+          },
+          {
+            "name": "Quatre heures après la fermeture du magasin"
+          }
+        ],
+        "reflection": "Si la lumière ne s’allume que lorsque quelqu’un est devant, qui peut voir de loin ce qu’il y a dans la vitrine ?"
+      },
+      "thought": {
+        "shared": "La vitrine brille avec la même intensité et pendant la même durée. Le trottoir a son propre éclairage.",
+        "a": "La lumière tombe directement dans la chambre à coucher d’en face.",
+        "b": "Un écran empêche la lumière d’atteindre la chambre. On voit encore bien la vitrine.",
+        "question": "Garderais-tu la même heure d’extinction ? Pour qui l’expérience change-t-elle ?"
+      },
+      "research": [
+        {
+          "label": "Où la limitation doit-elle intervenir ?",
+          "first_step": "Lis le premier alinéa avec quelqu’un. À quel endroit faut-il limiter les émissions ? D’où vient la lumière dans notre cas ?",
+          "task": "Compare les conditions des al. 2 et 3. Quelles informations manquent dans ce cas pour juger d’une conséquence juridique ?"
+        },
+        {
+          "label": "Où les trajets de la lumière pourraient-ils être différents ?",
+          "first_step": "Trouve sur la carte une rue commerçante ou une place. Montre deux bâtiments qui se font face.",
+          "task": "Compare deux largeurs de rue. Quelles informations sur la lumière et sur les fenêtres manquent sur la carte ?"
+        }
+      ],
+      "argument_fact": "Un écran peut changer l’endroit où tombe la lumière. Le nombre d’heures d’éclairage peut alors rester le même.",
+      "look_closer": "Regarde le dessin d’une lampe au-dessus d’une vitrine. Où faudrait-il placer un petit toit pour que la lumière éclaire la vitrine et pas l’autre côté de la rue ?",
+      "display_title": [
+        "Combien de temps la vitrine",
+        "reste-t-elle allumée ?"
+      ]
+    },
+    {
+      "short": "Collecte d’appareils",
+      "category": "Environnement et approvisionnement",
+      "title": "Quand passe la camionnette de collecte ?",
+      "caption": "Un vieux grille-pain, une liste d’appareils inscrits et une camionnette de collecte.",
+      "image_alt": "Un homme tend un grille-pain à une personne devant une camionnette ouverte.",
+      "slider_label": "À partir de combien de petits appareils inscrits la camionnette de collecte supplémentaire doit-elle partir ?",
+      "unit": " appareils",
+      "read_aloud": "Un vieux grille-pain doit aller au point de collecte. Une camionnette peut venir le chercher, avec d’autres appareils. Doit-elle partir déjà avec peu d’appareils, pour que personne n’attende longtemps, ou attendre qu’il y en ait plus à emporter ?",
+      "stories": [
+        "Un vieux grille-pain et une radio cassée doivent être rapportés. Un quartier veut en plus ramasser des appareils avec une camionnette. Chaque tournée prend du temps. Certaines personnes peinent à porter elles-mêmes leurs appareils. Combien d’appareils faut-il inscrire avant que la camionnette parte ?",
+        "Les points de restitution habituels restent ouverts. Une camionnette de collecte pourrait désormais ramasser les petits appareils dans le quartier. Partir tôt raccourcit l’attente. Attendre d’en rassembler davantage peut économiser des trajets. Choisis à partir de combien d’appareils inscrits la camionnette part.",
+        "Un quartier teste un ramassage facultatif. Chaque appareil compte pour une inscription. Le modèle traite une radio comme un grille-pain. À partir de quel nombre d’appareils la tournée doit-elle avoir lieu ? Qui une règle fondée uniquement sur la quantité oublie-t-elle ?",
+        "La restitution par le commerce et les points de collecte reste possible. Un quartier envisage un service de ramassage supplémentaire avec un nombre minimal d’appareils inscrits. Quelle seconde grandeur faudrait-il pour évaluer la règle du point de vue des personnes à mobilité réduite ?"
+      ],
+      "adult_angle": "Conçois une évaluation pour un essai de ramassage limité dans le temps. Compare les tournées groupées, les trajets individuels évités et le temps d’attente des personnes qui ne peuvent pas se rendre elles-mêmes à un point de restitution. Laquelle de ces grandeurs manque dans la simple règle de comptage ?",
+      "roles": [
+        {
+          "name": "Avec le vieux grille-pain",
+          "body": "Le point de restitution se trouve de l’autre côté de la colline. À pied, le trajet avec l’appareil est trop pénible pour toi.",
+          "question": "Combien de temps te semblerait-il raisonnable d’attendre le ramassage ?"
+        },
+        {
+          "name": "Au volant",
+          "body": "Tu ramasses les appareils. Pour chaque tournée, tu dois faire le même circuit, même avec une camionnette presque vide.",
+          "question": "Quand partirais-tu alors que seuls quelques appareils sont inscrits ?"
+        }
+      ],
+      "prompts": [
+        "Qui gagne du temps si la camionnette part plus tôt ?",
+        "Quels trajets une tournée commune permet-elle d’économiser ?",
+        "Que ferait ta règle si aucun autre appareil ne s’ajoutait pendant des semaines ?"
+      ],
+      "keywords": [
+        "atten|accès|accessib|port",
+        "tournée|trajet|collect|chemin"
+      ],
+      "law_type": "Droit en vigueur",
+      "norm_primary": "Art. 5 et 6 OREA",
+      "norm_second": "Art. 6 OREA",
+      "docket": "Art. 5 et 6 OREA",
+      "erwaegung": "L’art. 5 OREA règle la restitution, l’art. 6 la reprise. Les commerçants doivent reprendre gratuitement les appareils des types qu’ils proposent dans leur assortiment. La reprise n’est pas liée à l’achat d’un appareil neuf. Le seuil fixé pour une tournée de ramassage facultative dans le quartier ne modifie pas ces voies de restitution.",
+      "feynman": "L’art. 5 OREA règle la restitution, l’art. 6 la reprise. Les commerçants doivent reprendre gratuitement les appareils des types qu’ils proposent dans leur assortiment. La reprise n’est pas liée à l’achat d’un appareil neuf. Le seuil fixé pour une tournée de ramassage facultative dans le quartier ne modifie pas ces voies de restitution.",
+      "law_simple": "Les vieux appareils électriques doivent être rapportés. Un magasin qui vend des appareils de ce type les reprend gratuitement, même sans achat d’un appareil neuf. Le ramassage du jeu est une offre supplémentaire.",
+      "public_label": "Question au groupe",
+      "public_title": "Attendre ou économiser des trajets ?",
+      "public_text": "Posez cinq cartes qui représentent des appareils inscrits. L’un d’eux attend déjà depuis longtemps. Expliquez à votre voisin ou voisine si la camionnette doit partir aujourd’hui.",
+      "politics_label": "Restitution en Suisse",
+      "politics": {
+        "title": "Où rapporter les appareils électriques usagés ?",
+        "body": "L’OFEV explique comment fonctionne la collecte séparée. Les appareils électriques n’ont leur place ni dans le sac à ordures ni avec les objets encombrants. Même sans acheter d’appareil neuf, on peut rapporter un ancien appareil dans un commerce qui vend ce type d’appareils.",
+        "source": {
+          "label": "OFEV · Appareils électriques et électroniques"
+        }
+      },
+      "parl_title": "Attendre ou économiser des trajets ?",
+      "parl_pro": "Une tournée précoce aide les personnes qui ne peuvent pas rapporter elles-mêmes un appareil.",
+      "parl_con": "Une tournée groupée peut remplacer plusieurs trajets individuels.",
+      "lit": {
+        "author": "OFEV",
+        "work": "Appareils électriques et électroniques",
+        "question": "Quelle restitution est déjà possible aujourd’hui, sans attendre la camionnette ?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 5 et 6 OREA, restitution et reprise"
+        },
+        {
+          "label": "OFEV · Appareils électriques et électroniques"
+        }
+      ],
+      "workshop": {
+        "question": "La camionnette doit-elle partir aujourd’hui ?",
+        "context": "La première règle fait partir la camionnette dès que ton nombre minimal est atteint. La seconde la fait aussi partir plus tôt si l’inscription la plus ancienne attend depuis au moins trois semaines. Sans appareil inscrit, il n’y a pas de tournée.",
+        "fields": [
+          {
+            "label": "Appareils inscrits"
+          },
+          {
+            "label": "Attente de l’inscription la plus ancienne (semaines complètes)"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Rassembler assez d’appareils"
+          },
+          {
+            "label": "Ramasser après trois semaines"
+          }
+        ],
+        "step_labels": {
+          "fehlen": "Appareils manquant encore pour atteindre le nombre choisi"
+        },
+        "trials": [
+          {
+            "name": "Un appareil, inscrit aujourd’hui"
+          },
+          {
+            "name": "Un appareil après trois semaines"
+          },
+          {
+            "name": "Exactement le nombre choisi"
+          }
+        ],
+        "reflection": "Quelle règle pourrait faire attendre très longtemps quand il y a peu d’inscriptions ? De quelles données aurais-tu besoin pour comparer les tournées ?"
+      },
+      "thought": {
+        "shared": "Quatre appareils sont inscrits depuis deux semaines. La camionnette a de la place pour tous.",
+        "a": "Les ménages peuvent aussi rapporter les appareils par leur voie habituelle.",
+        "b": "Aucun de ces ménages ne peut apporter lui-même les appareils au point de restitution.",
+        "question": "La camionnette doit-elle venir aussi vite dans les deux situations ? Que devrais-tu savoir pour en décider ?"
+      },
+      "research": [
+        {
+          "label": "Qui restitue, qui reprend ?",
+          "first_step": "Lis l’art. 5 avec quelqu’un. Où peut-on rapporter un vieil appareil ?",
+          "task": "Compare les art. 5 et 6. Quelles obligations ont la personne qui remet l’appareil et le commerce ?"
+        },
+        {
+          "label": "Quel trajet serait difficile avec un appareil ?",
+          "first_step": "Cherche un lieu sur la carte. Montre un chemin que tu n’aimerais pas parcourir avec un objet lourd.",
+          "task": "Choisis deux arrêts possibles pour la camionnette. Compare les chemins pour s’y rendre. Que faudrait-il encore vérifier sur place concernant l’accessibilité ?"
+        }
+      ],
+      "argument_fact": "Avec une limite de six appareils, il en manque encore deux quand quatre sont inscrits. Cela ne dit rien du temps depuis lequel ces quatre attendent déjà.",
+      "look_closer": "Sur le trottoir, un grille-pain éteint est posé à côté d’un sac à ordures. Quel service pourrait expliquer où on peut le rapporter ?",
+      "display_title": [
+        "Quand passe la",
+        "camionnette de collecte ?"
+      ]
+    },
+    {
+      "short": "BD de bibliothèque",
+      "category": "Partager le temps",
+      "title": "À qui appartient le dernier chapitre ?",
+      "caption": "Une BD ouverte, un marque-page avant le dernier chapitre et un bon de retrait.",
+      "image_alt": "Deux personnes tiennent le même livre au comptoir devant des rayonnages de livres.",
+      "slider_label": "Combien de temps quelqu’un peut-il encore garder la BD après la date de retour si une autre personne l’attend ?",
+      "options": [
+        "Aucun jour supplémentaire",
+        "Jusqu’à trois jours supplémentaires",
+        "Jusqu’à sept jours supplémentaires"
+      ],
+      "read_aloud": "Le livre doit être rendu aujourd’hui. L’enfant qui a le livre aimerait encore voir la fin. Un autre enfant se réjouit déjà de le lire. Tu donnes le livre à l’autre enfant aujourd’hui, ou tu laisses le premier finir de lire ?",
+      "stories": [
+        "Mila en est au dernier chapitre. Elle doit rendre la BD aujourd’hui. Noa attend l’unique exemplaire. Dans notre histoire, la bibliothèque se demande si elle doit accorder un peu plus de temps de lecture. Combien de temps ferais-tu attendre Noa ?",
+        "Mila a encore besoin de trois jours pour arriver à la fin. Noa a réservé la BD et veut la lire le week-end. La bibliothèque doit fixer une règle pour tout le monde. Quel délai aide aussi les personnes qui ne lisent pas comme toi ?",
+        "La bibliothèque envisage d’accorder un court délai supplémentaire pour les livres réservés. Certaines personnes lisent lentement. D’autres s’organisent en fonction de la date de retour annoncée. Quel engagement la bibliothèque devrait-elle pouvoir prendre ?",
+        "Une date de retour fixe rend la liste d’attente prévisible. Un délai supplémentaire permet plus facilement de finir un livre. La bibliothèque ne dispose pas de données fiables sur la vitesse de lecture. Choisirais-tu un délai supplémentaire général ou des exceptions motivées ?"
+      ],
+      "adult_angle": "Quelles observations montreraient si un délai supplémentaire améliore l’accès pour les personnes qui lisent lentement ? Un temps d’attente plus long peut aussi s’expliquer par des titres particulièrement demandés. Comment distinguerais-tu les deux ?",
+      "roles": [
+        {
+          "name": "Avec le marque-page",
+          "body": "Il te manque le dernier chapitre. D’ici à ce que le livre soit de nouveau disponible, tu auras peut-être oublié le début.",
+          "question": "Que peux-tu proposer à la personne qui attend ?"
+        },
+        {
+          "name": "Avec le bon de retrait",
+          "body": "Tu as réservé la BD pour le train. Ton voyage commence bientôt.",
+          "question": "De quelle garantie de la bibliothèque as-tu besoin ?"
+        }
+      ],
+      "prompts": [
+        "Qui assume le coût du temps de lecture supplémentaire ?",
+        "Ta raison tient-elle encore si quelqu’un veut prolonger une deuxième fois ?",
+        "Quelle autre solution pourrait aider les deux ?"
+      ],
+      "keywords": [
+        "délai|temps|lect",
+        "attend|réserv|exemplaire"
+      ],
+      "law_type": "Règle d’une bibliothèque",
+      "norm_primary": "PBZ Zurich · Durées de prêt",
+      "norm_second": "PBZ · Conditions générales",
+      "docket": "PBZ Zurich · Durées de prêt",
+      "feynman": "La PBZ indique une durée de prêt habituelle de quatre semaines. Le prêt peut être prolongé deux fois, de quatre semaines chaque fois, pour autant qu’il n’y ait pas de réservation. D’autres délais s’appliquent à certaines offres. Les courts délais supplémentaires du cas sont des propositions pour la bibliothèque inventée.",
+      "erwaegung": "La PBZ indique une durée de prêt habituelle de quatre semaines. Le prêt peut être prolongé deux fois, de quatre semaines chaque fois, pour autant qu’il n’y ait pas de réservation. D’autres délais s’appliquent à certaines offres. Les courts délais supplémentaires du cas sont des propositions pour la bibliothèque inventée.",
+      "public_label": "À discuter",
+      "public_title": "Le temps de qui compte ?",
+      "public_text": "Pose un marque-page et un bon de retrait côte à côte. Qui a besoin de quelle date pour pouvoir s’organiser ?",
+      "politics_label": "Bibliothèques publiques",
+      "politics": {
+        "title": "Que mesure un prêt ?",
+        "body": "L’Office fédéral de la statistique publie les chiffres des prêts issus de ses enquêtes jusqu’en 2023. Leur nombre ne dit pas si quelqu’un a lu un livre jusqu’au bout.",
+        "source": {
+          "label": "OFS · Bibliothèques en Suisse"
+        }
+      },
+      "parl_title": "Le temps de qui compte ?",
+      "parl_pro": "Un délai supplémentaire donne aux personnes qui ont peu de temps pour lire la possibilité de finir le livre.",
+      "parl_con": "Une date fiable permet aussi à la personne suivante de s’organiser avec le livre.",
+      "lit": {
+        "author": "PBZ Zurich",
+        "work": "Conditions générales",
+        "question": "Quelles exceptions à la durée de prêt normale la PBZ mentionne-t-elle ?"
+      },
+      "sources": [
+        {
+          "label": "PBZ Zurich · Durées de prêt et prolongation"
+        },
+        {
+          "label": "OFS · Bibliothèques en Suisse"
+        }
+      ],
+      "workshop": {
+        "question": "Peux-tu garder la BD autant de jours en plus ?",
+        "context": "La première règle vérifie le délai supplémentaire choisi. La seconde accorde plus de temps si une deuxième BD est immédiatement disponible pour la personne qui attend.",
+        "fields": [
+          {
+            "label": "Jours supplémentaires souhaités"
+          },
+          {
+            "label": "Deuxième BD disponible immédiatement (0 = non, 1 = oui)"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Tenir compte du délai seulement"
+          },
+          {
+            "label": "Tenir compte d’un deuxième exemplaire"
+          }
+        ],
+        "step_labels": {
+          "frist": "Délai supplémentaire autorisé (jours)",
+          "fehlt": "Jours souhaités au-delà du délai supplémentaire"
+        },
+        "trials": [
+          {
+            "name": "Trois jours de plus, un seul exemplaire"
+          },
+          {
+            "name": "Huit jours, un exemplaire"
+          },
+          {
+            "name": "Huit jours, deuxième exemplaire prêt"
+          }
+        ],
+        "reflection": "Qu’est-ce qu’un deuxième exemplaire change à ta raison de vouloir un délai fixe ?"
+      },
+      "thought": {
+        "shared": "Mila a encore besoin de trois jours. Noa a réservé exactement cette BD.",
+        "a": "Il n’y a pas de deuxième exemplaire en rayon.",
+        "b": "Un deuxième exemplaire attend Noa.",
+        "question": "Ta règle donnerait-elle autant de temps à Mila dans les deux cas ? Pourquoi ?"
+      },
+      "research": [
+        {
+          "label": "Que peut compter une bibliothèque ?",
+          "first_step": "Trouve, dans les données sur les bibliothèques, un chiffre concernant les prêts.",
+          "task": "Choisis une année et note un nombre de prêts avec son unité. De quelle information supplémentaire aurais-tu besoin pour connaître le temps d’attente d’une BD précise ?"
+        },
+        {
+          "label": "Le chemin du retour est-il long ?",
+          "first_step": "Cherche « Zürich Oerlikon ». Trouve la gare sur la carte.",
+          "task": "Cherche « Hofwiesenstrasse 379, Zürich », l’adresse de la PBZ Oerlikon. Compare le trajet depuis la gare avec celui depuis un quartier plus éloigné. Quel obstacle à un retour dans les délais la carte ne montre-t-elle pas ?"
+        }
+      ],
+      "law_simple": "À la PBZ de Zurich, on peut prolonger la durée de prêt de nombreux livres tant que personne ne les a réservés. Notre bibliothèque invente sa propre règle.",
+      "argument_fact": "Si une deuxième BD est immédiatement disponible, Noa peut commencer pendant que Mila termine sa lecture.",
+      "look_closer": "Sur un bulletin de retour figure une date. Quelle information aiderait la personne suivante ?",
+      "display_title": [
+        "À qui appartient le",
+        "dernier chapitre ?"
+      ]
+    },
+    {
+      "short": "Étagère des provisions",
+      "category": "Choix et responsabilité",
+      "title": "Quel paquet mettre devant ?",
+      "caption": "Deux paquets de riz fermés dont les dates de durabilité minimale sont plus ou moins proches.",
+      "image_alt": "Quatre personnes se tiennent devant des cartons ouverts. Deux d’entre elles examinent des boîtes de conserve.",
+      "slider_label": "Combien de jours avant la date de durabilité minimale le point de distribution devrait-il proposer en premier un paquet contrôlé ?",
+      "options": [
+        "Un jour avant",
+        "Trois jours avant",
+        "Sept jours avant"
+      ],
+      "read_aloud": "Voici deux paquets de riz fermés. L’un devrait bientôt aller dans la casserole. L’autre peut rester plus longtemps dans le placard. Tu montres d’abord le premier paquet, ou tu demandes d’abord quand la personne veut cuisiner ?",
+      "stories": [
+        "À l’épicerie du quartier, on peut prendre du riz gratuitement. Deux paquets fermés ont été contrôlés. Sur l’un, la date «à consommer de préférence avant» est plus proche. À partir de quand proposer ce paquet en premier : sept jours, trois jours ou un jour avant la date ? Chacun reste libre de choisir.",
+        "Un point de distribution veut éviter que du riz reste sur les étagères. Certaines personnes viennent chercher de quoi manger demain, d’autres font des réserves pour plus tard. Les deux paquets sont contrôlés et leur date de durabilité minimale n’est pas encore atteinte. À partir de quand l’équipe devrait-elle proposer en premier celui dont la date est la plus proche ?",
+        "Qui voit d’abord le paquet à la date la plus proche le prendra peut-être. Cela peut réduire le gaspillage. Qui veut stocker longtemps a de bonnes raisons de choisir l’autre. À partir de quand l’équipe devrait-elle changer l’ordre, et comment le choix reste-t-il visible ?",
+        "L’équipe propose un moment fixe à partir duquel les provisions à date proche seront proposées en priorité. Les paquets jetés, on peut les compter. Comment reconnaîtrais-tu que des personnes voulaient un autre paquet, mais n’osaient pas le demander ?"
+      ],
+      "adult_angle": "Un essai fait baisser le nombre de paquets jetés sur place. Comment vérifierais-tu si, au total, on jette moins de riz, ou si une partie du gaspillage se déplace simplement vers les ménages ? Comment évaluer la liberté de choix sans soumettre les visiteuses et visiteurs à un interrogatoire ?",
+      "roles": [
+        {
+          "name": "Dans l’équipe de distribution",
+          "body": "Tu ranges l’étagère. La dernière fois, c’est le paquet à la date la plus proche qui est resté.",
+          "question": "Comment rends-tu les deux paquets bien visibles ?"
+        },
+        {
+          "name": "En faisant tes courses",
+          "body": "Tu ne comptes cuisiner que la semaine prochaine. Tu connais à peine l’équipe.",
+          "question": "À quoi vois-tu que tu as aussi le droit de prendre l’autre paquet ?"
+        }
+      ],
+      "prompts": [
+        "Que révèle la date sur les projets de la personne ?",
+        "Qu’est-ce qui te ferait prendre le paquet qui se conserve plus longtemps ?",
+        "Comment l’équipe pourrait-elle vérifier si son idée sert à quelque chose ?"
+      ],
+      "keywords": [
+        "choix|demand|plan",
+        "déchet|date|stock"
+      ],
+      "law_type": "Étiquetage des denrées alimentaires",
+      "norm_primary": "OIDAl · art. 13 et annexe 8",
+      "norm_second": "Ordonnance du DFI concernant l’information sur les denrées alimentaires",
+      "docket": "OIDAl · art. 13 et annexe 8",
+      "feynman": "L’ordonnance concernant l’information sur les denrées alimentaires (OIDAl, RS 817.022.16) distingue la date de durabilité minimale de la date limite de consommation. L’OSAV explique à quelles conditions des denrées dont la sécurité et la qualité ont été contrôlées peuvent encore être remises après la date de durabilité minimale. Une fois la date limite de consommation dépassée, la remise n’est pas autorisée. Il est question ici uniquement de paquets non ouverts, déjà contrôlés et dont la date de durabilité minimale n’est pas atteinte.",
+      "erwaegung": "L’ordonnance concernant l’information sur les denrées alimentaires (OIDAl, RS 817.022.16) distingue la date de durabilité minimale de la date limite de consommation. L’OSAV explique à quelles conditions des denrées dont la sécurité et la qualité ont été contrôlées peuvent encore être remises après la date de durabilité minimale. Une fois la date limite de consommation dépassée, la remise n’est pas autorisée. Il est question ici uniquement de paquets non ouverts, déjà contrôlés et dont la date de durabilité minimale n’est pas atteinte.",
+      "public_label": "À débattre",
+      "public_title": "Comment garder le choix ouvert ?",
+      "public_text": "Pose deux paquets côte à côte. Essaie de trouver une phrase qui te permette de proposer d’abord celui dont la date est la plus proche, tout en laissant le choix ouvert.",
+      "politics_label": "Informations sur l’emballage",
+      "politics": {
+        "title": "Deux indications, deux rôles différents",
+        "body": "L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires explique les indications figurant sur les emballages des denrées alimentaires. Une date de durabilité minimale n’invite pas à jeter un paquet ce jour-là.",
+        "source": {
+          "label": "OSAV · Étiquetage et datage des denrées alimentaires"
+        }
+      },
+      "parl_title": "Comment garder le choix ouvert ?",
+      "parl_pro": "Montrer d’abord la date la plus proche peut éviter que du bon riz reste sur l’étagère.",
+      "parl_con": "Demander d’abord quand la personne compte cuisiner permet de savoir quel paquet lui convient.",
+      "lit": {
+        "author": "OSAV",
+        "work": "L’étiquette des denrées alimentaires",
+        "question": "Où l’OSAV explique-t-il la différence entre les deux dates ?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Ordonnance concernant l’information sur les denrées alimentaires"
+        },
+        {
+          "label": "OSAV · Étiquetage et datage des denrées alimentaires"
+        }
+      ],
+      "workshop": {
+        "question": "L’équipe devrait-elle proposer en premier le paquet dont la date est la plus proche ?",
+        "context": "Les deux paquets sont déjà contrôlés. Chacun et chacune peut choisir librement. Teste la règle d’abord avec la date seulement, puis en connaissant le projet de cuisine. Zéro jour signifie que la date de durabilité minimale tombe aujourd’hui.",
+        "fields": [
+          {
+            "label": "Jours jusqu’à la date de durabilité minimale"
+          },
+          {
+            "label": "La personne veut cuisiner le riz bientôt (0 = non, 1 = oui)"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Proposer selon la date"
+          },
+          {
+            "label": "Tenir compte de la date et du projet de cuisine"
+          }
+        ],
+        "step_labels": {
+          "grenze": "Nombre de jours choisi avant la date",
+          "abstand": "Jours en dehors de la période choisie"
+        },
+        "trials": [
+          {
+            "name": "Date aujourd’hui, cuisine plus tard"
+          },
+          {
+            "name": "Date aujourd’hui, cuisine bientôt"
+          },
+          {
+            "name": "Quatre jours avant la date, cuisson prévue bientôt"
+          }
+        ],
+        "reflection": "Que devrait faire l’équipe si quelqu’un ne veut pas dire quand il compte cuisiner ?"
+      },
+      "thought": {
+        "shared": "Les paquets contrôlés sont les mêmes. La date de durabilité minimale la plus proche tombe dans trois jours.",
+        "a": "La personne veut cuisiner du riz demain.",
+        "b": "La personne veut faire des réserves pour le mois prochain.",
+        "question": "L’équipe devrait-elle proposer les paquets de la même manière dans les deux cas ?"
+      },
+      "research": [
+        {
+          "label": "Quelles sont les deux dates possibles ?",
+          "first_step": "Regarde l’annexe 8 avec quelqu’un. Quels sont les deux types de dates qui indiquent combien de temps se conserve une denrée alimentaire ?",
+          "task": "Lis l’art. 13 et l’annexe 8. Pour quel type de denrées une date limite de consommation est-elle obligatoire ? Pourquoi votre application vérifie-t-elle uniquement des provisions déjà validées ?"
+        },
+        {
+          "label": "Que veut faire la politique contre le gaspillage alimentaire ?",
+          "first_step": "Cherche avec quelqu’un « Lebensmittelverschwendung » et choisis un résultat.",
+          "task": "Cherche « Lebensmittelverschwendung ». Ouvre un objet parlementaire et distingue la proposition de l’état des délibérations. Quel effet de la mesure faudrait-il mesurer ?"
+        }
+      ],
+      "law_simple": "« À consommer de préférence avant » décrit la qualité lorsque le produit est bien conservé. « À consommer jusqu’au » concerne les denrées très périssables. Les bénévoles adultes vérifient la sécurité avant la remise.",
+      "argument_fact": "Le même paquet peut mieux convenir à un repas demain qu’à une réserve pour le mois prochain.",
+      "look_closer": "Sur un paquet, il est écrit « à consommer de préférence avant ». Comment distinguerais-tu cette mention de « à consommer jusqu’au » ?",
+      "display_title": [
+        "Quel paquet",
+        "mettre devant ?"
+      ]
+    },
+    {
+      "short": "Places vélo dans le train",
+      "category": "Planification et liberté",
+      "title": "Qui peut emporter son vélo ?",
+      "caption": "Six crochets à vélo dans le train, un vélo sur le quai et une réservation de place.",
+      "image_alt": "Un enfant attend avec un vélo devant la porte ouverte d’un train. Des vélos sont déjà suspendus dans le wagon.",
+      "slider_label": "Combien des six places vélo le train du jeu doit-il attribuer à l’avance ?",
+      "options": [
+        "Deux à l’avance, quatre sur le quai",
+        "Trois à l’avance, trois sur le quai",
+        "Quatre à l’avance, deux sur le quai"
+      ],
+      "read_aloud": "Dans le train, on peut accrocher six vélos. Certaines personnes veulent réserver leur crochet depuis la maison. D’autres arrivent simplement à la gare avec leur vélo. Pour qui garderais-tu plus de crochets ?",
+      "stories": [
+        "Le petit train du jeu a six crochets à vélo. Qui réserve depuis la maison sait si son vélo pourra venir. Qui ne demande qu’à la gare a besoin d’un crochet libre. Combien des six rends-tu réservables à l’avance ?",
+        "Une personne doit attraper une correspondance avec son vélo. Une autre ne décide qu’en voyant le beau temps si elle peut partir. Six vélos tiennent dans le train. Combien de places ouvres-tu à la réservation à l’avance ?",
+        "Le train teste une répartition des places. Une partie des six crochets peut être réservée à l’avance, le reste est disponible sur le quai. Une liste de réservations pleine ne prouve pas encore que plus personne n’arrivera sur le quai. Quelle répartition voudrais-tu tester ?",
+        "Comment répartirais-tu les six crochets si le train ne comptait que les réservations réussies ? Les personnes qui voyagent autrement faute de places à l’avance, ou qui sont refusées sur le quai, manquent peut-être dans les chiffres."
+      ],
+      "adult_angle": "Quelles données relèverais-tu selon les jours de la semaine avant d’introduire un quota fixe ? Explique comment tu distingues les demandes refusées des réservations non utilisées sans suivre des personnes individuelles sur plusieurs voyages.",
+      "roles": [
+        {
+          "name": "Avec correspondance",
+          "body": "Après le trajet en train, tu dois continuer à vélo. Avant le départ, tu veux savoir si tu pourras l’emporter.",
+          "question": "Que ferais-tu sans place confirmée ?"
+        },
+        {
+          "name": "Sur un coup de tête",
+          "body": "Ce n’est qu’aujourd’hui que tu sais si ton trajet est possible. À la gare, tu vois des crochets libres.",
+          "question": "Quand le train devrait-il te proposer une place ?"
+        }
+      ],
+      "prompts": [
+        "À qui la confirmation avant le trajet est-elle utile ?",
+        "Qui le nombre de réservations vendues oublie-t-il ?",
+        "Quand modifierais-tu la répartition ?"
+      ],
+      "keywords": [
+        "réserv|correspond|avance",
+        "spontan|quai|libre"
+      ],
+      "law_type": "Conditions d’une entreprise de transport",
+      "norm_primary": "CFF · Réservation de place vélo",
+      "norm_second": "CFF · Transport de vélos dans le train",
+      "docket": "CFF · Réservation de place vélo",
+      "feynman": "Les CFF distinguent les liaisons avec réservation obligatoire de place vélo des trains sans pictogramme de réservation vélo, pour lesquels on ne peut pas acheter une telle réservation. Pour un voyage concret, c’est l’indication donnée pour la liaison choisie qui compte. Le mélange proposé de places réservables et de places libres appartient au train inventé.",
+      "erwaegung": "Les CFF distinguent les liaisons avec réservation obligatoire de place vélo des trains sans pictogramme de réservation vélo, pour lesquels on ne peut pas acheter une telle réservation. Pour un voyage concret, c’est l’indication donnée pour la liaison choisie qui compte. Le mélange proposé de places réservables et de places libres appartient au train inventé.",
+      "public_label": "À discuter",
+      "public_title": "Quelle demande reste invisible ?",
+      "public_text": "Pose six pièces de monnaie comme crochets. Couvre les crochets attribués à l’avance. Que peux-tu promettre aux prochaines personnes sur le quai ?",
+      "politics_label": "Données d’horaire ouvertes",
+      "politics": {
+        "title": "Que révèle une ligne d’horaire ?",
+        "body": "Le service Tâches systémiques Information à la clientèle met à disposition des données sur les transports publics. Une heure de départ publiée ne dit à elle seule rien du nombre de places vélo encore libres pour ce trajet.",
+        "source": {
+          "label": "OpenTransportData · Données des transports publics"
+        }
+      },
+      "parl_title": "Quelle demande reste invisible ?",
+      "parl_pro": "Une confirmation précoce aide à planifier un voyage avec correspondance.",
+      "parl_con": "Des crochets libres sur le quai permettent de voyager même sans réservation précoce.",
+      "lit": {
+        "author": "CFF",
+        "work": "Transport de vélos dans le train",
+        "question": "Où l’horaire CFF indique-t-il si une réservation est nécessaire pour un vélo ?"
+      },
+      "sources": [
+        {
+          "label": "CFF · Transport de vélos et réservation de place"
+        },
+        {
+          "label": "OpenTransportData · Données des transports publics"
+        }
+      ],
+      "workshop": {
+        "question": "Cette règle de réservation laisse-t-elle une place pour chacun des vélos de la demande ?",
+        "context": "Il y a six crochets. Compare ta répartition avec un train qui attribue à l’avance tous les crochets encore libres. Les crochets déjà réservés sont occupés dans les deux cas.",
+        "fields": [
+          {
+            "label": "Places vélo déjà réservées"
+          },
+          {
+            "label": "Places vélo nouvellement demandées"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Garder une partie pour le quai"
+          },
+          {
+            "label": "Proposer à l’avance tous les crochets libres"
+          }
+        ],
+        "step_labels": {
+          "quote": "Places réservables à l’avance au maximum selon ta répartition",
+          "buchbar": "Places encore réservables selon la règle choisie"
+        },
+        "trials": [
+          {
+            "name": "Trois vélos, aucune place réservée"
+          },
+          {
+            "name": "Cinq vélos, train encore vide"
+          },
+          {
+            "name": "Deux vélos de plus, deux places déjà réservées"
+          }
+        ],
+        "reflection": "Que promets-tu à cinq personnes avec un vélo si une seule d’entre elles peut réserver aujourd’hui ?"
+      },
+      "thought": {
+        "shared": "Un train a six crochets. Quatre personnes veulent réserver chacune une place vélo à l’avance.",
+        "a": "Le prochain train part dans dix minutes.",
+        "b": "Le prochain train ne part que dans deux heures.",
+        "question": "Le délai jusqu’au prochain train change le risque de qui ? Modifies-tu ta répartition ?"
+      },
+      "research": [
+        {
+          "label": "Quelles données d’horaire sont publiques ?",
+          "first_step": "Avec quelqu’un, cherche « Fahrplan ». Trouve un jeu de données sur les trajets prévus.",
+          "task": "Ouvre la description d’un jeu de données d’horaire. Quelles indications contient-il sur les arrêts ou les heures ? Y trouves-tu aussi les places vélo encore réservables ?"
+        },
+        {
+          "label": "Quel trajet le train parcourt-il ?",
+          "first_step": "Cherche « Thalwil » et trouve la gare au bord du lac de Zurich.",
+          "task": "Suis la ligne de chemin de fer de Thalwil en direction de Zurich. Choisis un arrêt où une balade à vélo pourrait commencer. Quelle information sur le train devrais-tu chercher ailleurs ?"
+        }
+      ],
+      "law_simple": "Aux CFF, l’horaire montre pour quels trains il faut réserver une place vélo. Les six crochets et leur répartition font partie de notre jeu.",
+      "argument_fact": "Qui attribue à l’avance quatre des six crochets peut encore prévoir deux crochets libres sur le quai.",
+      "look_closer": "Dans l’horaire, un train porte un symbole vélo. Quelle information vérifierais-tu avant de compter sur une place ?",
+      "display_title": [
+        "Qui peut emporter",
+        "son vélo ?"
+      ]
+    },
+    {
+      "short": "Sortie de classe",
+      "category": "L’éducation pour toutes et tous",
+      "title": "Réserver aujourd’hui ou attendre l’argent ?",
+      "caption": "Un rendez-vous confirmé au musée local et une lettre au sujet d’une subvention encore en suspens.",
+      "image_alt": "Un groupe regarde des photos de paysages de montagne, d’animaux et d’une cascade.",
+      "slider_label": "Combien de temps la classe doit-elle attendre une subvention avant de réserver définitivement la sortie toute proche, déjà payée ?",
+      "options": [
+        "Réserver tout de suite la sortie près de l’école",
+        "Attendre au maximum une semaine",
+        "Attendre au maximum deux semaines",
+        "Attendre au maximum trois semaines"
+      ],
+      "read_aloud": "La classe peut aller au musée du village. Tout le monde peut venir. Plus loin, il y a un vrai vieux métier à tisser à regarder. Pour le bus, il manque encore de l’argent. Tu réserves la sortie au village ou tu attends la réponse pour l’argent ?",
+      "stories": [
+        "Toute la classe doit découvrir un métier à tisser. La visite au musée local est payée. Dans l’autre musée, la classe peut voir une tisserande au travail. Pour le trajet, il manque 300 francs. Combien de temps la classe doit-elle attendre la réponse pour l’argent ?",
+        "Au musée local, la classe peut examiner des tissus. Au musée plus éloigné, elle peut observer une tisserande à son métier à tisser. La sortie toute proche est financée. La commune examine une subvention de 300 francs pour le trajet plus long. Quand mettrais-tu fin à l’attente ?",
+        "Les deux visites de musée font partie de l’enseignement obligatoire et toute la classe y participe. Le musée local peut être réservé. La visite au métier à tisser en activité coûte 300 francs de plus pour le trajet. La réponse concernant la subvention n’est pas encore connue. Pendant combien de temps cette occasion d’apprendre supplémentaire vaut-elle l’attente ?",
+        "L’enseignante ou l’enseignant peut préparer tout de suite la visite toute proche avec la classe. Une réservation plus tardive laisse moins de temps pour cette préparation. Pour la visite chez la tisserande, il manque encore 300 francs de fonds publics. Quand déciderais-tu, et que devrais-tu assurer pour les deux options ?"
+      ],
+      "adult_angle": "Les deux visites atteignent l’objectif d’apprentissage de manière différente. Quels éléments attestant d’un gain d’apprentissage supplémentaire justifient l’attente ? Examine aussi qui assume la charge de travail si l’école ne fixe le programme de manière contraignante que peu avant la date.",
+      "roles": [
+        {
+          "name": "Avec le musée local",
+          "body": "La visite guidée est payée. Réserver tôt laisse plus de temps pour préparer ses propres questions sur les tissus.",
+          "question": "Qu’est-ce que la classe apprendrait particulièrement bien lors de cette visite ?"
+        },
+        {
+          "name": "Avec la tisserande",
+          "body": "La classe pourrait voir comment des fils isolés deviennent un tissu. L’argent pour le trajet manque encore.",
+          "question": "Combien de temps peux-tu garder la date libre pour la classe ?"
+        }
+      ],
+      "prompts": [
+        "Que gagne la classe à réserver tôt ?",
+        "Qu’est-ce qu’elle ne peut observer que devant un métier à tisser en marche ?",
+        "Comment déciderais-tu si l’accord n’était qu’espéré, sur la base d’une simple parole ?"
+      ],
+      "keywords": [
+        "appren|tiss|étoff",
+        "temps|subvent|sûr"
+      ],
+      "law_type": "Arrêt du Tribunal fédéral",
+      "norm_primary": "ATF 144 I 1, consid. 3.1.3",
+      "norm_second": "Art. 19 Cst.",
+      "docket": "ATF 144 I 1, consid. 3.1.3",
+      "feynman": "Selon l’ATF 144 I 1, consid. 3.1.3, les frais nécessaires des excursions et des camps obligatoires relèvent de l’enseignement de base gratuit. Pour les camps obligatoires, les parents ne peuvent supporter au maximum que les frais de repas économisés à la maison. Dans le cas présent, seuls les frais de transport manquent. Les deux sorties proposées sont ouvertes à toute la classe sans contribution des familles.",
+      "erwaegung": "Selon l’ATF 144 I 1, consid. 3.1.3, les frais nécessaires des excursions et des camps obligatoires relèvent de l’enseignement de base gratuit. Pour les camps obligatoires, les parents ne peuvent supporter au maximum que les frais de repas économisés à la maison. Dans le cas présent, seuls les frais de transport manquent. Les deux sorties proposées sont ouvertes à toute la classe sans contribution des familles.",
+      "public_label": "À discuter",
+      "public_title": "Que vaut une date sûre ?",
+      "public_text": "Pose une carte sur la table pour chaque semaine d’attente. Quelle préparation est possible cette semaine-là pour les deux visites ?",
+      "politics_label": "Constitution",
+      "politics": {
+        "title": "À quoi tous les enfants ont-ils droit ?",
+        "body": "L’art. 19 de la Constitution fédérale garantit un enseignement de base suffisant et gratuit. L’article ne décide pas lequel des deux musées la classe visite.",
+        "source": {
+          "label": "Fedlex · Art. 19 Cst., Droit à un enseignement de base"
+        }
+      },
+      "parl_title": "Que vaut une date sûre ?",
+      "parl_pro": "Avec la visite assurée, la classe peut commencer à planifier tout de suite.",
+      "parl_con": "Attendre un peu peut permettre un aperçu particulier devant un métier à tisser en activité.",
+      "lit": {
+        "author": "Tribunal fédéral",
+        "work": "ATF 144 I 1",
+        "question": "Quels frais le tribunal distingue-t-il au consid. 3.1.3 ?"
+      },
+      "sources": [
+        {
+          "label": "Tribunal fédéral · 2C_206/2016, consid. 3.1.3"
+        },
+        {
+          "label": "Fedlex · Art. 19 Cst., Droit à un enseignement de base"
+        }
+      ],
+      "workshop": {
+        "question": "La classe devrait-elle réserver la sortie tout près dès maintenant ?",
+        "context": "La visite toute proche reste réservable selon les deux règles. Pour la plus éloignée, il manque au départ 300 francs. Ne compte que l’argent promis de manière ferme. Compare l’attente jusqu’au délai avec la réservation immédiate de la visite toute proche tant que de l’argent manque.",
+        "fields": [
+          {
+            "label": "Semaines écoulées depuis la demande"
+          },
+          {
+            "label": "Subvention promise de manière ferme (francs)"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Attendre jusqu’au délai choisi"
+          },
+          {
+            "label": "S’il manque de l’argent, réserver la visite toute proche"
+          }
+        ],
+        "step_labels": {
+          "fehlt": "Francs manquant encore pour la sortie plus éloignée",
+          "restzeit": "Semaines restantes jusqu’au délai choisi"
+        },
+        "trials": [
+          {
+            "name": "Demande toute récente, aucun argent promis"
+          },
+          {
+            "name": "Une semaine, seulement 100 francs promis"
+          },
+          {
+            "name": "Quatre semaines, les 300 francs promis"
+          }
+        ],
+        "reflection": "Si la subvention arrive le lendemain de la réservation, la décision de la veille était-elle fausse pour autant ?"
+      },
+      "thought": {
+        "shared": "La visite toute proche est payée. Pour la plus éloignée, il faut 300 francs de plus. Le musée local garde la date libre encore trois semaines.",
+        "a": "Quelqu’un espère que la commune donnera 300 francs.",
+        "b": "La commune a promis les 300 francs par écrit.",
+        "question": "Quelle raison d’attendre disparaît dans la deuxième situation ?"
+      },
+      "research": [
+        {
+          "label": "Qu’a décidé le tribunal ?",
+          "first_step": "Cherche avec quelqu’un « 2C_206/2016 ». Trouvez la date de l’arrêt.",
+          "task": "Trouve le considérant 3.1.3 (« E. 3.1.3 » dans le texte allemand) de l’arrêt « 2C_206/2016 ». Quels frais restent à la charge de l’école quand la participation est obligatoire ?"
+        },
+        {
+          "label": "Que garantit la Constitution ?",
+          "first_step": "Lis l’art. 19 avec quelqu’un. Trouve les deux mots qui décrivent l’enseignement.",
+          "task": "Lis l’art. 19 Cst. À quelle question du cas l’article répond-il ? Quelle question l’école doit-elle continuer à trancher elle-même ?"
+        }
+      ],
+      "law_simple": "Une sortie obligatoire de l’école publique doit être possible pour toutes et tous. L’école ne peut pas mettre les frais de transport à la charge des familles.",
+      "argument_fact": "Un espoir ne paie pas encore le trajet. Si seuls 100 des 300 francs sont promis, il manque encore 200 francs.",
+      "look_closer": "Sur un programme de sortie, il est écrit « demandé ». Quelle indication chercherais-tu avant d’annoncer la date à tout le monde comme sûre ?",
+      "display_title": [
+        "Réserver aujourd’hui",
+        "ou attendre l’argent ?"
+      ]
+    },
+    {
+      "short": "Plaque de rue",
+      "category": "Mémoire publique",
+      "title": "Quelle histoire mettre sur la plaque ?",
+      "caption": "Une plaque de rue vide, un ancien plan du pré et la sacoche d'une sage-femme.",
+      "image_alt": "Une personne montre une plaque bleue sur un mur. Des enfants et des adultes suivent son geste.",
+      "slider_label": "Que doit d'abord rappeler le nom de la nouvelle ruelle ?",
+      "options": [
+        "Le pré d'autrefois",
+        "L'ancienne sage-femme du village"
+      ],
+      "read_aloud": "Une nouvelle ruelle a besoin d'une plaque. Ici, autrefois, il y avait un pré. Ici aussi, il y a très longtemps, une sage-femme aidait quand des bébés venaient au monde. Sur la plaque, il y a de la place pour un seul nom. À quoi doit-il faire penser ?",
+      "stories": [
+        "Dans le village imaginaire, il y a une nouvelle ruelle. Une vieille carte montre comment s'appelait le pré à cet endroit. Une lettre raconte l'histoire de la sage-femme qui aidait les familles du village. Les deux noms conviennent à l'endroit. Lequel écrirais-tu sur la plaque ?",
+        "L'ancien nom du pré n'est presque plus utilisé. Et aucune plaque ne rappelle encore la sage-femme du village, morte il y a longtemps. Il existe des preuves pour les deux. La nouvelle ruelle ne peut recevoir qu'un seul nom officiel. Qu'est-ce qui doit rester visible plus tard ?",
+        "Une carte atteste l'ancien lieu-dit. Une lettre et les archives communales attestent le travail de la sage-femme. Aucun des deux noms n'est encore attribué. Quel type d'histoire locale le conseil communal doit-il rendre visible au quotidien ?",
+        "La nouvelle ruelle a besoin d'une adresse univoque. Les deux propositions se distinguent bien et sont attestées historiquement. L'une préserve un mot du paysage d'autrefois, l'autre rappelle un travail resté jusqu'ici peu visible. Si les sources sont aussi solides des deux côtés, qu'est-ce qui devrait faire pencher la balance ?"
+      ],
+      "adult_angle": "Quelles histoires se retrouvent dans les cartes et les actes officiels, et quel travail plutôt dans des lettres privées ? Comment exiger des preuves vérifiables sans confondre les lacunes des archives avec un manque d'importance ?",
+      "roles": [
+        {
+          "name": "Aux archives locales",
+          "body": "Sur ta carte figure l'ancien nom du pré. Si plus personne ne le prononce, son histoire pourrait se perdre.",
+          "question": "Comment peux-tu montrer ce qu'il signifie pour les gens d'aujourd'hui ?"
+        },
+        {
+          "name": "Avec la lettre",
+          "body": "Une vieille lettre parle de la sage-femme du village. Beaucoup de gens ne connaissent pas son travail.",
+          "question": "Que prouve la lettre, et pour quoi cherches-tu une deuxième preuve ?"
+        }
+      ],
+      "prompts": [
+        "Qu'est-ce que des personnes de passage doivent apprendre grâce au nom ?",
+        "À quoi reconnaîtrais-tu une proposition bien documentée ?",
+        "Où l'autre histoire pourrait-elle quand même trouver sa place ?"
+      ],
+      "keywords": [
+        "pré|paysag|lieu-dit",
+        "sage-femme|travail|personn"
+      ],
+      "law_type": "Exemple d'une ville",
+      "norm_primary": "Ville de Zurich · Commission de dénomination des rues",
+      "norm_second": "swisstopo · Répertoire officiel des rues",
+      "docket": "Ville de Zurich · Commission de dénomination des rues",
+      "feynman": "À Zurich, les propositions doivent être motivées et avoir un lien avec le quartier. La commission examine notamment les risques de confusion et de doublon. Pour les noms de personnes, Zurich exige que la personne soit décédée depuis au moins cinq ans. C'est l’exécutif de la ville qui décide. Les deux propositions du village imaginaire ne sont pas des décisions zurichoises.",
+      "erwaegung": "À Zurich, les propositions doivent être motivées et avoir un lien avec le quartier. La commission examine notamment les risques de confusion et de doublon. Pour les noms de personnes, Zurich exige que la personne soit décédée depuis au moins cinq ans. C'est l’exécutif de la ville qui décide. Les deux propositions du village imaginaire ne sont pas des décisions zurichoises.",
+      "public_label": "À débattre",
+      "public_title": "Que raconte un nom ?",
+      "public_text": "Imagine les deux plaques. Explique en une phrase à une personne en visite pourquoi l'une d'elles a sa place précisément à cet endroit.",
+      "politics_label": "Adresses officielles",
+      "politics": {
+        "title": "Où trouver les noms existants ?",
+        "body": "swisstopo publie le répertoire officiel des rues. Qui propose un nouveau nom peut y rechercher les rues existantes. Le répertoire n'indique pas si une commune préfère, par ce nom, rappeler un pré ou une personne.",
+        "source": {
+          "label": "swisstopo · Répertoire officiel des rues"
+        }
+      },
+      "parl_title": "Que raconte un nom ?",
+      "parl_pro": "Le lieu-dit relie une adresse d'aujourd'hui au paysage d'autrefois.",
+      "parl_con": "Le nom de la sage-femme rappelle un travail qu'on oublie facilement dans les noms de rues.",
+      "lit": {
+        "author": "Ville de Zurich",
+        "work": "Principes de dénomination des rues",
+        "question": "Quelle différence la ville fait-elle entre une proposition et la décision ?"
+      },
+      "sources": [
+        {
+          "label": "Ville de Zurich · Règles de dénomination des rues"
+        },
+        {
+          "label": "swisstopo · Répertoire officiel des rues"
+        }
+      ],
+      "workshop": {
+        "question": "Ce nom attesté entre-t-il dans la liste de sélection ?",
+        "context": "Les deux types de noms ont un lien attesté avec le lieu. La première règle ne retient que le type que tu préfères. La seconde admet les deux. Les deux règles mettent un nom de côté s'il risque d'être confondu.",
+        "fields": [
+          {
+            "label": "Proposition de nom (0 = pré, 1 = sage-femme)"
+          },
+          {
+            "label": "Noms existants facilement confondus"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Ne retenir que le type préféré"
+          },
+          {
+            "label": "Retenir les deux types"
+          }
+        ],
+        "step_labels": {
+          "abweichung": "Type différent de ton premier choix (0 = non, 1 = oui)",
+          "offen": "Points à clarifier avant l'inscription"
+        },
+        "trials": [
+          {
+            "name": "Pré, aucun nom semblable"
+          },
+          {
+            "name": "Sage-femme, aucun nom semblable"
+          },
+          {
+            "name": "Pré, un nom qui prête à confusion"
+          }
+        ],
+        "reflection": "Quand serait-il trop strict de n'admettre qu'un seul type de nom dès la liste de sélection ?"
+      },
+      "thought": {
+        "shared": "La carte et la lettre racontent les mêmes histoires. Les deux noms conviennent au village.",
+        "a": "Aucun des deux noms ne ressemble à une autre adresse.",
+        "b": "Le nom de pré proposé sonne presque comme celui d'une ruelle existante.",
+        "question": "Que vérifierais-tu en plus avant la décision ?"
+      },
+      "research": [
+        {
+          "label": "À quoi ressemble une adresse univoque ?",
+          "first_step": "Cherche « Bahnhofstrasse, Zürich ». Quel lieu va avec ce nom de rue ?",
+          "task": "Cherche « Bahnhofstrasse » dans deux localités. Quelles autres indications aident à trouver une adresse précise sans ambiguïté ?"
+        },
+        {
+          "label": "D'où vient un nom de rue bâlois ?",
+          "first_step": "Ouvre une rue dans le jeu de données bâlois et lis son nom à voix haute.",
+          "task": "Choisis deux entrées. Quelles indications sur l'origine des noms trouves-tu ? Pour quelle histoire as-tu besoin d'autres sources ?"
+        }
+      ],
+      "law_simple": "En ville de Zurich, chacun peut proposer un nom et expliquer pourquoi. La commission conseille l’exécutif de la ville. L’exécutif de la ville décide. Les noms ne doivent pas pouvoir être confondus avec d'autres noms de rues.",
+      "argument_fact": "Un nom peut bien correspondre à l'histoire et pourtant être confondu au téléphone avec une autre adresse.",
+      "look_closer": "Imagine que tu doives distinguer au téléphone deux noms de rues qui se ressemblent. Quelle question de précision t'aiderait ?",
+      "display_title": [
+        "Quelle histoire",
+        "mettre sur la plaque ?"
+      ]
+    },
+    {
+      "short": "Table ouverte",
+      "category": "Appartenance",
+      "title": "Où placer les deux chaises libres ?",
+      "caption": "Deux tables dressées, deux chaises libres et une soupière.",
+      "image_alt": "Deux enfants regardent une longue table dressée en plein air. Un homme est assis à l’autre bout.",
+      "slider_label": "Comment l'équipe devrait-elle d'abord proposer les deux chaises libres ?",
+      "options": [
+        "Côte à côte à la même table",
+        "Une à chacune des deux tables"
+      ],
+      "read_aloud": "Deux enfants arrivent ensemble pour manger la soupe. Côte à côte, ils se sentent bien. À chaque table, quelqu'un aimerait aussi faire la connaissance d'un nouvel enfant. Tu mets les deux chaises à la même table ou une à chaque table ?",
+      "stories": [
+        "Lors d'un repas à la maison de commune, on garde deux chaises libres. Deux nouveaux invités arrivent ensemble. Assis côte à côte, ils ont déjà quelqu'un qu'ils connaissent. À deux tables différentes, ils pourraient faire la connaissance d'autres voisins. Comment leur proposerais-tu les chaises en premier ?",
+        "Un quartier partage une soupe. À deux tables sont assises des personnes qui aiment rencontrer de nouveaux voisins. Deux nouveaux invités arrivent à deux et souhaitent d'abord rester ensemble. Comment l'équipe devrait-elle proposer les chaises libres sans choisir à la place des invités ?",
+        "La commune organise un repas ouvert à toutes et à tous. Arriver ensemble peut faciliter les premiers pas. Une place à chaque table peut ouvrir de nouvelles conversations. Il s'agit de la première proposition. Qui le souhaite peut demander une autre place. Qu'est-ce que tu choisirais comme règle de base ?",
+        "L'équipe veut favoriser les rencontres entre voisins. En même temps, une personne de confiance doit pouvoir faciliter la première visite. Personne ne doit avoir à justifier un souhait de place par une raison personnelle. Quelle répartition des places proposerais-tu d'abord et à quoi verrais-tu qu'elle ne convient pas ?"
+      ],
+      "adult_angle": "Une salle comble peut signaler une rencontre réussie ou un manque d'alternatives. Comment vérifierais-tu si les invités ont vraiment leur mot à dire sur le choix des places, y compris celles et ceux qui, après une invitation, ne viennent même pas ?",
+      "roles": [
+        {
+          "name": "Première fois",
+          "body": "Tu viens avec quelqu'un que tu connais. Tu aimerais d'abord t'asseoir à côté de cette personne.",
+          "question": "Quelle proposition te faciliterait les premiers pas ?"
+        },
+        {
+          "name": "Déjà à table",
+          "body": "Tu viens souvent. Aujourd'hui, tu aimerais faire la connaissance d'une personne qui n'a encore jamais mangé ici.",
+          "question": "Comment peux-tu l'inviter tout en lui laissant le choix ?"
+        }
+      ],
+      "prompts": [
+        "Pour qui deux places séparées sont-elles difficiles à utiliser ?",
+        "Comment une nouvelle conversation peut-elle quand même naître à une table pleine ?",
+        "Que demanderais-tu avant de déplacer les chaises ?"
+      ],
+      "keywords": [
+        "ensemble|connu|côté",
+        "nouv|convers|connai"
+      ],
+      "law_type": "Principe constitutionnel",
+      "norm_primary": "Art. 8, al. 1, Cst.",
+      "norm_second": "Art. 35 al. 2 Cst.",
+      "docket": "Art. 8, al. 1, Cst.",
+      "feynman": "L'art. 8, al. 1, Cst. consacre l'égalité devant la loi. Selon l'art. 35, al. 2, Cst., quiconque assume une tâche de l'État est tenu de respecter les droits fondamentaux. Dans ce cas, la commune organise elle-même le repas. Ces dispositions ne prescrivent aucun agencement précis des chaises. On peut évaluer une offre publique en regardant qui le choix effectif des places permet réellement d'atteindre.",
+      "erwaegung": "L'art. 8, al. 1, Cst. consacre l'égalité devant la loi. Selon l'art. 35, al. 2, Cst., quiconque assume une tâche de l'État est tenu de respecter les droits fondamentaux. Dans ce cas, la commune organise elle-même le repas. Ces dispositions ne prescrivent aucun agencement précis des chaises. On peut évaluer une offre publique en regardant qui le choix effectif des places permet réellement d'atteindre.",
+      "public_label": "À débattre",
+      "public_title": "Que veut dire « bienvenue » ?",
+      "public_text": "Pose deux tasses, une sur chaque table. Essaie une phrase pour accueillir les nouveaux invités et leur demander où ils aimeraient s'asseoir.",
+      "politics_label": "Manger ensemble en Suisse",
+      "politics": {
+        "title": "Qui façonne la tablée ?",
+        "body": "Tavolata désigne des tablées qui s'organisent elles-mêmes. Les membres contribuent aux rencontres selon leurs possibilités. Cet exemple réel n'impose aucun plan de table à la commune fictive.",
+        "source": {
+          "label": "Tavolata · L'idée des tablées"
+        }
+      },
+      "parl_title": "Que veut dire « bienvenue » ?",
+      "parl_pro": "Deux places ensemble peuvent faciliter une première venue.",
+      "parl_con": "Une place à chaque table peut ouvrir la conversation avec des personnes différentes.",
+      "lit": {
+        "work": "L'idée des tablées",
+        "question": "Chez Tavolata, qui organise une rencontre et qui peut y contribuer ?"
+      },
+      "sources": [
+        {
+          "label": "Fedlex · Art. 8 Cst., Égalité"
+        },
+        {
+          "label": "Tavolata · L'idée des tablées"
+        },
+        {
+          "label": "Fedlex · Art. 35 Cst., Réalisation des droits fondamentaux"
+        }
+      ],
+      "workshop": {
+        "question": "Deux invités peuvent-ils s'asseoir de la manière proposée ?",
+        "context": "Indique le nombre de chaises libres pour chaque table. Deux chaises libres à la même table sont côte à côte. La première règle vérifie ta proposition de places, la seconde compte seulement le total des chaises libres. Les invités décident eux-mêmes.",
+        "fields": [
+          {
+            "label": "Chaises libres à la table de gauche"
+          },
+          {
+            "label": "Chaises libres à la table de droite"
+          }
+        ],
+        "seeds": [
+          {
+            "label": "Tenir compte de la façon de s'asseoir"
+          },
+          {
+            "label": "Compter seulement les chaises libres"
+          }
+        ],
+        "step_labels": {
+          "gesamt": "Chaises libres aux deux tables au total",
+          "passend": "Places utilisables pour la façon de s'asseoir proposée (deux au maximum)"
+        },
+        "trials": [
+          {
+            "name": "Une place à chacune des deux tables"
+          },
+          {
+            "name": "Deux places à gauche, aucune à droite"
+          },
+          {
+            "name": "Une seule place dans la salle"
+          }
+        ],
+        "reflection": "Quand la seconde règle affiche-t-elle deux chaises libres alors que la proposition de places promise est impossible ?"
+      },
+      "thought": {
+        "shared": "Deux nouveaux invités arrivent ensemble. Deux chaises sont libres. Toutes les autres places restent occupées.",
+        "a": "Les chaises sont côte à côte à la même table.",
+        "b": "À chaque table, il n'y a qu'une seule chaise libre.",
+        "question": "Que veux-tu demander aux invités avant de leur montrer les places ?"
+      },
+      "research": [
+        {
+          "label": "Que veut dire égalité devant la loi ?",
+          "first_step": "Lis avec quelqu'un la première phrase de l'art. 8. Pour qui vaut-elle ?",
+          "task": "Lis l'art. 8, al. 1, et l'art. 35, al. 2. Qui est tenu de respecter les droits fondamentaux lorsqu'il assume des tâches de l'État ? Quelle question sur l'accueil des invités reste ouverte ?"
+        },
+        {
+          "label": "Que raconte la taille des ménages ?",
+          "first_step": "Trouve le graphique sur les types de ménages. Dans quel type une seule personne habite-t-elle le logement ?",
+          "task": "Distingue la part des ménages d'une personne de la part de la population qui vit seule. Pourquoi aucune de ces deux valeurs ne révèle-t-elle si quelqu'un veut s'asseoir à côté d'une personne qu'il connaît bien pendant le repas ?"
+        }
+      ],
+      "law_simple": "Une commune doit traiter les gens de manière égale devant la loi. Dans le jeu, les invités ont leur mot à dire sur l'endroit où ils s'assoient. La Constitution n'impose aucun plan de table pour un repas partagé.",
+      "argument_fact": "Deux chaises libres ne signifient pas encore que deux invités peuvent s'asseoir côte à côte.",
+      "look_closer": "Place deux chaises un peu éloignées l'une de l'autre. Comment pourrais-tu inviter quelqu'un sans décider pour cette personne où elle s'assoit ?",
+      "display_title": [
+        "Où placer les deux",
+        "chaises libres ?"
+      ]
     }
   ],
   "collections": {

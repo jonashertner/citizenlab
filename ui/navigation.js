@@ -1,5 +1,6 @@
 const coreStages = ["fall", "regel", "wechsel", "coach", "quellen", "abschluss"];
 const stagePanels = new Map([...document.querySelectorAll("main > [data-stage]")].map(panel => [panel.id, panel]));
+const chapters = [...document.querySelectorAll(".chapter-menu a")].map(link => ({link, label:link.textContent}));
 const stageActions = {
   regel: uiText("Meine Regel setzen"),
   wechsel: uiText("Eine Person kennenlernen"),
@@ -22,10 +23,10 @@ function currentStage() {
   return stagePanels.has(note().stage) ? note().stage : "fall";
 }
 const welcomeDraftKey = SESSION + "-welcome";
-const lessonBrandLabel = $("brand-link").getAttribute("aria-label");
 const lessonSkipLabel = $("skip-link").textContent;
 let welcomeReturnHash = "";
 let welcomePlaceEdited = false;
+let welcomePhase = "age", welcomeHasPreset = false;
 function welcomeIntent() {
   const here = new URL(location.href);
   const presets = welcomeAccepted ? [] : [here.searchParams.get("bfs"), here.searchParams.get("age")];
@@ -35,24 +36,49 @@ function saveWelcomeDraft() {
   try {
     sessionStorage.setItem(welcomeDraftKey, JSON.stringify({
       intent: welcomeIntent(), place: $("welcome-place").value, age: $("welcome-age").value,
-      placeEdited: welcomePlaceEdited, target: welcomeReturnHash,
+      placeEdited: welcomePlaceEdited, target: welcomeReturnHash, phase: welcomePhase,
     }));
   } catch { /* The open form also works without session storage. */ }
 }
-function setWelcomeView(show) {
-  welcomeShowing = show;
-  document.documentElement.dataset.view = show ? "welcome" : "lesson";
-  $("welcome").hidden = !show;
-  $("main").hidden = show;
-  $("mast-menu").hidden = show;
-  $("skip-link").href = show ? "#willkommen" : "#main";
-  $("skip-link").textContent = show ? $("welcome-title").textContent : lessonSkipLabel;
-  $("brand-link").href = show ? "#willkommen" : "#fall";
-  $("brand-link").setAttribute("aria-label", show ? editionBrand : lessonBrandLabel);
-  if (show) document.title = editionTemplate.dataset.title;
+function setLandingView(view) {
+  calendarShowing = view === "calendar";
+  welcomeShowing = view !== "lesson";
+  document.documentElement.dataset.view = view;
+  $("calendar").hidden = !calendarShowing;
+  $("welcome").hidden = view !== "welcome";
+  $("main").hidden = welcomeShowing;
+  $("mast-menu").hidden = welcomeShowing;
+  $("skip-link").href = calendarShowing ? "#kalender" : welcomeShowing ? "#willkommen" : "#main";
+  $("skip-link").textContent = calendarShowing ? uiText("Adventskalender") : welcomeShowing ? $("welcome-title").textContent : lessonSkipLabel;
+  $("brand-link").setAttribute("aria-label", editionBrand + " · " + uiText("Adventskalender"));
+  if (welcomeShowing) document.title = editionBrand + " | " + uiText("Adventskalender");
 }
-function prepareWelcome(target) {
-  setWelcomeView(true);
+function setWelcomePhase(phase, focus = false) {
+  const place = phase === "place" && validAge(Number($("welcome-age").value));
+  welcomePhase = place ? "place" : "age";
+  $("welcome").dataset.phase = welcomePhase;
+  $("welcome-age-step").hidden = place;
+  $("welcome-place-step").hidden = !place;
+  $("welcome-previous").hidden = !place;
+  $("calendar-back").hidden = !welcomeAccepted;
+  $("welcome-link-note").hidden = !welcomeHasPreset;
+  const forCase = requestedDoor !== null;
+  $("welcome-door").hidden = !place || !forCase;
+  if (place && forCase) {
+    const title = doorTitle(corpus.dossiers[requestedDoor], Number($("welcome-age").value));
+    text("welcome-door", uiText(`Tür ${requestedDoor + 1} · ${title}`));
+  }
+  text("welcome-title", place ? uiText("Welchen Ort wählst du?") : uiText("Für welches Alter?"));
+  text("skip-link", $("welcome-title").textContent);
+  text("welcome-guide", place ? uiText("Dein Fall kann in jeder Schweizer Gemeinde spielen.") : uiText("Wähle ein Alter für dich oder deine Gruppe. Danach wählst du eine Gemeinde."));
+  text("welcome-start-label", !place ? uiText("Weiter") : uiText("Kalender öffnen"));
+  if (focus) {
+    window.scrollTo({top:0, behavior:"instant"});
+    $("welcome-title").focus({preventScroll:true});
+  }
+}
+function prepareWelcome(target, phase) {
+  setLandingView("welcome");
   fillPlaces();
   const params = new URL(location.href).searchParams;
   const linkedAge = Number(params.get("age")), linkedPlace = directory.get(Number(params.get("bfs")));
@@ -62,27 +88,32 @@ function prepareWelcome(target) {
     if (data?.intent === welcomeIntent()) draft = data;
   } catch { /* No draft for this link. */ }
   welcomePlaceEdited = draft?.placeEdited === true;
-  const validTarget = hash => hash === "#main" || stageTarget(hash);
+  const validTarget = hash => hash === "#kalender" || hash === "#main" || stageTarget(hash);
   welcomeReturnHash = target || (validTarget(draft?.target) ? draft.target : "") ||
-    (validTarget(location.hash) ? location.hash : "#" + currentStage());
+    (requestedTarget || "#kalender");
   const row = welcomeAccepted ? directory.get(pick.bfs) : linkedPlace;
   $("welcome-place").value = draft?.place ?? (row ? placeName(row) : "");
   $("welcome-age").value = draft?.age ?? (welcomeAccepted ? pick.age : validAge(linkedAge) ? linkedAge : "");
-  $("welcome-link-note").hidden = welcomeAccepted || !(linkedPlace || validAge(linkedAge));
+  welcomeHasPreset = !welcomeAccepted && Boolean(linkedPlace || validAge(linkedAge));
   $("welcome-place").setCustomValidity("");
   $("welcome-age").setCustomValidity("");
+  setWelcomePhase(phase || history.state?.welcomeStep || draft?.phase || "age");
+}
+function stopLessonActivity() {
+  closeJourneyDialogs();
+  stopVoice();
+  stopDictation();
+  window.speechSynthesis?.cancel();
+  pendingState?.abort();
+  ++revision;
 }
 function visitWelcome() {
-  if (!welcomeShowing) {
-    const target = location.hash === "#main" || stageTarget(location.hash) ? location.hash : "#" + currentStage();
-    closeJourneyDialogs();
-    stopVoice();
-    stopDictation();
-    window.speechSynthesis?.cancel();
-    pendingState?.abort();
-    ++revision;
+  ++opening;
+  if (!welcomeShowing || calendarShowing) {
+    const target = calendarShowing ? "#kalender" : (location.hash === "#main" || stageTarget(location.hash) ? location.hash : "#" + currentStage());
+    if (!calendarShowing) stopLessonActivity();
     writeLocation(true, "#willkommen");
-    prepareWelcome(target);
+    prepareWelcome(target, "age");
     saveWelcomeDraft();
   }
   window.scrollTo({top: 0, behavior: "instant"});
@@ -90,65 +121,77 @@ function visitWelcome() {
 }
 function startWelcome(event) {
   event.preventDefault();
+  if (welcomePhase === "age") {
+    const field = $("welcome-age");
+    if (!validAge(Number(field.value))) {
+      field.setCustomValidity(uiText("Wähle ein Alter oder «Erwachsen»."));
+      field.focus(); field.reportValidity();
+      return;
+    }
+    try { history.pushState({...history.state, welcomeStep:"place"}, ""); } catch {}
+    setWelcomePhase("place", true);
+    saveWelcomeDraft();
+    return;
+  }
   const profile = readProfile($("welcome-place"), $("welcome-age"));
   if (!profile) return;
   Object.assign(pick, profile);
   welcomeAccepted = true;
-  setWelcomeView(false);
-  const target = stageTarget(welcomeReturnHash);
-  if (target) note().stage = target.panel.id;
   try { sessionStorage.removeItem(welcomeDraftKey); } catch {}
-  change(false);
-  // A direct teacher link keeps its inner anchor, including optional sources.
-  const keepFragment = location.hash !== "" || currentStage() !== "fall";
-  writeLocation(false, keepFragment ? welcomeReturnHash : "");
-  focusStage(target?.target);
+  save();
+  showCalendar(true);
 }
 function renderJourney() {
   const stage = currentStage();
-  const optional = stage === "werkstatt";
-  const index = coreStages.indexOf(stage);
+  const young = pick.age <= 7, stages = young ? familyStages : coreStages;
+  const index = stages.indexOf(stage);
+  const optional = index < 0;
   const cover = stage === "fall";
   const final = stage === "abschluss";
   for (const [id, panel] of stagePanels) panel.hidden = id !== stage;
   $("cover-context").hidden = !cover;
   $("case-end").hidden = !final;
   $("journey-progress").hidden = optional;
+  $("journey-progress").max = stages.length;
   $("journey-progress").value = optional ? 5 : index + 1;
-  text("journey-count", optional ? uiText("Zusatz · Regelwerkstatt") : uiText(`Schritt ${index + 1} von ${coreStages.length}`));
-  const back = optional ? "quellen" : coreStages[index - 1];
-  const next = optional ? "abschluss" : coreStages[index + 1];
+  const aside = stage === "quellen" ? uiText("Quellen und Recherche") :
+    stage === "coach" ? uiText("Darüber sprechen") : uiText("Zusatz · Regelwerkstatt");
+  text("journey-count", optional ? aside : uiText(`Schritt ${index + 1} von ${stages.length}`));
+  const back = optional ? (stage === "werkstatt" ? "quellen" : "wechsel") : stages[index - 1];
+  const next = optional ? "abschluss" : stages[index + 1];
   $("journey-back").hidden = !back;
   $("journey-next").hidden = !next;
   if (back) $("journey-back").href = "#" + back;
   if (next) {
     $("journey-next").href = "#" + next;
-    text("journey-next-label", stageActions[next]);
+    text("journey-next-label", (young && familyActions[next]) || stageActions[next]);
   }
   $("journey-extra").hidden = stage !== "quellen";
   const mount = cover ? $("cover-actions") : $("stage-actions");
   if ($("journey-controls").parentElement !== mount) mount.append($("journey-controls"));
-  for (const link of document.querySelectorAll(".chapter-menu a")) {
+  for (const {link, label} of chapters) {
+    link.textContent = (young && familyActions[link.hash.slice(1)]) || label;
     if (link.hash === "#" + stage) link.setAttribute("aria-current", "step");
     else link.removeAttribute("aria-current");
   }
-  if (final) {
-    const n = note(), reason = n.argument.trim();
-    $("finish-recap").hidden = !n.touched && !reason;
-    $("finish-choice-row").hidden = !n.touched;
+  renderFamily();
+  if (final && !young) {
+    const n = note(), reason = n.argument.trim(), alternative = ownAlternative(n);
+    $("finish-recap").hidden = !n.touched && !alternative && !reason;
+    $("finish-choice-row").hidden = !n.touched && !alternative;
     $("finish-reason-row").hidden = !reason;
     $("finish-edit-reason").hidden = !reason;
-    text("finish-edit-rule", n.touched ? uiText("Regel überdenken") : uiText("Meinen Vorschlag wählen"));
-    text("finish-title", n.touched ? uiText("Bleibst du bei deiner Regel?") : uiText("Entscheid und Arbeitsblatt"));
-    text("finish-choice-label", proposalQuestion(active.dossier));
-    text("finish-choice", n.touched ? (n.first !== null && n.first !== n.value
-      ? uiText(`Zuerst wählte ich «${unit(n.first)}». Jetzt wähle ich «${unit(n.value)}».`) : unit(n.value)) : "");
+    text("finish-edit-rule", n.touched || alternative ? uiText("Regel überdenken") : uiText("Meinen Vorschlag wählen"));
+    text("finish-title", n.touched || alternative ? uiText("Bleibst du bei deiner Regel?") : uiText("Entscheid und Arbeitsblatt"));
+    text("finish-choice-label", alternative ? uiText("Mein eigener Vorschlag") : proposalQuestion(active.dossier));
+    text("finish-choice", alternative || (n.touched ? (n.first !== null && n.first !== n.value
+      ? uiText(`Zuerst wählte ich «${unit(n.first)}». Jetzt wähle ich «${unit(n.value)}».`) : unit(n.value)) : ""));
     text("finish-reason", reason);
   }
 }
 function renderNavigation(dossier, folio) {
-  text("nav-case", uiText(`Dossier ${folio} · ${dossier.short}`));
-  const next = corpus.dossiers[pick.dossier + 1];
+  text("nav-case", uiText(`Dossier ${folio} · ${doorTitle(dossier)}`));
+  const next = canOpenDoor(pick.dossier + 1) ? corpus.dossiers[pick.dossier + 1] : null;
   $("end-next").hidden = !next;
   text("end-next-name", next?.short ?? "");
   document.title = uiText(`${dossier.short} | GERECHT? Schweizer Demokratielabor`);
@@ -158,17 +201,21 @@ function writeLocation(push = false, hash) {
   const address = new URL(location.href);
   const stage = currentStage();
   if (location.protocol !== "file:") {
-    address.searchParams.set("dossier", pick.dossier);
+    if (hash === "#kalender") {
+      if (requestedDoor !== null) address.searchParams.set("dossier", requestedDoor);
+      else address.searchParams.delete("dossier");
+    }
+    else address.searchParams.set("dossier", pick.dossier);
     if (editionLanguage !== "de") address.searchParams.set("lang", editionLanguage);
     // Retain an explicitly shared profile until the pupil chooses a different one.
     for (const key of ["age", "bfs"])
-      if (address.searchParams.has(key) && Number(address.searchParams.get(key)) !== pick[key])
+      if (welcomeAccepted && address.searchParams.has(key) && Number(address.searchParams.get(key)) !== pick[key])
         address.searchParams.delete(key);
   }
   if (hash !== undefined) address.hash = hash;
   else if (push || (address.hash !== "#main" && (address.hash || stage !== "fall") && stageTarget(address.hash)?.panel.id !== stage))
     address.hash = stage;
-  const state = { ...history.state, gerecht: { ...pick, stage } };
+  const state = { ...history.state, routeSession, calendarTarget:requestedDoor, calendarStage:requestedTarget, welcomeStep:null, gerecht: { ...pick, stage } };
   const method = push ? "pushState" : "replaceState";
   try {
     history[method](state, "", address.href);
@@ -192,7 +239,7 @@ function focusStage(target = stagePanels.get(currentStage())) {
   }
   if (target === panel || !target.getClientRects().length) {
     window.scrollTo({top: 0, behavior: "instant"});
-    target = panel.querySelector("h1, h2");
+    target = [...panel.querySelectorAll("h1, h2")].find(el => el.getClientRects().length) || panel;
   } else {
     target.scrollIntoView({block: "start", behavior: "instant"});
   }
@@ -204,7 +251,7 @@ function closeJourneyDialogs() {
 }
 function navigateTo(hash) {
   const route = stageTarget(hash);
-  if (!route || welcomeShowing) return;
+  if (!route || welcomeShowing || !canOpenDoor(pick.dossier)) return;
   closeJourneyDialogs();
   if (currentStage() !== route.panel.id) {
     stopDictation();
@@ -216,54 +263,47 @@ function navigateTo(hash) {
   if (location.hash !== hash) writeLocation(true, hash);
   focusStage(route.target);
 }
-function selectCase(index, focus = false) {
-  if (!Number.isInteger(index) || !corpus.dossiers[index]) return;
-  if (index !== pick.dossier) {
-    pick.dossier = index;
-    change("push");
-  }
-  if (focus) focusStage();
-}
+function selectCase(index) { return openDoor(index); }
 function restoreJourney() {
-  const previous = history.state?.gerecht, params = new URL(location.href).searchParams;
-  const read = key => previous?.[key] ?? (params.has(key) ? Number(params.get(key)) : pick[key]);
-  const bfs = read("bfs"), age = read("age"), dossier = read("dossier");
-  if (!directory.has(bfs) || !Number.isInteger(age) || age < 8 || age > 18 || !Number.isInteger(dossier) || !corpus.dossiers[dossier]) return;
-  const changed = dossier !== pick.dossier || bfs !== pick.bfs || age !== pick.age;
-  const route = stageTarget(location.hash);
-  const stage = route?.panel.id || (stagePanels.has(previous?.stage) ? previous.stage : notes[dossier].stage);
-  closeJourneyDialogs();
-  stopDictation();
-  window.speechSynthesis?.cancel();
-  Object.assign(pick, {bfs, age, dossier});
-  note().stage = stagePanels.has(stage) ? stage : "fall";
-  if (!welcomeAccepted || location.hash === "#willkommen") {
-    if (!welcomeShowing) {
-      stopVoice();
-      pendingState?.abort();
-      ++revision;
-    }
-    prepareWelcome();
+  ++opening;
+  const hash = location.hash, previous = history.state?.gerecht;
+  const route = stageTarget(hash);
+  if (!welcomeAccepted || hash === "#willkommen") {
+    if (!welcomeShowing) stopLessonActivity();
+    captureDoorIntent();
+    prepareWelcome(undefined, history.state?.welcomeStep || "age");
     return;
   }
-  const wasWelcome = welcomeShowing;
-  setWelcomeView(false);
-  if (changed || wasWelcome) change(false);
-  else { renderJourney(); save(); }
-  writeLocation(false);
-  focusStage(route?.target);
-  const restoredURL = location.href;
-  requestAnimationFrame(() => {
-    if (location.href === restoredURL && currentStage() === stage && document.activeElement === document.body)
-      focusStage(route?.target);
-  });
+  const trusted = history.state?.routeSession === routeSession && previous && route &&
+    directory.has(previous.bfs) && validAge(previous.age) && canOpenDoor(previous.dossier);
+  if (!trusted) {
+    if (!welcomeShowing) stopLessonActivity();
+    captureDoorIntent();
+    showCalendar(true);
+    return;
+  }
+  Object.assign(pick, {age:previous.age, bfs:previous.bfs});
+  openDoor(previous.dossier, true, hash);
 }
 function setupNavigation() {
-  const route = stageTarget(location.hash);
+  captureDoorIntent();
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
-  if (route) note().stage = route.panel.id;
-  if (welcomeShowing) prepareWelcome();
-  else setWelcomeView(false);
+  if (welcomeAccepted && location.hash !== "#willkommen") showCalendar();
+  else prepareWelcome();
+  $("calendar-lab").onclick = () => { buildLibrary(); $("library").showModal(); };
+  $("calendar-retry").onclick = async () => {
+    await refreshCalendarPolicy();
+    if (doorLoadError && canOpenDoor(requestedDoor)) openDoor(requestedDoor);
+  };
+  $("calendar-resume").onclick = () => openDoor(pick.dossier);
+  $("calendar-profile").onclick = visitWelcome;
+  $("welcome-previous").onclick = () => {
+    if (history.state?.welcomeStep === "place") history.back();
+    else { setWelcomePhase("age", true); saveWelcomeDraft(); }
+  };
+  document.addEventListener("visibilitychange", () => {
+    if (calendarShowing && !document.hidden) renderCalendar();
+  });
   $("welcome-form").addEventListener("input", event => {
     if (event.target.id === "welcome-place") welcomePlaceEdited = true;
     saveWelcomeDraft();
@@ -287,8 +327,11 @@ function setupNavigation() {
     if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const link = event.target.closest('a[href^="#"]');
     if (!link) return;
+    if (link.hash === "#kalender") { event.preventDefault(); visitCalendar(); return; }
+    const door = linkedDoor(link.hash);
+    if (door !== null) { event.preventDefault(); openDoor(door); return; }
     if (link.hash === "#willkommen") { event.preventDefault(); visitWelcome(); return; }
-    if (link.hash === "#main") { event.preventDefault(); focusStage(); return; }
+    if (link.hash === "#main") { event.preventDefault(); if (!welcomeShowing && canOpenDoor(pick.dossier)) focusStage(); return; }
     if (!stageTarget(link.hash)) return;
     event.preventDefault();
     navigateTo(link.hash);

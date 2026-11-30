@@ -1,12 +1,12 @@
 # Daten und Quellen
 
-Stand dieser Ausgabe ist der 29. November 2026. `labor.json` enthält zwölf für den Unterricht entworfene Fälle sowie die direkten Links und Fundstellen für die rechtlichen und politischen Vergleiche. Alle Zusammenfassungen und Rollenfragen sind redaktionell formuliert. Die Lesespuren enthalten eigene Fragen zu den genannten Werken.
+Stand der Unterrichtstexte ist der 30. November 2026. `labor.json` enthält 24 für den Unterricht entworfene Fälle sowie die direkten Links und Fundstellen für die rechtlichen und politischen Vergleiche. Alle Zusammenfassungen und Rollenfragen sind redaktionell formuliert. Die Lesespuren enthalten eigene Fragen zu den genannten Werken.
 
 Der Rechercheführer nennt zu jedem Unterrichtsfall die Originaldokumente, zwei weiterführende Aufgaben und die Herkunft der verwendeten Portale. Er verlinkt auch die drei Sammlungen von rnckp mit ihrem geprüften Verzeichnisstand. Für die Regelwerkstatt führt er zu den Trainingsdaten von Apertus und zu SwissLegalEvals. [Quellen für den Unterricht](RECHERCHE.md)
 
 ## Gemeinden und Abstimmung
 
-Die 2 110 Gemeinden entsprechen dem BFS-Register am Stichtag. Die Sprachangabe stammt aus der BFS-Klassifikation der Sprachgebiete und beschreibt die Gemeinde statistisch. Die Unterrichtssprache lässt sich unabhängig von der Gemeinde wählen.
+Die 2 110 Gemeinden entsprechen dem BFS-Register vom 29. November 2026. Die Sprachangabe stammt aus der BFS-Klassifikation der Sprachgebiete und beschreibt die Gemeinde statistisch. Die Unterrichtssprache lässt sich unabhängig von der Gemeinde wählen.
 
 Vorlage 369 vom 3. März 1991 betraf die Senkung des eidgenössischen Stimm- und Wahlrechtsalters von 20 auf 18 Jahre. Für alle drei geografischen Ebenen verwendet diese Ausgabe dieselbe Ergebnistabelle des BFS bei Swissvotes. Schweizweit sind darin 981 425 Ja-Stimmen bei 1 349 072 gültigen Stimmen ausgewiesen. Die Anzeige berechnet den Ja-Anteil auf eine Dezimalstelle. Die ausgewiesene Genauigkeit ist wichtig, weil die Erwahrung und die statistische Aufbereitung geringfügig unterschiedliche Zählstände enthalten. [Vorlage, Ergebnistabelle und Erwahrung bei Swissvotes](https://swissvotes.ch/vote/369).
 
@@ -27,7 +27,7 @@ Lege für die vier Originaldateien ein eigenes Verzeichnis ausserhalb von `data/
 
 ## Schriften und Bildtafel
 
-Hedvig Letters Serif und DM Sans sind lokal eingebettete Schriften unter der SIL Open Font License. Die Lizenztexte stehen in `ui/fonts` und in der eigenständigen HTML-Datei. Alle zwölf Szenen in `ui/scenes.webp`, `ui/more-scenes.webp`, `ui/wasserqualitaet.webp` und `ui/lehrstellenfilter.webp` wurden für diese Ausgabe mit ImageGen illustriert. Hintergründe und Personen gehören zum jeweiligen Planspiel.
+Hedvig Letters Serif und DM Sans sind lokal eingebettete Schriften unter der SIL Open Font License. Die Lizenztexte stehen in `ui/fonts` und in der eigenständigen HTML-Datei. Das Winterdorf und die 24 einzeln gemalten Kalenderbilder in `ui/advent-village.webp`, `ui/advent-first.webp` und `ui/advent-stories.webp` wurden für diese Ausgabe mit ImageGen illustriert. In der Webausgabe lassen sich die einzelnen Bilder aus `public/illustrations/` vergrössern. Die dargestellten Personen und Orte gehören zu den erfundenen Fällen.
 
 Schriftquellen sind das [Projekt Hedvig Letters von Kanon Foundry](https://github.com/KanonFoundry/HedvigLetters) und das [Projekt DM Sans](https://github.com/googlefonts/dm-fonts).
 
@@ -36,6 +36,6 @@ Schriftquellen sind das [Projekt Hedvig Letters von Kanon Foundry](https://githu
 
 Die eigenen Falltexte, Fallpaare, Aufgaben und Illustrationen stehen unter CC BY 4.0. Die Schriften behalten die beigefügten OFL-Lizenzen. Gemeindeidentitäten und Zählwerte stammen aus den oben genannten Quellen. Die bearbeitete Tabelle verbindet Registerstände und errechnet Anteile aus den Stimmen. Das Quellenverzeichnis nennt die beteiligten Stellen, Stichtage und Bearbeitungsschritte. Swissvotes bezeichnet seinen Datensatz und sein Codebuch als CC BY 4.0. [Lizenzhinweis von Swissvotes](https://swissvotes.ch/page/dataset). Verlinkte Urteile, Erlasse, politische Dokumente und literarische Werke behalten ihren eigenen Status.
 
-Die verlinkten Fedlex-Sprachfassungen stehen in `fedlex-languages.json`. Der Abgleich am 29. November 2026 erfasste über den [Fedlex-SPARQL-Dienst](https://fedlex.data.admin.ch/sparqlendpoint) für jeden verwendeten Erlass die jüngste an diesem Tag anwendbare Fassung und deren publizierte Sprachfassungen. Der Unterricht verlinkt auf den Artikel. Bei den Rechercheaufträgen bleiben die Originaldokumente mit den im Auftrag genannten Suchwörtern verknüpft.
+Die verlinkten Fedlex-Sprachfassungen stehen in `fedlex-languages.json`. Die Abgleiche vom 29. und 30. November 2026 erfassten über den [Fedlex-SPARQL-Dienst](https://fedlex.data.admin.ch/sparqlendpoint) für jeden verwendeten Erlass die jüngste an diesem Tag anwendbare Fassung und deren publizierte Sprachfassungen. Der Unterricht verlinkt auf den Artikel. Bei den Rechercheaufträgen bleiben die Originaldokumente mit den im Auftrag genannten Suchwörtern verknüpft.
 
-Für acht weitere Artikel von Bundesbehörden enthält `source-editions.json` die Sprachfassungen, welche die Herausgeber selbst als Übersetzungen verknüpfen. Die Zielartikel wurden auf gemeinsame Artikelkennung und Sprache geprüft.
+Für weitere Artikel von Bundesbehörden enthält `source-editions.json` die Sprachfassungen, welche die Herausgeber selbst als Übersetzungen verknüpfen. Die Zielartikel wurden auf gemeinsame Artikelkennung und Sprache geprüft.

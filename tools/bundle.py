@@ -6,6 +6,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from audiences import attach_audiences, reading_versions
 from editions import editions, translated_interface
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,7 +32,8 @@ def native(content):
         # The request supplies the exact age, including separate ages 8 and 9.
         out.append('    {' + c_string(compact({k:v for k,v in age.items() if k!='age'}), 1024) + '},')
     out.extend(['};', 'static const dossier_record_t lesson_dossiers[MAX_DOSSIERS] = {'])
-    assert len(content['dossiers']) == 12
+    assert len(content['dossiers']) == 24
+    attach_audiences(content, 'de')
     for dossier in content['dossiers']:
         plain = {k: v for k,v in dossier.items() if k!='stories'}
         assert len(dossier['stories']) == 4
@@ -45,16 +47,14 @@ def native(content):
 def native_editions(content):
     books = editions(content)
     out = ['/* Localised classroom records; numeric and census data remain in the mmap. */',
-           'static const struct { const char *ages[10], *titles[MAX_DOSSIERS], *tiers[MAX_DOSSIERS][4]; } translated[] = {']
+           'static const struct { const char *ages[12], *titles[MAX_DOSSIERS], *tiers[MAX_DOSSIERS][6]; } translated[] = {']
     for lang, book in books.items():
-        if lang == 'de':
-            continue
-        ages = [c_string(compact({k:v for k,v in a.items() if k!='age'}), 1500) for a in book['ages']]
+        ages = [c_string(compact({k:v for k,v in a.items() if k!='age'}), 1500) for a in [*book['ages'],*book['audiences']]]
         titles = [c_string(d['title'],256) for d in book['dossiers']]
         rows = []
         for d in book['dossiers']:
             shared = {k:v for k,v in d.items() if k!='stories'}
-            rows.append('{' + ','.join(c_string(compact(dict(shared,story=t)),14000) for t in d['stories']) + '}')
+            rows.append('{' + ','.join(c_string(compact(dict(shared,story=t)),16000) for t in reading_versions(d)) + '}')
         out.append('{{' + ','.join(ages) + '},{' + ','.join(titles) + '},{' + ',\n'.join(rows) + '}},')
     out.append('};')
     # The native and public services use the same reviewable case and debate instructions.
@@ -137,7 +137,7 @@ def research_guide(content, lang, labels):
         return f"- **{target}** {entry['task']} {via} · {link(catalog['short'], catalog['url'])}\n  - {labels[4]} · {entry['first_step']}"
 
     lines = [f'# {labels[0]}', '', labels[1], '', f'## {labels[9]}', '',
-             *[f'- {tip}' for tip in labels[10:14]], '', f'### {labels[14]}', '', labels[15], '', labels[16], '',
+             *[f'- {tip}' for tip in [labels[17], *labels[10:14], labels[18]]], '', f'### {labels[14]}', '', labels[15], '', labels[16], '',
              f'## {labels[2]}', '']
     for catalog in collections.values():
         snapshot = f"https://github.com/rnckp/{catalog['repo']}/blob/{catalog['revision']}/README.md"
@@ -165,17 +165,22 @@ def guides(content):
         research_guide(book, lang, labels[lang])
 
 
-def browser(content):
+def browser(content, hosted=False):
     with (DATA/'municipalities.csv').open(encoding='utf-8', newline='') as src:
         municipalities = [[int(r['bfs_id']), r['name'], r['canton'], r['lang'], *[int(r[k] or 0) for k in ('yes','valid','canton_yes','canton_valid')]] for r in csv.DictReader(src)]
-    css=((UI/'style.css').read_text()+'\n'+(UI/'workshop.css').read_text()).replace('__ART__',asset('scenes.webp','image/webp'))
+    css=((UI/'style.css').read_text()+'\n'+(UI/'workshop.css').read_text())
     css=css.replace('__SERIF__',asset('fonts/hedvig-letters-serif.woff2','font/woff2')).replace('__SANS__',asset('fonts/dm-sans.woff2','font/woff2'))
-    css=css.replace('__MORE_ART__',asset('more-scenes.webp','image/webp'))
-    css=css.replace('__WATER_ART__',asset('wasserqualitaet.webp','image/webp')).replace('__WORK_ART__',asset('lehrstellenfilter.webp','image/webp'))
-    js='\n'.join((UI/name).read_text() for name in ('app.js','rule-language.js','workshop.js','thought.js','navigation.js','voice.js'))
+    css=css.replace('__ADVENT_FIRST__',asset('advent-first.webp','image/webp'))
+    css=css.replace('__ADVENT_VILLAGE__',asset('advent-village.webp','image/webp')).replace('__ADVENT_STORIES__',asset('advent-stories.webp','image/webp'))
+    js='\n'.join((UI/name).read_text() for name in ('app.js','rule-language.js','workshop.js','thought.js','navigation.js','calendar.js','family.js','sponsored-voice.js','voice.js'))
     template, js, messages = translated_interface((UI/'index.template.html').read_text(), js)
     js = (UI/'bootstrap.js').read_text() + '\n' + js
-    data=compact(dict(editions=editions(content), municipalities=municipalities, messages=messages)).replace('<','\\u003c')
+    books = editions(content)
+    if hosted:
+        keys = ('slug','short','title','door_titles','image_alt','category','slider_min','slider_max','slider_default','step')
+        for book in books.values():
+            book['dossiers'] = [{k:d[k] for k in keys if k in d} for d in book['dossiers']]
+    data=compact(dict(editions=books, municipalities=municipalities, messages=messages, hosted=hosted)).replace('<','\\u003c')
     html=template.replace('/*__STYLE__*/',css).replace('/*__STUDENT__*/',(UI/'student.css').read_text()).replace('__DATA__',data).replace('/*__APP__*/',js)
     licenses='\n'.join(p.read_text() for p in sorted((UI/'fonts').glob('*-OFL.txt')))
     html=html.replace('</head>', '<script type="text/plain" id="font-licenses">'+licenses+'</script></head>')
@@ -185,13 +190,32 @@ def browser(content):
         return "'sha256-" + base64.b64encode(digest).decode() + "'"
 
     policy = (f"default-src 'none'; script-src {source_hash('script')}; style-src {source_hash('style')}; "
-              "script-src-attr 'none'; style-src-attr 'none'; img-src data:; font-src data:; media-src blob: mediastream:; "
-              "connect-src 'self' https://api.openai.com/v1/realtime/calls https://citizenlab-voice.jonashertner.workers.dev/api/realtime/session; "
+              "script-src-attr 'none'; style-src-attr 'none'; img-src 'self' data:; font-src data:; media-src blob: mediastream:; "
+              "connect-src 'self' https://api.openai.com/v1/realtime/calls https://citizenlab-voice.jonashertner.workers.dev/api/realtime/session https://citizenlab-voice.jonashertner.workers.dev/api/sponsored/ https://citizenlab-voice.jonashertner.workers.dev/api/calendar/; "
               "worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'")
     html=html.replace('<!--__POLICY__-->', '<meta http-equiv="Content-Security-Policy" content="'+policy+'">')
-    (ROOT/'public'/'index.html').write_text(html,encoding='utf-8')
+    target = BUILD/'site' if hosted else ROOT/'public'
+    target.mkdir(parents=True, exist_ok=True)
+    (target/'index.html').write_text(html,encoding='utf-8')
+
+
+def calendar_export(content):
+    books = editions(content)
+    payload = {lang: book['dossiers'] for lang, book in books.items()}
+    (ROOT/'cloud'/'calendar-cases.json').write_text(compact(payload)+'\n',encoding='utf-8')
+
+
+def hosted_site(content):
+    from shutil import copyfile, copytree
+    browser(content, hosted=True)
+    target = BUILD/'site'
+    copytree(ROOT/'public'/'illustrations',target/'illustrations',dirs_exist_ok=True)
+    # GitHub Pages has no path routing. Preserve legacy PDF bookmarks through the dated download endpoint.
+    copyfile(ROOT/'ui'/'not-found.html',target/'404.html')
+    for name in ['CNAME','.nojekyll']:
+        if (ROOT/'public'/name).is_file(): copyfile(ROOT/'public'/name,target/name)
 
 
 if __name__=='__main__':
     content=json.loads((DATA/'labor.json').read_text())
-    {'native':native,'editions':native_editions,'titles':voice_titles,'debate':debate_export,'browser':browser,'guide':guides}[sys.argv[1]](content)
+    {'native':native,'editions':native_editions,'titles':voice_titles,'debate':debate_export,'browser':browser,'hosted':hosted_site,'calendar':calendar_export,'guide':guides}[sys.argv[1]](content)

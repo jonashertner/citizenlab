@@ -3,10 +3,31 @@
     "fr": "https://www.bafu.admin.ch/fr/debits-residuels",
     "it": "https://www.bafu.admin.ch/it/deflussi-residuali"
   },
+  "https://www.bafu.admin.ch/de/elektrische-und-elektronische-geraete": {
+    "en": "https://www.bafu.admin.ch/en/electrical-and-electronic-equipment-en",
+    "fr": "https://www.bafu.admin.ch/fr/equipements-electriques-ou-electroniques",
+    "it": "https://www.bafu.admin.ch/it/apparecchi-elettrici-ed-elettronici"
+  },
+  "https://www.bafu.admin.ch/de/freizeit-und-erholung": {
+    "fr": "https://www.bafu.admin.ch/fr/loisirs-et-detente-en-foret",
+    "it": "https://www.bafu.admin.ch/it/tempo-libero-e-ristoro"
+  },
+  "https://www.bafu.admin.ch/de/massnahmen-gegen-lichtverschmutzung": {
+    "fr": "https://www.bafu.admin.ch/fr/limitation-des-emissions-lumineuses"
+  },
   "https://www.bafu.admin.ch/de/nawa": {
     "en": "https://www.bafu.admin.ch/en/national-surface-water-quality-monitoring-programme-nawa",
     "fr": "https://www.bafu.admin.ch/fr/observation-nationale-de-la-qualite-des-eaux-de-surface-nawa",
     "it": "https://www.bafu.admin.ch/it/osservazione-nazionale-della-qualita-delle-acque-superficiali-nawa"
+  },
+  "https://www.bak.admin.ch/de/sprachen": {
+    "fr": "https://www.bak.admin.ch/fr/langues",
+    "it": "https://www.bak.admin.ch/it/lingue",
+    "rm": "https://www.bak.admin.ch/rm/linguas"
+  },
+  "https://www.bk.admin.ch/de/petitionen": {
+    "fr": "https://www.bk.admin.ch/fr/petitions",
+    "it": "https://www.bk.admin.ch/it/petizioni"
   },
   "https://www.bk.admin.ch/de/volksabstimmung-vom-1-juni-2008": {
     "fr": "https://www.bk.admin.ch/fr/votation-populaire-du-1er-juin-2008",
@@ -15,6 +36,11 @@
   "https://www.bk.admin.ch/de/volksabstimmung-vom-17-mai-1992": {
     "fr": "https://www.bk.admin.ch/fr/votation-populaire-du-17-mai-1992",
     "it": "https://www.bk.admin.ch/it/votazione-popolare-del-17-maggio-1992"
+  },
+  "https://www.blv.admin.ch/de/lebensmitteletikette": {
+    "en": "https://www.blv.admin.ch/en/food-labelling",
+    "fr": "https://www.blv.admin.ch/fr/etiquette-des-aliments",
+    "it": "https://www.blv.admin.ch/it/etichetta-alimentare"
   },
   "https://www.edoeb.admin.ch/de/datenbearbeitung-durch-den-arbeitgeber": {
     "en": "https://www.edoeb.admin.ch/en/data-processing-by-the-employer",
@@ -34,5 +60,10 @@
   "https://www.seco.admin.ch/de/faq-jugendarbeitsschutz": {
     "fr": "https://www.seco.admin.ch/fr/faq-protection-des-jeunes-travailleurs",
     "it": "https://www.seco.admin.ch/it/faq-protezione-dei-giovani-lavoratori"
+  },
+  "https://www.swisstopo.admin.ch/de/amtliches-verzeichnis-der-strassen": {
+    "en": "https://www.swisstopo.admin.ch/en/official-street-directory",
+    "fr": "https://www.swisstopo.admin.ch/fr/repertoire-officiel-des-rues",
+    "it": "https://www.swisstopo.admin.ch/it/elenco-ufficiale-delle-strade"
   }
 }

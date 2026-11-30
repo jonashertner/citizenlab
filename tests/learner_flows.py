@@ -9,7 +9,7 @@ import tempfile
 from playwright.sync_api import expect, sync_playwright
 
 from smoke import server
-from pupil_navigation import start_lesson, choose_case, open_stage, open_tool
+from pupil_navigation import classroom_page, enter_door, start_lesson, choose_case, open_stage, open_tool
 
 ROOT = Path(__file__).resolve().parents[1]
 BOOK = json.loads((ROOT / 'data/labor.json').read_text())
@@ -49,21 +49,25 @@ def current_stage(page, name):
 
 def navigation(browser, base):
     context = browser.new_context(locale='de-CH', reduced_motion='reduce', viewport={'width': 1280, 'height': 840})
-    page = context.new_page()
+    page = classroom_page(context)
     for index, case in enumerate(CASES):
         page.goto(f'{base}/?dossier={index}&age=13#fall')
         if index == 0:
             start_lesson(page,13)
+        else:
+            enter_door(page, index + 1)
         current_stage(page, 'fall')
         page.wait_for_selector('#mode:text("Lokaler C11-Server")')
-        assert page.locator('#title').text_content() == case['title']
+        assert page.locator('#title').text_content() == page.evaluate(f'corpus.dossiers[{index}].door_titles[3]')
         assert page.locator('#story').inner_text() == case['stories'][2]
         assert page.locator('#current-case').inner_text() == case['short']
     page.goto(f'{base}/?dossier=2#fall')
+    enter_door(page, 3)
     assert 'bfs=' not in page.url and 'age=' not in page.url
     for width in (320, 1440):
         page.set_viewport_size({'width': width, 'height': 844})
         page.goto(f'{base}/?dossier=2#fall')
+        enter_door(page, 3)
         expect(page.locator('#journey-back')).not_to_be_visible()
         for number, chapter in enumerate(STEPS, start=1):
             current_stage(page, chapter)
@@ -107,9 +111,10 @@ def navigation(browser, base):
     skip = page.locator('.skip')
     skip.focus()
     skip.press('Enter')
-    expect(page.locator('#coach h2')).to_be_focused()
+    expect(page.locator('#coach h2:visible')).to_be_focused()
     page.locator('#argument').fill('Beide wurden wegen Sachbeschädigung verurteilt.')
     page.reload()
+    enter_door(page, 3)
     current_stage(page, 'coach')
     assert 'Sachbeschädigung' in page.locator('#argument').input_value()
     open_stage(page, 'abschluss')
@@ -144,12 +149,14 @@ def navigation(browser, base):
     choose_case(page, 2)
     current_stage(page, 'abschluss')
     page.goto(f'{base}/?dossier=2#fall')
+    enter_door(page, 3)
     current_stage(page, 'fall')
     open_stage(page, 'werkstatt')
     page.locator('#journey-next').click()
     current_stage(page, 'abschluss')
     # A teacher may share the actual activity, including a question inside a disclosure.
     page.goto(f'{base}/?dossier=10&age=10#own-question')
+    enter_door(page, 11)
     current_stage(page, 'quellen')
     expect(page.locator('#inquiry')).to_have_attribute('open', '')
     expect(page.locator('#own-question')).to_be_focused()
@@ -161,7 +168,7 @@ def student_programs(browser, tmp):
     remote = []
     context.on('request', lambda req: remote.append(req.url) if req.url.startswith(('https:', 'http:')) else None)
     context.add_init_script("window.violations = []; document.addEventListener('securitypolicyviolation', e => violations.push([e.effectiveDirective, e.blockedURI, e.lineNumber]));")
-    page = context.new_page()
+    page = classroom_page(context)
     page.goto((ROOT / 'public/index.html').as_uri())
     start_lesson(page,11)
     check_policy(page)
@@ -260,6 +267,7 @@ def student_programs(browser, tmp):
         assert page.locator('.rule-comparison dd').all_text_contents() == [observed[0], observed[2], observed[1]]
         page.keyboard.press('Escape')
         page.reload()
+        enter_door(page, i + 1)
         open_stage(page, 'werkstatt')
         page.locator('#work-open').click()
         page.locator('#own-view').click()
@@ -337,4 +345,4 @@ if __name__ == '__main__':
             student_programs(browser, Path(tmp))
         finally:
             browser.close()
-    print(f'{engine}: lesson navigation, explicit choices, all rule boundaries, 12 personal tests and sealed offline exports passed.')
+    print(f'{engine}: lesson navigation, explicit choices, all rule boundaries, {len(CASES)} personal tests and sealed offline exports passed.')
