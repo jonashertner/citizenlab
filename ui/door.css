@@ -181,7 +181,7 @@
   #door-visit :is(.door-source-trail p,#door-reflection) { max-width:none; }
   .short-door-bar { display:block; min-height:0; padding-bottom:5pt; }
   .short-door-context { padding:0; border:0; font-size:10pt; }
-  #door-opening-action, .short-door-bar :is(button,a), .short-door-progress, .short-door-actions, .door-flap-window { display:none !important; }
+  #door-opening-action, .short-door-bar :is(button,a), .short-door-progress, .short-door-actions, .door-flap-window, .short-door-unlocked { display:none !important; }
   #door-visit :is(#door-opening,#door-perspectives,#door-grounding)[hidden] { display:block !important; }
   #door-visit .short-door-opening { display:block; }
   #door-visit #door-image { display:none; }
@@ -222,6 +222,21 @@
 .short-door-young { max-width:65ch; border-top:1px solid var(--door-rule); margin-top:1.5rem; }
 .short-door-young summary { min-height:44px; padding-block:.65em; font:620 .95rem/1.45 var(--sans); cursor:pointer; }
 #door-young-text { margin:.15rem 0 .75rem; }
+.short-door-unlocked {
+  margin-top:clamp(20px,2.6vw,34px); padding:clamp(18px,2.2vw,26px);
+  display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px 28px;
+  background:linear-gradient(135deg,#e9f0e4,#f5eedb); border:1px solid #b6c5b0; border-inline-start:4px solid var(--door-pine);
+  border-radius:3px;
+}
+.short-door-unlocked-copy { flex:1 1 28rem; min-width:0; }
+.short-door-unlocked h2 { font:400 clamp(1.35rem,2.1vw,1.75rem)/1.2 var(--serif); color:var(--door-pine); margin:0; }
+.short-door-unlocked p { margin:8px 0 0; max-width:58ch; font:450 1rem/1.5 var(--sans); color:#2e433a; }
+.short-door-unlocked-actions { display:flex; flex-wrap:wrap; gap:10px; flex-shrink:0; }
+#door-deep-case::after { content:""; display:block; flex:0 0 7px; width:7px; height:7px; border:solid currentColor; border-width:1.5px 1.5px 0 0; transform:rotate(45deg); }
+@keyframes door-unlocked-in { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:none; } }
+@media (prefers-reduced-motion: no-preference) {
+  .short-door-unlocked:not([hidden]) { animation:door-unlocked-in .28s ease-out both; }
+}
 @media screen and (max-width:700px) {
   .door-art-frame { width:min(60%,15.5rem); justify-self:center; }
   .door-art-frame:has(.wide-painting) { width:100%; }

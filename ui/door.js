@@ -91,6 +91,7 @@ function renderDoorVisit(index, step, focus = false) {
   $("door-complete").hidden = !final || done;
   $("door-finished").hidden = !final || !done;
   $("door-lab").hidden = !final || !done;
+  $("door-unlocked").hidden = !final || !done;
   if (focus) {
     window.scrollTo({top:0, behavior:"instant"});
     $(shortDoorHeadings[step]).focus({preventScroll:true});
@@ -104,6 +105,7 @@ $("door-next").addEventListener("click", () => { goDoorStep(shortDoorStep + 1); 
 $("door-calendar-top").addEventListener("click", event => { event.preventDefault(); visitCalendar(); });
 $("door-continue-calendar").addEventListener("click", () => { visitCalendar(); });
 $("door-complete").addEventListener("click", () => finishDoorVisit());
+$("door-deep-case").addEventListener("click", () => { if (canUseLabCase(shortDoorIndex)) openLabCase(shortDoorIndex); });
 $("door-lab").addEventListener("click", () => openFullLab());
 
 let doorPrintState = null;

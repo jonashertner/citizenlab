@@ -75,10 +75,19 @@ def short_visits(browser, url, language, age):
                 expect(page.locator('#door-young')).to_be_hidden()
             expect(page.locator('#door-next')).to_be_hidden()
             expect(page.locator('#end-next')).to_be_hidden()
+            expect(page.locator('#door-unlocked')).to_be_hidden()
             page.locator('#door-complete').click()
             expect(page.locator('#door-lab')).to_be_focused()
-            page.locator('#door-continue-calendar').click()
-            expect(page.locator(f'#calendar-doors [data-door="{i+1}"]')).to_be_focused()
+            expect(page.locator('#door-unlocked')).to_be_visible()
+            if i == 0:
+                page.locator('#door-deep-case').click()
+                expect(page.locator('#main')).to_be_visible()
+                expect(page.locator('#door-visit')).to_be_hidden()
+                assert page.evaluate('pick.dossier') == 0
+                page.locator('#brand-link').click()
+            else:
+                page.locator('#door-continue-calendar').click()
+                expect(page.locator(f'#calendar-doors [data-door="{i+1}"]')).to_be_focused()
             expect(page.locator(f'#calendar-doors [data-door="{i+1}"]')).to_have_class(re.compile('is-complete'))
 
 
