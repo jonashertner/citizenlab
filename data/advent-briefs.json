@@ -2,7 +2,7 @@
   "de": {
     "pausenplatz": {
       "door_question": "Wie lange darf Mia abends noch Basketball spielen?",
-      "quick_opening": "Es ist Viertel vor acht an einem warmen Abend. Erst nach dem Nachtessen hat Mia Zeit für den Basketballplatz. Direkt neben dem Korb liegt der sechsjährige Leo schon im Bett. Durch sein offenes Fenster hört er jeden Aufprall des Balls. Um 20 Uhr schliesst Sam das Tor ab.",
+      "quick_opening": "Es ist Viertel vor acht an einem warmen Abend. Erst nach dem Nachtessen hat Mia Zeit für den Basketballplatz beim Schulhaus. Direkt neben dem Korb liegt der sechsjährige Leo schon im Bett. Durch sein offenes Fenster hört er jeden Aufprall des Balls. Um 20 Uhr schliesst Sam vom Hausdienst das Tor ab.",
       "door_law": "Beim Schulhaus Moosmatt in Luzern verlangte das Bundesgericht eine genauere Prüfung des Balllärms in den Wohnungen. Eine Schliesszeit für alle Plätze legte es nicht fest.",
       "door_discussion": "Mia will das Spiel fertig machen, Leo will einschlafen. Wem würdest du heute Abend zuerst entgegenkommen?",
       "door_reflect": "Ändert das deinen Vorschlag für heute Abend? Welche feste Zeit würdest du für Schulabende und für das Wochenende auf die Tafel schreiben?",
@@ -12,7 +12,7 @@
       "door_question": "Soll Nina einen Tag vor ihrem 18. Geburtstag mitstimmen dürfen?",
       "quick_opening": "Am Sonntag stimmt die ganze Schweiz über günstigere ÖV-Abos für Jugendliche ab. Nina hat das Abstimmungsbüchlein genau gelesen und lange mit ihrer Schwester diskutiert. Am Montag wird sie 18 Jahre alt. Ein einziger Tag trennt sie vom Stimmrecht.",
       "door_law": "Bei Abstimmungen für die ganze Schweiz dürfen Schweizerinnen und Schweizer in der Regel ab 18 mitstimmen. Im Kanton Glarus dürfen sie, wenn sie dort wohnen, bei kantonalen und kommunalen Fragen grundsätzlich schon ab 16 abstimmen.",
-      "door_discussion": "Nina weiss heute genau so viel wie morgen. Wie soll Ruth am Abstimmungstisch entscheiden, damit dieselbe Regel für alle gilt?",
+      "door_discussion": "Nina weiss heute genau so viel wie morgen. Wie soll Ruth im Stimmlokal entscheiden, damit dieselbe Regel für alle gilt?",
       "door_reflect": "Was ist anders, wenn statt über einen Garten über ein Gesetz für die ganze Schweiz abgestimmt wird? Wo würdest du die Altersgrenze ziehen?",
       "door_young": "Im Garten auf dem Bild hat es Platz für eine Schaukel oder ein Gemüsebeet. Stellt eine Schüssel als Urne auf den Tisch. Wer darf einen Zettel einwerfen: auch die kleinsten Kinder?"
     },
@@ -140,7 +140,7 @@
     },
     "sankt-galler-globus": {
       "door_question": "Vor 300 Jahren mitgenommen: Wohin gehört der St. Galler Globus?",
-      "quick_opening": "Über zwei Meter hoch ist dieser Globus, bemalt mit der Erde und den Sternbildern. Im Jahr 1712 nahmen Zürcher Soldaten ihn aus dem Kloster St. Gallen mit. Fast dreihundert Jahre später wollte St. Gallen ihn zurück. Zürich wollte ihn behalten. Stell dir vor, du sitzt bei den Gesprächen mit am Tisch.",
+      "quick_opening": "Über zwei Meter hoch ist dieser Globus, bemalt mit der Erde und den Sternbildern. Im Jahr 1712 nahmen Zürcher Soldaten ihn in einem Krieg aus dem Kloster St. Gallen mit. Fast dreihundert Jahre später wollte St. Gallen ihn zurück. Zürich wollte ihn behalten. Stell dir vor, du sitzt bei den Gesprächen mit am Tisch.",
       "door_law": "Der Streit und seine Lösung sind belegt. Die drei Stimmen sind erfunden. Am digitalen Globus kannst du die Sternbilder selbst suchen.",
       "door_discussion": "Was würdest du den beiden Kindern am Globus sagen?",
       "door_reflect": "Hättest du die beiden Globen auch so verteilt? Würdest du anders entscheiden, wenn die Soldaten den Globus erst gestern mitgenommen hätten?",
@@ -248,7 +248,7 @@
     },
     "offener-tisch": {
       "door_question": "Winterliches Suppenessen: zusammensitzen oder jemand Neues kennenlernen?",
-      "quick_opening": "Draussen fällt leise Schnee, drinnen dampft die Suppe im Kerzenlicht. Lino und Nora kommen zum ersten Mal ans offene Suppenessen im Dorf und kennen nur einander. An zwei grossen Tischen ist noch genau je ein Platz frei, und von beiden Seiten wird ihnen freundlich zugewinkt. Robin am Suppentopf könnte rasch einen Stuhl hinübertragen.",
+      "quick_opening": "Draussen fällt leise Schnee, drinnen dampft die Suppe im Kerzenlicht. Lino und Nora kommen zum ersten Mal ans offene Suppenessen im Dorf und kennen nur einander. An zwei grossen Tischen ist noch genau je ein Platz frei, und von beiden Seiten wird ihnen freundlich zugewinkt. Robin organisiert das Essen und könnte rasch einen Stuhl hinübertragen.",
       "door_law": "Eine Gemeinde muss die Menschen vor dem Gesetz gleich behandeln. Wie die Stühle bei diesem Essen stehen, schreibt die Verfassung nicht vor. Die Gäste können sagen, wo sie sitzen möchten.",
       "door_discussion": "Zwei Gäste stehen in der offenen Tür. Was sagst du ihnen zur Begrüssung, bevor du einen Stuhl verschiebst?",
       "door_reflect": "Spielt Lino, Nora und Robin kurz nach. Wann tut eine freundliche Einladung gut, und wann ist es am wichtigsten, Menschen selbst wählen zu lassen?",
@@ -258,7 +258,7 @@
   "fr": {
     "pausenplatz": {
       "door_question": "Combien de temps Mia peut-elle encore jouer au basket le soir ?",
-      "quick_opening": "Il est huit heures moins le quart par une soirée douce. Mia n’a le temps d’aller au terrain qu’après le souper. Juste à côté du panier, Leo, six ans, est déjà au lit. Par sa fenêtre ouverte, il entend chaque rebond du ballon. À 20 heures, Sam ferme le portail à clé.",
+      "quick_opening": "Il est huit heures moins le quart par une soirée douce. Mia n’a le temps d’aller au terrain de basket de l’école qu’après le souper. Juste à côté du panier, Leo, six ans, est déjà au lit. Par sa fenêtre ouverte, il entend chaque rebond du ballon. À 20 heures, Sam, du service de conciergerie, ferme le portail à clé.",
       "door_law": "Pour l’école de Moosmatt, à Lucerne, le Tribunal fédéral a demandé d’examiner plus précisément le bruit du ballon tel qu’on l’entend dans les logements. Il n’a pas fixé d’heure de fermeture valable pour tous les terrains.",
       "door_discussion": "Mia veut terminer la partie, Leo veut s’endormir. À qui donnerais-tu d’abord raison ce soir ?",
       "door_reflect": "Est-ce que cela change ton idée pour ce soir ? Quelle heure écrirais-tu sur le panneau pour les soirs d’école et pour le week-end ?",
@@ -396,7 +396,7 @@
     },
     "sankt-galler-globus": {
       "door_question": "Emporté il y a 300 ans : où devrait vivre le globe de Saint-Gall ?",
-      "quick_opening": "Haut de plus de deux mètres, ce globe porte la Terre et les constellations peintes. En 1712, des soldats zurichois l’ont emporté de l’abbaye de Saint-Gall. Près de trois cents ans plus tard, Saint-Gall voulait le récupérer. Zurich voulait le garder. Imagine que tu sois à la table où l’on en discute.",
+      "quick_opening": "Haut de plus de deux mètres, ce globe porte la Terre et les constellations peintes. En 1712, pendant une guerre, des soldats zurichois l’ont emporté de l’abbaye de Saint-Gall. Près de trois cents ans plus tard, Saint-Gall voulait le récupérer. Zurich voulait le garder. Imagine que tu sois à la table où l’on en discute.",
       "door_law": "Le désaccord et son issue sont réels. Les trois voix sont imaginées. Tu peux chercher les constellations en faisant tourner le globe à l’écran.",
       "door_discussion": "Que dirais-tu aux deux enfants devant le globe ?",
       "door_reflect": "Aurais-tu laissé le vieux globe à Zurich et donné le nouveau à Saint-Gall ? Et si les soldats avaient emporté le globe hier, que déciderais-tu ?",
@@ -504,7 +504,7 @@
     },
     "offener-tisch": {
       "door_question": "Soupe d’hiver au village : s’asseoir ensemble ou rencontrer du monde ?",
-      "quick_opening": "Dehors la neige tombe doucement, dedans la soupe fume à la lueur des bougies. Lino et Nora viennent pour la première fois au repas de soupe du village et ne connaissent personne d’autre. Il reste une seule chaise à chacune des deux grandes tables, et on leur fait signe des deux côtés. Robin, près de la marmite, pourrait vite déplacer une chaise.",
+      "quick_opening": "Dehors la neige tombe doucement, dedans la soupe fume à la lueur des bougies. Lino et Nora viennent pour la première fois au repas de soupe du village et ne connaissent personne d’autre. Il reste une seule chaise à chacune des deux grandes tables, et on leur fait signe des deux côtés. Robin, qui organise le repas, pourrait vite déplacer une chaise.",
       "door_law": "Une commune doit traiter les gens de manière égale devant la loi. La Constitution ne dit pas comment placer les chaises lors de ce repas. Les invités peuvent dire où ils aimeraient s’asseoir.",
       "door_discussion": "Deux invités se tiennent dans l’encadrement de la porte. Que leur dis-tu pour les accueillir avant de bouger une chaise ?",
       "door_reflect": "Jouez brièvement Lino, Nora et Robin. Quand une invitation chaleureuse aide-t-elle vraiment, et quand est-ce essentiel de laisser chacun choisir ?",
@@ -514,7 +514,7 @@
   "it": {
     "pausenplatz": {
       "door_question": "Per quanto tempo Mia può ancora giocare a basket la sera?",
-      "quick_opening": "Sono le otto meno un quarto di una sera tiepida. Mia può andare al campetto solo dopo cena. Proprio accanto al canestro, Leo, che ha sei anni, è già a letto. Dalla sua finestra aperta sente ogni rimbalzo del pallone. Alle 20 Sam chiude il cancello.",
+      "quick_opening": "Sono le otto meno un quarto di una sera tiepida. Mia può andare al campetto di basket della scuola solo dopo cena. Proprio accanto al canestro, Leo, che ha sei anni, è già a letto. Dalla sua finestra aperta sente ogni rimbalzo del pallone. Alle 20 Sam, del servizio di custodia della scuola, chiude il cancello.",
       "door_law": "Nel caso della sede scolastica Moosmatt a Lucerna, il Tribunale federale ha chiesto di verificare con più precisione quanto rumore del pallone arrivi negli appartamenti. Non ha fissato un orario di chiusura valido per tutti i campi.",
       "door_discussion": "Mia vuole finire la partita, Leo vuole addormentarsi. A chi verresti incontro per primo stasera?",
       "door_reflect": "Questo cambia la tua proposta per stasera? Quale orario fisso scriveresti sul cartello per i giorni di scuola e per il fine settimana?",
@@ -652,7 +652,7 @@
     },
     "sankt-galler-globus": {
       "door_question": "Portato via 300 anni fa: dove deve stare il globo di San Gallo?",
-      "quick_opening": "Alto più di due metri, questo globo mostra la Terra e le costellazioni dipinte. Nel 1712 alcuni soldati di Zurigo lo portarono via dall’abbazia di San Gallo. Quasi trecento anni dopo, San Gallo lo rivoleva. Zurigo voleva tenerlo. Immagina di sederti al tavolo con chi ne discute.",
+      "quick_opening": "Alto più di due metri, questo globo mostra la Terra e le costellazioni dipinte. Nel 1712, durante una guerra, alcuni soldati di Zurigo lo portarono via dall’abbazia di San Gallo. Quasi trecento anni dopo, San Gallo lo rivoleva. Zurigo voleva tenerlo. Immagina di sederti al tavolo con chi ne discute.",
       "door_law": "La disputa e il modo in cui si è risolta sono veri. Le tre voci sono inventate. Sullo schermo puoi far girare il globo e cercare le costellazioni.",
       "door_discussion": "Che cosa diresti ai due bambini davanti al globo?",
       "door_reflect": "Anche tu avresti dato il globo vecchio a Zurigo e quello nuovo a San Gallo? Cambieresti idea se i soldati lo avessero portato via soltanto ieri?",
@@ -760,7 +760,7 @@
     },
     "offener-tisch": {
       "door_question": "Zuppa d’inverno in paese: sedersi vicini o conoscere qualcuno di nuovo?",
-      "quick_opening": "Fuori nevica piano, dentro la zuppa fuma a lume di candela. Lino e Nora vengono per la prima volta al pranzo della zuppa in paese e conoscono solo l’uno l’altra. Resta una sola sedia libera a ciascuno dei due grandi tavoli, e da entrambi i lati qualcuno li saluta con calore. Robin, con la pentola, potrebbe spostare subito una sedia.",
+      "quick_opening": "Fuori nevica piano, dentro la zuppa fuma a lume di candela. Lino e Nora vengono per la prima volta al pranzo della zuppa in paese e conoscono solo l’uno l’altra. Resta una sola sedia libera a ciascuno dei due grandi tavoli, e da entrambi i lati qualcuno li saluta con calore. Robin, che organizza il pranzo, potrebbe spostare subito una sedia.",
       "door_law": "Un Comune deve trattare le persone in modo uguale davanti alla legge. La Costituzione non prescrive come disporre le sedie per questo pasto. Gli ospiti possono dire dove vorrebbero sedersi.",
       "door_discussion": "Due ospiti sono sulla porta aperta. Che cosa dici loro per accoglierli prima di spostare una sedia?",
       "door_reflect": "Provate a fare la parte di Lino, Nora e Robin. Quando un invito caloroso aiuta davvero, e quando è più importante lasciare che siano gli ospiti a scegliere?",
@@ -770,7 +770,7 @@
   "rm": {
     "pausenplatz": {
       "door_question": "Quant ditg dastga Mia anc giugar basketball la saira?",
-      "quick_opening": "Igl è in quart avant las otg ina saira chauda. Pir suenter tschaina ha Mia temp per la plazza da basketball. Gist sper la chanastra è Leo da sis onns gia en letg. Tras sia fanestra averta auda el mintga sbat da la balla. A las 20 uras serra Sam il portal.",
+      "quick_opening": "Igl è in quart avant las otg ina saira chauda. Pir suenter tschaina ha Mia temp per la plazza da basketball sper la chasa da scola. Gist sper la chanastra è Leo da sis onns gia en letg. Tras sia fanestra averta auda el mintga sbat da la balla. A las 20 uras serra Sam dal servetsch da chasa il portal.",
       "door_law": "Tar la chasa da scola Moosmatt a Lucerna ha il Tribunal federal pretendì in examen pli exact da la canera da la balla en las abitaziuns. In’ura da serrar per tut las plazzas n’ha el betg fixà.",
       "door_discussion": "Mia vul finir il gieu e Leo vul s’endurmentar. A tgi vegnissas ti encunter sco emprim questa saira?",
       "door_reflect": "Mida quai tia proposta per questa saira? Tge ura fixa scrivessas ti sin la tavla per sairas da scola e per la fin d’emna?",
@@ -908,7 +908,7 @@
     },
     "sankt-galler-globus": {
       "door_question": "Prendì avant 300 onns: Nua tutga il globus da Son Gagl?",
-      "quick_opening": "Pli che dus meters aut è quest globus, malegià cun la Terra e las constellaziuns. Il 1712 han schuldads da Turitg prendì el or da la claustra da Son Gagl. Bunamain trais tschientaners pli tard al ha Son Gagl vulì enavos. Turitg ha vulì al tegnair. Imagina che ti sesias a maisa cun omaduas varts.",
+      "quick_opening": "Pli che dus meters aut è quest globus, malegià cun la Terra e las constellaziuns. Il 1712, durant ina guerra, han schuldads da Turitg prendì el or da la claustra da Son Gagl. Bunamain trais tschientaners pli tard al ha Son Gagl vulì enavos. Turitg ha vulì al tegnair. Imagina che ti sesias a maisa cun omaduas varts.",
       "door_law": "La dispita e sia soluziun èn documentadas. Las trais vuschs èn inventadas. Sin il globus digital pos ti tschertgar sez las constellaziuns.",
       "door_discussion": "Tge schessas ti als dus uffants che guardan il globus?",
       "door_reflect": "Avessas er ti dà il globus vegl a Turitg ed il nov a Son Gagl? Decidessas ti auter, sch’ils schuldads avessan prendì il globus pir ier?",
@@ -1016,7 +1016,7 @@
     },
     "offener-tisch": {
       "door_question": "Schuppa d’enviern: seser ensemen u emprender d’enconuscher insatgi?",
-      "quick_opening": "Dadora naiva quietamain, dadens fima la schuppa en la glisch da chandailas. Lino e Nora vegnan per l’emprima giada al gentar da schuppa avert en il vitg ed enconuschan mo in l’auter. A duas grondas maisas è anc liber mintgamai in sulet plaz, e d’omaduas varts als envidan ins cun in surrir. Robin sper l’olla pudess spert spustar ina sutga.",
+      "quick_opening": "Dadora naiva quietamain, dadens fima la schuppa en la glisch da chandailas. Lino e Nora vegnan per l’emprima giada al gentar da schuppa avert en il vitg ed enconuschan mo in l’auter. A duas grondas maisas è anc liber mintgamai in sulet plaz, e d’omaduas varts als envidan ins cun in surrir. Robin, ch’organisescha il gentar, pudess spert spustar ina sutga.",
       "door_law": "Ina vischnanca sto tractar ils umans a moda egala davant la lescha. La constituziun na prescriva betg co che las sutgas ston esser plazzadas a quest mangiar. Ils giasts pon dir nua ch’els vulessan seser.",
       "door_discussion": "Dus giasts stattan en la porta averta. Tge als dis ti per als beneventar avant che spustar ina sutga?",
       "door_reflect": "Giugai curtamain Lino, Nora e Robin. Cura fa in invit cordial bain, e cura èsi il pli impurtant da laschar tscherner ils giasts sezs?",
@@ -1026,7 +1026,7 @@
   "en": {
     "pausenplatz": {
       "door_question": "How long can Mia keep playing basketball in the evening?",
-      "quick_opening": "It is quarter to eight on a warm evening. Mia only has time for the basketball court after dinner. Right next to the hoop, six-year-old Leo is already in bed. Through his open window he hears every bounce of the ball. At eight o’clock, Sam locks the gate.",
+      "quick_opening": "It is quarter to eight on a warm evening. Mia only has time for the school basketball court after dinner. Right next to the hoop, six-year-old Leo is already in bed. Through his open window he hears every bounce of the ball. At eight o’clock, Sam, the school caretaker, locks the gate.",
       "door_law": "In the case of Moosmatt school in Lucerne, the Federal Supreme Court asked for a closer check of how loud the ball sounds inside the flats. It did not set one closing time for all playgrounds.",
       "door_discussion": "Mia wants to finish her game, and Leo wants to fall asleep. Who would you make room for first tonight?",
       "door_reflect": "Does that change your idea for tonight? What closing time would you write on the sign for school nights and for weekends?",
@@ -1164,7 +1164,7 @@
     },
     "sankt-galler-globus": {
       "door_question": "Taken 300 years ago: where should the St Gallen globe belong?",
-      "quick_opening": "Over two metres tall, this globe is painted with both the Earth and the constellations. In 1712, soldiers from Zurich took it from the monastery in St Gallen. Almost three hundred years later, St Gallen wanted it back. Zurich wanted to keep it. Imagine you are at the table when both sides meet.",
+      "quick_opening": "Over two metres tall, this globe is painted with both the Earth and the constellations. In 1712, during a war, soldiers from Zurich took it from the abbey in St Gallen. Almost three hundred years later, St Gallen wanted it back. Zurich wanted to keep it. Imagine you are at the table when both sides meet.",
       "door_law": "The dispute and its outcome are real. The three speakers are made up. On the digital globe you can look for the patterns of stars yourself.",
       "door_discussion": "What would you say to the two children looking at the globe?",
       "door_reflect": "Would you have given the old globe to Zurich and the new one to St Gallen too? Would you decide differently if the soldiers had taken the globe only yesterday?",
@@ -1272,7 +1272,7 @@
     },
     "offener-tisch": {
       "door_question": "Winter soup table: sit together for comfort, or meet someone new?",
-      "quick_opening": "Outside, snow falls softly; inside, soup steams in the candlelight. Lino and Nora are visiting the village’s open soup lunch for the first time and know only each other. One chair is left at each of two big tables, and people wave warmly from both sides. Robin, ladling soup, could easily carry a chair across.",
+      "quick_opening": "Outside, snow falls softly; inside, soup steams in the candlelight. Lino and Nora are visiting the village’s open soup lunch for the first time and know only each other. One chair is left at each of two big tables, and people wave warmly from both sides. Robin, who hosts the soup lunch, could easily carry a chair across.",
       "door_law": "A municipality must treat people equally before the law. The Constitution does not say how the chairs should be arranged at this meal. The guests can say where they would like to sit.",
       "door_discussion": "Two guests stand in the open doorway. What do you say to welcome them before moving a single chair?",
       "door_reflect": "Act out Lino, Nora and Robin for a minute. When does a warm invitation help most, and when does it matter most to let people choose for themselves?",
