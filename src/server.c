@@ -131,7 +131,7 @@ static int load_db(const char *path) {
     }
     db = mmap(NULL, sizeof(*db), PROT_READ, MAP_PRIVATE, fd, 0);
     close(fd);
-    if (db == MAP_FAILED || db->magic != GERECHT_MAGIC || db->fnv1a_hash != gerecht_checksum(db) ||
+    if (db == MAP_FAILED || (db->magic != GERECHT_MAGIC && db->magic != GERECHT_MAGIC_V7) || db->fnv1a_hash != gerecht_checksum(db) ||
         db->dossier_count != MAX_DOSSIERS || !db->muni_count || db->muni_count > MAX_MUNIS)
         return 0;
     for (size_t i = 0; i < MAX_AGES; ++i)
@@ -141,9 +141,17 @@ static int load_db(const char *path) {
         const dossier_record_t *d = &db->dossiers[i];
         if (!memchr(d->title, 0, sizeof(d->title)))
             return 0;
-        for (int t = 0; t < TIERS; ++t)
-            if (!memchr(d->tier_json[t], 0, sizeof(d->tier_json[t])))
+        if (db->magic == GERECHT_MAGIC_V7) {
+            for (int t = 0; t < TIERS; ++t)
+                if (!memchr(d->v7_tier_json[t], 0, sizeof(d->v7_tier_json[t])))
+                    return 0;
+        } else {
+            if (d->lesson.shared[0] != '{' || !memchr(d->lesson.shared, 0, sizeof(d->lesson.shared)))
                 return 0;
+            for (int t = 0; t < TIERS; ++t)
+                if (d->lesson.stories[t][0] != '"' || !memchr(d->lesson.stories[t], 0, sizeof(d->lesson.stories[t])))
+                    return 0;
+        }
     }
     catalog[catalog_len++] = '[';
     for (uint32_t i = 0; i < db->muni_count; ++i) {
@@ -189,7 +197,17 @@ static void state(client_t *c, int bfs, int age, int dossier, int language) {
     int tier = age <= 9 ? 0 : age <= 12 ? 1 : age <= 15 ? 2 : 3;
     int age_index = age <= 9 ? 0 : age - 9;
     const char *a = language ? translated[language - 1].ages[age_index] : db->ages[age_index].json;
-    const char *lesson = language ? translated[language - 1].tiers[dossier][tier] : d->tier_json[tier];
+    const char *lesson;
+    char assembled[sizeof(d->lesson.shared) + sizeof(d->lesson.stories[0]) + 16];
+    if (language) {
+        lesson = translated[language - 1].tiers[dossier][tier];
+    } else if (db->magic == GERECHT_MAGIC_V7) {
+        lesson = d->v7_tier_json[tier];
+    } else {
+        // The four age groups share the case, its sources and its program.
+        snprintf(assembled, sizeof(assembled), "{\"story\":%s,%s", d->lesson.stories[tier], d->lesson.shared + 1);
+        lesson = assembled;
+    }
     char local[16], ct[16], ch[16], name[80], canton[6], lang[6];
     percent(local, m->yes, dossier == 1 ? m->valid : 0);
     percent(ct, m->canton_yes, dossier == 1 ? m->canton_valid : 0);

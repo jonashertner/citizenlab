@@ -27,7 +27,7 @@
     {
       "cycle": "13 to 15 years",
       "headline": "First light jobs",
-      "summary": "From 13, you can do some light jobs if the rules for young workers are met. You must still be able to go to school and keep up there. The work must not harm your health or development."
+      "summary": "From 13, you can do some light jobs if the rules for young workers are met. You must still be able to go to school and keep up there. The work must not put your safety or health at risk or harm your development."
     },
     {
       "cycle": "13 to 15 years",
@@ -92,7 +92,7 @@
       "docket": "BGer 1C_278/2010, consid. 4.4.8 and 4.5",
       "feynman": "At the Moosmatt school in Lucerne, there was no reliable assessment of the noise from ball games in the nearby flats. The Federal Supreme Court sent the case back to be examined again. It did not set a general closing time.",
       "public_title": "Who would the municipality listen to?",
-      "public_text": "An evening on the court and a visit to the flat next door tell two different stories. Which observation would you bring to the discussion?",
+      "public_text": "Imagine you hear the game first from the edge of the court and then from the flat next door. What would you hear in each place? What should the municipality know before it sets a closing time?",
       "parl_title": "Playing time or quiet time?",
       "parl_pro": "An open court in the evening also lets people play who don't have time during the day.",
       "parl_con": "A clear closing time gives families next to the court a reliably quiet evening.",
@@ -135,7 +135,7 @@
       "public_label": "Class discussion",
       "workshop": {
         "question": "Does this starting time pass your closing-time test?",
-        "context": "In the code, stunde means the starting hour and vorschlag means your closing time. Try both rules exactly at closing time. Then try 3, which means 3 a.m. Could the app tell you whether the gate was open that early?",
+        "context": "In the code, stunde is the starting hour and vorschlag is your closing time. Enter your closing time as the starting hour. Compare the two answers. Then enter 3, which means 3 a.m. Could either rule tell whether the gate was open that early?",
         "fields": [
           {
             "label": "Starting hour (0 to 23)"
@@ -160,10 +160,14 @@
             "name": "One hour later"
           }
         ],
-        "reflection": "What happens if a game starts just before closing time and lasts an hour? What else would the app need to know?"
+        "reflection": "What happens if a game starts just before closing time and lasts an hour? What else would the app need to know?",
+        "step_labels": {
+          "spielminuten": "Minutes from the starting hour until closing (0 after closing)",
+          "zeitabstand": "Minutes until closing (a negative number means the start is after closing)"
+        }
       },
       "thought": {
-        "shared": "At the closing time you chose, six children are playing on the school playground. The noise level, the players and the neighbours stay the same.",
+        "shared": "When the gate closes at the time you chose, six children are still playing on the school playground and want to keep going. The noise level, the players and the neighbours stay the same.",
         "a": "A second public court ten minutes' walk away is still open and empty.",
         "b": "The second court is closed because of building work.",
         "question": "How much does it matter for your closing time whether the children can go somewhere else?"
@@ -171,16 +175,18 @@
       "research": [
         {
           "label": "Where is there space to play in Basel?",
-          "task": "Find two playgrounds on the map. How can you tell whether children are allowed to play there in the evening? What information are you missing?",
+          "task": "Find two playgrounds on the map. Does the map show whether children are allowed to play there in the evening? If not, what information is missing?",
           "first_step": "Find two playgrounds on the Basel map. Pick a street between them. Which playground is easier to reach on foot from that street?"
         },
         {
           "label": "How do courts judge noise?",
-          "task": "Choose a second ruling. Compare the time of day and the neighbourhood with our school playground. Which differences could change the ruling?",
+          "task": "From the list, choose a ruling other than the Moosmatt school case. Compare the time of day and where the flats are with our school playground. Which differences could change the ruling?",
           "first_step": "With someone who reads German, open one ruling from the list. Find the word «Lärm» (German for noise). Who heard the noise?"
         }
       ],
-      "law_simple": "The judges needed to know how loud the games sounded inside the nearby flats. They sent this case back to be checked again. The judges did not set a closing time for every school playground."
+      "law_simple": "The judges needed to know how loud the games sounded inside the nearby flats. They sent this case back to be checked again. The judges did not set a closing time for every school playground.",
+      "argument_fact": "The court ordered a closer check of the noise in the nearby flats. It set no closing time for other school playgrounds.",
+      "look_closer": "Picture a sign on a playground gate. Which words on it would tell you whether you could play there on a Sunday afternoon?"
     },
     {
       "short": "Voting age",
@@ -194,7 +200,7 @@
         "A vote lets people help decide a question, for example a new rule for Switzerland. Your class gets to suggest a voting age. Which birthday should someone reach before they can vote?",
         "A 16-year-old wants a say on a proposal that will affect her for years. Her older brother thinks she should wait until she is an adult. What age would you choose for voting on questions for the whole of Switzerland?",
         "At a youth debate, a 16-year-old apprentice meets an 18-year-old who can vote for the first time. They are discussing the age for voting on national proposals. Choose an age. What makes it a fair dividing line?",
-        "You are drafting a rule for the voting age at federal level. A Swiss citizen will reach your age limit the day after a vote. Why should the rule include people born a day earlier and exclude this person?"
+        "You are drafting a rule for the voting age at federal level. A Swiss citizen will reach your age limit the day after a vote. Someone born one day earlier may vote. How would you explain your rule to the person who has to wait?"
       ],
       "roles": [
         {
@@ -210,7 +216,7 @@
       ],
       "prompts": [
         "How could someone just below your limit already have a say today?",
-        "What experience should a person have by the age you chose?",
+        "What experience should a person have by the age you chose? Does everyone that age have it?",
         "Two people were born one day apart. One reaches your age limit on voting day, the other the day after. How would you explain your limit to both of them?"
       ],
       "docket": "Art. 136 para. 1 BV and Art. 56 para. 1 KV GL",
@@ -293,12 +299,16 @@
             "name": "One year older"
           }
         ],
-        "reflection": "Does a birthday tell you how well someone understands the proposal? What reasons are there to keep one shared age limit anyway?"
+        "reflection": "Does a birthday tell you how well someone understands the proposal? What reasons are there to keep one shared age limit anyway?",
+        "step_labels": {
+          "wartejahre": "Birthdays still to come before reaching your chosen voting age",
+          "naechstegrenze": "Lowest voting age this template accepts (years)"
+        }
       },
       "thought": {
         "shared": "A 16-year-old Swiss girl wants to take part in a federal vote. Check what your rule says in both cases. Does the same answer seem right in each?",
-        "a": "The proposal would apply for one year.",
-        "b": "The same proposal would apply for thirty years.",
+        "a": "If the proposal is accepted, the decision has an effect for one year.",
+        "b": "If the same proposal is accepted, the decision has an effect for thirty years.",
         "question": "Should it matter how long the consequences last when deciding who gets a vote?"
       },
       "research": [
@@ -313,7 +323,9 @@
           "first_step": "Find your municipality. Did it already exist in 1991? Check whether other municipalities have joined it since then, even if its name stayed the same. Ask someone to help you."
         }
       ],
-      "law_simple": "For votes on questions for the whole country, Swiss citizens can generally vote once they turn 18. Glarus has a different rule for its own canton and its municipalities. There, Swiss citizens who live in Glarus can generally vote on cantonal and municipal questions from 16."
+      "law_simple": "For votes on questions for the whole country, Swiss citizens can generally vote once they turn 18. Glarus has a different rule for its own canton and its municipalities. There, Swiss citizens who live in Glarus can generally vote on cantonal and municipal questions from 16.",
+      "argument_fact": "The municipality reports how many people voted yes and how many voted no. It gives no voters’ names and shows no one’s ballot paper.",
+      "look_closer": "Two Swiss friends turn 18 one day apart, one on the Sunday of a federal vote and the other on Monday. Which friend is old enough to vote that Sunday?"
     },
     {
       "short": "Monetary penalty",
@@ -321,18 +333,18 @@
       "title": "How much should each person pay as a criminal penalty?",
       "caption": "For someone earning less, the same penalty in francs takes a larger share of their pay.",
       "image_alt": "Two hands compare different-sized piles of coins.",
-      "slider_label": "How much of each 100 francs of monthly pay should each person pay as the whole penalty in the game? Here, 10% means 10 francs out of 100.",
+      "slider_label": "Choose how many francs each person pays out of every 100 francs of monthly pay. If you would give both the same penalty in francs, say so in your written reason.",
       "stories": [
-        "Two adults each damage someone else's bike on purpose. That's a crime. Both are equally to blame. A court orders each of them to pay money as a punishment. One earns four times as much as the other. In the game, choose how many francs each should pay out of every 100 francs they earn in a month.",
-        "Two adults each damage someone else's bike on purpose. A court finds them equally to blame and orders each to pay a criminal penalty. One earns 2,000 francs a month and the other earns 8,000. In the game, how much of each 100 francs of pay should each person pay as the whole penalty?",
-        "Two adults each deliberately damage someone else's bike. A court finds them equally to blame for damage to property and sentences both to a monetary penalty. One earns 2,000 francs a month, the other 8,000. The same amount in francs would hit them unequally. The same share of pay gives two different amounts. In the simulation, choose the percentage of a month's pay that each should pay as the whole penalty.",
-        "Two adults each deliberately damage someone else's bike. The court finds them equally to blame and sentences them to the same number of day-fines. One earns 2,000 francs a month, the other 8,000. In the simulation you set the whole penalty as a share of monthly pay. Which share do you choose? What financial pressure does that calculation miss?"
+        "Two adults each damage someone else's bike on purpose. Both are equally to blame. A court orders each to pay money to the state as punishment. One earns four times as much as the other. If both paid 100 francs, that would take more of the smaller pay. In the game, choose how many francs each should pay out of every 100 they earn in a month.",
+        "Two adults each damage someone else's bike on purpose. The court finds them equally to blame and orders each to pay a criminal penalty. One earns 2,000 francs a month and the other earns 8,000. A penalty of 100 francs would cost both the same number of francs. What if both paid the same share of their pay instead? Choose how many francs out of every 100 each should pay.",
+        "Two adults each deliberately damage someone else's bike. A court finds them equally to blame for damage to property and sentences both to a monetary penalty. One earns 2,000 francs a month, the other 8,000. A fixed penalty of 100 francs would take 5% of the lower pay but only 1.25% of the higher pay. A share of 5% would mean 100 francs for one and 400 francs for the other. In the simulation, choose the percentage of a month's pay that each should pay as the whole penalty.",
+        "Two adults each deliberately damage someone else's bike. They are equally to blame. One earns 2,000 francs a month, the other 8,000. A fixed penalty of 100 francs takes a larger share of the lower income. In the simulation, you choose a share of monthly pay for the whole penalty. In a Swiss court, equal blame calls for the same number of day-fines, whose value depends on each person’s circumstances. What would your percentage miss?"
       ],
       "roles": [
         {
           "name": "On a tight budget",
           "body": "After rent and health insurance, there are only a few francs left from your pay for unexpected costs.",
-          "question": "Which bill would you put off until next month?"
+          "question": "What would you have to put off this month to pay the penalty?"
         },
         {
           "name": "With a bigger budget",
@@ -348,9 +360,9 @@
       "docket": "BGE 134 IV 60, consid. 5.3 and 6.1",
       "feynman": "Swiss courts set a monetary penalty in two steps. How much blame the person bears for the offence determines the number of units, called day-fines. Each unit’s value depends on the offender’s personal and financial circumstances. Our classroom model uses a share of monthly pay instead of day-fines. A fine (Busse) is a separate type of penalty.",
       "public_title": "What counts as equal for you?",
-      "public_text": "As a class, compare a fixed amount with a fixed share of pay. Then each of you describes one invented person for whom this makes a noticeable difference.",
+      "public_text": "Imagine each person pays 100 francs. How much of each person's monthly pay does that take? Now try 5 francs out of every 100 earned. When pay rises, what happens to the amount paid under each rule?",
       "parl_title": "Same share, same burden?",
-      "parl_pro": "The same share of income can make sure that both people feel the penalty.",
+      "parl_pro": "Taking the same share of pay could make the penalty matter to both people.",
       "parl_con": "A fixed share doesn't show how much someone has left to live on after essential expenses.",
       "sources": [
         null,
@@ -372,7 +384,7 @@
         }
       ],
       "lit": {
-        "question": "How does money change the way the people of Güllen judge?"
+        "question": "In Dürrenmatt's play, a rich woman offers a poor town a large sum of money for a man's death. How can money change the way the people of Güllen judge right and wrong?"
       },
       "erwaegung": "Swiss courts set a monetary penalty in two steps. How much blame the person bears for the offence determines the number of units, called day-fines. Each unit’s value depends on the offender’s personal and financial circumstances. Our classroom model uses a share of monthly pay instead of day-fines. A fine (Busse) is a separate type of penalty.",
       "politics": {
@@ -423,7 +435,11 @@
             "name": "Same amount, higher pay"
           }
         ],
-        "reflection": "Who is affected if you switch from a percentage to a fixed amount? Which expense does your rule leave out?"
+        "reflection": "Who is affected if you switch from a percentage to a fixed amount? Which expense does your rule leave out?",
+        "step_labels": {
+          "grenze": "Highest penalty this template allows (francs)",
+          "nachstrafe": "Monthly pay left after the entered penalty, before other expenses (francs)"
+        }
       },
       "thought": {
         "shared": "Imagine one adult who has deliberately damaged someone else's bike. In both situations, how much they are to blame and their monthly pay stay the same. You're checking the amount of the monetary penalty.",
@@ -439,7 +455,7 @@
         },
         {
           "label": "What's left to live on?",
-          "task": "Find a court ruling about day-fines. Which of the person's expenses does the court count when setting the amount? Look for any expenses it leaves out.",
+          "task": "Find a court ruling about day-fines. Which of the person's expenses does the court count when setting the amount? Note whether the ruling also mentions expenses that it does not count.",
           "first_step": "Choose a ruling together. Which expenses of the person does the court mention?"
         }
       ],
@@ -447,7 +463,9 @@
       "edge_questions": [
         "What would it mean if the monetary penalty in the simulation were zero francs?",
         "What would the person have left for rent and food after this penalty?"
-      ]
+      ],
+      "argument_fact": "At 5 francs for every 100 francs earned, a person earning 2,000 francs a month pays 100 francs. A person earning 8,000 francs pays 400.",
+      "look_closer": "Imagine two purses, one with 20 francs and one with 80. Which person gives up a bigger share of their money to pay the same 5 francs?"
     },
     {
       "category": "Public space",
@@ -503,7 +521,7 @@
         }
       ],
       "lit": {
-        "question": "What responsibility does someone carry when they speak out in public against an injustice?"
+        "question": "In Kleist's story, a man decides he must get justice for himself. In doing so, he harms other people. Where would you draw the line between fair protest and a new injustice?"
       },
       "erwaegung": "Art. 22 of the Federal Constitution protects peaceful demonstrations. The authorities must weigh the group's interest in reaching its audience against other people's use of the square. Under Art. 36, a restriction normally needs a legal basis. It must serve a public interest or protect other people's fundamental rights, and it must be proportionate. Could keeping a path clear protect access while the demonstration goes ahead? The Constitution sets no single time limit for every demonstration.",
       "politics": {
@@ -551,7 +569,11 @@
             "name": "A different requested length"
           }
         ],
-        "reflection": "What does your code say if the demonstration lasts exactly as long as allowed? What would a limit of zero hours mean for the group?"
+        "reflection": "Imagine your limit is one hour. Which template accepts a demonstration lasting exactly one hour? What happens to a request for that hour if you use the other template?",
+        "step_labels": {
+          "beantragt": "Time requested on the square (minutes)",
+          "zeitfenster": "Time available for the demonstration under your proposal (minutes)"
+        }
       },
       "thought": {
         "shared": "A peaceful demonstration wants to use the market square on Saturday. The number of participants and the requested length stay the same.",
@@ -571,7 +593,9 @@
           "first_step": "Look together at the title of the 2014 proposal. Which square is it about? Who wants to use it?"
         }
       ],
-      "law_simple": "People have the right to demonstrate peacefully. The people deciding for the town must consider two things. Can the group reach the people it wants to speak to? Who else needs the square? The town can look at another spot on the square, clear paths or another time."
+      "law_simple": "People have the right to demonstrate peacefully. The people deciding for the town must consider two things. Can the group reach the people it wants to speak to? Who else needs the square? The town can look at another spot on the square, clear paths or another time.",
+      "argument_fact": "Both groups want to use the same square at the same time.",
+      "look_closer": "Picture a fruit stall at one end of the square and a group holding signs at the other. Where would you leave a path for someone pushing a pram?"
     },
     {
       "short": "Team photo",
@@ -583,7 +607,7 @@
       ],
       "caption": "The team picture after the tournament",
       "image_alt": "A camera shows the team on the sports ground.",
-      "slider_label": "Who would you ask the players for permission to show the photo to?",
+      "slider_label": "For which group of viewers would you ask every player for permission to show the photo?",
       "options": [
         "Just the team",
         "Team and families",
@@ -591,9 +615,9 @@
         "Public website"
       ],
       "stories": [
-        "Your team takes a photo after a tournament. One player wants to keep the photo but does not want everyone on the internet to see it. Who would you ask the players for permission to show it to?",
+        "Your team takes a photo after a tournament. One player wants to keep the photo but does not want everyone on the internet to see it. Pick one group you would like to show the photo to. What would you ask the players first?",
         "Your club takes a team photo. Some players want to show their grandparents. One player wants to choose where people can see her face. Pick one group of viewers. What would you ask each player before sharing the photo with that group?",
-        "The club committee wants a cover photo for the new season. The players posed for a photo to remember a tournament. Before the committee uses it again, it needs to think about who would see it. Which use would you ask each player to agree to?",
+        "The club committee wants a cover photo for the new season. The players posed for a photo to remember a tournament. Before the committee uses it for something new, it needs to think about who would see it. Which use would you ask each player to agree to?",
         "A private sports club wants one team photo for its team chat, its annual report and its public website. So far the players have only discussed taking the tournament photo. Pick one audience. What should a player know about who will see the photo and how the club will use it before agreeing?"
       ],
       "roles": [
@@ -680,23 +704,26 @@
         "reflection": "What happens to one person's no under the majority rule? What would that mean for their picture?",
         "input_check": {
           "message": "There are more yeses than people. Check both numbers."
+        },
+        "step_labels": {
+          "ohnezusage": "People in the photo who have not said yes to this use"
         }
       },
       "thought": {
         "shared": "Everyone in the picture agrees to the photo being shared in the closed team chat. The coach wants to show exactly this picture on the club website.",
         "a": "Everyone also agrees to it being published on this website.",
         "b": "One person agrees only to the team chat, not to the website.",
-        "question": "How much weight does a single no carry when the whole club would like to show the picture?"
+        "question": "In case B, would you show the picture on the club website? Give a reason for your decision."
       },
       "research": [
         {
           "label": "Who can decide about a photo themselves?",
-          "task": "Read what the law means by capacity of judgement (Urteilsfähigkeit). What would a player need to know about who will see her photo before she decides?",
+          "task": "Art. 16 ZGB explains who the law treats as capable of judgement (Urteilsfähigkeit). It does not mention photos. Read it, then think about your team. What would a player need to know about who will see her photo before she decides?",
           "first_step": "Read Art. 16 ZGB with someone. What would a child need to know about the photo to say yes or no themselves?"
         },
         {
           "label": "What makes a person recognisable?",
-          "task": "Look for a court decision on the right to your own image. What made the person recognisable? Compare why the picture in that case was published with why your team wants to publish its photo.",
+          "task": "Look for a court decision on the right to your own image. Does the court say what made the person recognisable? If it does, note it. Then compare why the picture in that case was published with why your team wants to publish its photo.",
           "first_step": "With an adult, search for «Recht am eigenen Bild» (the right to your own image). Choose a decision you can read together. Who wanted to show a picture? Who was in it?"
         }
       ],
@@ -704,7 +731,9 @@
       "edge_questions": [
         "What changes for the team if someone forwards the photo beyond the intended group?",
         "What choice does a child still have if they don't want to be recognisable to this group?"
-      ]
+      ],
+      "argument_fact": "A player can agree to the team chat photo and still say no to putting it on a public website.",
+      "look_closer": "Imagine a team photo on one player's phone. Who else could see it if the player forwarded it to another chat?"
     },
     {
       "short": "Bus stop",
@@ -725,14 +754,14 @@
       "stories": [
         "The pavement is too low at three bus stops. In a wheelchair, it is hard to get onto the bus there. At the station, many people change buses. At the hospital, patients go to their appointments. Near the homes, the nearest stop without a step is far away. The builders can start at one stop tomorrow. Which one should they rebuild first?",
         "At the station, the hospital and a stop near people's homes, the pavement needs raising so people in wheelchairs can board the bus by themselves. Many passengers change at the station, patients have appointments at the hospital, and near the homes the alternative is a long detour. There is one building team. Where should it start?",
-        "At the station, lots of passengers change buses or trains. At the hospital, patients need to reach appointments. At the neighbourhood stop, there is no other route without steps. All three stops will be rebuilt. Where should the only building team start?",
+        "At three bus stops, a step makes it hard to get onto the bus in a wheelchair. At the station, lots of passengers change buses or trains. At the hospital, patients need to reach appointments. At the neighbourhood stop, there is no other route without steps. All three stops will be rebuilt. Where should the only building team start?",
         "Three bus stops need better wheelchair access. At the station, many passengers make connections. The hospital serves patients and staff. Near the homes, the alternative is a long detour. Which stop gets rebuilt first? What can the operator offer at the other two while people wait?"
       ],
       "roles": [
         {
           "name": "On the way to the early shift",
           "body": "The bus leaves your neighbourhood just before six. You use a wheelchair. If you miss your connection, you'll be late for work.",
-          "question": "Could you make your journey tomorrow without someone happening to help you?"
+          "question": "How would you get to work tomorrow if nobody were there to help you board?"
         },
         {
           "name": "On the way to treatment",
@@ -780,7 +809,7 @@
       ],
       "workshop": {
         "question": "Does this stop get priority in the model?",
-        "context": "You've chosen which stop to rebuild first. Now check one stop at a time. How many extra minutes does the detour take? How many passengers use the stop each day? In the code, umweg means the extra minutes and fahrgaeste means the daily passenger count. The numbers 15 and 80 are made up for this model. What could help passengers while they wait for the work?",
+        "context": "Check one stop at a time. In the code, umweg is the extra travel time in minutes and fahrgaeste is the number of passengers per day. The numbers 15 and 80 are examples for this exercise. Several stops could pass your test. How would you choose which one gets the building team first?",
         "fields": [
           {
             "label": "Extra journey time in minutes"
@@ -808,10 +837,14 @@
             "name": "Both thresholds reached"
           }
         ],
-        "reflection": "Which stops drop out if you require both criteria? What does the model leave out, and what do you only find out when you visit in person?"
+        "reflection": "Which stops would the code suggest if one criterion is enough? Which stops drop out if you require both criteria? What does the model leave out, and what do you only find out when you visit in person?",
+        "step_labels": {
+          "wegfehlt": "Extra minutes needed for the detour to reach 15 minutes",
+          "zahlfehlt": "Additional passengers needed to reach 80 per day"
+        }
       },
       "thought": {
-        "shared": "Two stops are waiting to be rebuilt. In both situations, the same number of people use the bus at the hospital, and the same building team is available.",
+        "shared": "Imagine the stop at the hospital is waiting to be rebuilt. In situation A and situation B, the same number of people travel there by bus. In both situations, the rebuild starts on the same day.",
         "a": "Until the rebuild, there's a reliable replacement bus at the hospital that you don't need to book in advance.",
         "b": "The same replacement bus has to be booked a day in advance.",
         "question": "In situation B, which journey could you no longer make at short notice? What freedom does that take away?"
@@ -819,8 +852,8 @@
       "research": [
         {
           "label": "What information helps with getting on?",
-          "task": "Look at the accessibility features. Which two pieces of information do you need for a journey in a wheelchair? What information might be missing for bus stops?",
-          "first_step": "Which piece of information helps you know whether you can get on with a wheelchair?"
+          "task": "The German overview lists data about boarding points (Haltekanten) and connections (Verbindungen). Choose two entries from the list. For each, name one fact you would want before travelling in a wheelchair. What would you still have to check at the stop?",
+          "first_step": "Find «Haltekanten» in the German list. This means the place where you board. What would you want to know before boarding a bus in a wheelchair?"
         },
         {
           "label": "Who runs the line?",
@@ -828,7 +861,9 @@
           "first_step": "Look up the name of a bus or railway company where you live."
         }
       ],
-      "law_simple": "People with disabilities must, as a rule, be able to use public transport too. In exceptional cases, the law allows a stop to stay as it is. If so, the transport company or the public authority in charge must offer another suitable way to travel."
+      "law_simple": "People with disabilities must, as a rule, be able to use public transport too. In exceptional cases, the law allows a stop to stay as it is. If so, the transport company or the public authority in charge must offer another suitable way to travel.",
+      "argument_fact": "While one stop is being rebuilt, people still need to get on the bus at the other two.",
+      "look_closer": "Picture a bus pulling up beside the kerb. What would you look for to tell whether a wheelchair could roll from the pavement onto the bus?"
     },
     {
       "short": "Holiday job",
@@ -843,8 +878,8 @@
       "slider_label": "How many hours should Noa work in one day?",
       "unit": " hrs",
       "stories": [
-        "Noa is 14 and earns money helping at a fruit shop in the school holidays. Noa's friends want to go to the lake that afternoon. How many hours of light work would you plan for one day?",
-        "Noa is 14 and wants to earn money in the first half of the school holidays. The fruit shop offers light work. Longer shifts mean more pay and less free time. How many hours would you plan for one shift?",
+        "Noa is 14 and sorts fruit at a fruit shop five days a week in the school holidays. Every hour brings in money. In the afternoon, Noa wants to go to the lake with friends. How many hours should Noa work in one day?",
+        "Noa is 14 and wants to earn money in the first half of the school holidays. The fruit shop offers light work. Longer shifts mean more pay and less free time. How many hours would you plan for one working day?",
         "Noa is 14 and still at school. A fruit shop offers light work five days a week in the holidays. More hours mean more pay and less time to rest. How many hours a day would you plan for Noa?",
         "Noa is 14 and still attends compulsory school. The fruit shop needs help sorting fruit in the first half of the holidays. Choose the length of Noa's working day. How would you balance earnings, breaks and time off over the week?"
       ],
@@ -875,7 +910,7 @@
       "erwaegung": "The Ordinance on the Protection of Young Workers (Jugendarbeitsschutzverordnung, ArGV 5) allows young people of compulsory school age who are 13 or older to do light work. The work must not harm their health, safety or physical and mental development, nor their school attendance or performance. In the school holidays, they may work for no more than half of the holiday period. The limits are a maximum of eight hours a day, forty hours a week and a time window from 6 a.m. to 6 p.m. If the work lasts more than five hours, a break of at least half an hour is required.",
       "public_label": "Class discussion",
       "public_title": "When is work light?",
-      "public_text": "Sorting apples and carrying heavy crates are different tasks. Which task in the shop would you observe first?",
+      "public_text": "Sorting apples and carrying heavy crates are different tasks. Which of these tasks would you check more closely before Noa takes it on, and why?",
       "politics_label": "Protection at work",
       "politics": {
         "title": "What applies to a first job?",
@@ -898,7 +933,7 @@
       ],
       "workshop": {
         "question": "Does the holiday plan fit your rule?",
-        "context": "You set a daily limit. In the code, vorschlag is the number of hours you chose. For this game, multiply it by five to get a weekly limit. At eight hours a day, that is 40 hours a week, the legal maximum. The sign && means both checks must pass. Your code checks hours only. You still need to plan breaks, keep the work between 6 a.m. and 6 p.m. and check how many holiday weeks Noa works.",
+        "context": "In the code, vorschlag is the daily limit you chose. The weekly limit in the app is five times that number. A six-hour day gives a 30-hour week. The sign && means that both checks must pass. Which other rules about holiday work would you still need to check before Noa could take the shift?",
         "fields": [
           {
             "label": "Hours per working day"
@@ -926,7 +961,11 @@
             "name": "Six days at your daily length"
           }
         ],
-        "reflection": "If you use only the day check, what workload could stay hidden in the six-day trial?"
+        "reflection": "If you use only the day check, what workload could stay hidden in the six-day trial?",
+        "step_labels": {
+          "wochenstunden": "Planned working hours this week",
+          "wochenlimit": "Weekly limit in hours for five days at your daily limit"
+        }
       },
       "thought": {
         "shared": "Noa is 14 and works at the fruit shop in the holidays. Start with the same shift, the same work and the same hourly pay in both situations.",
@@ -950,7 +989,9 @@
       "edge_questions": [
         "How can Noa earn money on short shifts and still keep time for themselves?",
         "How much time is left for breaks and rest on a long working day?"
-      ]
+      ],
+      "argument_fact": "Five six-hour shifts add up to 30 hours of work. Noa also needs breaks and time off.",
+      "look_closer": "Noa starts at 8 in the morning and finishes at half past 2 in the afternoon, with half an hour for lunch. How much time does Noa spend working?"
     },
     {
       "short": "Naturalisation",
@@ -989,7 +1030,7 @@
       "prompts": [
         "How do you protect someone the village could recognise even with the name left out?",
         "How could others spot unequal treatment under your rule?",
-        "Which example would you use to test whether your rule is clear and discreet?"
+        "Imagine a neighbour reads what the town publishes under your rule. Which detail could tell them who the person is?"
       ],
       "keywords": [
         "open|example|know|public|transparen",
@@ -997,8 +1038,8 @@
       ],
       "law_type": "Case law",
       "docket": "BGE 129 I 232, consid. 3.7",
-      "feynman": "A secret ballot shows how many people voted no. It does not show which reasons led the majority to turn down an application. That is why the Federal Supreme Court ruled that such a ballot cannot give the applicant the reasons they are owed. Today Art. 16 and 17 of the Swiss Citizenship Act (BüG) require an explanation for a refusal and protection for the applicant’s private life.",
-      "erwaegung": "A secret ballot shows how many people voted no. It does not show which reasons led the majority to turn down an application. That is why the Federal Supreme Court ruled that such a ballot cannot give the applicant the reasons they are owed. Today Art. 16 and 17 of the Swiss Citizenship Act (BüG) require an explanation for a refusal and protection for the applicant’s private life.",
+      "feynman": "A secret ballot on one person's application shows how many people voted no. It does not show which reasons led the majority to turn the application down. That is why the Federal Supreme Court ruled in 2003 that such a ballot cannot give the applicant the reasons they are owed. Today Art. 16 and 17 of the Swiss Citizenship Act (BüG) require an explanation for a refusal and protection for the applicant’s private life.",
+      "erwaegung": "A secret ballot on one person's application shows how many people voted no. It does not show which reasons led the majority to turn the application down. That is why the Federal Supreme Court ruled in 2003 that such a ballot cannot give the applicant the reasons they are owed. Today Art. 16 and 17 of the Swiss Citizenship Act (BüG) require an explanation for a refusal and protection for the applicant’s private life.",
       "public_label": "Class discussion",
       "public_title": "What does a number explain?",
       "public_text": "Compare a set of annual statistics with a made-up example. Which questions remain open with each kind of information?",
@@ -1029,13 +1070,13 @@
       ],
       "workshop": {
         "question": "May this report be published under your rule?",
-        "context": "Check a draft report against your choice above. The code calls that choice vorschlag (0 = nothing, 1 = yearly figures, 2 = examples). If you chose 0, does your app say no to both formats? If you chose 2, should yearly figures pass too?",
+        "context": "In the code, vorschlag is 0 for no publication, 1 for yearly figures or 2 for case examples. The first template checks the format and whether the draft names anyone. Its total shows how many checks fail. If you chose 0, try both formats. Otherwise, try your chosen format with and without a name.",
         "fields": [
           {
             "label": "Format of the draft (1 = figures, 2 = example)"
           },
           {
-            "label": "Names of people mentioned"
+            "label": "Number of people named in the draft"
           }
         ],
         "seeds": [
@@ -1057,7 +1098,12 @@
             "name": "Example with one name"
           }
         ],
-        "reflection": "The app can check the format and count names. Which detail could still give someone away in a report with no names? Who should check before it goes out?"
+        "reflection": "The app can check the format and count names. Which detail could still give someone away in a report with no names? Who should check before it goes out?",
+        "step_labels": {
+          "formatfehler": "Different from your chosen format (1 = yes, 0 = no)",
+          "namenshinweis": "At least one name in the draft (1 = yes, 0 = no)",
+          "offenepunkte": "Number of the two checks the draft fails"
+        }
       },
       "thought": {
         "shared": "The municipality has refused an application and sent the applicant a private letter with its reasons. Now it wants to describe that decision to residents. It leaves the applicant's name out.",
@@ -1068,7 +1114,7 @@
       "research": [
         {
           "label": "What do the naturalisation statistics count?",
-          "task": "Choose a canton and two years. Compare the numbers of ordinary naturalisations (ordentliche Einbürgerungen). Can the table explain why a single application was rejected?",
+          "task": "Choose a canton, two years and ordinary naturalisation in the statistics table. Write down one count for each year. Can either count tell you why one application was refused? Explain.",
           "first_step": "In the table, choose your canton and a year. What can you count? What do you find out about an individual person?"
         },
         {
@@ -1081,7 +1127,9 @@
       "edge_questions": [
         "How could others spot unequal treatment under your rule?",
         "How do you protect someone the village could recognise even with the name left out?"
-      ]
+      ],
+      "argument_fact": "Even without a name, details in a story can tell people in a small village who it is about.",
+      "look_closer": "In a made-up village, only one person repairs clocks. Which details would you leave out of a report about that person so the village would not know who it was?"
     },
     {
       "short": "Residual flow",
@@ -1095,10 +1143,10 @@
       "image_alt": "A mountain stream divides in front of a small hydropower station.",
       "slider_label": "Of the 500 litres arriving each second, how many should stay in the stream?",
       "stories": [
-        "A stream brings 500 litres of water every second. Fish live in the stream. Some water can go through a machine that makes electricity. How many litres each second would you leave in the stream?",
-        "A mountain stream supplies a small power station. Every second, 500 litres reach the place where water can be taken out. Water sent to the turbine makes electricity. The rest stays in the stream. How many litres per second would you leave there?",
-        "Today 500 litres per second reach the power station's intake. The stream also has a long-term measure of low flow, called Q347. Here it is 160 litres per second. How much of today's water should stay in the stream for fish and other life?",
-        "A power station needs a new permit. Today's inflow is 500 litres per second. The long-term low-flow figure used in the legal calculation is Q347, here 160 litres per second. The lowest value you can choose is the legal minimum for this Q347. Choose a residual flow, the water left in the stream. What local evidence could justify leaving more than that minimum?"
+        "A stream brings 500 litres of water every second. Fish live in the stream. Some water can go through a machine that makes electricity. A rule says that at least 130 litres each second must stay in the stream. How many litres each second would you leave in the stream?",
+        "A mountain stream supplies a small power station. Every second, 500 litres reach the place where water can be taken out. Water sent to the turbine makes electricity. The rest stays in the stream. The law says at least 130 litres per second must stay there. How many litres per second would you leave there?",
+        "Today 500 litres per second reach the power station's intake. The stream also has a long-term measure of low flow, called Q347. Here it is 160 litres per second. For this Q347 the legal table requires at least 130 litres per second to stay in the stream. How much of today's water should stay in the stream for fish and other life?",
+        "A power station needs a new permit. Today's inflow is 500 litres per second. The long-term low-flow figure used in the legal calculation is Q347, here 160 litres per second. The lowest value you can choose, 130 litres per second, is the minimum the legal table sets for this Q347. The permit can require more. Choose a residual flow, the water left in the stream. What local evidence could justify leaving more than that minimum?"
       ],
       "roles": [
         {
@@ -1188,6 +1236,10 @@
         "reflection": "Think of a power station that the second rule, which looks only at the inflow, would say yes to even though too little water stays in the stream. What numbers would it have?",
         "input_check": {
           "message": "The turbine can't take more than the whole inflow."
+        },
+        "step_labels": {
+          "rest": "Water left in the stream after diversion (litres per second)",
+          "reserve": "Amount above or below your chosen stream flow (litres per second, negative = below)"
         }
       },
       "thought": {
@@ -1208,7 +1260,9 @@
           "first_step": "In the 1992 voting pamphlet (Abstimmungsbüchlein), look for an argument in favour of the law. What did it aim to protect?"
         }
       ],
-      "law_simple": "Today 500 litres arrive each second. The law does not start from today's amount. It looks at how little water this stream has in dry times. For this stream, at least 130 litres each second must stay in the stream. Fish and other living things may need more."
+      "law_simple": "Today 500 litres arrive each second. The law does not start from today's amount. It looks at how little water this stream has in dry times. For this stream, at least 130 litres each second must stay in the stream. Fish and other living things may need more.",
+      "argument_fact": "Today 500 litres arrive every second. Each litre sent to the turbine leaves one litre less in this stretch of the stream.",
+      "look_closer": "Imagine a deep pool and a shallow patch of stones below a water intake. Where would you look to see whether fish could still swim through?"
     },
     {
       "short": "Neighbourhood budget",
@@ -1224,7 +1278,7 @@
       "stories": [
         "Your neighbourhood wants a shaded place to meet and a workshop for fixing things. You have 20 tokens worth 1,000 francs each. How many would you give the meeting place? The rest go to the workshop.",
         "There are 20,000 francs to share. One group wants a meeting place under trees. Another wants a room where neighbours can repair things together. How much will you give the meeting place? The workshop gets what's left.",
-        "Two groups share a budget of 20,000 francs. One wants a meeting place under trees. The other wants a repair workshop. Each will have to fit its plans to the amount it receives. How much should go to each project?",
+        "Two groups share a budget of 20,000 francs. One wants a meeting place under trees. The other wants a repair workshop. Each will have to fit its plans to the amount it receives. How much will you give the meeting place? The workshop gets the rest.",
         "A neighbourhood has 20,000 francs for a shaded meeting place and a repair room. Choose how to divide it. Each project needs enough money to open and to keep running. Which costs would you need to check before committing the money?"
       ],
       "roles": [
@@ -1255,7 +1309,7 @@
       "erwaegung": "The Federal Constitution protects the right of municipalities to decide things for themselves, but cantonal law sets the limits (Art. 50 BV). So a neighbourhood can only decide what cantonal law and the municipality's rules allow. In Lausanne, the city first checks whether ideas are feasible and lawful. Residents then vote on the selected projects. The 20,000 francs are invented for the game.",
       "public_label": "Taking part in Lausanne",
       "public_title": "Who gets a say?",
-      "public_text": "For the 2026/27 edition, the City of Lausanne opens the project vote to its residents regardless of age and nationality. The participation process has its own rules.",
+      "public_text": "For the 2026/27 edition, the City of Lausanne opens the project vote to its residents regardless of age and nationality. This rule belongs to the participatory budget only. Official municipal votes and elections have their own rules about who may vote.",
       "politics_label": "Municipal practice",
       "politics": {
         "title": "From proposal to vote",
@@ -1268,7 +1322,7 @@
       "parl_con": "Splitting the money can mean that neither proposal gets enough.",
       "lit": {
         "author": "City of Lausanne",
-        "question": "Who decides at which stage whether an idea becomes a project?"
+        "question": "An idea is submitted and later receives votes. What does the city decide in between? Who decides in the vote?"
       },
       "sources": [
         null,
@@ -1278,7 +1332,7 @@
       ],
       "workshop": {
         "question": "Does the split fit the neighbourhood budget?",
-        "context": "You divide the whole amount between two projects. In the code, 1 stands for 1,000 francs, and vorschlag stands for your proposal, the number you chose for the meeting place. Together the two numbers must add up to exactly 20. Test whether the number for the meeting place also matches your vorschlag.",
+        "context": "You divide the whole amount between two projects. In the code, 1 stands for 1,000 francs. The word vorschlag stands for the number you chose for the meeting place. The numbers for treffpunkt and werkstatt must add up to exactly 20. Also test whether treffpunkt is the same as your vorschlag.",
         "fields": [
           {
             "label": "Thousands of francs for the meeting place"
@@ -1306,13 +1360,17 @@
             "name": "Different share, same total budget"
           }
         ],
-        "reflection": "When does a plan use exactly the whole budget but still go against your decision about the meeting place?"
+        "reflection": "When does a plan use exactly the whole budget but still go against your decision about the meeting place?",
+        "step_labels": {
+          "verteilt": "Francs allocated to the two projects together",
+          "offen": "Francs left in the budget (negative = over budget)"
+        }
       },
       "thought": {
         "shared": "Compare two versions of the same neighbourhood vote. The meeting place gets the same number of votes in A as it does in B. The budget is 20,000 francs in both.",
         "a": "The residents of the care home were able to take part in the vote.",
         "b": "Because of a mistake, the residents of the care home didn't receive a ballot paper.",
-        "question": "Should the result carry the same weight in A and B? Who should hear why the city made its decision?"
+        "question": "Should the result carry the same weight in A and B? How would you explain your decision to the residents of the care home?"
       },
       "research": [
         {
@@ -1326,7 +1384,9 @@
           "first_step": "The page is in German. With an adult, find one thing municipalities spend money on, such as schools or parks. What does a municipality need this money for?"
         }
       ],
-      "law_simple": "In Lausanne, the city first checks which ideas can be carried out. Then the people who live there vote. The 20,000 francs are made up for the game, so you can try different choices."
+      "law_simple": "In Lausanne, the city first checks which ideas can be carried out. Then the people who live there vote. The 20,000 francs are made up for the game, so you can try different choices.",
+      "argument_fact": "The two projects share 20,000 francs. If one gets 15,000 francs, the other has 5,000 francs left.",
+      "look_closer": "Imagine a neighbour looking for shade on a hot day and another with a broken bike. What would you ask them before you divided the money?"
     },
     {
       "short": "Water quality",
@@ -1343,7 +1403,7 @@
       "stories": [
         "After the rain, the village stream looks brown. The village council tells the water experts straight away. They check the water every day. Some people want news right away. Others want to wait for more checks. After how many days of checks should the council first tell everyone in the village what it knows?",
         "After heavy rain, the water at the bridge looks cloudy. Water experts are already measuring it every day. Some neighbours want news today. Others want to see how the water changes first. After how many days of measuring should the town publish its first update?",
-        "After rain, water experts measure the stream at the bridge every day. The first reading in the game is 30 NTU. NTU measures cloudiness. A higher number means cloudier water. The number does not tell you the cause. After how many days of testing should the municipality publish its first update?",
+        "After rain, water experts measure the stream at the bridge every day. The first reading in the game is 30 NTU. NTU is a unit for how cloudy water is. A higher number means cloudier water. The number does not tell you the cause. After how many days of testing should the municipality publish its first update?",
         "After rain, daily testing begins at the bridge. In the simulation the first turbidity reading is 30 NTU. Turbidity is a measure of how cloudy water is, and a higher NTU value means cloudier water. Fine particles in the water can raise it. There is no reading from before the rain. Choose how many days of testing should pass before the municipality's first update. In your explanation, say what it could responsibly state about the cause at that point."
       ],
       "roles": [
@@ -1406,13 +1466,13 @@
       ],
       "workshop": {
         "question": "Is it time for a first public update under your rule?",
-        "context": "The specialist office receives the first report immediately. Your proposal decides after how many days of measuring the municipality reports to the public. In the code, vorschlag is the number of days you chose and tage counts the days with measurements. Compare two rules. One counts the days. The other also requires a measurement upstream of the bridge on the same day.",
+        "context": "The specialist office receives the first report immediately. Your proposal decides after how many days of measuring the municipality reports to the public. In the code, vorschlag is the number of days you chose and tage counts the days with measurements. Compare two rules. One counts the days. The other also requires a measurement upstream of the bridge on the same day as a measurement at the bridge.",
         "fields": [
           {
             "label": "Days with measurements"
           },
           {
-            "label": "Comparison measurement upstream on the same day (0 = no, 1 = yes)"
+            "label": "Upstream comparison on the same day as a bridge measurement (0 = no, 1 = yes)"
           }
         ],
         "seeds": [
@@ -1437,18 +1497,22 @@
         "reflection": "What happens to the report if the second rule requires a comparison and nobody measures upstream? What could people be told anyway?",
         "input_check": {
           "message": "Without a day of measuring, there is no comparison measurement yet."
+        },
+        "step_labels": {
+          "wartetage": "Measuring days still needed before your proposed update",
+          "messorte": "Places measured on the comparison day"
         }
       },
       "thought": {
-        "shared": "After the same rainfall, the stream is measured at the same moment in two places, at the bridge and further upstream. At the bridge, the turbidity (how cloudy the water is) is 30 NTU in both cases. NTU is the unit for it. A higher value means cloudier water. The numbers are made up for this exercise.",
+        "shared": "After the same rainfall, the specialist office measures the stream at the same moment in two places, at the bridge and further upstream. In both case A and case B, the turbidity at the bridge is 30 NTU. Turbidity means how cloudy the water is, and NTU is its unit. A higher value means cloudier water. The numbers are made up for this exercise.",
         "a": "Upstream of the bridge, the specialist office also measures 30 NTU.",
         "b": "Upstream of the bridge, the specialist office measures only 5 NTU at the same time.",
-        "question": "What does the second reading change about your report? Which statement about the cause would still be a guess?"
+        "question": "How would your report to the village differ between A and B? In each case, which statement about the cause would still be a guess?"
       },
       "research": [
         {
           "label": "Where does the federal government measure turbidity?",
-          "task": "Choose a station on the map. Read how the Federal Office for the Environment (FOEN, BAFU in German) compares turbidity readings with the amount of suspended particles in water samples. Why does it measure both?",
+          "task": "Choose a station on the map. Read how the Federal Office for the Environment (FOEN, BAFU in German) compares turbidity readings with the amount of suspended particles in water samples. Why might it be useful to measure both?",
           "first_step": "Find a measuring station on the map. Which river is it on? What is measured there? The page is in German. Trübung means cloudiness."
         },
         {
@@ -1457,7 +1521,9 @@
           "first_step": "Find the Rhine on the map. The German map labels it Rhein. Point to two places where you could compare how cloudy the water is."
         }
       ],
-      "law_simple": "The colour alone cannot tell you why the water is brown. If the water fails the quality rules, the authorities must find out what the problem is, how big it is and where it comes from. They must do the same if the water might no longer be fit for a use it is meant for. In the game, the experts have already been told. You choose when the village gets its first update."
+      "law_simple": "The colour alone cannot tell you why the water is brown. If the water fails the quality rules, the authorities must find out what the problem is, how big it is and where it comes from. They must do the same if the water might no longer be fit for a use it is meant for. In the game, the experts have already been told. You choose when the village gets its first update.",
+      "argument_fact": "One reading shows how cloudy the water is. It cannot tell you what made it cloudy.",
+      "look_closer": "Imagine a photo of a brown stream taken from a bridge. Where would a second photo help you see whether the water was already brown before it reached the bridge?"
     },
     {
       "short": "Apprenticeship filter",
@@ -1473,7 +1539,7 @@
       "unit": " out of 10",
       "stories": [
         "A bike shop wants someone to learn the job. A computer program says to turn down ten people. It missed that one of them fixed a bike wheel on their own. Before the shop says no, how many of the ten should a person check?",
-        "A bike shop has lots of applications for one apprenticeship. A program reads the boxes on the forms and suggests turning down ten people. It misses a photo of a wheel one of them repaired. In the game, anyone who asks gets a person to look again. How many of the ten should a person check before the shop sends its answers?",
+        "A bike shop has lots of applications for one apprenticeship. A program reads the boxes on the forms and suggests turning down ten people. It misses a photo of a wheel one of them repaired. In the game, a person checks the application of anyone who asks. How many of the ten should a person check before the shop sends its answers?",
         "A private bike business uses a program to read the boxes on application forms. It suggests rejecting ten applicants. In the simulation, a person always reviews a decision if an applicant asks. Before sending the letters, how many of the ten should the apprenticeship trainer check on their own initiative?",
         "A private bike shop has ten apprenticeship applications that its program suggests rejecting. In this simulation, anyone who requests a review gets a human review. Before the letters go out, choose how many applications a person should inspect without a request. Which applicants might your sampling rule still miss?"
       ],
@@ -1536,7 +1602,7 @@
       ],
       "workshop": {
         "question": "Does your rule send this application to a person to check?",
-        "context": "The ten applications get draw numbers from 1 to 10 at random. In the code, vorschlag is your choice. If you choose 3, a person checks numbers 1, 2 and 3 before any letters go out. In this game, a person also checks any application if the applicant asks. In the code, || means ‘or’. The bike shop decides who gets the apprenticeship.",
+        "context": "The ten applications get draw numbers 1 to 10 at random. In the code, vorschlag sets the size of the sample. Choose 3 and a person checks numbers 1, 2 and 3. In the first template, a request for number 8 adds one check. A request for number 2 adds none because it is already in the sample. Compare the second template. The shop decides who gets the apprenticeship.",
         "fields": [
           {
             "label": "Draw number of the application"
@@ -1564,7 +1630,11 @@
             "name": "Last draw, with request"
           }
         ],
-        "reflection": "With the last draw number, someone asks for a review. When does the second code ignore the request? What changes if you have all ten applications checked?"
+        "reflection": "In the third trial, the applicant with the last draw number asks for a review. The second code never looks at bitte. For which of your choices does it still say no to a check? What changes if you have all ten applications checked?",
+        "step_labels": {
+          "ausserhalb": "Applications outside the initial sample (out of 10)",
+          "zusatz": "Does a request add a check for this application? (1 = yes, 0 = no)"
+        }
       },
       "thought": {
         "shared": "An application reaches the apprenticeship trainer. In both situations, the trainer reads the same documents before the answer is sent. The trainer finds a good work sample and would like to invite the applicant for an interview.",
@@ -1575,19 +1645,21 @@
       "research": [
         {
           "label": "What can the person concerned ask for?",
-          "task": "Read paragraphs 1 and 2 of Art. 21 FADP. Which conditions must be met for the person to have these rights? Compare the two situations from the thought experiment with the law.",
+          "task": "Read paragraphs 1 and 2 of Art. 21 FADP. Which conditions must be met for the person to have these rights? Then look at the two situations from the thought experiment. In which one could the decision still count as one the program made on its own?",
           "first_step": "Read paragraph 2 of Art. 21 with someone. Who is the person concerned in our story, and what two things can they ask for?"
         },
         {
           "label": "How do you test software with examples?",
           "task": "Look at a test task from SwissLegalEvals. Using the same pattern, design two made-up test cases for your app. Which mistake would stay hidden even after both tests?",
-          "first_step": "Give two made-up applications the same draw number. In one, the applicant asks for a review. In the other, they do not. Predict both answers, then test your app. When does the request make a difference?"
+          "first_step": "Set your number of checks to 3. Give two made-up applications draw number 8. In one, the applicant asks for a review. In the other, they do not. Predict yes or no for each, then test your app. Would the request still make a difference with draw number 2?"
         }
       ],
       "edge_questions": [
         "How does the workshop notice a good work sample if nobody checks without being asked?",
         "How does the workshop plan its time if it checks all ten rejections itself?"
-      ]
+      ],
+      "argument_fact": "A person can check an application and still decide not to offer the applicant the apprenticeship.",
+      "look_closer": "A young person can fix a flat tyre, but an application form only asks for school marks. What could they show the bike shop that the form misses?"
     }
   ],
   "collections": {
@@ -1657,13 +1729,13 @@
   "ai_research": [
     {
       "label": "What does Apertus learn from?",
-      "task": "Open “Apertus dataset repository.tsv”. Choose a row with “text” in the “modalities” column and follow its “url”. Who supplied the texts, and which languages do they use? Whose point of view might be missing from texts about your case?",
-      "first_step": "Apertus is a Swiss AI language model. Open its English table with someone who reads English. Follow one link to a collection of texts. Who wrote them? Whose voice would you like to hear?"
+      "task": "Open “Apertus dataset repository.tsv”. Choose a row with “text” in the “modalities” column and follow its “url”. Who supplied the texts, and which languages do they use? If an AI learned from texts like these and then answered questions about your case, whose point of view might be missing?",
+      "first_step": "Apertus is a Swiss AI language model. Open its English table with someone who reads English. Follow one link to a collection of texts. Who collected or supplied these texts? Whose voice would you also like to hear?"
     },
     {
       "label": "How can you recognise a good answer?",
       "task": "On SwissLegalEvals, look at one task and how it's marked. Design a test for your own rule that it could pass even though its result seems unfair to someone.",
-      "first_step": "Think up a test for your rule. Could the rule pass the test even though its result seems unfair to someone? Afterwards, look together at how the project describes its tests. Its page is in English."
+      "first_step": "Think up one example for your rule. Do you expect the app to answer yes or no? Try it. Could the app give exactly the answer you expected and still treat someone unfairly? Afterwards, look together at how the project describes its tests. Its page is in English."
     }
   ]
 }

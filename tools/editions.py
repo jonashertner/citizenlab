@@ -31,7 +31,7 @@ SOURCE_NOTE = {
 
 
 SHARED_FIELDS = {'slug', 'format', 'kind', 'url', 'ocl_url', 'olc_url', 'repo', 'revision',
-                 'catalog', 'portal', 'code', 'left', 'right'}
+                 'catalog', 'portal', 'code', 'previous_code', 'left', 'right'}
 
 
 def merge(base, overlay, path=()):

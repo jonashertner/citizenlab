@@ -1,6 +1,6 @@
 const judgmentLabels = {
-  keep: uiText("Ich bleibe dabei"),
-  revise: uiText("Ich ändere meine Regel"),
+  keep: uiText("In B bleibe ich bei meinem Entscheid"),
+  revise: uiText("In B entscheide ich anders"),
   open: uiText("Mir fehlt eine Tatsache"),
 };
 function restoreThought(data) {
@@ -31,7 +31,8 @@ function showThoughtNote() {
     "thought-note",
     t.complete ? uiText("Dein Urteil · ") + judgmentLabels[t.choice] : "",
   );
-  $("thought-jump").hidden = !t.complete || t.choice !== "revise";
+  $("thought-jump").hidden = !t.complete || (note().touched && t.choice !== "revise");
+  text("thought-jump", note().touched ? uiText("Meinen Vorschlag überdenken") : uiText("Meinen Vorschlag wählen"));
   $("thought-open").firstElementChild.textContent = t.complete
     ? (pick.age <= 12 ? uiText("Deinen Vergleich ansehen") : uiText("Gedankenexperiment ansehen"))
     : t.revealed
@@ -63,8 +64,8 @@ function thoughtStage() {
     "reason-label",
     t.choice === "open"
       ? uiText("Was müsstest du noch wissen? Wie könntest du es herausfinden?")
-      : t.choice === "revise" ? uiText("Was änderst du an deiner Regel? Warum?")
-      : t.choice === "keep" ? uiText("Warum bleibst du bei deiner Regel?")
+      : t.choice === "revise" ? uiText("Was entscheidest du in B anders? Warum?")
+      : t.choice === "keep" ? uiText("Warum passt dein Entscheid aus A auch in B?")
       : uiText("Wähle deine Antwort und begründe sie."),
   );
 }
@@ -75,7 +76,8 @@ $("thought-open").onclick = () => {
   text("thought-case", comparing ? d.short : d.short + uiText(" · Gedankenexperiment"));
   $("thought").querySelector("[data-close]").setAttribute("aria-label",
     comparing ? uiText("Vergleich schliessen") : uiText("Gedankenexperiment schliessen"));
-  text("thought-proposal", proposalCaption());
+  text("thought-proposal", note().touched ? proposalCaption() : uiText("Du kannst A und B vergleichen, bevor du einen Vorschlag wählst."));
+  $("thought-choose").hidden = note().touched;
   text("principle-label", learnerPrompt("principle"));
   text("counter-label", learnerPrompt("objection"));
   for (const key of ["shared", "a", "b", "question"])
@@ -86,16 +88,21 @@ $("thought-open").onclick = () => {
   }
   for (const r of $("thought-form").querySelectorAll("[name=judgment]"))
     r.checked = r.value === t.choice;
+  $("thought-form").querySelector("[name=judgment]").setCustomValidity("");
   thoughtStage();
   $("thought").showModal();
   $("thought").querySelector(".work-scroll").scrollTop = 0;
 };
+$("thought-choose").onclick = () => $("thought").close();
 $("reveal").onclick = () => {
   const value = $("principle").value.trim();
   $("principle").setCustomValidity(
-    value ? "" : uiText("Halte zuerst kurz deinen Grund fest."),
+    hasWrittenAnswer(value) ? "" : uiText("Wie entscheidest du in A? Schreib deinen Grund in dieses Feld."),
   );
-  if (!$("principle").reportValidity()) return;
+  if (!$("principle").reportValidity()) {
+    $("principle").focus();
+    return;
+  }
   if (note().touched) note().first ??= note().value;
   note().thought.revealed = true;
   thoughtStage();
@@ -117,6 +124,7 @@ for (const key of ["principle", "counter", "reason"])
   };
 for (const r of $("thought-form").querySelectorAll("[name=judgment]"))
   r.onchange = () => {
+    $("thought-form").querySelector("[name=judgment]").setCustomValidity("");
     note().thought.choice = r.value;
     note().thought.complete = false;
     thoughtStage();
@@ -132,11 +140,20 @@ $("thought-form").onsubmit = (e) => {
   }
   for (const key of ["principle", "counter", "reason"]) {
     $(key).setCustomValidity(
-      $(key).value.trim()
+      hasWrittenAnswer($(key).value)
         ? ""
-        : uiText("Halte deinen Gedanken in ein paar Worten fest."),
+        : uiText("Schreib deinen Gedanken in dieses Feld."),
     );
-    if (!$(key).reportValidity()) return;
+    if (!$(key).reportValidity()) {
+      $(key).focus();
+      return;
+    }
+  }
+  const firstChoice = $("thought-form").querySelector("[name=judgment]");
+  firstChoice.setCustomValidity(note().thought.choice ? "" : uiText("Wähle, wie du in B entscheidest."));
+  if (!firstChoice.reportValidity()) {
+    firstChoice.focus();
+    return;
   }
   note().thought.complete = true;
   save();

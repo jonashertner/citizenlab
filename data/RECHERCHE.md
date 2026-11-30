@@ -1,6 +1,6 @@
 # Quellen für den Unterricht
 
-Jeder Fall enthält Originalquellen und zwei Aufgaben zu Daten, Urteilen oder öffentlichen Registern. Bis 12 Jahre erscheint bei jeder Aufgabe ein kurzer erster Schritt. Ab 13 Jahren erscheint der Auftrag zum Vergleichen und Prüfen. Die Lektion funktioniert offline. Die Quellen und das freiwillige Streitgespräch mit KI brauchen Internet.
+Beginnt mit einer Frage aus der Geschichte. Lasst jedes Kind einen Vorschlag wählen und einen Grund dafür nennen. Bis 12 Jahre steht zuerst die kurze Rechtsauskunft auf der Seite. Die weiteren Quellen könnt ihr gemeinsam öffnen. Wenn eine externe Seite nicht lädt, arbeitet mit dem Text und der Quellenangabe im Fall weiter. Vor der ersten Quelle können die Kinder eine Alltagssituation betrachten und ihre eigene Frage für das Arbeitsblatt festhalten.
 
 ## Aufträge für die Klasse
 
@@ -39,7 +39,7 @@ Wem gehört der Abend?
 ### Selbst weiterforschen
 
 - **[Wo gibt es in Basel Platz zum Spielen?](https://data.bs.ch/explore/assets/100462/)** Suche zwei Spielplätze auf der Karte. Woran erkennst du, ob Kinder am Abend dort spielen dürfen? Welche Information fehlt dir? [Datenportal Basel-Stadt](https://data.bs.ch/explore/) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Einstieg bis 12 Jahre · Wähle eine Strasse in Basel und zwei Spielplätze auf der Karte. Zu welchem Platz wäre der Fussweg von dieser Strasse kürzer?
+  - Einstieg bis 12 Jahre · Öffnet «Explore data» und dann «Map». Wählt eine Strasse und sucht zwei Spielplätze in ihrer Nähe. Zu welchem Platz wäre der Fussweg kürzer?
 - **[Wie beurteilen Gerichte den Lärm?](https://opencaselaw.ch/search/?q=Pausenplatz+L%C3%A4rm)** Wähle aus der Liste einen anderen Entscheid als den zum Schulhaus Moosmatt. Vergleiche die Nutzung, die Tageszeit und die Lage der Wohnungen. Was könnte die Beurteilung verändern? [OpenCaseLaw](https://opencaselaw.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Einstieg bis 12 Jahre · Öffnet zusammen ein Urteil aus der Liste. Sucht im Text nach «Lärm». Wer hört ihn?
 
@@ -64,7 +64,7 @@ Wann zählt deine Stimme?
 ### Selbst weiterforschen
 
 - **[Wer war 1991 für die Senkung?](https://swissvotes.ch/vote/369.00)** Suche bei Vorlage 369 die Empfehlung einer Partei und das Ergebnis eines Kantons. Kannst du daran erkennen, wie die einzelnen Parteimitglieder gestimmt haben? [Swissvotes](https://swissvotes.ch/page/dataset) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Einstieg bis 12 Jahre · Suche das Datum der Abstimmung. Wie alt musste man vorher sein und wie alt danach?
+  - Einstieg bis 12 Jahre · Suche auf Swissvotes die Abstimmung vom 3. März 1991. Welches Stimmalter stand damals zur Wahl?
 - **[Gab es deine Gemeinde damals schon?](https://www.agvchapp.bfs.admin.ch/de/home)** Vergleiche deine Gemeinde am 3. März 1991 mit heute. Was würde eine Fusion für den Vergleich der Stimmen bedeuten? Gemeindeverzeichnis des BFS · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Einstieg bis 12 Jahre · Suche deine Gemeinde im Verzeichnis. Gab es sie 1991 unter demselben Namen? Wenn ihr keinen Treffer findet, schaut gemeinsam bei den Änderungen nach.
 
@@ -88,7 +88,7 @@ Wie hoch soll die Geldstrafe sein?
 ### Selbst weiterforschen
 
 - **[Wie hoch sind Tagessätze und Bussen?](https://statistik.admin.ch/de/asset/36532543)** Wähle in der BFS-Tabelle ein Jahr. Welche Beträge gehören zu einem einzelnen Tagessatz einer Geldstrafe, welche zu einer Busse? Erkläre den Unterschied. [Datenportal des BFS](https://data.bfs.admin.ch/) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Einstieg bis 12 Jahre · Schaut zusammen in die Tabelle. Findet ihr einen Betrag für einen einzelnen Tagessatz und einen für eine ganze Busse? Worauf bezieht sich jede Zahl?
+  - Einstieg bis 12 Jahre · Öffnet auf der Datenseite «Daten online einsehen». Sucht in der Tabelle den mittleren Tagessatz und den mittleren Betrag einer Busse. Welche Zahl steht für einen Tagessatz, welche für die ganze Busse?
 - **[Was bleibt zum Leben übrig?](https://opencaselaw.ch/search/?q=Tagessatz+Existenzminimum)** Finde ein Urteil zu Tagessätzen. Markiere eine Ausgabe der verurteilten Person, die das Gericht bei seiner Rechnung berücksichtigt. [OpenCaseLaw](https://opencaselaw.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Einstieg bis 12 Jahre · Öffnet gemeinsam ein Urteil über eine Geldstrafe. Welche Angabe zum Geld der verurteilten Person hat das Gericht für den Tagessatz verwendet?
 
@@ -111,7 +111,7 @@ Wer bekommt den Platz?
 ### Selbst weiterforschen
 
 - **[Welche Regeln gelten auf Basels Plätzen?](https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/724.110)** Lies die Definition von «Veranstaltung» in der Verordnung. Wie behandelt sie politische Anlässe? Welche Frage müsstest du danach der Gemeinde stellen? [Gesetzessammlung Basel-Stadt](https://www.gesetzessammlung.bs.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Einstieg bis 12 Jahre · Suche im Text mit jemandem das Wort «Veranstaltung». Gilt die Erklärung auch für eine politische Kundgebung?
+  - Einstieg bis 12 Jahre · Sucht in der Basler Verordnung zusammen die Erklärung von «Veranstaltungen». Welche politischen Anlässe nimmt sie aus?
 - **[Darf man während einer Session auf dem Bundesplatz demonstrieren?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20143333)** Lies den Vorstoss von 2014 und die Antwort. Wer wollte die Kundgebungen zulassen? Wer sorgte sich um den Parlamentsbetrieb? Suche einen späteren Vorstoss zum gleichen Platz. [Suche des Schweizer Parlaments](https://www.parlament.ch/de/suche) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Einstieg bis 12 Jahre · Schaut gemeinsam auf den Titel des Vorstosses von 2014. Um welchen Platz geht es? Wer möchte ihn nutzen?
 

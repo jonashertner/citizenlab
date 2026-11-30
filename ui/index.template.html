@@ -190,7 +190,7 @@
           </button>
           <p id="thought-note" hidden></p>
           <a id="thought-jump" class="text-btn" href="#regel" hidden
-            >Meinen Vorschlag ändern</a
+            >Meinen Vorschlag überdenken</a
           >
         </div>
       </section>
@@ -203,8 +203,8 @@
           </div>
         </div>
         <div class="argument">
-          <form id="argument-form">
-            <label for="argument">Wie begründest du deine Regel?</label
+          <form id="argument-form" novalidate>
+            <label for="argument">Meine Begründung</label
             ><textarea
               id="argument"
               rows="3"
@@ -214,7 +214,7 @@
             ></textarea>
             <div class="form-actions">
               <button class="action" type="submit">
-                Gegenfrage erhalten
+                Fallfrage anzeigen
                 <span class="arrow" aria-hidden="true"></span></button
               ><button type="button" class="text-btn" id="dictate" hidden>
                 Lokal diktieren
@@ -222,7 +222,8 @@
             </div>
           </form>
           <div id="reply" class="reply" hidden aria-live="polite">
-            <span class="smallcap">Deine Gegenfrage</span>
+            <span class="smallcap">Eine vorbereitete Frage zum Fall</span>
+            <p id="argument-fact"></p>
             <p id="question"></p>
             <button type="button" id="read-aloud" class="text-btn" hidden>
               Frage vorlesen
@@ -247,15 +248,24 @@
             <p id="source-guide"></p>
           </div>
         </div>
-        <div class="source-grid">
-          <article>
+        <details id="inquiry">
+          <summary>Meine Frage zum Fall</summary>
+          <div class="inquiry-body">
+            <p id="look-closer"></p>
+            <label for="own-question">Was möchtest du herausfinden?</label>
+            <textarea id="own-question" rows="2" maxlength="120" aria-describedby="inquiry-note"></textarea>
+            <p id="inquiry-note">Deine Frage bleibt in diesem Tab. Wenn du dein Arbeitsblatt druckst, steht sie auch dort.</p>
+          </div>
+        </details>
+        <div class="source-grid" id="source-cards">
+          <article id="public-card">
             <div class="smallcap" id="public-label">Frage an die Klasse</div>
             <h3 id="public-title"></h3>
             <p id="public-text"></p>
             <div id="vote-chart"></div>
             <div id="public-source" class="sourcelink" hidden></div>
           </article>
-          <article>
+          <article id="politics-card">
             <div class="smallcap" id="politics-label">Im Parlament</div>
             <h3 id="debate-title"></h3>
             <p id="politics"></p>
@@ -274,6 +284,10 @@
             <div id="law-source" class="sourcelink"></div>
           </article>
         </div>
+        <details id="more-evidence" hidden>
+          <summary>Hintergrund und Debatte zum Fall</summary>
+          <div class="source-grid" id="secondary-cards"></div>
+        </details>
         <details id="sources">
           <summary>Originalquellen und Lesespur</summary>
           <div class="sources-inner">
@@ -309,7 +323,7 @@
           <div>
             <h2>Deine Regel als App</h2>
             <p>
-              Programmiert zu zweit eine Regel. Probiert eure Regel und eine Startregel mit denselben Zahlen aus. Geben sie verschiedene Antworten? Welche Antwort findet ihr gerecht?
+              Testet zu zweit zwei Regeln mit denselben Zahlen. Welche Antwort könnt ihr begründen?
             </p>
           </div>
         </div>
@@ -425,6 +439,7 @@
       <div class="work-scroll">
         <p id="thought-shared"></p>
         <p class="work-proposal" id="thought-proposal"></p>
+        <a class="text-btn" href="#regel" id="thought-choose" hidden>Meinen Vorschlag wählen</a>
         <div class="thought-pair" id="thought-pair">
           <article>
             <span class="smallcap">Situation A</span>
@@ -435,7 +450,7 @@
             <p id="thought-b"></p>
           </article>
         </div>
-        <form id="thought-form">
+        <form id="thought-form" novalidate>
           <label for="principle" id="principle-label"></label
           ><textarea id="principle" maxlength="150" rows="2" required></textarea
           ><button type="button" class="action" id="reveal">
@@ -454,11 +469,9 @@
               <legend>Wie entscheidest du jetzt?</legend>
               <div class="judgment">
                 <label
-                  ><input type="radio" name="judgment" value="keep" />Ich bleibe
-                  dabei</label
+                  ><input type="radio" name="judgment" value="keep" />In B bleibe ich bei meinem Entscheid</label
                 ><label
-                  ><input type="radio" name="judgment" value="revise" />Ich
-                  ändere meine Regel</label
+                  ><input type="radio" name="judgment" value="revise" />In B entscheide ich anders</label
                 ><label
                   ><input type="radio" name="judgment" value="open" />Mir fehlt
                   eine Tatsache</label
@@ -510,36 +523,47 @@
           </button>
         </div>
         <section id="work-edit">
-          <label for="work-code">Deine Regel in JavaScript</label>
           <p class="work-hint" id="work-guide"></p>
           <div id="work-seeds" class="work-seeds"></div>
-          <textarea
-            id="work-code"
-            rows="2"
-            maxlength="220"
-            spellcheck="false"
-            autocomplete="off"
-            autocapitalize="none"
-            aria-describedby="work-guide work-error"
-          ></textarea>
-          <p id="work-error" role="status"></p>
-          <details class="work-help">
-            <summary>Was bedeuten die Zeichen?</summary>
-            <p>Bei 3 &lt; 3 lautet die Antwort Nein. Bei 3 &lt;= 3 lautet sie Ja, weil hier auch gleiche Zahlen zählen.</p>
-            <p>
-              <code>&lt;</code> kleiner, <code>&lt;=</code> kleiner oder gleich,
-              <code>&gt;</code> grösser, <code>&gt;=</code> grösser oder gleich,
-              <code>===</code> gleich, <code>!==</code> ungleich. Mit
-              <code>&amp;&amp;</code> müssen beide Bedingungen stimmen. Bei
-              <code>||</code> genügt eine. Rechnen kannst du mit <code>+</code>,
-              <code>-</code> und <code>*</code>.
-            </p>
-            <p>Die Namen im Code bleiben in allen Sprachen gleich. Hier siehst du, was sie in diesem Fall bedeuten.</p>
-            <div id="work-variables"></div>
+          <details id="code-editor">
+            <summary>JavaScript bearbeiten</summary>
+            <label for="work-code">Deine Regel in JavaScript</label>
+            <textarea
+              id="work-code"
+              rows="4"
+              maxlength="600"
+              spellcheck="false"
+              autocomplete="off"
+              autocapitalize="none"
+              aria-describedby="work-guide work-error"
+            ></textarea>
+            <p id="work-error" role="status"></p>
+            <details class="work-help">
+              <summary>Was bedeuten die Zeichen?</summary>
+              <p>Bei 3 &lt; 3 lautet die Antwort Nein. Bei 3 &lt;= 3 lautet sie Ja, weil hier auch gleiche Zahlen zählen.</p>
+              <p>
+                <code>&lt;</code> kleiner, <code>&lt;=</code> kleiner oder gleich,
+                <code>&gt;</code> grösser, <code>&gt;=</code> grösser oder gleich,
+                <code>===</code> gleich, <code>!==</code> ungleich. Mit
+                <code>&amp;&amp;</code> müssen beide Bedingungen stimmen. Bei
+                <code>||</code> genügt eine. Rechnen kannst du mit <code>+</code>,
+                <code>-</code>, <code>*</code> und <code>/</code>.
+              </p>
+              <p>Ist 8 höchstens ein Zehntel von 100? Teste <code>8 * 10 &lt;= 100</code>. Die Antwort ist Ja, weil 80 kleiner als 100 ist.</p>
+              <p>Mit <code>const</code> gibst du einem Rechenergebnis einen Namen. Mit <code>return</code> gibst du am Ende die Antwort deiner Regel zurück.</p>
+              <p><code>Math.min(3, 5)</code> ergibt die kleinere Zahl, <code>Math.max(3, 5)</code> die grössere. Du kannst durch eine feste Zahl grösser als null teilen.</p>
+              <p>Mit <code>3 &lt; 5 ? 10 : 0</code> wählt der Code die Zahl 10, wenn der Vergleich stimmt, sonst 0.</p>
+              <p>Die Namen im Code bleiben in allen Sprachen gleich. Hier siehst du, was sie in diesem Fall bedeuten.</p>
+              <div id="work-variables"></div>
+            </details>
           </details>
           <div class="work-preview">
             <h4>App ausprobieren</h4>
             <div id="work-inputs" class="work-inputs"></div>
+            <div class="work-calculations" id="work-calculations" hidden>
+              <h4>So rechnet deine App</h4>
+              <dl class="calculation-list" id="work-steps"></dl>
+            </div>
             <div class="live-result" aria-live="polite">
               <span>Antwort deiner App</span><strong id="work-answer"></strong>
             </div>
@@ -551,7 +575,7 @@
         <section id="work-tests" hidden>
           <h4>Was wird deine App antworten?</h4>
           <p class="work-hint">
-            Lies die Frage deiner App. Was wird der Code in jeder der drei Situationen antworten? Wähle jeweils Ja oder Nein und prüfe dann deine Vorhersagen.
+            Wähle für jede Situation Ja oder Nein. Vergleiche dann deine Vorhersage mit der Antwort des Codes.
           </p>
           <div id="trials"></div>
           <button class="action" id="run-trials" type="button">
@@ -562,11 +586,9 @@
         </section>
         <section id="work-own" hidden>
           <h4 tabindex="-1">Dein eigener Prüffall</h4>
-          <p class="work-hint">
-            Gib erfundene Zahlen ein. Wähle die Antwort, die du gerecht fändest. Vergleiche sie mit den Antworten deines Codes und der Startregel. Dein gespeichertes Beispiel kannst du nach einer Änderung am Code wieder testen.
-          </p>
+          <p class="work-hint" id="comparison-guide"></p>
           <button class="outline" id="find-difference" type="button">
-            Beispiel suchen, bei dem mein Code und die Startregel verschiedene Antworten geben
+            Zahlen mit verschiedenen Antworten suchen
           </button>
           <p id="find-status" class="work-hint" role="status"></p>
           <form id="own-form">
@@ -601,7 +623,7 @@
         <details id="ai-sources" class="further">
           <summary>Wie prüft man eine KI?</summary>
           <p class="research-intro">
-            Deine App folgt der Regel, die du geschrieben hast. Ein KI-Sprachmodell lernt aus Beispielen. Schau dir an, mit welchen Texten es gelernt hat. Oder prüfe, wie seine Antworten getestet werden.
+            Deine App folgt einer festen Regel. Ein KI-Sprachmodell lernt aus Beispielen. Mit welchen Texten hat es gelernt? Wie werden seine Antworten getestet?
           </p>
           <ul id="ai-research-list" class="research-list"></ul>
         </details>
@@ -652,12 +674,12 @@
         /><datalist id="places"></datalist
         ><label for="age">Alter im Planspiel</label
         ><select id="age"></select>
-        <div class="age-note" aria-live="polite">
-          <strong id="age-name"></strong>
+        <button type="submit" class="action">Profil übernehmen</button>
+        <details class="age-note" id="age-note">
+          <summary id="age-name"></summary>
           <p id="age-text"></p>
           <a id="age-link" target="_blank" rel="noopener noreferrer"></a>
-        </div>
-        <button type="submit" class="action">Profil übernehmen</button>
+        </details>
       </form>
     </dialog>
     <dialog id="voice" aria-labelledby="voice-title">

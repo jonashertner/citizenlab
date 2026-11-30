@@ -35,8 +35,10 @@ def native(content):
     for dossier in content['dossiers']:
         plain = {k: v for k,v in dossier.items() if k!='stories'}
         assert len(dossier['stories']) == 4
-        tiers = [c_string(compact(dict(plain, story=story)), 8192) for story in dossier['stories']]
-        out.append('    {'+c_string(dossier['title'],112)+', {\n        '+',\n        '.join(tiers)+'\n    }},')
+        shared = c_string(compact(plain), 12288)
+        stories = ',\n        '.join(c_string(compact(story), 4096) for story in dossier['stories'])
+        out.append('    {.title = ' + c_string(dossier['title'], 112) +
+                   ', .lesson = {.shared = ' + shared + ', .stories = {\n        ' + stories + '\n    }}},')
     (BUILD / 'content.h').write_text('\n'.join(out+['};','']), encoding='utf-8')
 
 

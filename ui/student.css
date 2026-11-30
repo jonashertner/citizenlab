@@ -110,6 +110,11 @@ pre {
   max-width: 54ch;
 }
 
+.reflect a {
+  color: #20365a;
+  overflow-wrap: anywhere;
+}
+
 .saved-test {
   margin-top: 22px;
   padding-top: 6px;
@@ -134,4 +139,73 @@ pre {
 .saved-test button:focus-visible {
   outline: 3px solid #305b9b;
   outline-offset: 3px;
+}
+
+.calculations,
+.example-comparison {
+  margin: 18px 0;
+}
+.calculations h2 {
+  font: 650 16px/1.4 DM, Helvetica, sans-serif;
+  margin: 0;
+}
+.calculation-list {
+  margin: 0;
+}
+.calculation-list > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid #c7c9bf;
+}
+.calculation-list dt,
+.example-comparison th {
+  overflow-wrap: anywhere;
+}
+.calculation-list dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+}
+.compare-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.compare-actions button {
+  font: 600 14px/1.35 DM, Helvetica, sans-serif;
+  min-height: 44px;
+  padding: 6px 12px;
+  color: #20365a;
+  border: 1px solid #737d84;
+  border-radius: 2px;
+  background: #fffdf7;
+  cursor: pointer;
+}
+.compare-actions button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #305b9b;
+  outline-offset: 3px;
+}
+.example-comparison table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  margin-top: 14px;
+  font-size: 14px;
+}
+.example-comparison td,
+.example-comparison th {
+  border-bottom: 1px solid #c7c9bf;
+  text-align: end;
+  padding: 7px 4px;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.example-comparison th:first-child {
+  width: 52%;
+  text-align: start;
 }

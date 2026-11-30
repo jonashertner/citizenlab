@@ -1,6 +1,6 @@
 # Fonti per la classe
 
-Ogni caso propone fonti originali e due percorsi per esplorare dati, sentenze o registri pubblici. Fino a 12 anni, ogni percorso propone un primo passo guidato. Dai 13 anni, il compito chiede di confrontare o verificare un’informazione. La lezione funziona offline. Per aprire le fonti serve una connessione.
+Iniziate dalla domanda del racconto. Ogni allieva o allievo fa una proposta e spiega il motivo. Fino a 12 anni, la pagina mostra per prima una breve spiegazione della legge. Potete poi aprire insieme le altre fonti. Se un sito non si apre, lavorate con il testo del caso e il riferimento riportato. Prima di leggere la prima fonte, si può osservare una situazione quotidiana e annotare una propria domanda. La domanda apparirà sulla scheda.
 
 ## Consegne per la classe
 
@@ -39,7 +39,7 @@ A chi appartiene la sera?
 ### Fai una ricerca
 
 - **[Dove si può giocare a Basilea?](https://data.bs.ch/explore/assets/100462/)** Cerca due parchi giochi sulla mappa. Come capisci se la sera i bambini possono giocarci? Quale informazione ti manca? [Portale dati di Basilea Città (in tedesco)](https://data.bs.ch/explore/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Sulla carta di Basilea trova due parchi giochi e scegli un punto da cui partire. Da quel punto, quale dei due raggiungeresti più facilmente a piedi?
+  - Per iniziare, fino a 12 anni · Apri i dati dei parchi giochi di Basilea, poi la mappa. Se i pulsanti sono in inglese, cerca «Explore data», poi «Map». Scegli una strada da cui partire. Cerca due parchi giochi. Quale ti sembra più vicino a piedi?
 - **[Come valutano il rumore i tribunali?](https://opencaselaw.ch/search/?q=Pausenplatz+L%C3%A4rm)** Scegli una seconda sentenza. Confronta l’ora del giorno e il vicinato con quelli del nostro piazzale. Quali differenze potrebbero cambiare la decisione? [OpenCaseLaw](https://opencaselaw.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per iniziare, fino a 12 anni · Con qualcuno che legge il tedesco, cerca «Lärm» in una sentenza. Vuol dire «rumore». Trova il punto in cui si dice da dove veniva il rumore e chi lo sentiva.
 
@@ -64,7 +64,7 @@ A che età si dovrebbe votare?
 ### Fai una ricerca
 
 - **[Chi era favorevole all’abbassamento nel 1991?](https://swissvotes.ch/vote/369.00)** Apri le raccomandazioni di voto («Parolen» in tedesco) sull’oggetto 369. Confronta la posizione di un partito con il risultato di un Cantone. Che cosa scopri sui singoli votanti? [Swissvotes](https://swissvotes.ch/page/dataset) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Cercate il giorno in cui la Svizzera ha votato sull’età di voto. Trovate nel testo le due età. Da quale età si poteva votare prima? E dopo?
+  - Per iniziare, fino a 12 anni · Su Swissvotes scegli una lingua che sai leggere. Nel titolo trovi l’età di voto approvata. In quale data fu approvata? Nella lezione trovi l’età precedente. Di quanti anni è scesa?
 - **[Il tuo Comune esisteva già allora?](https://www.agvchapp.bfs.admin.ch/de/home)** Confronta il tuo Comune il 3 marzo 1991 con quello di oggi. Che cosa significherebbe una fusione per il confronto dei voti? Elenco dei Comuni dell’UST · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per iniziare, fino a 12 anni · Cerca il tuo Comune. Come si chiamava nel 1991? Fatti aiutare a confrontare i due anni.
 
@@ -88,9 +88,9 @@ A quanto fissare la pena pecuniaria?
 ### Fai una ricerca
 
 - **[A quanto ammontano aliquote giornaliere e multe?](https://statistik.admin.ch/de/asset/36532543)** Scegli un anno nella tabella dell’UST. Quali importi corrispondono a una singola aliquota giornaliera («Tagessatz») di una pena pecuniaria e quali a una multa («Busse»)? Spiega la differenza. [Portale dati dell’UST](https://data.bfs.admin.ch/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Con qualcuno che legge il tedesco, cerca nella tabella «Tagessatz» (aliquota giornaliera) e «Busse» (multa). Scegli un importo per ciascuna voce e leggilo ad alta voce. In quale caso serve anche il numero di aliquote per sapere quanto dovrà pagare in tutto la persona condannata?
+  - Per iniziare, fino a 12 anni · Con qualcuno che legge il tedesco, apri la tabella con «Daten online einsehen». Leggi «Tagessatz, Median» nella riga «Unbedingte Geldstrafe» per trovare il valore di una sola aliquota giornaliera. Nella riga «Busse», leggi «Betrag, Median» per trovare l’importo dell’intera multa.
 - **[Che cosa resta per vivere?](https://opencaselaw.ch/search/?q=Tagessatz+Existenzminimum)** Trova una sentenza sulle aliquote giornaliere. Individua una spesa che il tribunale considera nel calcolo. Ne esclude un’altra? Annota che cosa dice la sentenza e mostra il passaggio su cui ti basi. [OpenCaseLaw](https://opencaselaw.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Scegli una sentenza con un adulto. Cercate il punto in cui il tribunale parla delle spese della persona condannata. Che cosa deve pagare ogni mese?
+  - Per iniziare, fino a 12 anni · Con una persona adulta, apri una sentenza sulle aliquote giornaliere. Cercate un passaggio sulle spese della persona condannata. Quale spesa menziona il tribunale?
 
 ## Protesta
 
@@ -148,7 +148,7 @@ Quale fermata adeguare per prima?
 - **[Quali informazioni aiutano a salire?](https://opentransportdata.swiss/de/cookbook/accessibility-cookbook/)** Guarda le caratteristiche sull’accessibilità. Quali due informazioni ti servono per un viaggio in sedia a rotelle? Quale informazione può mancare per le fermate del bus? [Piattaforma open data Mobilità Svizzera](https://opentransportdata.swiss/de/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Per iniziare, fino a 12 anni · Pensa a una fermata che conosci. Quale indicazione della guida ti aiuterebbe a capire se una persona in sedia a rotelle può salire sul bus a quella fermata?
 - **[Chi gestisce la linea?](https://www.bav.admin.ch/de/verzeichnis-der-transportunternehmen)** Cerca un’impresa di trasporto della tua regione. Indica una concessione o una linea del registro. Quale domanda sull’accesso al mezzo resta aperta? Elenco delle imprese di trasporto (UFT) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Per iniziare, fino a 12 anni · Cerca il nome di un’impresa di bus o di treni del tuo luogo.
+  - Per iniziare, fino a 12 anni · Cerca nel registro il nome dell’impresa che gestisce un bus o un treno vicino a casa tua. Dal solo nome puoi capire se si sale senza gradini?
 
 ## Lavoro in vacanza
 
@@ -255,11 +255,11 @@ Chi esamina le candidature?
 - **[Che cosa può chiedere la persona interessata?](https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_21)** Leggi i cpv. 1 e 2. Quali condizioni fanno scattare i diritti? Confronta con la legge le due situazioni dell’esperimento mentale. [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per iniziare, fino a 12 anni · Leggi con qualcuno il cpv. 2 dell’art. 21 LPD. Chi può chiedere che una persona riesamini una decisione presa da un programma?
 - **[Come si verifica un software con degli esempi?](https://github.com/JoelNiklaus/SwissLegalEvals)** Guarda un compito di verifica di SwissLegalEvals. Seguendo lo stesso schema, inventa due casi di test fittizi per la tua app. Quale errore resterebbe nascosto nonostante entrambi i test? SwissLegalEvals (in inglese) · [IA in Svizzera](https://github.com/rnckp/awesome-ai-switzerland)
-  - Per iniziare, fino a 12 anni · Scegli di far rileggere cinque candidature su dieci. Fai due prove con la candidatura estratta con il numero 8. La prima volta la persona non chiede nulla. La seconda volta chiede una nuova lettura. Prima di ogni prova, prevedi la risposta dell’app. Quale regola tiene conto della richiesta? Con una persona adulta, guarda come SwissLegalEvals descrive uno dei suoi test.
+  - Per iniziare, fino a 12 anni · Scegli di far rileggere cinque candidature su dieci. Usa il numero 8 per entrambe le prove. Prima prevedi la risposta dell’app, poi prova la candidatura senza richiesta di verifica. Ripeti la prova con la richiesta. Quale regola cambia risposta? Con una persona adulta, confronta la tua prova con un esempio di SwissLegalEvals.
 
 ## I modelli di linguaggio nel laboratorio di programmazione
 
-- **[Da che cosa impara Apertus?](https://github.com/swiss-ai/apertus-data-transparency)** Nella pagina GitHub di Apertus apri la tabella «Apertus dataset repository.tsv». Le versioni precedenti si trovano nella cartella «reports». Scegli una riga con «text» nella colonna «modalities». Apri il link nella colonna «url». Chi fornisce i testi? Quali lingue trovi? Quale punto di vista potrebbe mancare in un testo sul vostro caso? Swiss AI Initiative (in inglese) · [IA in Svizzera](https://github.com/rnckp/awesome-ai-switzerland)
+- **[Da che cosa impara Apertus?](https://github.com/swiss-ai/apertus-data-transparency)** Nella pagina GitHub di Apertus apri la tabella «Apertus dataset repository.tsv». Le versioni precedenti si trovano nella cartella «reports». Scegli una riga con «text» nella colonna «modalities». Apri il link nella colonna «url». Chi fornisce i testi? Quali lingue trovi? Quale punto di vista sul caso che stai studiando potrebbe mancare in questa fonte? Swiss AI Initiative (in inglese) · [IA in Svizzera](https://github.com/rnckp/awesome-ai-switzerland)
   - Per iniziare, fino a 12 anni · Apertus è un modello svizzero di intelligenza artificiale che lavora con i testi. Con una persona adulta che legge l’inglese, cerca «Apertus dataset repository.tsv» nella pagina del progetto. Apri la tabella. Nella colonna «modalities» trova una riga con la parola «text». Su quella riga apri il link della colonna «url». Chi ha raccolto quei testi?
 - **[Come si riconosce una buona risposta?](https://github.com/JoelNiklaus/SwissLegalEvals)** Su SwissLegalEvals guarda un compito e la sua valutazione. Poi inventa, per la tua regola, un test che potrebbe superare anche se il risultato sembra ingiusto a qualcuno. SwissLegalEvals (in inglese) · [IA in Svizzera](https://github.com/rnckp/awesome-ai-switzerland)
   - Per iniziare, fino a 12 anni · In due, inventate un esempio da provare nella vostra app. Scrivete la risposta che vi aspettate, poi fate il test. Anche se l’app dà quella risposta, chi potrebbe trovarla ingiusta? Con una persona adulta, guardate come il progetto descrive uno dei suoi test.

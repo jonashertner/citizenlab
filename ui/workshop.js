@@ -6,12 +6,14 @@ const makeElement = (name, value, css) => {
 };
 const yesNo = (value) => (value ? uiText("Ja") : uiText("Nein"));
 let ruleTree = null,
+  exampleRules = [],
   exampleValues = [],
   guesses = [];
 function workNames() {
-  return new Set([
-    "vorschlag",
-    ...active.dossier.workshop.fields.map((f) => f.name),
+  const d = active.dossier;
+  return new Map([
+    ["vorschlag", Math.max(Math.abs(d.slider_min), Math.abs(d.slider_max))],
+    ...d.workshop.fields.map(f => [f.name, Math.max(Math.abs(f.min), Math.abs(f.max))]),
   ]);
 }
 function exampleInput(values) {
@@ -44,18 +46,39 @@ function resetPredictions() {
   $("work-reflection").hidden = true;
   text("trial-status", "");
 }
+const formatStepValue = new Intl.NumberFormat(uiLocale, {maximumSignificantDigits: 15});
+function templateStepCaption(workshop, step) {
+  const labels = workshop.step_labels || {};
+  const sameCalculation = exampleRules.some(example => example.rule.steps.some(original =>
+    original.name === step.name && original.signature === step.signature));
+  return sameCalculation && Object.hasOwn(labels, step.name) ? labels[step.name] : null;
+}
+function stepCaption(workshop, step) {
+  return templateStepCaption(workshop, step) || step.name + " = " + step.calculation.js;
+}
 function previewAnswer() {
+  $("work-calculations").hidden = true;
+  $("work-steps").replaceChildren();
   if (!ruleTree) {
     text("work-answer", uiText("Code prüfen"));
     return;
   }
   const values = readValues("work-inputs");
   const message = invalidValues(active.dossier.workshop, values);
-  text(
-    "work-answer",
-    message || yesNo(ruleTree.calculate(exampleInput(values))),
-  );
   $("export-app").disabled = Boolean(message);
+  if (message) {
+    text("work-answer", message);
+    return;
+  }
+  const result = ruleTree.run(exampleInput(values));
+  text("work-answer", yesNo(result.answer));
+  $("work-calculations").hidden = !ruleTree.steps.length;
+  $("work-steps").replaceChildren(...ruleTree.steps.map((step, i) => {
+    const row = makeElement("div");
+    row.append(makeElement("dt", stepCaption(active.dossier.workshop, step)),
+      makeElement("dd", formatStepValue.format(result.values[i])));
+    return row;
+  }));
 }
 function compileDraft() {
   const code = $("work-code").value;
@@ -75,9 +98,27 @@ function compileDraft() {
     "run-trials",
   ])
     $(id).disabled = !ruleTree;
+  const matching = suppliedRule(ruleTree);
   for (const button of $("work-seeds").children)
-    button.setAttribute("aria-pressed", String(button.dataset.code === code));
+    button.setAttribute("aria-pressed", String(button.dataset.code === matching?.code));
+  text("export-app", !ruleTree ? uiText("Mini-App herunterladen")
+    : matching ? uiText("Beispiel-App herunterladen") : uiText("Bearbeitete App herunterladen"));
+  if (ruleTree)
+    text("comparison-guide", uiText(`Vergleiche deinen Code mit der Beispielregel «${alternativeRule().label}». Gib für beide dieselben Zahlen ein.`));
+  renderWorkVariables(active.dossier.workshop, code);
   previewAnswer();
+}
+function renderWorkVariables(workshop, code) {
+  const parameters = workshop.fields.map(field => [field.name, field.label]);
+  if (/\bvorschlag\b/.test(code) || workshop.seeds.some(seed => /\bvorschlag\b/.test(seed.code)))
+    parameters.unshift(["vorschlag", uiText(`Dein Vorschlag als Zahl (${note().value}).`)]);
+  for (const step of ruleTree?.steps || [])
+    parameters.push([step.name, templateStepCaption(workshop, step) || step.calculation.js]);
+  $("work-variables").replaceChildren(...parameters.map(([name, description]) => {
+    const line = makeElement("p");
+    line.append(makeElement("code", name), " · " + description);
+    return line;
+  }));
 }
 function editProgram(code) {
   $("work-code").value = code;
@@ -149,6 +190,11 @@ $("work-open").onclick = () => {
   );
   text("work-guide", learnerPrompt("program"));
   $("work-code").value = n.program ?? w.seeds[0].code;
+  exampleRules = w.seeds.map((seed) => ({
+    ...seed,
+    rule: readRule(seed.code, workNames()),
+    previous: seed.previous_code ? readRule(seed.previous_code, workNames()) : null,
+  }));
   $("work-seeds").replaceChildren(
     ...w.seeds.map((seed) => {
       const b = makeElement("button", seed.label);
@@ -156,19 +202,6 @@ $("work-open").onclick = () => {
       b.dataset.code = seed.code;
       b.onclick = () => editProgram(seed.code);
       return b;
-    }),
-  );
-  const parameters = [
-    ...(proposalInCode
-      ? [["vorschlag", uiText(`Dein Vorschlag als Zahl (${n.value}).`)]]
-      : []),
-    ...w.fields.map((f) => [f.name, f.label]),
-  ];
-  $("work-variables").replaceChildren(
-    ...parameters.map(([name, label]) => {
-      const line = makeElement("p");
-      line.append(makeElement("code", name), " · " + label);
-      return line;
     }),
   );
   mountInputs(
@@ -190,6 +223,8 @@ $("work-open").onclick = () => {
   buildTrials(w);
   resetPredictions();
   compileDraft();
+  $("code-editor").open = pick.age > 12 || !ruleTree;
+  $("code-editor").querySelector(".work-help").open = false;
   workshopView("edit");
   $("work-reflection").textContent = w.reflection;
   $("workshop").showModal();
@@ -200,6 +235,7 @@ $("edit-view").onclick = () => workshopView("edit");
 $("own-view").onclick = () => workshopView("own");
 $("revise-rule").onclick = () => {
   workshopView("edit");
+  $("code-editor").open = true;
   $("work-code").focus();
 };
 $("test-view").onclick = $("start-trials").onclick = () => {
@@ -286,15 +322,13 @@ function mountInputs(id, workshop, values, oninput) {
     }),
   );
 }
+function suppliedRule(tree) {
+  if (!tree) return undefined;
+  return exampleRules.find(example => example.rule.js === tree.js || example.previous?.js === tree.js);
+}
 function alternativeRule() {
-  const templates = active.dossier.workshop.seeds;
-  const first = readRule(templates[0].code, workNames());
-  if (first.js === ruleTree.js)
-    return {
-      label: templates[1].label,
-      rule: readRule(templates[1].code, workNames()),
-    };
-  return { label: templates[0].label, rule: first };
+  const matching = suppliedRule(ruleTree);
+  return exampleRules.find(example => example !== matching) || exampleRules[0];
 }
 function clearOwnFeedback() {
   $("save-test").disabled = !$("own-form").elements.expected.value;
@@ -320,7 +354,7 @@ function showOwnTest() {
   for (const [name, result] of [
     [uiText("Gerecht fände ich"), trial.expected],
     [uiText("Antwort meiner App"), actual],
-    [uiText(`Startregel «${alternative.label}»`), alternative.rule.calculate(fields)],
+    [uiText(`Beispielregel «${alternative.label}»`), alternative.rule.calculate(fields)],
   ]) {
     const pair = makeElement("div");
     pair.append(makeElement("dt", name), makeElement("dd", yesNo(result)));
@@ -387,7 +421,7 @@ $("find-difference").onclick = () => {
   if (!match) {
     text(
       "find-status",
-      uiText("Dein Code und die Startregel geben bei allen geprüften Beispielen dieselbe Antwort. Probiere andere Zahlen oder ändere den Code."),
+      uiText(`Dein Code und «${alt.label}» geben bei allen geprüften Beispielen dieselbe Antwort. Probiere andere Zahlen.`),
     );
     return;
   }
@@ -399,9 +433,71 @@ $("find-difference").onclick = () => {
   clearOwnFeedback();
   text(
     "find-status",
-    uiText(`Dein Code und die Startregel «${alt.label}» geben bei diesen Zahlen verschiedene Antworten. Welche findest du gerecht?`),
+    uiText(`Dein Code und «${alt.label}» geben hier verschiedene Antworten. Welche findest du gerecht?`),
   );
 };
+/* This function travels with the offline document. All text and case data
+   come through its arguments, including the two parser-generated functions. */
+function startStudentApp(config, rule, steps) {
+  const inputs = [...document.querySelectorAll("input")];
+  const answer = document.getElementById("answer");
+  const trace = document.getElementById("calculations");
+  const outputs = [...trace.querySelectorAll("dd")];
+  const savedTest = document.getElementById("test-result");
+  const hold = document.getElementById("hold-example");
+  const clear = document.getElementById("clear-example");
+  const table = document.getElementById("comparison-table");
+  const format = new Intl.NumberFormat(document.documentElement.lang, {maximumSignificantDigits: 15});
+  let current = null;
+  let kept = null;
+  function compare() {
+    table.hidden = clear.hidden = !kept;
+    hold.disabled = !current;
+    hold.textContent = kept ? config.replace : config.keep;
+    if (!kept) return;
+    [...table.tBodies[0].rows].forEach((row, i) => {
+      row.cells[1].textContent = kept[i];
+      row.cells[2].textContent = current ? current[i] : "";
+    });
+  }
+  function update() {
+    const invalid = inputs.findIndex(field => field.value === "" || !field.validity.valid);
+    const values = inputs.map(field => field.valueAsNumber);
+    const check = config.crossCheck;
+    const error = invalid >= 0 ? config.ranges[invalid] : check && values[check.left] > values[check.right] ? check.message : "";
+    current = null;
+    if (savedTest) savedTest.textContent = "";
+    trace.hidden = Boolean(error) || !outputs.length;
+    if (error) {
+      answer.textContent = error;
+      for (const output of outputs) output.textContent = "";
+    } else {
+      const decision = rule(...values);
+      const intermediate = steps(...values).map(value => format.format(value));
+      outputs.forEach((output, i) => { output.textContent = intermediate[i]; });
+      answer.textContent = decision ? config.yes : config.no;
+      current = [...values.map(value => format.format(value)), ...intermediate, answer.textContent];
+      if (config.ownTest && values.every((v, i) => v === config.ownTest.values[i]))
+        savedTest.textContent = decision === config.ownTest.expected ? config.matches : config.differs;
+    }
+    compare();
+  }
+  for (const field of inputs) field.addEventListener("input", update);
+  hold.addEventListener("click", () => {
+    if (current) kept = [...current];
+    compare();
+  });
+  clear.addEventListener("click", () => {
+    kept = null;
+    compare();
+    hold.focus();
+  });
+  if (config.ownTest) document.getElementById("load-test").addEventListener("click", () => {
+    inputs.forEach((field, i) => { field.value = config.ownTest.values[i]; });
+    update();
+  });
+  update();
+}
 /* A complete local HTML document containing the pupil's readable JavaScript
    function. Only parsed literals, approved field names and operators form code. */
 async function studentApp(d, tree, values) {
@@ -441,9 +537,11 @@ async function studentApp(d, tree, values) {
   license.type = "text/plain";
   license.textContent = $("font-licenses").textContent;
   head.append(license);
+  const supplied = suppliedRule(tree);
   const main = makeElement("main"),
     header = makeElement("header", editionBrand),
-    intro = makeElement("small", d.short + uiText(" · Meine Regel-App")),
+    intro = makeElement("small", d.short + (supplied
+      ? uiText(` · Beispielregel «${supplied.label}»`) : uiText(" · Meine bearbeitete Regel"))),
     h = makeElement("h1", w.question);
   main.append(
     header,
@@ -479,22 +577,67 @@ async function studentApp(d, tree, values) {
   const source = makeElement("details"),
     code = makeElement("pre");
   const args = w.fields.map((f) => f.name);
-  const declaration =
-    "function regel(" +
-    args.join(", ") +
-    ") {\n  const vorschlag = " +
-    Number(note().value) +
-    ";\n  return " +
-    tree.js +
-    ";\n}";
+  function functionSource(name, result) {
+    return [
+      "function " + name + "(" + args.join(", ") + ") {",
+      "  const vorschlag = " + Number(note().value) + ";",
+      ...tree.declarations.map(line => "  " + line),
+      "  return " + result + ";",
+      "}",
+    ].join("\n");
+  }
+  const declaration = functionSource("regel", tree.resultJS);
+  const traceFunction = functionSource("rechenschritte", "[" + tree.steps.map(step => step.name).join(", ") + "]");
+  const stepLabels = tree.steps.map(step => stepCaption(w, step));
+  const trace = makeElement("section", undefined, "calculations");
+  trace.id = "calculations";
+  trace.hidden = !stepLabels.length;
+  const traceList = makeElement("dl", undefined, "calculation-list");
+  for (const label of stepLabels) {
+    const row = makeElement("div");
+    row.append(makeElement("dt", label), makeElement("dd"));
+    traceList.append(row);
+  }
+  trace.append(makeElement("h2", uiText("So rechnet deine App")), traceList);
   code.textContent = declaration;
   source.append(makeElement("summary", uiText("Mein JavaScript")), code);
   main.append(
     fields,
+    trace,
     result,
     source,
     makeElement("p", w.reflection, "reflect"),
   );
+  const compare = makeElement("details", undefined, "example-comparison");
+  compare.id = "compare-examples";
+  const hold = makeElement("button", uiText("Dieses Beispiel merken"));
+  hold.id = "hold-example";
+  const clear = makeElement("button", uiText("Vergleich löschen"));
+  clear.id = "clear-example";
+  clear.hidden = true;
+  const actions = makeElement("div", undefined, "compare-actions");
+  actions.append(hold, clear);
+  const table = makeElement("table");
+  table.id = "comparison-table";
+  table.hidden = true;
+  const headings = table.createTHead().insertRow();
+  for (const label of [uiText("Wert"), uiText("Gemerkt"), uiText("Aktuell")]) {
+    const th = makeElement("th", label);
+    th.scope = "col";
+    headings.append(th);
+  }
+  const tbody = table.createTBody();
+  for (const label of [...w.fields.map(f => f.label), ...stepLabels, uiText("Antwort meiner App")]) {
+    const row = tbody.insertRow();
+    const th = makeElement("th", label);
+    th.scope = "row";
+    row.append(th);
+    row.insertCell();
+    row.insertCell();
+  }
+  compare.append(makeElement("summary", uiText("Zwei Beispiele vergleichen")),
+    makeElement("p", uiText("Merke dir ein Beispiel. Ändere dann oben eine Zahl und vergleiche die Ergebnisse.")), actions, table);
+  main.append(compare);
   const ownTest = note().ownTest;
   if (ownTest) {
     const section = makeElement("section", undefined, "saved-test");
@@ -516,58 +659,26 @@ async function studentApp(d, tree, values) {
     );
     main.append(section);
   }
+  const reference = makeElement("p", uiText("Recht zum Unterrichtsfall · "), "reflect");
+  reference.append(link(d.sources[d.law_refs[0]]));
+  main.append(reference);
   body.append(main);
   const run = doc.createElement("script");
   // The generated file is parsed as HTML again when the learner opens it.
   const scriptData = (value) => JSON.stringify(value).replace(/</g, "\\u003c");
   const check = w.input_check;
-  const checkLines = check
-    ? [
-        "  if (werte[" +
-          args.indexOf(check.left) +
-          "] > werte[" +
-          args.indexOf(check.right) +
-          "]) {",
-        "    antwort.textContent = " + scriptData(check.message) + ";",
-        "    return;",
-        "  }",
-      ]
-    : [];
-  const labels = {
+  const config = {
     ranges: w.fields.map(fieldRangeMessage),
+    crossCheck: check ? {left: args.indexOf(check.left), right: args.indexOf(check.right), message: check.message} : null,
+    ownTest,
     yes: yesNo(true),
     no: yesNo(false),
     matches: uiText("Der Code gibt die Antwort, die ich gewählt habe."),
     differs: uiText("Der Code gibt eine andere Antwort als ich."),
+    keep: uiText("Dieses Beispiel merken"),
+    replace: uiText("Gemerktes Beispiel ersetzen"),
   };
-  run.textContent = [
-    "const labels = " + scriptData(labels) + ";",
-    declaration,
-    "const eingaben = [...document.querySelectorAll('input')];",
-    "const antwort = document.getElementById('answer');",
-    "const prueffall = " + scriptData(ownTest) + ";",
-    "const vergleich = document.getElementById('test-result');",
-    "function anzeigen() {",
-    "  if (vergleich) vergleich.textContent = '';",
-    "  const ungueltig = eingaben.findIndex(f => f.value === '' || !f.validity.valid);",
-    "  if (ungueltig >= 0) {",
-    "    antwort.textContent = labels.ranges[ungueltig];",
-    "    return;",
-    "  }",
-    "  const werte = eingaben.map(f => f.valueAsNumber);",
-    ...checkLines,
-    "  const ergebnis = regel(...werte);",
-    "  antwort.textContent = ergebnis ? labels.yes : labels.no;",
-    "  if (prueffall && werte.every((v, i) => v === prueffall.values[i]))",
-    "    vergleich.textContent = ergebnis === prueffall.expected ? labels.matches : labels.differs;",
-    "}",
-    "for (const feld of eingaben) feld.addEventListener('input', anzeigen);",
-    "if (prueffall) document.getElementById('load-test').addEventListener('click', () => {",
-    "  eingaben.forEach((feld, i) => { feld.value = prueffall.values[i]; });",
-    "  anzeigen();",
-    "});",
-    "anzeigen();",
-  ].join("\n");
+  run.textContent = [declaration, traceFunction, "(" + startStudentApp.toString() + ")(" + scriptData(config) + ", regel, rechenschritte);"].join("\n");
   body.append(run);
   const digest = async (source) => {
     const hash = await crypto.subtle.digest(

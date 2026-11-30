@@ -97,9 +97,9 @@
       "format": "clock",
       "stories": [
         "Nach dem Abendessen möchtest du noch Basketball spielen. Im Haus daneben will ein Kind schlafen. Es hört den Ball durch das offene Fenster. Um wie viel Uhr soll das Tor zum Platz schliessen?",
-        "Auf dem Pausenplatz läuft das letzte Spiel. Nebenan bringt ein Vater sein Kind ins Bett. Durch das offene Fenster hört man jeden Aufprall. Wann soll die Gemeinde das Tor schliessen?",
+        "Auf dem Pausenplatz spielen Kinder Basketball. Nebenan bringt ein Vater sein Kind ins Bett. Das Kind hört den Ball durch das offene Fenster. Wann soll die Gemeinde das Tor schliessen?",
         "Der einzige öffentlich zugängliche Basketballplatz im Quartier liegt direkt neben Wohnungen. Die Schule möchte ihn abends offen lassen. Eine Nachbarin braucht Ruhe. Welche Schliesszeit würdest du eine Woche lang erproben?",
-        "Im Quartier ist umstritten, wie lange der Platz abends offen bleiben soll. Niemand hat bisher in den angrenzenden Wohnungen gemessen, wie laut es dort ist. Lege eine vorläufige Schliesszeit fest. Welche Beobachtung würde dich bewegen, sie zu ändern?"
+        "Die Kinder im Quartier möchten abends Basketball spielen. Nebenan brauchen die Menschen Ruhe. Wie laut der Ball in ihren Wohnungen zu hören ist, hat noch niemand gemessen. Welche Schliesszeit würdest du zunächst erproben?"
       ],
       "roles": [
         {
@@ -182,7 +182,7 @@
       "public_label": "Frage an die Klasse",
       "workshop": {
         "question": "Erlaubt deine Zeitregel diesen Spielbeginn?",
-        "context": "Die App prüft nur die Schliesszeit. Teste beide Vorlagen zuerst genau zur Schliesszeit. Gib danach 3 Uhr morgens ein. Welche wichtige Zeit kennt die App noch nicht?",
+        "context": "Der Platz schliesst zum Beispiel um 20 Uhr. Beginnt ein Spiel um 19 Uhr, bleiben 60 Minuten. Teste jetzt einen Start um 20 Uhr. Was geschieht um 3 Uhr morgens, wenn die App nur die Schliesszeit kennt?",
         "fields": [
           {
             "name": "stunde",
@@ -195,11 +195,13 @@
         "seeds": [
           {
             "label": "Vor der Schliesszeit",
-            "code": "stunde < vorschlag"
+            "code": "const spielminuten = Math.max(0, (vorschlag - stunde) * 60);\nreturn spielminuten > 0;",
+            "previous_code": "stunde < vorschlag"
           },
           {
             "label": "Schliesszeit einschliessen",
-            "code": "stunde <= vorschlag"
+            "code": "const zeitabstand = (vorschlag - stunde) * 60;\nreturn zeitabstand >= 0;",
+            "previous_code": "stunde <= vorschlag"
           }
         ],
         "trials": [
@@ -222,13 +224,17 @@
             ]
           }
         ],
-        "reflection": "Vergleiche die Antworten genau zur Schliesszeit. Was prüft dein Code? Was müsste er zusätzlich wissen, damit das Spiel rechtzeitig endet?"
+        "reflection": "Vergleiche die Antworten genau zur Schliesszeit. Was prüft dein Code? Was müsste er zusätzlich wissen, damit das Spiel rechtzeitig endet?",
+        "step_labels": {
+          "spielminuten": "Verbleibende Spielzeit ab der Startstunde (Minuten)",
+          "zeitabstand": "Minuten bis zur Schliesszeit (negativ = bereits geschlossen)"
+        }
       },
       "thought": {
         "shared": "Sechs Kinder möchten abends auf dem Platz spielen. Der Ball ist in beiden Situationen gleich laut. Du prüfst, ob deine Schliesszeit passt.",
         "a": "Zehn Gehminuten entfernt ist ein zweiter öffentlicher Platz frei.",
         "b": "Der zweite Platz ist wegen Bauarbeiten geschlossen.",
-        "question": "Welche Rolle spielt es für deine Schliesszeit, ob die Kinder ausweichen können?"
+        "question": "Der zweite Platz fällt weg. Würdest du das Tor jetzt zur gleichen Zeit schliessen? Warum?"
       },
       "research": [
         {
@@ -236,7 +242,7 @@
           "label": "Wo gibt es in Basel Platz zum Spielen?",
           "task": "Suche zwei Spielplätze auf der Karte. Woran erkennst du, ob Kinder am Abend dort spielen dürfen? Welche Information fehlt dir?",
           "url": "https://data.bs.ch/explore/assets/100462/",
-          "first_step": "Wähle eine Strasse in Basel und zwei Spielplätze auf der Karte. Zu welchem Platz wäre der Fussweg von dieser Strasse kürzer?"
+          "first_step": "Öffnet «Explore data» und dann «Map». Wählt eine Strasse und sucht zwei Spielplätze in ihrer Nähe. Zu welchem Platz wäre der Fussweg kürzer?"
         },
         {
           "portal": "caselaw",
@@ -249,7 +255,9 @@
       "law_refs": [
         0
       ],
-      "law_simple": "Das Gericht wusste zu wenig darüber, wie laut es in den Wohnungen neben dem Platz war. Das musste nochmals geprüft werden. Das Gericht hat keine Schliesszeit für alle Pausenplätze bestimmt."
+      "law_simple": "Das Gericht wusste zu wenig darüber, wie laut es in den Wohnungen neben dem Platz war. Das musste nochmals geprüft werden. Das Gericht hat keine Schliesszeit für alle Pausenplätze bestimmt.",
+      "argument_fact": "Das Gericht verlangte, den Lärm genauer zu prüfen. Es legte keine Schliesszeit für alle Pausenplätze fest.",
+      "look_closer": "Stell dir das Schild am Tor eines Spielplatzes vor. Was müsste darauf stehen, damit du weisst, ob du dort am Sonntagnachmittag spielen darfst?"
     },
     {
       "slug": "stimmrecht16",
@@ -265,10 +273,10 @@
       "unit": " Jahre",
       "format": "age",
       "stories": [
-        "Bei einer Abstimmung entscheiden Menschen mit Ja oder Nein. Diesmal geht es um eine Frage für die ganze Schweiz. Ab welchem Geburtstag sollen Schweizerinnen und Schweizer mitstimmen dürfen?",
+        "Bei einer Abstimmung kreuzt man Ja oder Nein an. Heute geht es um eine Entscheidung für die ganze Schweiz. Ab welchem Geburtstag sollen Schweizerinnen und Schweizer mitstimmen dürfen?",
         "Eine 16-Jährige möchte bei einer Abstimmung für die ganze Schweiz mitentscheiden. Ihr älterer Bruder will das Stimmrecht ab 18. Welches Alter schlägst du vor?",
         "Eine 16-jährige Lernende und ein 18-jähriger Erstwähler diskutieren über Abstimmungen des Bundes. Die Altersgrenze soll für beide gelten. Ab welchem Geburtstag sollte man mitstimmen dürfen? Begründe deine Wahl.",
-        "Zwei Schweizer Jugendliche haben sich gleich gründlich auf eine Abstimmung vorbereitet. Eine Person erreicht deine Altersgrenze genau am Abstimmungstag, die andere erst einen Tag später. Wie begründest du beiden gegenüber, wer mitstimmen darf?"
+        "Zwei Schweizer Jugendliche haben sich auf dieselbe Abstimmung vorbereitet. Eine Person hat am Abstimmungstag Geburtstag, die andere einen Tag später. Wähle ein Mindestalter. Wie erklärst du den beiden, ab welchem Tag ihre Stimme zählt?"
       ],
       "roles": [
         {
@@ -363,7 +371,7 @@
       "public_label": "Volksabstimmung",
       "workshop": {
         "question": "Darf die Person im Planspiel abstimmen?",
-        "context": "Alle Personen im Versuch erfüllen die übrigen Voraussetzungen. Untersuche nur das von dir vorgeschlagene Stimmalter.",
+        "context": "Setze das Stimmalter zum Beispiel auf 16 Jahre. Wie viele Geburtstage fehlen einer 15-jährigen Person noch? Prüfe beide Vorlagen auch am 16. Geburtstag. Alle anderen Voraussetzungen sind im Spiel erfüllt.",
         "fields": [
           {
             "name": "alter",
@@ -376,11 +384,13 @@
         "seeds": [
           {
             "label": "Ab dem Geburtstag",
-            "code": "alter >= vorschlag"
+            "code": "const wartejahre = Math.max(0, vorschlag - alter);\nreturn wartejahre === 0;",
+            "previous_code": "alter >= vorschlag"
           },
           {
             "label": "Erst ein Jahr später",
-            "code": "alter > vorschlag"
+            "code": "const naechstegrenze = vorschlag + 1;\nreturn alter >= naechstegrenze;",
+            "previous_code": "alter > vorschlag"
           }
         ],
         "trials": [
@@ -403,13 +413,17 @@
             ]
           }
         ],
-        "reflection": "Sagt der Geburtstag etwas darüber aus, wie gut jemand die Vorlage versteht? Was spricht trotzdem für eine gemeinsame Altersgrenze?"
+        "reflection": "Sagt der Geburtstag etwas darüber aus, wie gut jemand die Vorlage versteht? Was spricht trotzdem für eine gemeinsame Altersgrenze?",
+        "step_labels": {
+          "wartejahre": "Geburtstage bis zum vorgeschlagenen Stimmalter",
+          "naechstegrenze": "Erstes zugelassenes Alter in dieser Vorlage (Jahre)"
+        }
       },
       "thought": {
         "shared": "Eine 16-jährige Schweizerin möchte bei einer Abstimmung des Bundes mitmachen. Entscheide, ob sie nach deiner Regel eine Stimme hätte.",
         "a": "Wird die Abstimmungsvorlage angenommen, wirkt der Entscheid ein Jahr lang.",
         "b": "Wird dieselbe Vorlage angenommen, wirkt der Entscheid dreissig Jahre lang.",
-        "question": "Darf die Dauer der Folgen darüber entscheiden, wer eine Stimme hat?"
+        "question": "In B wirkt der Entscheid dreissig Jahre. Ändert das deine Antwort auf die Frage, ob die 16-Jährige mitstimmen soll? Warum?"
       },
       "research": [
         {
@@ -417,7 +431,7 @@
           "label": "Wer war 1991 für die Senkung?",
           "task": "Suche bei Vorlage 369 die Empfehlung einer Partei und das Ergebnis eines Kantons. Kannst du daran erkennen, wie die einzelnen Parteimitglieder gestimmt haben?",
           "url": "https://swissvotes.ch/vote/369.00",
-          "first_step": "Suche das Datum der Abstimmung. Wie alt musste man vorher sein und wie alt danach?"
+          "first_step": "Suche auf Swissvotes die Abstimmung vom 3. März 1991. Welches Stimmalter stand damals zur Wahl?"
         },
         {
           "portal": "gemeinden",
@@ -431,7 +445,9 @@
         1
       ],
       "public_ref": 6,
-      "law_simple": "Wenn die ganze Schweiz abstimmt, dürfen Schweizerinnen und Schweizer in der Regel ab 18 mitstimmen. Bei Abstimmungen des Kantons Glarus oder seiner Gemeinden dürfen dort wohnhafte Schweizerinnen und Schweizer in der Regel schon ab 16 mitstimmen."
+      "law_simple": "Wenn die ganze Schweiz abstimmt, dürfen Schweizerinnen und Schweizer in der Regel ab 18 mitstimmen. Bei Abstimmungen des Kantons Glarus oder seiner Gemeinden dürfen dort wohnhafte Schweizerinnen und Schweizer in der Regel schon ab 16 mitstimmen.",
+      "argument_fact": "Das Ergebnis deiner Gemeinde zählt die gültigen Ja- und Nein-Stimmen. Die Namen der einzelnen Abstimmenden stehen nicht darin.",
+      "look_closer": "Zwei Schweizer Jugendliche werden 18. Eine Person hat am Sonntag Geburtstag, an dem die ganze Schweiz abstimmt. Die andere hat am Montag Geburtstag. Wer ist an diesem Sonntag alt genug, um mitzustimmen?"
     },
     {
       "slug": "bussen",
@@ -440,17 +456,17 @@
       "title": "Wie hoch soll die Geldstrafe sein?",
       "caption": "Eine Geldstrafe trifft zwei Einkommen unterschiedlich.",
       "image_alt": "Zwei Hände vergleichen unterschiedlich grosse Mengen Münzen.",
-      "slider_label": "Wie viele Franken von je 100 Franken Monatslohn sollen beide im Spiel als Geldstrafe zahlen? Bei 10 Prozent sind es 10 von je 100 Franken.",
+      "slider_label": "Wähle für beide denselben Anteil. 5 Prozent sind 5 Franken von je 100 Franken Lohn. Möchtest du für beide denselben Geldbetrag? Schreib diesen Vorschlag bei «Dein Argument» auf.",
       "slider_min": 0,
       "slider_max": 50,
       "slider_default": 10,
       "unit": " %",
       "format": "percent",
       "stories": [
-        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Beide trifft die gleiche Schuld. Das Gericht verurteilt beide zu einer Geldstrafe. Sie zahlen an den Staat. Eine Person verdient viermal so viel wie die andere. Wie viel von je 100 Franken Monatslohn soll jede als Strafe zahlen?",
-        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Beide trifft die gleiche Schuld. Das Gericht verurteilt sie wegen Sachbeschädigung zu einer Geldstrafe. Eine Person verdient 2 000 Franken im Monat, die andere 8 000. Wie viele Franken von je 100 Franken Lohn sollen beide im Spiel als Strafe zahlen?",
-        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das Gericht verurteilt beide wegen Sachbeschädigung. Ihr Verschulden ist gleich, ihre Monatslöhne unterscheiden sich: 2 000 und 8 000 Franken. Lege im Modell für beide denselben Prozentsatz des Monatslohns als Geldstrafe fest. Trifft sie die Strafe damit gleich hart?",
-        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das Gericht verurteilt beide zu einer Geldstrafe. Bei gleichem Verschulden setzt es hier gleich viele Tagessätze fest. Die Monatslöhne betragen 2 000 und 8 000 Franken. Im vereinfachten Modell wählst du für die gesamte Strafe einen Lohnanteil. Welche Belastung erfasst dieser Anteil, welche übersieht er?"
+        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das Gericht hält beide für gleich schuldig. Zur Strafe müssen sie Geld an den Staat zahlen. Eine Person verdient 2 000 Franken im Monat, die andere 8 000. Wie viel soll jede Person pro 100 Franken Lohn zahlen?",
+        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das Gericht verurteilt beide wegen Sachbeschädigung zu einer Geldstrafe. Ihre Schuld ist gleich. Eine Person verdient 2 000 Franken im Monat, die andere 8 000. Im Spiel bestimmst du die Strafe pro 100 Franken Monatslohn.",
+        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das Gericht hält ihre Schuld für gleich und verhängt Geldstrafen. Eine Person verdient 2 000 Franken im Monat, die andere 8 000. Im Modell zahlen beide denselben Anteil am Monatslohn. Welchen Anteil würdest du wählen?",
+        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das Gericht verurteilt beide zu einer Geldstrafe. Weil es ihre Schuld für gleich hält, setzt es gleich viele Tagessätze fest. Eine Person verdient monatlich 2 000 Franken, die andere 8 000. Im Modell wählst du für die ganze Strafe einen Anteil am Monatslohn. Was erfährst du aus diesem Anteil über die Belastung der beiden?"
       ],
       "roles": [
         {
@@ -541,7 +557,7 @@
       "public_label": "Frage an die Klasse",
       "workshop": {
         "question": "Liegt die Geldstrafe im Planspiel innerhalb deiner Grenze?",
-        "context": "Die erste Vorlage prüft eine Höchstgrenze für die ganze Strafe. Bei 10 Prozent und 2 000 Franken Monatslohn liegt sie bei 200 Franken. Die zweite Vorlage setzt die Grenze für alle bei 300 Franken. Ein Gericht rechnet mit Tagessätzen.",
+        "context": "Gib eine Strafe und einen Monatslohn ein. Bei 2 000 Franken Lohn erlaubt eine Grenze von 10 Prozent bis zu 200 Franken. Die andere Vorlage erlaubt bis zu 300 Franken. Probiere eine Strafe von 250 Franken. Wie viel Lohn bleibt danach?",
         "fields": [
           {
             "name": "betrag",
@@ -561,11 +577,13 @@
         "seeds": [
           {
             "label": "Anteil am Lohn",
-            "code": "betrag * 100 <= lohn * vorschlag"
+            "code": "const grenze = lohn * vorschlag / 100;\nconst nachstrafe = lohn - betrag;\nreturn betrag <= grenze;",
+            "previous_code": "betrag * 100 <= lohn * vorschlag"
           },
           {
             "label": "Fester Höchstbetrag",
-            "code": "betrag <= 300"
+            "code": "const grenze = 300;\nconst nachstrafe = lohn - betrag;\nreturn betrag <= grenze;",
+            "previous_code": "betrag <= 300"
           }
         ],
         "trials": [
@@ -591,10 +609,14 @@
             ]
           }
         ],
-        "reflection": "Für wen macht der Wechsel von einem Prozentsatz zu einem festen Betrag einen Unterschied? Welche Ausgabe fehlt?"
+        "reflection": "Für wen macht der Wechsel von einem Prozentsatz zu einem festen Betrag einen Unterschied? Welche Ausgabe fehlt?",
+        "step_labels": {
+          "grenze": "Höchste Strafe nach dieser Vorlage (Franken)",
+          "nachstrafe": "Monatslohn nach der eingegebenen Strafe, vor anderen Ausgaben (Franken)"
+        }
       },
       "thought": {
-        "shared": "Dieselbe Person hat absichtlich ein fremdes Velo beschädigt. Ihre Schuld und ihr Monatslohn bleiben gleich. Du prüfst die Höhe der Geldstrafe.",
+        "shared": "Das Gericht bestraft eine Person, die absichtlich ein fremdes Velo beschädigt hat. Ihre Schuld, ihre Miete und ihr Lohn sind in A und B gleich.",
         "a": "Nach der Miete hat die betroffene Person nur für sich selbst zu sorgen.",
         "b": "Nach der Miete muss die betroffene Person auch für ein Kind sorgen.",
         "question": "Soll dieselbe Geldstrafe gelten, wenn vom gleichen Lohn auch ein Kind lebt? Warum?"
@@ -605,7 +627,7 @@
           "label": "Wie hoch sind Tagessätze und Bussen?",
           "task": "Wähle in der BFS-Tabelle ein Jahr. Welche Beträge gehören zu einem einzelnen Tagessatz einer Geldstrafe, welche zu einer Busse? Erkläre den Unterschied.",
           "url": "https://statistik.admin.ch/de/asset/36532543",
-          "first_step": "Schaut zusammen in die Tabelle. Findet ihr einen Betrag für einen einzelnen Tagessatz und einen für eine ganze Busse? Worauf bezieht sich jede Zahl?"
+          "first_step": "Öffnet auf der Datenseite «Daten online einsehen». Sucht in der Tabelle den mittleren Tagessatz und den mittleren Betrag einer Busse. Welche Zahl steht für einen Tagessatz, welche für die ganze Busse?"
         },
         {
           "portal": "caselaw",
@@ -625,7 +647,9 @@
       "edge_questions": [
         "Was würde es bedeuten, wenn die Geldstrafe im Planspiel null Franken beträgt?",
         "Was bliebe der Person nach dieser Strafe für Miete und Lebensmittel?"
-      ]
+      ],
+      "argument_fact": "Bei 5 Franken pro 100 Franken Lohn zahlt die Person mit 2 000 Franken Monatslohn 100 Franken. Wer 8 000 verdient, zahlt 400.",
+      "look_closer": "In einem Portemonnaie liegen 20 Franken, im anderen 80. Aus beiden werden je 5 Franken bezahlt. Wer gibt damit einen grösseren Teil des Geldes ab?"
     },
     {
       "slug": "versammlung",
@@ -641,10 +665,10 @@
       "unit": " Std.",
       "format": "hours",
       "stories": [
-        "Jugendliche wollen auf dem Marktplatz Schilder für einen sicheren Schulweg zeigen. Dort verkaufen andere Menschen Gemüse. Wie viele Stunden soll die Gruppe auf diesem Platz bleiben dürfen?",
+        "Am Samstag möchten Jugendliche auf dem Marktplatz Schilder für einen sicheren Schulweg zeigen. Zur gleichen Zeit verkaufen dort Menschen Gemüse. Wie viele Stunden soll die Gruppe für ihre Schilder bekommen?",
         "Jugendliche wollen auf dem Marktplatz für einen sicheren Schulweg demonstrieren. Am selben Vormittag bauen Händlerinnen ihre Stände auf. Wie lange darf die Gruppe nach deiner Regel auf dem Platz bleiben?",
         "Eine Jugendgruppe plant am Markttag eine friedliche Kundgebung für sichere Schulwege. Die Marktleute wollen, dass man ihre Stände weiterhin erreicht. Welche Dauer schlägst du für die Kundgebung vor?",
-        "Die Gemeinde entscheidet über eine friedliche Kundgebung am Markttag. Die Gruppe will ihr Publikum erreichen. Die Marktleute brauchen freie Zugänge. Lege zuerst eine Dauer fest. Welche Bedingungen würdest du mit den Beteiligten besprechen?"
+        "Eine Gruppe möchte am Markttag für sichere Schulwege demonstrieren. Sie sucht ein Publikum. Die Marktleute brauchen freie Zugänge zu ihren Ständen. Wie lange würdest du der Gruppe den Platz geben?"
       ],
       "roles": [
         {
@@ -731,7 +755,7 @@
       "public_label": "Frage an die Klasse",
       "workshop": {
         "question": "Liegt die gewünschte Dauer innerhalb deiner Grenze?",
-        "context": "Deine Zahl ist die längste erlaubte Dauer auf diesem Marktplatz. Bei null Stunden bekommt die Gruppe hier keine Zeit. Die App kennt weder den Ort der Marktstände noch die Wege dazwischen.",
+        "context": "Du erlaubst der Gruppe zum Beispiel zwei Stunden auf dem Platz. Sie beantragt zwei Stunden. Die App rechnet beides in Minuten um. Prüfe, ob die Gruppe die ganzen 120 Minuten nutzen darf. Ob der Weg zu den Marktständen frei bleibt, müsst ihr vor Ort klären.",
         "fields": [
           {
             "name": "dauer",
@@ -744,11 +768,13 @@
         "seeds": [
           {
             "label": "Bis zur Grenze",
-            "code": "dauer > 0 && dauer <= vorschlag"
+            "code": "const beantragt = dauer * 60;\nconst zeitfenster = vorschlag * 60;\nreturn beantragt > 0 && beantragt <= zeitfenster;",
+            "previous_code": "dauer > 0 && dauer <= vorschlag"
           },
           {
             "label": "Nur unter der Grenze",
-            "code": "dauer > 0 && dauer < vorschlag"
+            "code": "const beantragt = dauer * 60;\nconst zeitfenster = vorschlag * 60;\nreturn beantragt > 0 && beantragt < zeitfenster;",
+            "previous_code": "dauer > 0 && dauer < vorschlag"
           }
         ],
         "trials": [
@@ -776,13 +802,17 @@
             }
           }
         ],
-        "reflection": "Wähle als Grenze eine Stunde. Was antwortet jede Vorlage bei genau einer Stunde? Erlaubt die strengere Vorlage eine Kundgebung von einer ganzen Stunde oder länger?"
+        "reflection": "Wähle als Grenze eine Stunde. Was antwortet jede Vorlage bei genau einer Stunde? Erlaubt die strengere Vorlage eine Kundgebung von einer ganzen Stunde oder länger?",
+        "step_labels": {
+          "beantragt": "Beantragte Zeit auf dem Platz (Minuten)",
+          "zeitfenster": "Zeit für die Kundgebung nach deinem Vorschlag (Minuten)"
+        }
       },
       "thought": {
         "shared": "Eine friedliche Kundgebung möchte am Samstag auf den Marktplatz. Die Zahl der Teilnehmenden und die beantragte Dauer bleiben gleich.",
         "a": "Die Marktstände können auf den ebenso gut besuchten Nebenplatz ausweichen.",
         "b": "Der Nebenplatz ist wegen einer Baustelle gesperrt.",
-        "question": "Soll sich die Dauer der Kundgebung ändern, wenn den Marktleuten eine Ausweichmöglichkeit fehlt?"
+        "question": "In B bleiben die Stände auf dem Marktplatz. Wie lange soll die Kundgebung dort dauern? Begründe deine Wahl."
       },
       "research": [
         {
@@ -790,7 +820,7 @@
           "label": "Welche Regeln gelten auf Basels Plätzen?",
           "task": "Lies die Definition von «Veranstaltung» in der Verordnung. Wie behandelt sie politische Anlässe? Welche Frage müsstest du danach der Gemeinde stellen?",
           "url": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/724.110",
-          "first_step": "Suche im Text mit jemandem das Wort «Veranstaltung». Gilt die Erklärung auch für eine politische Kundgebung?"
+          "first_step": "Sucht in der Basler Verordnung zusammen die Erklärung von «Veranstaltungen». Welche politischen Anlässe nimmt sie aus?"
         },
         {
           "portal": "parlament",
@@ -803,7 +833,9 @@
       "law_refs": [
         0
       ],
-      "law_simple": "Menschen dürfen sich friedlich versammeln. Die Gemeinde muss prüfen, wie die Gruppe ihr Publikum erreicht und wie die Marktleute ihre Stände nutzen können. Das Bundesrecht legt dafür keine feste Stundenzahl fest."
+      "law_simple": "Menschen dürfen sich friedlich versammeln. Die Gemeinde muss prüfen, wie die Gruppe ihr Publikum erreicht und wie die Marktleute ihre Stände nutzen können. Das Bundesrecht legt dafür keine feste Stundenzahl fest.",
+      "argument_fact": "Beide Gruppen wollen den Platz zur selben Zeit nutzen.",
+      "look_closer": "Am einen Ende des Platzes steht ein Obststand, am anderen halten Menschen Schilder hoch. Wo würdest du einen Weg für eine Person mit Kinderwagen frei lassen?"
     },
     {
       "slug": "teamfoto",
@@ -830,10 +862,10 @@
         "Öffentliche Website"
       ],
       "stories": [
-        "Dein Team hat nach dem Turnier für ein Foto gelächelt. Ein Kind möchte das Bild nur mit dem Team teilen. Auf einer Website will es sein Gesicht nicht zeigen. Wem würdest du das Foto gerne zeigen? Danach musst du die Menschen auf dem Foto fragen.",
+        "Nach dem Turnier gibt es ein Foto von deinem Team. Ein Kind sagt: «Im Teamchat ist es für mich in Ordnung. Auf der Website möchte ich mein Foto nicht sehen.» Wem möchtest du das Bild zeigen? Bevor du es teilst, fragst du alle auf dem Foto.",
         "Nach dem Turnier möchten einige Kinder das Teamfoto ihren Familien zeigen. Eine Spielerin will wissen, wer es sehen kann, bevor sie Ja sagt. Für welche Verwendung würdest du alle auf dem Foto um ihr Einverständnis bitten?",
         "Der Verein möchte das Teamfoto für die neue Saison nutzen. Die Spielerinnen hatten bisher nur für ein Erinnerungsfoto posiert. Wem soll das Bild gezeigt werden? Wähle die Verwendung, für die du jede abgebildete Person um Zustimmung bitten würdest.",
-        "Ein privater Sportverein erwägt, dasselbe Bild im Teamchat, im Jahresbericht oder auf der öffentlichen Website zu zeigen. Bisher war nur von einem Turnierfoto die Rede. Für welche Verwendung würdest du die Zustimmung einholen? Was müssten die Abgebildeten darüber wissen?"
+        "Ein privater Sportverein hat beim Turnier ein Teamfoto gemacht. Jetzt erwägt er dafür den Teamchat, den Jahresbericht oder die öffentliche Website. Wähle eine Verwendung. Was müssten die Abgebildeten wissen, bevor sie sich dafür oder dagegen entscheiden?"
       ],
       "roles": [
         {
@@ -905,7 +937,7 @@
       "temporal_status": null,
       "workshop": {
         "question": "Ist das Teamfoto für diesen Kreis bereit?",
-        "context": "Zähle nur die Personen, die für genau diese Verwendung Ja sagen. Probiere auch aus, was der Code bei einer Mehrheit macht. Ob du das Bild veröffentlichen darfst, entscheidet die App nicht.",
+        "context": "Fünf von sechs Personen sagen Ja zum Foto auf der Website. Zähle nach, wie viele Zusagen für diese Verwendung noch fehlen. Vergleiche dann die Antwort der Mehrheitsregel mit deiner eigenen Entscheidung.",
         "fields": [
           {
             "name": "zusagen",
@@ -925,11 +957,13 @@
         "seeds": [
           {
             "label": "Alle stimmen zu",
-            "code": "zusagen === personen"
+            "code": "const ohnezusage = personen - zusagen;\nreturn ohnezusage === 0;",
+            "previous_code": "zusagen === personen"
           },
           {
             "label": "Mehrheit als Gegenprobe",
-            "code": "zusagen * 2 > personen"
+            "code": "const ohnezusage = personen - zusagen;\nreturn zusagen > ohnezusage;",
+            "previous_code": "zusagen * 2 > personen"
           }
         ],
         "trials": [
@@ -960,13 +994,16 @@
           "left": "zusagen",
           "right": "personen",
           "message": "Es gibt mehr Zusagen als Personen. Prüfe beide Zahlen."
+        },
+        "step_labels": {
+          "ohnezusage": "Personen ohne Zusage für diese Verwendung"
         }
       },
       "thought": {
         "shared": "Alle auf dem Bild sagen Ja zum Foto im geschlossenen Teamchat. Die Trainerin möchte genau dieses Bild auf der Vereinswebsite zeigen.",
         "a": "Alle stimmen auch der Veröffentlichung auf dieser Website zu.",
         "b": "Eine Person stimmt nur dem Teamchat zu.",
-        "question": "Würdest du das Bild auf der Website zeigen, wenn eine Person nur zum Teamchat Ja gesagt hat? Begründe deinen Entscheid."
+        "question": "Eine Person hat nur zum Teamchat Ja gesagt. Was würdest du dem Verein antworten, wenn er das Foto auf seine Website stellen will?"
       },
       "research": [
         {
@@ -991,7 +1028,9 @@
       "edge_questions": [
         "Was ändert sich für das Team, wenn jemand das Foto aus dem vorgesehenen Kreis weiterleitet?",
         "Welche Möglichkeit bleibt einem Kind, das in diesem Kreis nicht erkennbar sein möchte?"
-      ]
+      ],
+      "argument_fact": "Ein Ja zum Foto im Teamchat ist noch kein Ja zum Foto auf der öffentlichen Website.",
+      "look_closer": "Auf dem Handy einer Spielerin ist das Teamfoto. Wer könnte das Foto zusätzlich sehen, wenn sie es in einen anderen Chat weiterleitet?"
     },
     {
       "slug": "haltestelle",
@@ -1017,8 +1056,8 @@
         "Im Wohnquartier"
       ],
       "stories": [
-        "An drei Haltestellen ist die Stufe zum Bus für Menschen im Rollstuhl zu hoch. Am Bahnhof steigen viele um. Zum Spital fahren Menschen zur Behandlung. Im Wohnquartier ist der nächste Halt ohne Stufe weit weg. Wo soll das Bauteam morgen anfangen?",
-        "Am Bahnhof, beim Spital und im Wohnquartier sollen Menschen mit Rollstuhl selbst in den Bus kommen. Am Bahnhof steigen viele um, im Spital haben Menschen Termine, im Quartier ist der Umweg lang. Welchen Halt soll das Bauteam zuerst umbauen?",
+        "An drei Haltestellen ist die Stufe zum Bus für Menschen im Rollstuhl zu hoch. Am Bahnhof steigen viele um. Beim Spital haben Menschen einen Termin. Im Wohnquartier ist der nächste Halt ohne Stufe weit weg. Es gibt nur ein Bauteam. Wo soll es zuerst anfangen?",
+        "Ein Bauteam soll drei Haltestellen so umbauen, dass Menschen mit Rollstuhl selbst in den Bus kommen. Am Bahnhof steigen viele um, beim Spital haben Menschen Termine und im Wohnquartier ist der Weg zum nächsten stufenfreien Halt weit. Welchen Halt soll das Team zuerst umbauen?",
         "An drei Haltestellen erschwert eine Stufe den Einstieg mit dem Rollstuhl. Am Bahnhof steigen viele Menschen um. Zum Spital fahren Menschen zur Behandlung. Im Quartier fehlt eine stufenfreie Alternative. Nur ein Bauteam steht bereit. Welchen der drei Orte wählst du für den ersten Umbau?",
         "Am Bahnhof zählen die Anschlüsse, beim Spital die Behandlungen, im Quartier der lange Umweg zu einem stufenfreien Halt. Alle drei Haltestellen werden für den Einstieg mit dem Rollstuhl umgebaut. Vergib den ersten Termin. Welche Zwischenlösung wäre für die Fahrgäste an den beiden anderen Orten brauchbar?"
       ],
@@ -1088,7 +1127,7 @@
       "temporal_status": null,
       "workshop": {
         "question": "Erhält diese Haltestelle im Modell Vorrang?",
-        "context": "Prüfe jeden Halt. Wie viele Minuten länger dauert der Umweg? Wie viele Menschen fahren dort pro Tag? Die Grenzwerte sind Beispiele für deine App. Sie kann mehrere Orte vorschlagen. Du vergibst den ersten Termin.",
+        "context": "Ein Halt bedeutet 20 Minuten Umweg und hat 25 Fahrgäste am Tag. Für die App gelten Grenzen von 15 Minuten und 80 Fahrgästen. Probiere aus, ob ein Halt vorgeschlagen wird, wenn er nur eine Grenze erreicht.",
         "fields": [
           {
             "name": "umweg",
@@ -1108,11 +1147,13 @@
         "seeds": [
           {
             "label": "Ein Kriterium genügt",
-            "code": "umweg >= 15 || fahrgaeste >= 80"
+            "code": "const wegfehlt = Math.max(0, 15 - umweg);\nconst zahlfehlt = Math.max(0, 80 - fahrgaeste);\nreturn wegfehlt === 0 || zahlfehlt === 0;",
+            "previous_code": "umweg >= 15 || fahrgaeste >= 80"
           },
           {
             "label": "Beide Kriterien nötig",
-            "code": "umweg >= 15 && fahrgaeste >= 80"
+            "code": "const wegfehlt = Math.max(0, 15 - umweg);\nconst zahlfehlt = Math.max(0, 80 - fahrgaeste);\nreturn wegfehlt === 0 && zahlfehlt === 0;",
+            "previous_code": "umweg >= 15 && fahrgaeste >= 80"
           }
         ],
         "trials": [
@@ -1138,13 +1179,17 @@
             ]
           }
         ],
-        "reflection": "Welche Haltestellen würde der Code vorschlagen, wenn ein Merkmal genügt? Welche fallen weg, wenn beide erfüllt sein müssen? Begründe, wo das Bauteam anfangen soll."
+        "reflection": "Welche Haltestellen würde der Code vorschlagen, wenn ein Merkmal genügt? Welche fallen weg, wenn beide erfüllt sein müssen? Begründe, wo das Bauteam anfangen soll.",
+        "step_labels": {
+          "wegfehlt": "Fehlende Minuten bis zur Umweggrenze von 15 Minuten",
+          "zahlfehlt": "Fehlende Fahrgäste bis zur Grenze von 80 pro Tag"
+        }
       },
       "thought": {
         "shared": "Stell dir vor, der Halt beim Spital wartet auf den Umbau. In A und B fahren gleich viele Menschen dorthin. Der Umbau beginnt in beiden Fällen am selben Tag.",
         "a": "Bis zum Umbau gibt es beim Spital einen verlässlichen Ersatzbus ohne Voranmeldung.",
         "b": "Der gleiche Ersatzbus muss einen Tag im Voraus bestellt werden.",
-        "question": "Welche Freiheit geht verloren, wenn eine Fahrt einen Tag vorher feststehen muss?"
+        "question": "Was kann eine Person mit Rollstuhl in B tun, wenn sie erst heute erfährt, dass sie ins Spital muss?"
       },
       "research": [
         {
@@ -1165,7 +1210,9 @@
         1,
         0
       ],
-      "law_simple": "Menschen mit Behinderungen sollen Bus und Bahn benutzen können. Darf der Umbau ausnahmsweise entfallen, muss das Verkehrsunternehmen oder die zuständige öffentliche Stelle eine geeignete andere Lösung anbieten."
+      "law_simple": "Menschen mit Behinderungen sollen Bus und Bahn benutzen können. Darf der Umbau ausnahmsweise entfallen, muss das Verkehrsunternehmen oder die zuständige öffentliche Stelle eine geeignete andere Lösung anbieten.",
+      "argument_fact": "Während eine Haltestelle umgebaut wird, müssen die Fahrgäste an den beiden anderen weiterhin in den Bus kommen.",
+      "look_closer": "Ein Bus hält an der Haltestellenkante. Worauf würdest du achten, um zu sehen, ob jemand mit einem Rollstuhl vom Trottoir in den Bus kommt?"
     },
     {
       "slug": "ferienjob",
@@ -1187,7 +1234,7 @@
       "step": 1,
       "options": null,
       "stories": [
-        "Noa ist 14 und sortiert in den Schulferien an fünf Tagen pro Woche Obst. Jede Stunde bringt Geld. Am Nachmittag möchte Noa mit Freunden an den See. Wie viele Stunden soll Noa an einem Tag arbeiten?",
+        "Noa ist 14 und sortiert in den Schulferien an fünf Tagen pro Woche Obst. Für jede Stunde bekommt Noa Lohn. Nach der Arbeit möchte Noa mit Freunden an den See. Wie viele Stunden soll ein Arbeitstag dauern?",
         "Noa ist 14 und sortiert in der ersten Hälfte der Schulferien Obst. Der Laden bietet an fünf Tagen in der Woche leichte Arbeit an. Mit einer längeren Schicht verdient Noa mehr und hat weniger Zeit zum Spielen und Ausruhen. Wie viele Stunden soll ein Arbeitstag dauern?",
         "Noa ist 14 und schulpflichtig. Ein Obstladen bietet an fünf Tagen pro Woche leichte Ferienarbeit an. Mehr Arbeitsstunden bringen mehr Lohn und lassen weniger Freizeit. Welche tägliche Arbeitszeit schlägst du für Noa vor?",
         "Noa ist 14 und soll während der ersten Hälfte der Schulferien an fünf Tagen pro Woche Obst sortieren. Lege die tägliche Arbeitszeit fest. Wie sollen der Laden und Noa Verdienst, Pausen und Erholung im Wochenplan berücksichtigen?"
@@ -1258,7 +1305,7 @@
       "temporal_status": null,
       "workshop": {
         "question": "Passt der Ferienplan zu deiner Regel?",
-        "context": "Deine Zahl begrenzt die Stunden pro Tag. Die Wochenregel im Spiel lässt höchstens fünfmal so viele Stunden zu. Wählst du vier Stunden, sind es in der Woche höchstens 20. Pausen und Ferienwochen stehen nicht im Code.",
+        "context": "Bei sechs Stunden Arbeit an fünf Tagen zeigt die App 30 Wochenstunden. Gib einen sechsten Arbeitstag ein. Welche der beiden Regeln bemerkt die längere Arbeitswoche? Pausen stehen nicht im Code.",
         "fields": [
           {
             "name": "stunden",
@@ -1278,11 +1325,13 @@
         "seeds": [
           {
             "label": "Tag und Woche prüfen",
-            "code": "stunden <= vorschlag && stunden * tage <= vorschlag * 5"
+            "code": "const wochenstunden = stunden * tage;\nconst wochenlimit = vorschlag * 5;\nreturn stunden <= vorschlag && wochenstunden <= wochenlimit;",
+            "previous_code": "stunden <= vorschlag && stunden * tage <= vorschlag * 5"
           },
           {
             "label": "Nur den Tag prüfen",
-            "code": "stunden <= vorschlag"
+            "code": "const wochenstunden = stunden * tage;\nreturn stunden <= vorschlag;",
+            "previous_code": "stunden <= vorschlag"
           }
         ],
         "trials": [
@@ -1308,13 +1357,17 @@
             ]
           }
         ],
-        "reflection": "Welche Belastung bleibt unsichtbar, wenn eure App nur einen einzelnen Arbeitstag anschaut?"
+        "reflection": "Welche Belastung bleibt unsichtbar, wenn eure App nur einen einzelnen Arbeitstag anschaut?",
+        "step_labels": {
+          "wochenstunden": "Geplante Arbeitsstunden in der Woche",
+          "wochenlimit": "Wochenstunden bei fünf Tagen mit deiner Tagesgrenze"
+        }
       },
       "thought": {
         "shared": "Noa ist 14 und arbeitet in den Ferien im Obstladen. Schicht, Aufgabe und Lohn sind gleich.",
         "a": "Noa spart den Lohn für ein eigenes Velo.",
         "b": "Noas Familie braucht den Lohn für den nächsten Lebensmitteleinkauf.",
-        "question": "Soll Noa länger arbeiten dürfen, wenn die Familie das Geld braucht? Wessen Aufgabe wäre es, Noa zu helfen?"
+        "question": "Soll Noas Schicht gleich lang bleiben, wenn die Familie das Geld für Lebensmittel braucht? Warum?"
       },
       "research": [
         {
@@ -1339,7 +1392,9 @@
       "edge_questions": [
         "Wie kann Noa bei kurzen Schichten Geld verdienen und Zeit für sich behalten?",
         "Wie viel Zeit bleibt an einem langen Arbeitstag für Pausen und Erholung?"
-      ]
+      ],
+      "argument_fact": "Fünf Schichten von je sechs Stunden ergeben 30 Stunden Arbeit. Für Noa zählen auch die Pausen und die freie Zeit.",
+      "look_closer": "Noa beginnt um 8 Uhr und hört um 14.30 Uhr auf. Über Mittag hat Noa eine halbe Stunde Pause. Wie lange arbeitet Noa an diesem Tag?"
     },
     {
       "slug": "einbuergerung",
@@ -1365,7 +1420,7 @@
         "Beispiele ohne Namen"
       ],
       "stories": [
-        "Eine Person möchte Schweizerin oder Schweizer werden. Die Gemeinde sagt Nein. In einem Brief erklärt sie der Person den Grund. Was sollen auch andere im Dorf erfahren dürfen?",
+        "Eine Person möchte Schweizerin oder Schweizer werden. Die Gemeinde sagt Nein und schreibt der Person in einem Brief, warum. Andere Menschen im Dorf möchten die Entscheidung verstehen. Was sollen auch sie erfahren dürfen?",
         "Die Gemeinde lehnt ein Gesuch um das Schweizer Bürgerrecht ab. Die Person bekommt einen Brief mit den Gründen. Andere im Dorf möchten verstehen, wie die Gemeinde entscheidet. Was soll die Gemeinde zusätzlich öffentlich machen?",
         "Eine Person erfährt im Brief, warum die Gemeinde ihr Gesuch um das Bürgerrecht abgelehnt hat. Auch andere sollen die Praxis verstehen können. In einem kleinen Dorf erkennt man jemanden manchmal an seiner Geschichte, selbst wenn sein Name fehlt. Was würdest du veröffentlichen?",
         "Die Gemeinde hat der betroffenen Person die Ablehnung begründet. Jetzt geht es um die öffentliche Kontrolle der Einbürgerungspraxis. Würdest du zusätzlich jährliche Gesamtzahlen oder anonymisierte Beispiele veröffentlichen oder beim persönlichen Brief bleiben? Welche Rückschlüsse auf Einzelne wären möglich?"
@@ -1440,7 +1495,7 @@
       "temporal_status": null,
       "workshop": {
         "question": "Darf dieser Bericht nach deiner Regel erscheinen?",
-        "context": "Du prüfst einen Bericht vor der Veröffentlichung. Im Code bedeutet 1: Zahlen zum ganzen Jahr. 2 bedeutet: ein Beispielfall. Hast du «Nichts zusätzlich veröffentlichen» gewählt, sollte die App beide Berichte ablehnen.",
+        "context": "1 steht für Jahreszahlen, 2 für einen Beispielfall. Die erste Vorlage prüft, ob das Format zu deiner Wahl passt und der Text frei von Namen ist. Jede nicht erfüllte Bedingung zählt als ein offener Punkt. Auch ein Text mit null offenen Punkten kann eine Person erkennbar machen.",
         "fields": [
           {
             "name": "format",
@@ -1460,11 +1515,13 @@
         "seeds": [
           {
             "label": "Format und Namen prüfen",
-            "code": "format === vorschlag && namen === 0"
+            "code": "const formatfehler = format === vorschlag ? 0 : 1;\nconst namenshinweis = namen > 0 ? 1 : 0;\nconst offenepunkte = formatfehler + namenshinweis;\nreturn offenepunkte === 0;",
+            "previous_code": "format === vorschlag && namen === 0"
           },
           {
             "label": "Nur das Format prüfen",
-            "code": "format === vorschlag"
+            "code": "const formatfehler = format === vorschlag ? 0 : 1;\nconst namenshinweis = namen > 0 ? 1 : 0;\nreturn formatfehler === 0;",
+            "previous_code": "format === vorschlag"
           }
         ],
         "trials": [
@@ -1490,13 +1547,18 @@
             ]
           }
         ],
-        "reflection": "Jemand im Dorf erkennt die Person auch ohne Namen. Welche Einzelheiten müsste die Gemeinde vor der Veröffentlichung nochmals prüfen?"
+        "reflection": "Jemand im Dorf erkennt die Person auch ohne Namen. Welche Einzelheiten müsste die Gemeinde vor der Veröffentlichung nochmals prüfen?",
+        "step_labels": {
+          "formatfehler": "Anderes Format als gewählt (1 = ja, 0 = nein)",
+          "namenshinweis": "Mindestens ein Name im Entwurf (1 = ja, 0 = nein)",
+          "offenepunkte": "Nicht erfüllte Bedingungen der Vorlage (von zwei)"
+        }
       },
       "thought": {
         "shared": "Die Person hat ihren Brief bereits erhalten. Nun möchte die Gemeinde ein Beispiel ohne Namen veröffentlichen.",
         "a": "Die knappe Beschreibung könnte im Dorf auf zwanzig Personen zutreffen.",
         "b": "Die gleiche Beschreibung passt im Dorf nur auf eine Person.",
-        "question": "Wie kann die Gemeinde ihr Handeln erklären und die Person schützen, wenn beide Ziele auseinanderfallen?"
+        "question": "In B könnte man die Person an der Beschreibung erkennen. Was würdest du der Gemeinde raten, bevor sie den Text veröffentlicht?"
       },
       "research": [
         {
@@ -1521,7 +1583,9 @@
       "edge_questions": [
         "Wie könnten andere unter deiner Regel eine ungleiche Behandlung erkennen?",
         "Wie schützt du jemanden, den das Dorf trotz weggelassenem Namen erkennen könnte?"
-      ]
+      ],
+      "argument_fact": "In einem kleinen Dorf können Leute eine Person an Einzelheiten ihrer Geschichte erkennen, auch wenn ihr Name fehlt.",
+      "look_closer": "In einem erfundenen Dorf repariert nur eine Person Uhren. Welche Angaben würdest du in einem Bericht über sie weglassen, damit die Leute im Dorf sie nicht erkennen?"
     },
     {
       "slug": "restwasser",
@@ -1546,7 +1610,7 @@
         "In einem Bergbach kommen jede Sekunde 500 Liter Wasser an. Ein Teil kann ein Rad im Kraftwerk antreiben, das Strom erzeugt. Das übrige Wasser fliesst bei den Fischen im Bach weiter. Wie viele Liter sollen jede Sekunde im Bach bleiben?",
         "Heute kommen an der Abzweigung zum Kraftwerk jede Sekunde 500 Liter Wasser an. Ein Teil kann zur Turbine fliessen und Strom erzeugen. Wo der Bach flach ist, brauchen die Fische genug Wasser zum Schwimmen. Wie viele Liter pro Sekunde lässt du im Bach?",
         "Heute kommen an der Abzweigung zum Kraftwerk jede Sekunde 500 Liter Wasser an. Der Vergleichswert für trockene Zeiten liegt hier bei 160 Litern pro Sekunde. Für diesen Wert schreibt die gesetzliche Tabelle mindestens 130 Liter pro Sekunde im Bach vor. Wie viel würdest du im Bach lassen?",
-        "Der langjährige Niedrigwasserwert Q347 beträgt hier 160 l/s. Dafür verlangt die gesetzliche Tabelle mindestens 130 l/s Restwasser. Heute fliessen 500 l/s zu. Welche Menge soll im Bach bleiben? Welche Beobachtung am Bach könnte für eine höhere Mindestmenge in der Bewilligung sprechen?"
+        "Heute fliessen 500 Liter pro Sekunde zur Abzweigung des Kraftwerks. Für das gesetzliche Minimum zählt auch, wie wenig Wasser der Bach über viele Jahre in trockenen Zeiten führt. Der dafür verwendete Wert Q347 liegt hier bei 160 Litern pro Sekunde. Dafür nennt die Tabelle ein Minimum von 130. Welche Menge würdest du heute im Bach lassen?"
       ],
       "roles": [
         {
@@ -1622,7 +1686,7 @@
       "temporal_status": null,
       "workshop": {
         "question": "Bleibt genug Wasser im Bach?",
-        "context": "Ziehe vom ankommenden Wasser ab, was zur Turbine fliesst. Der Rest bleibt im Bach. Erreicht er die Menge, die du für den Bach gewählt hast?",
+        "context": "Von 500 Litern pro Sekunde fliessen zum Beispiel 240 zur Turbine. Im Bach bleiben 260. Ändere die Menge zur Turbine. Reicht das verbleibende Wasser noch für deinen Vorschlag?",
         "fields": [
           {
             "name": "zufluss",
@@ -1642,11 +1706,13 @@
         "seeds": [
           {
             "label": "Restmenge berechnen",
-            "code": "zufluss - turbine >= vorschlag"
+            "code": "const rest = zufluss - turbine;\nconst reserve = rest - vorschlag;\nreturn reserve >= 0;",
+            "previous_code": "zufluss - turbine >= vorschlag"
           },
           {
             "label": "Nur den Zufluss ansehen",
-            "code": "zufluss >= vorschlag"
+            "code": "const rest = zufluss - turbine;\nreturn zufluss >= vorschlag;",
+            "previous_code": "zufluss >= vorschlag"
           }
         ],
         "trials": [
@@ -1677,13 +1743,17 @@
           "left": "turbine",
           "right": "zufluss",
           "message": "Zur Turbine kann höchstens der ganze Zufluss fliessen."
+        },
+        "step_labels": {
+          "rest": "Wasser, das nach der Abzweigung im Bach bleibt (l/s)",
+          "reserve": "Abstand zur gewählten Restmenge (l/s, negativ = es fehlt Wasser)"
         }
       },
       "thought": {
         "shared": "Zufluss und Strombedarf bleiben gleich. Du entscheidest über die Wassermenge im Bach.",
         "a": "Im Kies unterhalb der Stelle, wo das Kraftwerk Wasser abzweigt, liegen heute keine Fischeier.",
         "b": "An derselben Stelle liegen heute Fischeier im Kies.",
-        "question": "Was bedeutet das für deine Regel? Welche Beobachtungen brauchst du über den Verlauf eines Jahres?"
+        "question": "In B liegen Fischeier im Kies. Was würdest du dort prüfen, bevor du die Wassermenge festlegst?"
       },
       "research": [
         {
@@ -1706,7 +1776,9 @@
         1
       ],
       "public_ref": 3,
-      "law_simple": "Heute fliessen 500 Liter pro Sekunde im Bach an der Stelle vorbei, wo das Kraftwerk Wasser abzweigen kann. Das Gesetz schaut auch auf trockene Zeiten. Für den Bach im Beispiel verlangt die Tabelle deshalb mindestens 130 Liter pro Sekunde. Brauchen die Fische mehr Wasser, kann eine höhere Menge nötig sein."
+      "law_simple": "Heute fliessen 500 Liter pro Sekunde im Bach an der Stelle vorbei, wo das Kraftwerk Wasser abzweigen kann. Das Gesetz schaut auch auf trockene Zeiten. Für den Bach im Beispiel verlangt die Tabelle deshalb mindestens 130 Liter pro Sekunde. Brauchen die Fische mehr Wasser, kann eine höhere Menge nötig sein.",
+      "argument_fact": "Heute kommen jede Sekunde 500 Liter Wasser an. Jeder Liter, der zur Turbine fliesst, fehlt auf diesem Stück im Bach.",
+      "look_closer": "Unterhalb der Abzweigung des Kraftwerks hat der Bach eine tiefe Stelle und eine flache Stelle mit Steinen. Wo würdest du nachsehen, ob die Fische noch durchschwimmen können?"
     },
     {
       "slug": "quartierbudget",
@@ -1728,9 +1800,9 @@
       "step": 1,
       "options": null,
       "stories": [
-        "Dein Quartier hat zwanzig Geldmarken. Jede steht für 1 000 Franken. Ein Teil ist für einen Platz im Schatten, der Rest für eine Werkstatt zum Reparieren. Wie viele Marken gibst du dem Platz im Schatten?",
+        "Dein Quartier hat 20 000 Franken für zwei Ideen. Ein Treffpunkt soll Schatten bekommen. In einer Werkstatt sollen Menschen Dinge reparieren können. Wähle in Schritten von 1 000 Franken, wie viel der Treffpunkt bekommt. Das übrige Geld geht an die Werkstatt.",
         "Das Quartier hat 20 000 Franken. Ein Projekt schafft einen Treffpunkt mit Schatten. Das andere öffnet eine Werkstatt, in der man Dinge reparieren kann. Wie viel gibst du dem Treffpunkt? Den Rest bekommt die Werkstatt.",
-        "Ein Treffpunkt unter Bäumen und ein offener Reparaturraum teilen sich im Modell 20 000 Franken. Du legst den Betrag für den Treffpunkt fest. Für den Reparaturraum bleibt der Rest. Was lässt sich mit deiner Aufteilung verwirklichen?",
+        "Ein Treffpunkt unter Bäumen und ein offener Reparaturraum teilen sich 20 000 Franken. Wähle den Betrag für den Treffpunkt. Der Reparaturraum bekommt den Rest. Welche Kosten müsstest du kennen, um zu beurteilen, ob beide Ideen mit dieser Aufteilung gelingen?",
         "Für einen schattigen Treffpunkt und einen Reparaturraum stehen zusammen 20 000 Franken zur Verfügung. Teile das Geld auf. Welche Bau- und Betriebskosten müsstest du kennen, bevor du den beiden Gruppen den Betrag verbindlich zusagst?"
       ],
       "roles": [
@@ -1795,7 +1867,7 @@
       "temporal_status": null,
       "workshop": {
         "question": "Passt die Verteilung ins Quartierbudget?",
-        "context": "Im Code steht 1 für 1 000 Franken. Verteile alle 20 Einheiten auf Treffpunkt und Werkstatt. Prüfe beides: Stimmt die Summe? Bekommt der Treffpunkt den Betrag, den du gewählt hast?",
+        "context": "Die App rechnet deine Eingaben in Franken um. Gib 12 für den Treffpunkt und 8 für die Werkstatt ein. Zusammen sind das 20 000 Franken. Erhöhe den zweiten Betrag auf 9. Welche Zahl zeigt jetzt an, was im Budget fehlt?",
         "fields": [
           {
             "name": "treffpunkt",
@@ -1815,11 +1887,13 @@
         "seeds": [
           {
             "label": "Aufteilung und Summe prüfen",
-            "code": "treffpunkt === vorschlag && treffpunkt + werkstatt === 20"
+            "code": "const verteilt = (treffpunkt + werkstatt) * 1000;\nconst offen = 20000 - verteilt;\nreturn treffpunkt === vorschlag && offen === 0;",
+            "previous_code": "treffpunkt === vorschlag && treffpunkt + werkstatt === 20"
           },
           {
             "label": "Nur die Summe prüfen",
-            "code": "treffpunkt + werkstatt === 20"
+            "code": "const verteilt = (treffpunkt + werkstatt) * 1000;\nconst offen = 20000 - verteilt;\nreturn offen === 0;",
+            "previous_code": "treffpunkt + werkstatt === 20"
           }
         ],
         "trials": [
@@ -1851,13 +1925,17 @@
             }
           }
         ],
-        "reflection": "Wann hält ein Plan das Gesamtbudget ein und widerspricht trotzdem eurem Entscheid über den Treffpunkt?"
+        "reflection": "Wann hält ein Plan das Gesamtbudget ein und widerspricht trotzdem eurem Entscheid über den Treffpunkt?",
+        "step_labels": {
+          "verteilt": "An beide Projekte vergebene Franken",
+          "offen": "Noch verfügbare Franken (negativ = Budget überschritten)"
+        }
       },
       "thought": {
-        "shared": "In A und B stehen 20 000 Franken zur Verfügung. Die Auszählung ergibt zweimal dasselbe Resultat für beide Projekte.",
+        "shared": "In A und B verteilen die Menschen 20 000 Franken auf dieselben zwei Projekte. Die ausgezählten Stimmen ergeben in beiden Fällen dieselbe Verteilung des Geldes.",
         "a": "Die Bewohnerinnen und Bewohner des Pflegeheims konnten bei der Abstimmung mitmachen.",
         "b": "Die Bewohnerinnen und Bewohner des Pflegeheims erhielten wegen eines Fehlers keinen Stimmzettel.",
-        "question": "Würdest du das Ergebnis in beiden Situationen gelten lassen? Wie erklärst du deinen Entscheid den Menschen im Pflegeheim?"
+        "question": "Das Pflegeheim konnte in B nicht abstimmen. Würdest du das Ergebnis gelten lassen? Erkläre den Bewohnerinnen und Bewohnern deinen Entscheid."
       },
       "research": [
         {
@@ -1879,7 +1957,9 @@
         0
       ],
       "public_ref": 1,
-      "law_simple": "Lausanne prüft zuerst, welche Ideen die Stadt umsetzen kann. Danach stimmen die Menschen ab, die dort wohnen. Die 20 000 Franken in unserer Geschichte sind Spielgeld."
+      "law_simple": "Lausanne prüft zuerst, welche Ideen die Stadt umsetzen kann. Danach stimmen die Menschen ab, die dort wohnen. Die 20 000 Franken in unserer Geschichte sind Spielgeld.",
+      "argument_fact": "Zusammen haben die Projekte 20 000 Franken. Erhält eines 15 000, bleiben für das andere 5 000.",
+      "look_closer": "An einem heissen Tag sucht eine Person im Quartier Schatten. Eine andere hat ein kaputtes Velo. Was würdest du die beiden fragen, bevor du das Geld aufteilst?"
     },
     {
       "slug": "wasserqualitaet",
@@ -1901,9 +1981,9 @@
       "step": 1,
       "options": null,
       "stories": [
-        "Nach dem Regen ist der Dorfbach braun. Die Gemeinde meldet das sofort den Fachleuten. Heute messen sie zum ersten Mal. Sie kommen jeden Tag wieder. Die Leute im Dorf möchten wissen, was los ist. An welchem Messtag soll die Gemeinde zum ersten Mal berichten?",
+        "Nach dem Regen ist der Dorfbach braun. Die Gemeinde ruft sofort die Fachleute. Heute messen sie zum ersten Mal, morgen messen sie wieder. Die Leute im Dorf möchten wissen, was los ist. An welchem Messtag soll die Gemeinde ihnen zum ersten Mal sagen, was sie weiss?",
         "Nach starkem Regen ist das Wasser an der Brücke trüb. Die Fachstelle misst ab heute jeden Tag. Einige im Dorf wollen sofort etwas erfahren. Andere möchten erst mehrere Messungen vergleichen. An welchem Messtag soll die Gemeinde zum ersten Mal berichten?",
-        "Nach dem Regen messen Fachleute täglich an der Brücke die Trübung des Bachs. Der erste Wert im Spiel ist 30 NTU. Je höher der Wert, desto trüber das Wasser. Die Ursache ist offen. An welchem Messtag soll die Gemeinde ihre ersten Ergebnisse veröffentlichen?",
+        "Nach dem Regen messen Fachleute täglich, wie trüb der Bach an der Brücke ist. Sie geben die Trübung in NTU an. Je höher die Zahl, desto trüber das Wasser. Heute messen sie 30 NTU. Wodurch das Wasser trüb wurde, wissen sie noch nicht. Wann soll die Gemeinde zum ersten Mal berichten?",
         "Nach dem Regen beträgt die Trübung an der Brücke im Modell 30 NTU. Feine Teilchen im Wasser können den Wert erhöhen. Eine Messung vor dem Regen fehlt. Die Fachstelle misst ab jetzt täglich. Wähle den Tag des ersten öffentlichen Berichts. Was kann die Gemeinde dann über die Ursache sagen?"
       ],
       "roles": [
@@ -1981,7 +2061,7 @@
       ],
       "workshop": {
         "question": "Ist der Zwischenbericht nach deiner Regel fällig?",
-        "context": "Die Fachstelle erhält die erste Meldung sofort. Dein Vorschlag bestimmt, nach wie vielen Messtagen die Gemeinde öffentlich berichtet. Vergleiche zwei Regeln. Eine zählt die Tage. Die andere verlangt zusätzlich eine Messung oberhalb der Brücke am selben Tag.",
+        "context": "Die Fachstelle weiss schon Bescheid. Die App prüft, ob die Gemeinde ihren ersten Bericht veröffentlichen soll. Gib zwei Messtage ein. Was ändert eine zweite Messstelle flussaufwärts, wenn du den zweiten Tag für den Bericht gewählt hast?",
         "fields": [
           {
             "name": "tage",
@@ -2001,11 +2081,13 @@
         "seeds": [
           {
             "label": "Nur die Zeit prüfen",
-            "code": "tage >= vorschlag"
+            "code": "const wartetage = Math.max(0, vorschlag - tage);\nconst messorte = tage > 0 ? 1 + vergleich : 0;\nreturn wartetage === 0;",
+            "previous_code": "tage >= vorschlag"
           },
           {
             "label": "Zeit und Vergleich prüfen",
-            "code": "tage >= vorschlag && vergleich === 1"
+            "code": "const wartetage = Math.max(0, vorschlag - tage);\nconst messorte = tage > 0 ? 1 + vergleich : 0;\nreturn wartetage === 0 && messorte === 2;",
+            "previous_code": "tage >= vorschlag && vergleich === 1"
           }
         ],
         "trials": [
@@ -2042,13 +2124,17 @@
           "left": "vergleich",
           "right": "tage",
           "message": "Ohne Messtag gibt es noch keine Vergleichsmessung."
+        },
+        "step_labels": {
+          "wartetage": "Fehlende Messtage bis zum vorgeschlagenen Bericht",
+          "messorte": "Orte mit einer Messung am Vergleichstag"
         }
       },
       "thought": {
         "shared": "Nach dem Regen misst die Fachstelle an zwei Stellen gleichzeitig. An der Brücke misst sie in A und B jeweils 30 NTU. NTU ist eine Einheit für die Trübung. Je höher der Wert, desto trüber das Wasser. Die Zahlen sind für diese Übung erfunden.",
         "a": "Flussaufwärts, bevor das Wasser zur Brücke kommt, misst die Fachstelle ebenfalls 30 NTU.",
         "b": "An derselben Stelle flussaufwärts misst sie nur 5 NTU.",
-        "question": "Was würdest du dem Dorf in A sagen, was in B? Welche Frage zur Ursache bleibt offen?"
+        "question": "Was kannst du in B über das Wasser vor und an der Brücke berichten, ohne über die Ursache zu raten?"
       },
       "research": [
         {
@@ -2066,7 +2152,9 @@
           "first_step": "Suche mit jemandem Diepoldsau am Rhein. Zeige zwei Stellen, an denen du das Wasser vergleichen möchtest."
         }
       ],
-      "law_simple": "Braunes Wasser allein erklärt die Ursache nicht. Die Behörde muss handeln, wenn das Wasser die verlangte Qualität verfehlt oder man es nicht mehr wie vorgesehen nutzen kann. Sie sucht die Ursache und prüft, was hilft. Im Spiel wissen die Fachleute schon Bescheid. Du wählst den Zeitpunkt des Berichts an das Dorf."
+      "law_simple": "Braunes Wasser allein erklärt die Ursache nicht. Die Behörde muss handeln, wenn das Wasser die verlangte Qualität verfehlt oder man es nicht mehr wie vorgesehen nutzen kann. Sie sucht die Ursache und prüft, was hilft. Im Spiel wissen die Fachleute schon Bescheid. Du wählst den Zeitpunkt des Berichts an das Dorf.",
+      "argument_fact": "Eine Messung zeigt, wie trüb das Wasser ist. Sie verrät dir allein noch nicht, woher die Trübung kommt.",
+      "look_closer": "Ein Foto von einer Brücke aus zeigt braunes Wasser. Wo würdest du ein zweites Foto machen, um zu sehen, ob der Bach schon vor der Brücke braun war?"
     },
     {
       "slug": "lehrstellenfilter",
@@ -2088,7 +2176,7 @@
       "step": 1,
       "options": null,
       "stories": [
-        "Eine Velowerkstatt sucht jemanden für eine Lehre. Ein Programm schlägt zehn Absagen vor. Es hat übersehen, dass ein Mädchen selbst ein Velorad geflickt hat. Wie viele der zehn Bewerbungen soll ein Mensch lesen, bevor die Werkstatt die Absagen verschickt?",
+        "Eine Velowerkstatt sucht jemanden für eine Lehre. Ein Programm schlägt zehn Absagen vor. Es hat übersehen, dass ein Mädchen selbst ein Velorad geflickt hat. Bevor die Werkstatt Briefe verschickt, kann jemand die Bewerbungen nochmals lesen. Bei wie vielen der zehn soll das geschehen?",
         "Ein Programm schlägt einer Velowerkstatt zehn Absagen vor. Es liest nur die Formularfelder und übersieht das Foto eines selbst geflickten Velorads. Wer nach einer Absage um eine Prüfung bittet, bekommt sie im Spiel immer. Wie viele Bewerbungen soll die Werkstatt schon vor dem Versand prüfen?",
         "In einem Velobetrieb schlägt ein Programm zehn Absagen vor. Es hat nur die Formularfelder ausgewertet. Wer eine Prüfung verlangt, bekommt sie im Spiel immer. Bei wie vielen der zehn Vorschläge soll die Berufsbildnerin bereits vor dem Versand von sich aus nachsehen?",
         "Ein Programm schlägt einem Lehrbetrieb zehn Absagen vor. Im Modell kann jede betroffene Person eine Prüfung durch einen Menschen verlangen. Wie viele der zehn Vorschläge soll die Werkstatt schon vor dem Versand von sich aus prüfen? Welche Fehler könnten in den übrigen Dossiers unentdeckt bleiben?"
@@ -2168,7 +2256,7 @@
       ],
       "workshop": {
         "question": "Soll ein Mensch dieses Dossier prüfen?",
-        "context": "Jede der zehn Bewerbungen bekommt eine zufällige Nummer von 1 bis 10. Wählst du drei, prüft die Werkstatt die Nummern 1 bis 3 von sich aus. Bittet jemand um eine Prüfung, schaut im Spiel immer ein Mensch hin. Die App zeigt, wer die Bewerbung liest. Wer die Lehrstelle bekommt, entscheidet die Werkstatt.",
+        "context": "Bei drei Prüfungen von zehn schaut die Werkstatt die Losnummern 1 bis 3 an. Bittet die Person mit Nummer 8 um eine Prüfung, kommt im ersten Programm eine Prüfung dazu. Probiere dieselbe Bitte für Nummer 2. Über die Lehrstelle entscheidet die Werkstatt.",
         "fields": [
           {
             "name": "los",
@@ -2188,11 +2276,13 @@
         "seeds": [
           {
             "label": "Bitte oder Stichprobe",
-            "code": "bitte === 1 || los <= vorschlag"
+            "code": "const ausserhalb = 10 - vorschlag;\nconst zusatz = bitte === 1 && los > vorschlag ? 1 : 0;\nreturn los <= vorschlag || zusatz === 1;",
+            "previous_code": "bitte === 1 || los <= vorschlag"
           },
           {
             "label": "Nur die Stichprobe",
-            "code": "los <= vorschlag"
+            "code": "const ausserhalb = 10 - vorschlag;\nreturn los <= vorschlag;",
+            "previous_code": "los <= vorschlag"
           }
         ],
         "trials": [
@@ -2218,13 +2308,17 @@
             ]
           }
         ],
-        "reflection": "Bei der letzten Losnummer bittet jemand um Prüfung. Wann übergeht der zweite Code die Bitte? Was ändert sich, wenn du alle zehn Dossiers anschauen lässt?"
+        "reflection": "Bei der letzten Losnummer bittet jemand um Prüfung. Wann übergeht der zweite Code die Bitte? Was ändert sich, wenn du alle zehn Dossiers anschauen lässt?",
+        "step_labels": {
+          "ausserhalb": "Bewerbungen ausserhalb der ersten Stichprobe (von 10)",
+          "zusatz": "Zusätzliche Prüfung für diese Bewerbung auf Wunsch (1 = ja, 0 = nein)"
+        }
       },
       "thought": {
         "shared": "Ein Dossier kommt zur Berufsbildnerin. Sie liest in beiden Situationen vor dem Versand dieselben Unterlagen. Sie entdeckt eine gute Arbeitsprobe und möchte die Person zum Gespräch einladen.",
         "a": "Sie darf die Absage ändern und die Person einladen.",
         "b": "Sie darf die Absage nur bestätigen. Einladen kann sie die Person nicht.",
-        "question": "In welcher Situation hat ein Mensch wirklich über die Bewerbung entschieden? Was bedeutet das für deine Regel?"
+        "question": "Die Berufsbildnerin entdeckt in B eine gute Arbeitsprobe. Was müsste sie tun dürfen, damit ihre Prüfung für die Bewerbung etwas ändern kann?"
       },
       "research": [
         {
@@ -2244,7 +2338,9 @@
       "edge_questions": [
         "Wie bemerkt die Werkstatt eine gute Arbeitsprobe, wenn niemand von sich aus nachschaut?",
         "Wie plant die Werkstatt ihre Zeit, wenn sie alle zehn Absagen selbst prüft?"
-      ]
+      ],
+      "argument_fact": "Wer eine Bewerbung prüft, kann sich anschliessend für oder gegen ein Angebot entscheiden.",
+      "look_closer": "Eine junge Person kann einen platten Velopneu flicken. Im Bewerbungsformular ist nur Platz für Schulnoten. Was könnte sie der Velowerkstatt zeigen, das im Formular fehlt?"
     }
   ],
   "collections": {

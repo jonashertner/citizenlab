@@ -35,10 +35,10 @@ function readingTier(age) {
 }
 const learnerPrompts = {
   argument: [
-    uiText("Schreib, was du fair findest und warum. Danach bekommst du eine Frage zum Weiterdenken."),
-    uiText("Schreib einen Satz, der deine Regel erklärt. Wem hilft sie? Danach bekommst du eine Frage für das Gespräch."),
-    uiText("Begründe deine Regel an einem Beispiel aus dem Fall. Die nächste Frage prüft, ob dein Grund auch aus einer anderen Sicht zählt."),
-    uiText("Nenne das Prinzip hinter deiner Regel und zeige an einem Detail des Falls, wie du es anwendest. Prüfe deinen Grund an der nächsten Frage."),
+    uiText("Was findest du fair? Schreib einen Grund."),
+    uiText("Wem hilft deine Regel? Erkläre deine Wahl in einem Satz."),
+    uiText("Begründe deine Regel mit einem Beispiel aus dem Fall."),
+    uiText("Welcher Grundsatz leitet dich? Zeige an einem Detail des Falls, wie du ihn anwendest."),
   ],
   evidence: [
     uiText("Lies mit jemandem den kurzen Text zum Recht. Was sagt er zu eurem Fall? Zeigt auf die Stelle, die euch hilft."),
@@ -59,10 +59,10 @@ const learnerPrompts = {
     uiText("Welcher Einwand wäre aus Sicht einer betroffenen Person am stärksten? Prüfe, ob die Änderung in B ihm mehr Gewicht gibt."),
   ],
   program: [
-    uiText("Wähle eine der beiden Startregeln. Ändere unter «App ausprobieren» eine Zahl. Was antwortet die App? Probiere die andere Startregel mit denselben Zahlen."),
-    uiText("Wähle eine Startregel. Probiere unter «App ausprobieren» in einem Feld mehrere Zahlen aus. Lass die anderen Zahlen stehen. Wann ändert sich die Antwort? Ändere dann die Regel und teste sie erneut."),
-    uiText("Teste eine Startregel und merke dir die Antwort. Ändere im Code eine Zahl oder ein Vergleichszeichen. Teste mit denselben Eingaben noch einmal. Was hat sich geändert?"),
-    uiText("Teste beide Regeln mit mehreren Beispielen. Nimm auch einen Grenzwert. Gib pro Beispiel dieselben Zahlen in beide Regeln ein. Findest du einen Unterschied? Welche Antwort findest du gerecht? Teste die Beispiele nach jeder Änderung am Code erneut."),
+    uiText("Wähle eine Regel. Ändere eine Zahl. Was antwortet die andere Regel mit denselben Zahlen?"),
+    uiText("Teste beide Regeln mit denselben Zahlen. Ändere dann nur eine Zahl. Wann wechselt die Antwort?"),
+    uiText("Teste eine Regel. Ändere im Code eine Zahl oder ein Vergleichszeichen. Was passiert mit denselben Eingaben?"),
+    uiText("Teste beide Regeln am Grenzwert und knapp daneben. Wo unterscheiden sich die Antworten? Prüfe dieselben Beispiele nach einer Änderung am Code erneut."),
   ],
   groupDecision: [
     uiText("Welche Regel wählt ihr? Schreibt einen Grund auf. Zeigt im Text die Stelle, die euch geholfen hat."),
@@ -89,13 +89,14 @@ const notes = corpus.dossiers.map((d, i) => {
         ? s.first
         : null,
     role: [0, 1].includes(s.role) ? s.role : null,
+    ownQuestion: typeof s.ownQuestion === "string" ? s.ownQuestion.slice(0, 120) : "",
     argument: typeof s.argument === "string" ? s.argument.slice(0, 360) : "",
     thought: restoreThought(s.thought),
     ownTest: restoreOwnTest(d.workshop, s.ownTest),
     submitted: s.submitted === true,
     touched:
       s.touched === true || (inRange(s.value) && s.value !== d.slider_default),
-    program: typeof s.program === "string" ? s.program.slice(0, 220) : null,
+    program: typeof s.program === "string" ? s.program.slice(0, 600) : null,
   };
 });
 let active,
@@ -391,6 +392,7 @@ function setProposal(value) {
   if (note().role !== null || note().submitted || note().thought.revealed)
     note().first ??= value;
   renderRule();
+  showThoughtNote();
   renderReply();
   sheet();
   save();
@@ -508,11 +510,15 @@ function question() {
   if (n.touched && n.value === d.slider_max) return edge[1];
   return d.prompts[2];
 }
+function hasWrittenAnswer(value) {
+  return /[\p{L}\p{N}]/u.test(value);
+}
 function renderReply() {
   const shown = note().submitted && note().argument.trim();
   $("reply").hidden = !shown;
   const q = shown ? question() : "";
   text("question", q);
+  text("argument-fact", shown ? corpus.dossiers[pick.dossier].argument_fact || "" : "");
   $("read-aloud").hidden = !shown || !localVoice();
 }
 function sheet() {
@@ -551,7 +557,9 @@ function sheet() {
       ? uiText(`Meine Rolle: ${role.name}. ${role.body}`)
       : d.roles.map((r) => `${r.name} · ${r.body}`).join("  /  "),
   );
-  text("p-question", n.submitted ? question() : d.prompts[2]);
+  text("p-question", n.ownQuestion.trim()
+    ? uiText(`Meine Frage · ${n.ownQuestion.trim()}`)
+    : n.submitted ? question() : d.prompts[2]);
   printThought(n.thought);
   text("p-law", pick.age <= 12 ? d.law_simple : d.feynman);
   const lawSource = d.sources[d.law_refs[0]];
@@ -574,6 +582,20 @@ function showWorksheetPack() {
   $("worksheet-pack").href = `https://citizenlab.ch/arbeitsblaetter${languageSuffix}${pack.suffix}.pdf`;
   text("pack-label", uiText(`12 Arbeitsblätter · ${pack.low}–${pack.high} Jahre (PDF)`));
   text("pack-profile", uiText(`Beispielprofil · Basel, ${pack.sample} Jahre`));
+}
+function arrangeEvidence(dossier, young) {
+  const primary = $("source-cards");
+  const more = $("more-evidence");
+  const law = $("law-card");
+  primary.classList.toggle("law-first", young);
+  if (young && primary.contains($("public-card"))) {
+    $("secondary-cards").append($("public-card"), $("politics-card"));
+  } else if (!young && !primary.contains($("public-card"))) {
+    primary.append($("public-card"), $("politics-card"), law);
+  }
+  if (!young || more.hidden || more.dataset.case !== dossier.slug) more.open = false;
+  more.dataset.case = dossier.slug;
+  more.hidden = !young;
 }
 function render() {
   const { dossier: d, municipality: m } = active,
@@ -606,6 +628,10 @@ function render() {
   text("figure-id", uiText(`ABB. ${id}`));
   text("caption", d.caption);
   if ($("argument").value !== n.argument) $("argument").value = n.argument;
+  if ($("inquiry").dataset.case !== d.slug) $("inquiry").open = false;
+  $("inquiry").dataset.case = d.slug;
+  text("look-closer", corpus.dossiers[pick.dossier].look_closer || "");
+  if ($("own-question").value !== n.ownQuestion) $("own-question").value = n.ownQuestion;
   renderRule();
   renderRole();
   showThoughtNote();
@@ -626,9 +652,7 @@ function render() {
   text("side-a", d.parl_pro);
   text("side-b", d.parl_con);
   const startWithLaw = pick.age <= 12;
-  const lawCard = $("law-card"), cards = lawCard.parentElement;
-  if (startWithLaw && cards.firstElementChild !== lawCard) cards.prepend(lawCard);
-  if (!startWithLaw && cards.lastElementChild !== lawCard) cards.append(lawCard);
+  arrangeEvidence(d, startWithLaw);
   text("docket", startWithLaw ? uiText("Das Recht, kurz erklärt") : d.docket);
   text("law-text", startWithLaw ? d.law_simple : d.feynman);
   $("law-citation").hidden = !startWithLaw;
@@ -724,6 +748,7 @@ $("profile-open").onclick = () => {
   $("place").setCustomValidity("");
   $("place").value = placeName(directory.get(pick.bfs));
   $("age").value = pick.age;
+  $("age-note").open = false;
   agePreview();
   $("profile").showModal();
 };
@@ -765,6 +790,11 @@ $("role-button").onclick = () => {
   sheet();
   save();
 };
+$("own-question").oninput = () => {
+  note().ownQuestion = $("own-question").value;
+  sheet();
+  save();
+};
 $("argument").oninput = () => {
   const n = note();
   n.argument = $("argument").value;
@@ -777,8 +807,9 @@ $("argument").oninput = () => {
 $("argument-form").onsubmit = (e) => {
   e.preventDefault();
   const n = note();
-  if (!n.argument.trim()) {
-    $("argument").setCustomValidity(uiText("Schreib zuerst einen kurzen Grund."));
+  if (!hasWrittenAnswer(n.argument)) {
+    $("argument").setCustomValidity(uiText("Was spricht für deine Wahl? Schreib deinen Grund in dieses Feld."));
+    $("argument").focus();
     $("argument").reportValidity();
     return;
   }

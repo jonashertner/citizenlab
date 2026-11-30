@@ -161,6 +161,12 @@
   margin: 4px 0;
   font-size: 14px;
 }
+#code-editor {
+  margin: 8px 0 13px;
+}
+#code-editor > summary {
+  min-height: 44px;
+}
 .work-help {
   border: 0;
   margin: 2px 0 12px;
@@ -477,4 +483,28 @@ footer a {
     font-size: 22px;
     margin: 0;
   }
+}
+
+.work-calculations {
+  margin: 12px 0;
+}
+.calculation-list {
+  margin: 0;
+}
+.calculation-list > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: baseline;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+}
+.calculation-list dt {
+  font: 400 14px/1.4 var(--sans);
+  overflow-wrap: anywhere;
+}
+.calculation-list dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
 }

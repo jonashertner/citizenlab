@@ -10,7 +10,7 @@ Ein Schweizer Demokratielabor für Schülerinnen und Schüler von 8 bis 18 Jahre
 
 Für die Mac-Ausgabe: Entpacke das ZIP und doppelklicke auf **GERECHT starten.command**. Das mitgelieferte Programm für Apple Silicon und Intel startet auf einer freien lokalen Adresse und öffnet den Browser. Solange das Terminalfenster offen ist, läuft das Labor. Mit Ctrl+C beendest du es.
 
-Du kannst auch `public/index.html` direkt öffnen. Fallauswahl, Lernprofil, Rollentausch, schriftlicher Coach und Arbeitsblatt funktionieren vollständig offline. Externe Quellenlinks brauchen eine Internetverbindung. Für ein Live-Gespräch brauchst du eine Internetverbindung und ein Mikrofon. Das sokratische Streitgespräch ist im Lernprofil 16–18 verfügbar, online oder über den lokalen Server.
+Du kannst auch `public/index.html` direkt öffnen. Fallauswahl, Lernprofil, Rollentausch, schriftliche Gegenfrage und Arbeitsblatt funktionieren vollständig offline. Externe Quellenlinks brauchen eine Internetverbindung. Für ein Live-Gespräch brauchst du eine Internetverbindung und ein Mikrofon. Das sokratische Streitgespräch ist im Lernprofil 16–18 verfügbar, online oder über den lokalen Server.
 
 ## Sprachen und Unterrichtsmaterial
 
@@ -62,7 +62,9 @@ OpenAI verarbeitet den Ton und rechnet die Nutzung über das verwendete API-Proj
 - **15 Minuten zu dritt.** Zieht die Rollen, begründet eure Regeln und besprecht die Gegenfrage. Regler und Auswahlfelder lassen sich jederzeit ändern.
 - **20 Minuten in der Klasse.** Vergleicht die Argumente mit einer Originalquelle zum Fall. Das kann ein Gesetz, ein Urteil, eine Abstimmung oder die Erläuterung einer Behörde sein. Druckt das Arbeitsblatt mit eurer Begründung und dem aktuellen Vorschlag aus.
 
-Für 8- bis 12-Jährige eignet sich die kurze Rechtsfassung im Fall. Wählt einen Rechercheauftrag und lest die Quelle gemeinsam. Ältere Klassen können die längere Fassung, beide Recherchewege und die Daten selbst vergleichen. Gedankenexperiment und Regelwerkstatt eignen sich auch für eine zweite Lektion. Lasst die Kinder aus den erfundenen Rollen sprechen. Niemand muss eigene Erfahrungen oder Familienverhältnisse offenlegen.
+Bis 12 Jahre erscheint zuerst eine kurze Rechtsauskunft. Weitere Belege lassen sich öffnen. Die schriftliche Gegenfrage kommt aus einem Vorrat zum Fall. Nach dem Absenden erscheint ein überprüfbarer Sachverhalt. Ob die Begründung überzeugt, besprecht ihr miteinander. Wählt einen Rechercheauftrag und lest die Quelle gemeinsam. Ältere Klassen können die längere Fassung, beide Recherchewege und die Daten selbst vergleichen. Gedankenexperiment und Regelwerkstatt eignen sich auch für eine zweite Lektion. Lasst die Kinder aus den erfundenen Rollen sprechen. Niemand muss eigene Erfahrungen oder Familienverhältnisse offenlegen.
+
+Vor den Quellen kann jede Person unter **Meine Frage zum Fall** eine Alltagssituation betrachten und eine eigene Frage festhalten. Wer das Feld leer lässt, kann gleich weiterlesen. Eine eingegebene Frage erscheint auf dem persönlichen Arbeitsblatt.
 
 Im Menü erreichst du jeden Abschnitt direkt. Am Ende eines Falls gelangst du zum nächsten oder zur Fallbibliothek. Im Klassensatz auf Papier könnt ihr Teil 3 zunächst nach hinten falten und nach der eigenen Entscheidung aufschlagen.
 
@@ -78,11 +80,11 @@ Unter **Rollentausch** öffnet ihr das Gedankenexperiment. Haltet in Situation A
 
 ## Eine eigene Regel-App bauen
 
-1. Öffnet die **Regelwerkstatt**. Wählt eine der zwei Vorlagen. Ändert ein Zeichen oder eine Bedingung und probiert erfundene Zahlen aus.
+1. Öffnet die **Regelwerkstatt**. Wählt eine der zwei Vorlagen. Probiert sie mit erfundenen Zahlen aus. Im Ergebnis seht ihr auch den Rechenweg. Zum Beispiel zeigt die Wasser-App, wie viele Liter pro Sekunde nach der Abzweigung im Bach bleiben. Öffnet den Code und ändert eine Zahl oder einen Rechenschritt. Eine benannte Zwischenrechnung könnt ihr in der nächsten Zeile wiederverwenden.
 2. Sagt unter **Gegenprobe** für drei Situationen voraus, wie der Code entscheidet. Vergleicht eure Vorhersagen mit den Ergebnissen.
 3. Öffnet **Eigener Prüffall**. Gebt eigene Zahlen ein oder sucht ein Beispiel, bei dem zwei Regeln verschieden entscheiden. Legt zuerst fest, welche Antwort ihr gerecht findet. Speichert den Prüffall und vergleicht euren Entscheid mit beiden Regeln.
 4. Ändert den Code. Öffnet denselben Prüffall erneut. Wessen Situation hat sich durch eure Änderung verbessert? Welche wichtigen Tatsachen fehlen der App?
-5. Mit **Mini-App herunterladen** könnt ihr eure Regel an eine andere Gruppe zum Ausprobieren geben. Die Datei enthält den lesbaren JavaScript-Code, die Beispielzahlen und auf Wunsch euren gespeicherten Prüffall. Die Empfänger können andere Zahlen einsetzen oder den Prüffall wiederholen.
+5. Ladet die Mini-App herunter, um eine Vorlage oder eure geänderte Regel an eine andere Gruppe zum Ausprobieren zu geben. Die Datei enthält den lesbaren JavaScript-Code, die Beispielzahlen und auf Wunsch euren gespeicherten Prüffall. Die nächste Gruppe kann ein Beispiel zum Vergleich festhalten. Sie ändert dann eine Eingabe, etwa den Monatslohn, und sieht beide Rechenwege nebeneinander.
 
 Die Website verwendet HTTPS. Eine heruntergeladene HTML-Datei öffnet sich direkt auf dem Gerät. Die Mini-App arbeitet vollständig offline. Ihre Browser-Richtlinie sperrt Netzwerkverbindungen und erlaubt nur das beim Export erzeugte Programm und Stylesheet mit passender SHA-256-Prüfsumme. Texte aus dem Unterricht, der Lernort und API-Schlüssel gelangen nicht in die Mini-App.
 

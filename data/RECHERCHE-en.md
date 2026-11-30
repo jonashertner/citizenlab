@@ -1,6 +1,6 @@
 # Sources for the classroom
 
-Each case has original sources and two ways to investigate data, judgments or public records. For ages 8–12, each task gives a short first step. For ages 13–18, it asks pupils to compare or check evidence. The lessons work offline. Opening the sources requires an internet connection.
+Start with the question in the story. Ask each pupil to choose an answer and give one reason. Up to age 12, the page shows a short explanation of the law first. Open the other sources together as needed. If an external page will not open, use the passage and citation in the case. Before reading the first source, pupils can look at an everyday situation and write their own question. It will appear on their worksheet.
 
 ## Prompts to use with your class
 
@@ -38,9 +38,9 @@ When should the playground close?
 
 ### Investigate for yourself
 
-- **[Where is there space to play in Basel?](https://data.bs.ch/explore/assets/100462/)** Find two playgrounds on the map. How can you tell whether children are allowed to play there in the evening? What information are you missing? [Basel-Stadt data portal](https://data.bs.ch/explore/) · [Open data](https://rnckp.github.io/awesome-ogd-switzerland/)
+- **[Where is there space to play in Basel?](https://data.bs.ch/explore/assets/100462/)** Find two playgrounds on the map. Does the map show whether children are allowed to play there in the evening? If not, what information is missing? [Basel-Stadt data portal](https://data.bs.ch/explore/) · [Open data](https://rnckp.github.io/awesome-ogd-switzerland/)
   - First steps for ages 12 and under · Find two playgrounds on the Basel map. Pick a street between them. Which playground is easier to reach on foot from that street?
-- **[How do courts judge noise?](https://opencaselaw.ch/search/?q=Pausenplatz+L%C3%A4rm)** Choose a second ruling. Compare the time of day and the neighbourhood with our school playground. Which differences could change the ruling? [OpenCaseLaw](https://opencaselaw.ch/) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
+- **[How do courts judge noise?](https://opencaselaw.ch/search/?q=Pausenplatz+L%C3%A4rm)** From the list, choose a ruling other than the Moosmatt school case. Compare the time of day and where the flats are with our school playground. Which differences could change the ruling? [OpenCaseLaw](https://opencaselaw.ch/) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
   - First steps for ages 12 and under · With someone who reads German, open one ruling from the list. Find the word «Lärm» (German for noise). Who heard the noise?
 
 ## Voting age
@@ -89,7 +89,7 @@ How much should each person pay as a criminal penalty?
 
 - **[How high are day-fines and fines?](https://statistik.admin.ch/de/asset/36532543)** Choose a year in the German table from the Federal Statistical Office (FSO, or BFS in German). Which amounts belong to a single day-fine (Tagessatz) of a monetary penalty, and which belong to a fine (Busse)? Explain the difference. [BFS data portal (Federal Statistical Office)](https://data.bfs.admin.ch/) · [Open data](https://rnckp.github.io/awesome-ogd-switzerland/)
   - First steps for ages 12 and under · Ask someone who reads German to help you find «Tagessatz» and «Busse» in the table. Point to one amount in each group. Which is just one part of a penalty?
-- **[What's left to live on?](https://opencaselaw.ch/search/?q=Tagessatz+Existenzminimum)** Find a court ruling about day-fines. Which of the person's expenses does the court count when setting the amount? Look for any expenses it leaves out. [OpenCaseLaw](https://opencaselaw.ch/) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
+- **[What's left to live on?](https://opencaselaw.ch/search/?q=Tagessatz+Existenzminimum)** Find a court ruling about day-fines. Which of the person's expenses does the court count when setting the amount? Note whether the ruling also mentions expenses that it does not count. [OpenCaseLaw](https://opencaselaw.ch/) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
   - First steps for ages 12 and under · Choose a ruling together. Which expenses of the person does the court mention?
 
 ## Protest
@@ -128,9 +128,9 @@ Who sees the team photo?
 
 ### Investigate for yourself
 
-- **[Who can decide about a photo themselves?](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_16)** Read what the law means by capacity of judgement (Urteilsfähigkeit). What would a player need to know about who will see her photo before she decides? [Fedlex](https://www.fedlex.admin.ch/) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
+- **[Who can decide about a photo themselves?](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_16)** Art. 16 ZGB explains who the law treats as capable of judgement (Urteilsfähigkeit). It does not mention photos. Read it, then think about your team. What would a player need to know about who will see her photo before she decides? [Fedlex](https://www.fedlex.admin.ch/) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
   - First steps for ages 12 and under · Read Art. 16 ZGB with someone. What would a child need to know about the photo to say yes or no themselves?
-- **[What makes a person recognisable?](https://opencaselaw.ch/search/?q=Recht+am+eigenen+Bild)** Look for a court decision on the right to your own image. What made the person recognisable? Compare why the picture in that case was published with why your team wants to publish its photo. [OpenCaseLaw](https://opencaselaw.ch/) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
+- **[What makes a person recognisable?](https://opencaselaw.ch/search/?q=Recht+am+eigenen+Bild)** Look for a court decision on the right to your own image. Does the court say what made the person recognisable? If it does, note it. Then compare why the picture in that case was published with why your team wants to publish its photo. [OpenCaseLaw](https://opencaselaw.ch/) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
   - First steps for ages 12 and under · With an adult, search for «Recht am eigenen Bild» (the right to your own image). Choose a decision you can read together. Who wanted to show a picture? Who was in it?
 
 ## Bus stop
@@ -145,8 +145,8 @@ Which bus stop comes first?
 
 ### Investigate for yourself
 
-- **[What information helps with getting on?](https://opentransportdata.swiss/de/cookbook/accessibility-cookbook/)** Look at the accessibility features. Which two pieces of information do you need for a journey in a wheelchair? What information might be missing for bus stops? [Open Data Platform Mobility Switzerland](https://opentransportdata.swiss/de/) · [Open data](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - First steps for ages 12 and under · Which piece of information helps you know whether you can get on with a wheelchair?
+- **[What information helps with getting on?](https://opentransportdata.swiss/de/cookbook/accessibility-cookbook/)** The German overview lists data about boarding points (Haltekanten) and connections (Verbindungen). Choose two entries from the list. For each, name one fact you would want before travelling in a wheelchair. What would you still have to check at the stop? [Open Data Platform Mobility Switzerland](https://opentransportdata.swiss/de/) · [Open data](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - First steps for ages 12 and under · Find «Haltekanten» in the German list. This means the place where you board. What would you want to know before boarding a bus in a wheelchair?
 - **[Who runs the line?](https://www.bav.admin.ch/de/verzeichnis-der-transportunternehmen)** Find a transport company in your region. Name a licence (Konzession) or a line from the register. What question about getting on is still unanswered? Directory of transport companies from the BAV (Federal Office of Transport) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
   - First steps for ages 12 and under · Look up the name of a bus or railway company where you live.
 
@@ -180,7 +180,7 @@ Who learns the reasons?
 
 ### Investigate for yourself
 
-- **[What do the naturalisation statistics count?](https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-0103030100_101/px-x-0103030100_101/px-x-0103030100_101.px/)** Choose a canton and two years. Compare the numbers of ordinary naturalisations (ordentliche Einbürgerungen). Can the table explain why a single application was rejected? [BFS STAT-TAB](https://www.pxweb.bfs.admin.ch/pxweb/de/) · [Open data](https://rnckp.github.io/awesome-ogd-switzerland/)
+- **[What do the naturalisation statistics count?](https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-0103030100_101/px-x-0103030100_101/px-x-0103030100_101.px/)** Choose a canton, two years and ordinary naturalisation in the statistics table. Write down one count for each year. Can either count tell you why one application was refused? Explain. [BFS STAT-TAB](https://www.pxweb.bfs.admin.ch/pxweb/de/) · [Open data](https://rnckp.github.io/awesome-ogd-switzerland/)
   - First steps for ages 12 and under · In the table, choose your canton and a year. What can you count? What do you find out about an individual person?
 - **[How are reasons given for a rejection?](https://www.sem.admin.ch/de/v-buergerrecht)** In the SEM handbook (in German), open the chapter «Ordentliche Einbürgerung» (ordinary naturalisation). Search for «Ablehnung» (rejection) and compare the procedure with the Federal Supreme Court ruling. [SEM directives (State Secretariat for Migration)](https://www.sem.admin.ch/de/weisungen-und-kreisschreiben) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
   - First steps for ages 12 and under · Search the handbook together for «Ablehnung» (rejection). Who does the authority have to explain its reasons to?
@@ -234,7 +234,7 @@ What does the cloudy sample tell us?
 
 ### Investigate for yourself
 
-- **[Where does the federal government measure turbidity?](https://www.hydrodaten.admin.ch/de/seen-und-fluesse/messstationen-truebung)** Choose a station on the map. Read how the Federal Office for the Environment (FOEN, BAFU in German) compares turbidity readings with the amount of suspended particles in water samples. Why does it measure both? [Hydrological data from the BAFU (Federal Office for the Environment)](https://www.hydrodaten.admin.ch/de/aktuelle-lage) · [Open data](https://rnckp.github.io/awesome-ogd-switzerland/)
+- **[Where does the federal government measure turbidity?](https://www.hydrodaten.admin.ch/de/seen-und-fluesse/messstationen-truebung)** Choose a station on the map. Read how the Federal Office for the Environment (FOEN, BAFU in German) compares turbidity readings with the amount of suspended particles in water samples. Why might it be useful to measure both? [Hydrological data from the BAFU (Federal Office for the Environment)](https://www.hydrodaten.admin.ch/de/aktuelle-lage) · [Open data](https://rnckp.github.io/awesome-ogd-switzerland/)
   - First steps for ages 12 and under · Find a measuring station on the map. Which river is it on? What is measured there? The page is in German. Trübung means cloudiness.
 - **[What lies upstream of the measuring point?](https://map.geo.admin.ch/#/map?lang=de&center=2766756,1250605&z=7)** The map opens at Diepoldsau. Follow the Rhine upstream. Where would you take a comparison measurement? Explain why you chose that place. [Federal geoportal](https://www.geo.admin.ch/de/home.html) · [Open data](https://rnckp.github.io/awesome-ogd-switzerland/)
   - First steps for ages 12 and under · Find the Rhine on the map. The German map labels it Rhein. Point to two places where you could compare how cloudy the water is.
@@ -252,14 +252,14 @@ Who reads the application?
 
 ### Investigate for yourself
 
-- **[What can the person concerned ask for?](https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_21)** Read paragraphs 1 and 2 of Art. 21 FADP. Which conditions must be met for the person to have these rights? Compare the two situations from the thought experiment with the law. [Fedlex](https://www.fedlex.admin.ch/) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
+- **[What can the person concerned ask for?](https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_21)** Read paragraphs 1 and 2 of Art. 21 FADP. Which conditions must be met for the person to have these rights? Then look at the two situations from the thought experiment. In which one could the decision still count as one the program made on its own? [Fedlex](https://www.fedlex.admin.ch/) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
   - First steps for ages 12 and under · Read paragraph 2 of Art. 21 with someone. Who is the person concerned in our story, and what two things can they ask for?
 - **[How do you test software with examples?](https://github.com/JoelNiklaus/SwissLegalEvals)** Look at a test task from SwissLegalEvals. Using the same pattern, design two made-up test cases for your app. Which mistake would stay hidden even after both tests? SwissLegalEvals (in English) · [AI in Switzerland](https://github.com/rnckp/awesome-ai-switzerland)
-  - First steps for ages 12 and under · Give two made-up applications the same draw number. In one, the applicant asks for a review. In the other, they do not. Predict both answers, then test your app. When does the request make a difference?
+  - First steps for ages 12 and under · Set your number of checks to 3. Give two made-up applications draw number 8. In one, the applicant asks for a review. In the other, they do not. Predict yes or no for each, then test your app. Would the request still make a difference with draw number 2?
 
 ## Language models in the coding workshop
 
-- **[What does Apertus learn from?](https://github.com/swiss-ai/apertus-data-transparency)** Open “Apertus dataset repository.tsv”. Choose a row with “text” in the “modalities” column and follow its “url”. Who supplied the texts, and which languages do they use? Whose point of view might be missing from texts about your case? Swiss AI Initiative (in English) · [AI in Switzerland](https://github.com/rnckp/awesome-ai-switzerland)
-  - First steps for ages 12 and under · Apertus is a Swiss AI language model. Open its English table with someone who reads English. Follow one link to a collection of texts. Who wrote them? Whose voice would you like to hear?
+- **[What does Apertus learn from?](https://github.com/swiss-ai/apertus-data-transparency)** Open “Apertus dataset repository.tsv”. Choose a row with “text” in the “modalities” column and follow its “url”. Who supplied the texts, and which languages do they use? If an AI learned from texts like these and then answered questions about your case, whose point of view might be missing? Swiss AI Initiative (in English) · [AI in Switzerland](https://github.com/rnckp/awesome-ai-switzerland)
+  - First steps for ages 12 and under · Apertus is a Swiss AI language model. Open its English table with someone who reads English. Follow one link to a collection of texts. Who collected or supplied these texts? Whose voice would you also like to hear?
 - **[How can you recognise a good answer?](https://github.com/JoelNiklaus/SwissLegalEvals)** On SwissLegalEvals, look at one task and how it's marked. Design a test for your own rule that it could pass even though its result seems unfair to someone. SwissLegalEvals (in English) · [AI in Switzerland](https://github.com/rnckp/awesome-ai-switzerland)
-  - First steps for ages 12 and under · Think up a test for your rule. Could the rule pass the test even though its result seems unfair to someone? Afterwards, look together at how the project describes its tests. Its page is in English.
+  - First steps for ages 12 and under · Think up one example for your rule. Do you expect the app to answer yes or no? Try it. Could the app give exactly the answer you expected and still treat someone unfairly? Afterwards, look together at how the project describes its tests. Its page is in English.

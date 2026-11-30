@@ -4,7 +4,7 @@
       "cycle": "8 fin 9 onns",
       "headline": "Dir tes avis a chasa",
       "norm": "art. 301 al. 2 ZGB",
-      "summary": "Cura che tes geniturs prendan ina decisiun impurtanta per tai, ston els tadlar tge che ti pensas e tegnair quint da quai, uschè bain sco pussaivel. Pli bain che ti pos giuditgar sez ina chaussa, e dapli libertad ston els ta laschar."
+      "summary": "Cura che tes geniturs prendan ina decisiun impurtanta per tai, ston els tadlar tge che ti pensas e tegnair quint da quai, uschè bain sco pussaivel. Pli bain che ti pos giuditgar sez ina chaussa, tant dapli libertad ston els ta laschar."
     },
     {
       "cycle": "10 fin 12 onns",
@@ -28,7 +28,7 @@
       "cycle": "13 fin 15 onns",
       "headline": "Emprimas lavurs levas",
       "norm": "art. 8 ArGV 5",
-      "summary": "A partir da 13 onns pos ti far tschertas lavurs levas, sche las reglas per giuvenils che lavuran èn observadas. La lavur na dastga betg far donn a tia sanadad ed a tes svilup. Ti stos er pudair ir a scola e tegnair il pass cun la classa."
+      "summary": "A partir da 13 onns pos ti far tschertas lavurs levas, sche las reglas per giuvenils che lavuran èn observadas. La lavur na dastga betg metter en privel tia segirezza e tia sanadad ni far donn a tes svilup. Ti stos er pudair ir a scola e tegnair il pass cun la classa."
     },
     {
       "cycle": "13 fin 15 onns",
@@ -96,7 +96,7 @@
       "docket": "BGer 1C_278/2010, cons. 4.4.8 e 4.5",
       "feynman": "Tar la chasa da scola Moosmatt a Lucerna mancava ina valitaziun fidaivla da la canera da la balla en las abitaziuns vischinas. Il Tribunal federal ha renvià la chaussa per in nov examen. In'ura da serrar generala n'ha el betg fixà.",
       "public_title": "Tgi vegniss tadlà da la vischnanca?",
-      "public_text": "Ina saira sin il plaz ed ina visita en l'abitaziun vischina raquintan duas istorgias differentas. Tge observaziun purtassas ti en la consultaziun?",
+      "public_text": "Imaginai che vus audis il gieu l'emprim a l'ur dal plaz e lura en l'abitaziun vischina. Tge audissas vus en mintga lieu? Tge duess la vischnanca savair avant ch'ella fixescha in'ura da serrar?",
       "parl_title": "Temp da gieu u temp da ruaus?",
       "parl_pro": "In plaz liber la saira lascha giugar er quels che n'han betg temp durant il di.",
       "parl_con": "In'ura da serrar clera dat a las famiglias sper il plaz la segirezza d'ina saira quieta.",
@@ -139,7 +139,7 @@
       "public_label": "Dumonda a la classa",
       "workshop": {
         "question": "Ademplescha l'ura da cumenzament tia regla davart l'ura da serrar?",
-        "context": "En il code è stunde l'ura ch'il gieu cumenza. vorschlag è l'ura da serrar che ti has tschernì. Emprova omaduas reglas precis a l'ura da serrar. Emprova lura cun la cifra 3, pia las 3.00 da notg. Po l'app savair sche la porta era averta uschè baud?",
+        "context": "En il code è stunde l'ura ch'il gieu cumenza e vorschlag tia ura da serrar. Dovra l'ura da serrar sco ura da cumenzar. Cumpareglia las duas respostas. Emprova lura cun 3, pia las 3.00 da notg. Po ina da las duas reglas dir sche la porta era averta uschè baud?",
         "fields": [
           {
             "label": "Ura da cumenzament (0 fin 23)"
@@ -164,10 +164,14 @@
             "name": "In'ura pli tard"
           }
         ],
-        "reflection": "Tge capita sch'in gieu cumenza gist avant l'ura da serrar e dura in'ura? Tge stuess l'app anc savair?"
+        "reflection": "Tge capita sch'in gieu cumenza gist avant l'ura da serrar e dura in'ura? Tge stuess l'app anc savair?",
+        "step_labels": {
+          "spielminuten": "Minutas da l'ura da cumenzar fin a l'ura da serrar (0 suenter la serrada)",
+          "zeitabstand": "Minutas fin a l'ura da serrar (ina cifra negativa munta ch'il gieu cumenza suenter la serrada)"
+        }
       },
       "thought": {
-        "shared": "A l'ura da serrar tschernida giogan sis uffants sin la plazza da recreaziun. La canera, las persunas che giogan e la vischinanza restan las medemas.",
+        "shared": "Cura che la porta vegn serrada a l'ura che ti has tschernì, giogan anc sis uffants sin la plazza da recreaziun e vulessan cuntinuar. La canera, las persunas che giogan e la vischinanza restan las medemas.",
         "a": "Diesch minutas a pe davent è in segund plaz public anc avert e liber.",
         "b": "Il segund plaz è serrà pervia da lavurs da construcziun.",
         "question": "Midassas ti tia ura da serrar, sch'ils uffants pon ir a giugar en in auter lieu? Pertge?"
@@ -175,16 +179,18 @@
       "research": [
         {
           "label": "Nua datti a Basilea plaz per giugar?",
-          "task": "Tschertga duas plazzas da giugar sin la charta. Co vesas ti, sch'ils uffants dastgan giugar là la saira? Tge infurmaziun ta manca?",
+          "task": "Tschertga duas plazzas da giugar sin la charta. Mussa la charta, sch'ils uffants dastgan giugar là la saira? Sche betg, tge infurmaziun ta manca?",
           "first_step": "Tschertga duas plazzas da giugar sin la charta da Basilea. Tscherna ina via tranter las duas plazzas. Tge plazza è pli facila da cuntanscher a pe da quella via?"
         },
         {
           "label": "Co giuditgeschan ils tribunals la canera?",
-          "task": "Tscherna ina segunda decisiun. Cumpareglia l'ura dal di e la vischinanza cun nossa plazza da recreaziun. Tge differenzas pudessan midar la sentenzia?",
+          "task": "Tscherna ord la glista in'autra decisiun che quella davart la chasa da scola Moosmatt. Cumpareglia l'ura dal di e la posiziun da las abitaziuns cun nossa plazza da recreaziun. Tge differenzas pudessan midar la sentenzia?",
           "first_step": "Avra ina decisiun ord la glista, sche necessari cun agid d'ina persuna che legia bain tudestg. Tschertga en il text il pled «Lärm» (canera). Tgi ha udì la canera?"
         }
       ],
-      "law_simple": "Las derschadras ed ils derschaders stuevan savair quant ferm ch'ins udiva ils gieus en las abitaziuns vischinas. Els han tramess enavos quest cas per ch'el vegnia examinà anc ina giada. Els n'han betg fixà in'ura da serrar per tut las plazzas da scola."
+      "law_simple": "Las derschadras ed ils derschaders stuevan savair quant ferm ch'ins udiva ils gieus en las abitaziuns vischinas. Els han tramess enavos quest cas per ch'el vegnia examinà anc ina giada. Els n'han betg fixà in'ura da serrar per tut las plazzas da scola.",
+      "argument_fact": "La dretgira ha ordinà d'examinar pli precis la canera en las abitaziuns vischinas. Ella n'ha fixà nagina ura da serrar per las autras plazzas da scola.",
+      "look_closer": "Imagina ina tavla vi da la porta d'ina plazza da giugar. Tge pleds sin la tavla ta gidassan a savair, sche ti dastgas giugar là la dumengia suentermezdi?"
     },
     {
       "short": "Vegliadetgna da votar",
@@ -198,7 +204,7 @@
         "Cun ina votaziun gidan las persunas a decider ina dumonda, per exempel ina nova regla per la Svizra. Tia classa dastga proponer a partir da tge vegliadetgna ch'ins duai pudair votar. Tge anniversari stuess insatgi cuntanscher per pudair votar?",
         "Ina giuvna da 16 onns vul pudair cundecider davart ina proposta ch'ha consequenzas per ella anc blers onns. Ses frar pli vegl pensa ch'ella duess spetgar fin ch'ella è creschida. Quants onns duess ins avair per pudair votar davart dumondas per l'entira Svizra?",
         "En ina debatta da giuvenils sa scuntra in'emprendista da 16 onns cun in giuven da 18 onns che dastga votar per l'emprima giada. Els discurran a partir da tge vegliadetgna ch'ins duai pudair votar davart propostas federalas. Tscherna ina vegliadetgna. Pertge è quai in limit gist?",
-        "Ti formuleschas ina regla per la vegliadetgna da votar sin plaun federal. Ina Svizra u in Svizzer cuntanscha tes limit da vegliadetgna il di suenter ina votaziun. Pertge duess tia regla laschar votar las persunas ch'èn naschidas in di pli baud ed excluder questa persuna?"
+        "Ti formuleschas ina regla per la vegliadetgna da votar sin plaun federal. Ina Svizra u in Svizzer cuntanscha tes limit da vegliadetgna il di suenter ina votaziun. Insatgi ch'è naschì in di pli baud dastga votar. Co explitgassas ti tia regla a la persuna che sto spetgar?"
       ],
       "roles": [
         {
@@ -214,7 +220,7 @@
       ],
       "prompts": [
         "Co pudess insatgi gist sut tes limit gia oz participar a la discussiun?",
-        "Tge experientscha duess ina persuna avair fatg cun la vegliadetgna che ti has tschernì?",
+        "Tge experientscha duess ina persuna avair fatg cun la vegliadetgna che ti has tschernì? Han tut las persunas da quella vegliadetgna questa experientscha?",
         "Duas persunas èn naschidas cun in di da differenza. Ina cuntanscha tes limit da vegliadetgna la dumengia da votaziun, l'autra il di suenter. Co explitgassas ti tes limit ad omaduas?"
       ],
       "docket": "Art. 136 al. 1 BV ed Art. 56 al. 1 KV GL",
@@ -297,12 +303,16 @@
             "name": "In onn pli vegl"
           }
         ],
-        "reflection": "Di l'anniversari insatge davart quant bain che insatgi chapescha il project? Tge pleda tuttina per in limit da vegliadetgna communabel?"
+        "reflection": "Di l'anniversari insatge davart quant bain che insatgi chapescha il project? Tge pleda tuttina per in limit da vegliadetgna communabel?",
+        "step_labels": {
+          "wartejahre": "Anniversaris che mancan anc fin a la vegliadetgna da votar che ti has tschernì",
+          "naechstegrenze": "Vegliadetgna minimala per votar tenor quest model (onns)"
+        }
       },
       "thought": {
         "shared": "Ina Svizra da 16 onns vul participar ad ina votaziun federala. Controllescha tge che tia regla di en omadus cas. Ta para la medema resposta gista en mintga cas?",
-        "a": "Il project valess per in onn.",
-        "b": "Il medem project valess per trenta onns.",
+        "a": "Sch'il project vegn acceptà, ha la decisiun effect per in onn.",
+        "b": "Sch'il medem project vegn acceptà, ha la decisiun effect per trenta onns.",
         "question": "Dastga la durada da las consequenzas decider, tgi ch'ha ina vusch?"
       },
       "research": [
@@ -317,7 +327,9 @@
           "first_step": "Tschertga tia vischnanca. Existiva ella gia il 1991? Controllescha sch'autras vischnancas èn vegnidas fusiunadas cun ella dapi lura, era sch'il num è restà il medem. Lascha ta gidar."
         }
       ],
-      "law_simple": "Tar votaziuns davart dumondas per l'entir pajais dastgan Svizras e Svizzers en general votar a partir da 18 onns. Il chantun Glaruna ha in'autra regla per sias atgnas votaziuns e per quellas da sias vischnancas. Là dastgan Svizras e Svizzers domiciliads en il chantun en general votar davart dumondas chantunalas e communalas gia a partir da 16 onns."
+      "law_simple": "Tar votaziuns davart dumondas per l'entir pajais dastgan Svizras e Svizzers en general votar a partir da 18 onns. Il chantun Glaruna ha in'autra regla per sias atgnas votaziuns e per quellas da sias vischnancas. Là dastgan Svizras e Svizzers domiciliads en il chantun en general votar davart dumondas chantunalas e communalas gia a partir da 16 onns.",
+      "argument_fact": "La vischnanca inditgescha quantas persunas che han votà gea e quantas che han votà na. Ella na mussa ni lur nums ni lur singuls cedels da votar.",
+      "look_closer": "Duas amias svizras cumpleneschan 18 onns cun in di differenza, ina la dumengia d'ina votaziun federala e l'autra il glindesdi. Tgenina è avunda veglia per votar quella dumengia?"
     },
     {
       "short": "Chasti pecuniar",
@@ -325,18 +337,18 @@
       "title": "Quant aut duai esser il chasti pecuniar?",
       "caption": "Per ina persuna che gudogna damain fa il medem chasti en francs ora ina part pli gronda da la paja.",
       "image_alt": "Dus mauns cumpareglian quantitads da munaidas da differenta grondezza.",
-      "slider_label": "Quants francs da mintga 100 francs paja mensila duai mintga persuna pajar sco entir chasti? Qua signifitga 10% diesch francs da tschient.",
+      "slider_label": "Tscherna quants francs che mintga persuna paja da mintga 100 francs da sia paja mensila. Sche ti vuls che omaduas pajan il medem import en francs, scriva quai en tia motivaziun.",
       "stories": [
-        "Dus creschids donnegian mintgin apposta il velo d'ina autra persuna. Quai è in delict. Omadus han la medema culpa. Ina dretgira decida che omadus ston pajar daners sco chasti. Ina persuna gudogna quatter giadas uschè bler sco l'autra. Quants francs duai mintga persuna pajar en il gieu da mintga 100 francs ch'ella gudogna en in mais?",
-        "Dus creschids donnegian mintgin apposta il velo d'ina autra persuna. La dretgira decida che omadus han la medema culpa. Ella als condemna ad in chasti pecuniar. Quai vul dir ch'els ston pajar daners sco chasti. Ina persuna gudogna 2 000 francs il mais, l'autra 8 000. Quants francs da mintga 100 francs paja duain omadus pajar sco chasti en il gieu?",
-        "Dus creschids han donnegià mintgin apposta il velo d'ina autra persuna. La dretgira constatescha ch'els han la medema culpa per il donnegiament da rauba e condemna omadus ad in chasti pecuniar. Ina persuna gudogna 2 000 francs il mais, l'autra 8 000. Il medem import en francs als pertutgass en moda differenta. La medema part da la paja dat dus imports differents. Quants pertschient d'ina paja mensila chattas ti gist en il gieu da simulaziun sco entir chasti per mintga persuna?",
-        "Dus creschids han donnegià mintgin apposta il velo d'ina autra persuna. La dretgira als condemna pervi da donnegiament da rauba a chastis pecuniars. Perquai ch'els han la medema culpa, fixescha ella il medem dumber da taxas per di. Ina persuna gudogna 2 000 francs il mais, l'autra 8 000. En il gieu da simulaziun fixeschas ti l'entir chasti sco part da la paja mensila. Tge part tschernas ti? Tge chargia finanziala na resguarda quest quint dal model betg?"
+        "Dus creschids donnegian mintgin apposta il velo d'ina autra persuna. Omadus han la medema culpa. Ina dretgira decida che mintgin sto pajar daners al stadi sco chasti. Ina persuna gudogna quatter giadas uschè bler sco l'autra. Sche omadus pajassan 100 francs, fiss quai ina part pli gronda da la paja pli bassa. Quants francs da mintga 100 francs da la paja mensila duai mintgin pajar en il gieu?",
+        "Dus creschids donnegian mintgin apposta il velo d'ina autra persuna. La dretgira constatescha ch'els han la medema culpa e condemna mintgin ad in chasti pecuniar. Ina persuna gudogna 2 000 francs il mais, l'autra 8 000. Cun in chasti fix da 100 francs pajassan omadus il medem import. Tge capita, sche omadus pajan la medema part da lur paja? Quants francs da mintga 100 francs duai mintgin pajar en il gieu?",
+        "Dus creschids han donnegià mintgin apposta il velo d'ina autra persuna. La dretgira constatescha ch'els han la medema culpa per il donnegiament da rauba e condemna omadus ad in chasti pecuniar. Ina persuna gudogna 2 000 francs il mais, l'autra 8 000. In chasti fix da 100 francs fa ora 5% da la paja pli bassa, ma mo 1,25% da la paja pli auta. Cun ina part da 5% pajass l'ina persuna 100 francs e l'autra 400 francs. Quants pertschient d'ina paja mensila chattas ti gist en il gieu da simulaziun sco entir chasti per mintga persuna?",
+        "Dus creschids han donnegià mintgin apposta il velo d'ina autra persuna. Omadus han la medema culpa. Ina persuna gudogna 2 000 francs il mais, l'autra 8 000. In chasti fix da 100 francs fa ora ina part pli gronda da la paja pli bassa. En il gieu tschernas ti per l'entir chasti ina part da la paja mensila. En la dretgira maina la medema culpa al medem dumber da taxas per di. L'import da la taxa dependa da la situaziun da mintga persuna. Tge na resguarda tia part da la paja betg?"
       ],
       "roles": [
         {
           "name": "Cun in budget stretg",
           "body": "Da tia paja restan suenter il tschains da locaziun e la cassa da malsauns mo paucs francs per expensas nunplanisadas.",
-          "question": "Tge quint spustassas ti sin il proxim mais?"
+          "question": "Tge stuessas ti spustar quest mais per pudair pajar il chasti?"
         },
         {
           "name": "Cun in budget pli grond",
@@ -352,9 +364,9 @@
       "docket": "BGE 134 IV 60, cons. 5.3 e 6.1",
       "feynman": "Ina dretgira fixescha il chasti pecuniar en dus pass. La culpa determinescha il dumber da las taxas per di. L'autezza da mintga taxa dependa da las circumstanzas persunalas ed economicas. Noss model en la classa quinta empè da taxas per di cun ina part da la paja mensila. La multa è in'autra sort da chasti.",
       "public_title": "Tge vala per tai sco egual?",
-      "public_text": "Cumparegliai en la classa in import fix cun ina part fixa da la paja. Mintgin descriva lura ina persuna inventada, per la quala quai fa ina differenza sensibla.",
+      "public_text": "Imaginai che mintga persuna pajia 100 francs. Tge part da sia paja mensila è quai per mintgina? Empruvai ussa cun 5 francs da mintga 100 francs da la paja. Tge capita tar mintga regla cun l'import dal chasti, sche la paja crescha?",
       "parl_title": "Medema part, medema chargia?",
-      "parl_pro": "La medema part da las entradas po procurar ch'il chasti sa fetschia sentir tar omadus.",
+      "parl_pro": "Cun la medema part da la paja pudessan omaduas persunas sentir il chasti.",
       "parl_con": "Ina part fixa na mussa betg quant ch'insatgi ha anc per viver suenter las expensas necessarias.",
       "sources": [
         null,
@@ -376,7 +388,7 @@
         }
       ],
       "lit": {
-        "question": "Co mida il daner il giudizi da la glieud a Güllen?"
+        "question": "En il toc da Dürrenmatt porscha ina dunna ritga ad ina citad povra blers daners per la mort d'in um. Co po il daner midar il giudizi da la glieud da Güllen davart dretg e nundretg?"
       },
       "erwaegung": "Ina dretgira fixescha il chasti pecuniar en dus pass. La culpa determinescha il dumber da las taxas per di. L'autezza da mintga taxa dependa da las circumstanzas persunalas ed economicas. Noss model en la classa quinta empè da taxas per di cun ina part da la paja mensila. La multa è in'autra sort da chasti.",
       "politics": {
@@ -427,7 +439,11 @@
             "name": "Il medem import, paja pli auta"
           }
         ],
-        "reflection": "Per tgi fa la midada d'ina part da la paja ad in import fix ina differenza? Tge expensa na resguarda tia regla betg?"
+        "reflection": "Per tgi fa la midada d'ina part da la paja ad in import fix ina differenza? Tge expensa na resguarda tia regla betg?",
+        "step_labels": {
+          "grenze": "Chasti maximal tenor quest model (francs)",
+          "nachstrafe": "Paja mensila restanta suenter il chasti inditgà, avant las autras expensas (francs)"
+        }
       },
       "thought": {
         "shared": "Pensa ad ina persuna creschida che ha donnegià apposta in velo d'insatgi auter. En omaduas situaziuns restan sia culpa e sia paja mensila las medemas. Ti examineschas l'autezza dal chasti pecuniar.",
@@ -451,7 +467,9 @@
       "edge_questions": [
         "Tge muntass quai, sch'il chasti pecuniar en il gieu da simulaziun importass zero francs?",
         "Tge restass a la persuna suenter quest chasti per il tschains da locaziun e per la vivonda?"
-      ]
+      ],
+      "argument_fact": "Cun in chasti da 5 francs per mintga 100 francs gudagnads paja ina persuna cun ina paja mensila da 2 000 francs in chasti da 100 francs. L'autra persuna gudogna 8 000 francs il mais e paja 400 francs.",
+      "look_closer": "Imagina duas bursas, ina cun 20 francs ed ina cun 80. Sche mintga persuna paja 5 francs, tgenina dat davent ina part pli gronda da ses daners?"
     },
     {
       "short": "Protesta",
@@ -508,7 +526,7 @@
         }
       ],
       "lit": {
-        "question": "Tge responsabladad porta insatgi che s'engascha publicamain cunter ina malgistia?"
+        "question": "En la novella da Kleist crai in um ch'el stoppia sez procurar per ses dretg. Uschia fa el donn ad autras persunas. Nua tirassas ti il cunfin tranter ina protesta giustifitgada ed ina nova malgistia?"
       },
       "erwaegung": "L'art. 22 da la Constituziun federala protegia las manifestaziuns pacificas. Sin la plazza sto l'autoritad ponderar l'interess da la gruppa da cuntanscher ses public ed ils interess da l'autra glieud che dovra la plazza. Tenor l'art. 36 dovra ina restricziun per regla ina basa legala. Ella sto esser en l'interess public u proteger ils dretgs fundamentals d'autras persunas. Ella sto er esser proporziunada. Bastassi da laschar liber in passadi durant la manifestaziun? La Constituziun na fixescha nagina durada che vala per tut las manifestaziuns.",
       "politics": {
@@ -530,8 +548,8 @@
       "law_type": "Decisiun dal tribunal",
       "public_label": "Dumonda a la classa",
       "workshop": {
-        "question": "Ademplescha il dumber d'uras giavischà tia regla per questa plazza?",
-        "context": "Tia regla fixescha quant ditg che la gruppa dastga duvrar questa plazza da martgà. Cun ina limita da zero uras na survegn ella nagin temp sin questa plazza. En il code è vorschlag tia limita e dauer la durada dumandada. L'app examinescha mo la durada da questa manifestaziun. Davart vias, stands ed auters lieus discuteschais vus sezs.",
+        "question": "È la durada giavischada entaifer tia limita per questa plazza?",
+        "context": "Tia regla fixescha il temp maximal che la gruppa dastga duvrar questa plazza da martgà. Cun ina limita da zero uras na survegn ella nagin temp sin questa plazza. En il code è vorschlag tia limita e dauer la durada dumandada. L'app examinescha mo la durada da questa manifestaziun. Davart vias, stands ed auters lieus discuteschais vus sezs.",
         "fields": [
           {
             "label": "Durada en uras"
@@ -556,7 +574,11 @@
             "name": "In'autra durada dumandada"
           }
         ],
-        "reflection": "Tge di tes code, sche la manifestaziun dura exact uschè ditg sco permess? Tge consequenza avess ina limita da zero uras per la gruppa?"
+        "reflection": "Imagina che tia limita saja in'ura. Tge model accepta ina manifestaziun che dura exactamain in'ura? Tge capita cun la dumonda per quella ura, sche ti dovras l'auter model?",
+        "step_labels": {
+          "beantragt": "Temp dumandà sin la plazza (minutas)",
+          "zeitfenster": "Temp a disposiziun per la manifestaziun tenor tia proposta (minutas)"
+        }
       },
       "thought": {
         "shared": "Ina manifestaziun pacifica vul ir la sonda sin la plazza da martgà. Il dumber da las participantas e dals participants e la durada dumandada restan ils medems.",
@@ -567,7 +589,7 @@
       "research": [
         {
           "label": "Tge reglas valan sin las plazzas da Basilea?",
-          "task": "Legia la definiziun da «Veranstaltung» (occurrenza) en l'ordinaziun. Cumpiglia ella er manifestaziuns politicas? Tge dumonda stuessas ti alura far a la vischnanca?",
+          "task": "Legia en l'ordinaziun tudestga la definiziun da «Veranstaltung» (occurrenza). Cumpiglia ella er manifestaziuns politicas? Tge dumonda stuessas ti alura far a la vischnanca?",
           "first_step": "Tschertga ensemen cun insatgi en il text il pled tudestg «Veranstaltung» (occurrenza). Vala l'explicaziun er per ina manifestaziun politica?"
         },
         {
@@ -576,7 +598,9 @@
           "first_step": "Guardai ensemen il titel da l'intervenziun da l'onn 2014. Da tge plazza sa tracti? Tgi la vul utilisar?"
         }
       ],
-      "law_simple": "La glieud ha il dretg da demonstrar pacificamain. Las persunas che decidan per la vischnanca ston pensar a duas chaussas. Po la gruppa cuntanscher la glieud cun la quala ella vul discurrer? E tgi auter dovra la plazza? La vischnanca po per exempel guardar sch'i va er cun in auter lieu sin la plazza, cun passadis libers u cun in auter temp."
+      "law_simple": "La glieud ha il dretg da demonstrar pacificamain. Las persunas che decidan per la vischnanca ston pensar a duas chaussas. Po la gruppa cuntanscher la glieud cun la quala ella vul discurrer? E tgi auter dovra la plazza? La vischnanca po per exempel guardar sch'i va er cun in auter lieu sin la plazza, cun passadis libers u cun in auter temp.",
+      "argument_fact": "Omaduas gruppas vulan duvrar la medema plazza il medem mument.",
+      "look_closer": "Imagina in stand da fritga da l'ina vart da la plazza ed ina gruppa cun placats da l'autra. Nua laschassas ti liber in passadi per ina persuna cun ina charrotscha d'uffant?"
     },
     {
       "short": "Foto da l'equipa",
@@ -691,23 +715,26 @@
         "reflection": "Tge capita cun il na d'ina singula persuna en la regla da la maioritad? Tge consequenzas avess quai per sia foto?",
         "input_check": {
           "message": "I dat dapli consentiments che persunas. Controllescha omaduas cifras."
+        },
+        "step_labels": {
+          "ohnezusage": "Persunas sin la foto che n'han betg ditg gea a questa utilisaziun"
         }
       },
       "thought": {
         "shared": "Tuts sin la foto èn d'accord che la foto vegnia mussada en il chat serrà da l'equipa. La trenadra vuless mussar exactamain questa foto sin la pagina d'internet da l'uniun.",
         "a": "Tuts èn er d'accord cun la publicaziun sin questa pagina d'internet.",
         "b": "Ina persuna è d'accord mo cun il chat da l'equipa, betg cun la pagina d'internet.",
-        "question": "Tge paisa ha in singul na, sche l'entira uniun mussass gugent la foto?"
+        "question": "En il cas B, mussassas ti la foto sin la pagina d'internet da l'uniun? Motivescha tia decisiun."
       },
       "research": [
         {
           "label": "Tgi po decider sez davart ina foto?",
-          "task": "Legia tge che la lescha chapescha sut capacitad da discernament (Urteilsfähigkeit). Tge stuess ina giugadra savair davart tgi che vegn a vesair sia foto, avant ch'ella decidia?",
+          "task": "L'art. 16 ZGB explitga tgi che vala tenor la lescha sco capabel da discernament (Urteilsfähigkeit). El na discurra betg da fotos. Legia l'artitgel e pensa lura a tia equipa. Tge stuess ina giugadra savair davart tgi che vegn a vesair sia foto, avant ch'ella decidia?",
           "first_step": "Legia l'art. 16 ZGB cun insatgi. Tge stuess in uffant savair davart la foto per pudair dir sez gea u na?"
         },
         {
           "label": "Tge renda ina persuna renconuschibla?",
-          "task": "Tschertga ina decisiun giudiziala davart il dretg a l'agen maletg. Tras tge era la persuna renconuschibla? Cumpareglia pertge che la foto en quel cas è vegnida publitgada cun pertge che tia equipa vul publitgar sia foto.",
+          "task": "Tschertga ina decisiun giudiziala davart il dretg a l'agen maletg. Di la dretgira tras tge che la persuna era renconuschibla? Sche gea, nota quai. Cumpareglia lura pertge che la foto en quel cas è vegnida publitgada cun pertge che tia equipa vul publitgar sia foto.",
           "first_step": "Tschertga cun ina persuna creschida «Recht am eigenen Bild» (dretg a l'agen maletg). Tscherna ina decisiun che vus pudais leger ensemen. Tgi vuleva mussar la foto? Tgi era sin la foto?"
         }
       ],
@@ -715,7 +742,9 @@
       "edge_questions": [
         "Tge sa mida per l'equipa, sch'insatgi transmetta la foto ordaifer il circul previs?",
         "Tge pussaivladad resta ad in uffant che na vul betg esser renconuschibel en quest circul?"
-      ]
+      ],
+      "argument_fact": "Ina giugadra po dir gea a la foto en il chat da l'equipa e tuttina dir na a la foto sin ina pagina d'internet publica.",
+      "look_closer": "Imagina ina foto da l'equipa sin il telefonin d'ina giugadra. Tgi auter pudess vesair la foto, sche la giugadra la tramettess vinavant en in auter chat?"
     },
     {
       "short": "Fermada",
@@ -736,14 +765,14 @@
       "stories": [
         "Tar trais fermadas da bus è il trottuar memia bass. Cun ina sutga cun rodas vegn ins là mo cun stenta en il bus. Tar la staziun midan bleras persunas bus. Tar l'ospital van pazients a lur termins. Datiers da las chasas sto ins far ina lunga deviaziun per chattar ina fermada senza stgalims. La gruppa da construcziun po cumenzar damaun tar ina fermada. Nua duess ella cumenzar?",
         "Tar la staziun, tar l'ospital e tar ina fermada datiers da las chasas sto il trottuar vegnir auzà. Uschia pon persunas en sutga cun rodas entrar senza agid en il bus. Tar la staziun midan bleras persunas, tar l'ospital han pazients lur termins e datiers da las chasas è l'alternativa ina lunga deviaziun. I dat mo ina gruppa da construcziun. Nua duess ella cumenzar?",
-        "Tar la staziun midan bleras persunas da bus u da tren. Tar l'ospital ston ils pazients arrivar a temp a lur termins. Tar la fermada en il quartier na datti nagina autra via senza stgalims. Tut las trais fermadas vegnan adattadas. Nua duess l'unica gruppa da construcziun cumenzar?",
+        "Tar trais fermadas da bus fa in stgalim difficil d'entrar en il bus cun ina sutga cun rodas. Tar la staziun midan bleras persunas da bus u da tren. Tar l'ospital ston ils pazients arrivar a temp a lur termins. Tar la fermada en il quartier na datti nagina autra via senza stgalims. Tut las trais fermadas vegnan adattadas. Nua duess l'unica gruppa da construcziun cumenzar?",
         "Trais fermadas da bus ston daventar meglier accessiblas per persunas en sutga cun rodas. Tar la staziun midan bleras persunas e fan colliaziuns. L'ospital è impurtant per ils pazients e per il persunal. Tar las chasas è l'alternativa ina lunga deviaziun. Tge fermada vegn adattada l'emprim? E tge po l'interpresa da transport porscher tar las autras duas fermadas, fin ch'ellas èn prontas?"
       ],
       "roles": [
         {
           "name": "Sin via al turnus da la damaun",
           "body": "En il quartier parta tes bus curt avant las sis. Ti es en la sutga cun rodas. Sche ti mancas la colliaziun, arrivas ti memia tard a la lavur.",
-          "question": "Fiss tes viadi damaun pussaivel, er sch'i n'è per cas nagin là per ta gidar?"
+          "question": "Co vas ti damaun a la lavur, sch'i n'è nagin là che ta gida ad entrar?"
         },
         {
           "name": "Sin via al tractament",
@@ -796,7 +825,7 @@
       ],
       "workshop": {
         "question": "Survegn questa fermada la prioritad en il model?",
-        "context": "Ti has tschernì ina fermada per l'emprima transfurmaziun. Controllescha ussa per mintga fermada, quantas minutas pli ditg ch'il viadi dura cun la deviaziun e quants passagiers che dovran la fermada per di. En il code munta umweg il temp supplementar en minutas e fahrgaeste ils passagiers per di. Las valurs 15 ed 80 èn exempels per quest model, betg reglas da la lescha. Tge che gida fin a la transfurmaziun, stos ti ponderar separadamain.",
+        "context": "Examina mintgamai ina fermada. En il code è umweg il temp supplementar en minutas e fahrgaeste il dumber da passagiers per di. Las cifras 15 ed 80 èn exempels per quest exercizi. Pliras fermadas pudessan ademplir tia regla. Co tschernassas ti quella che duai survegnir l'emprim l'equipa da construcziun?",
         "fields": [
           {
             "label": "Temp supplementar en minutas"
@@ -824,10 +853,14 @@
             "name": "Omaduas valurs limitas cuntanschidas"
           }
         ],
-        "reflection": "Tge fermadas crodan ord la selecziun sche ti pretendas omadus criteris? Tge lascha il model davent, e tge vegns ti a savair pir cun ina visita sin il lieu?"
+        "reflection": "Tge fermadas propona il code, sch'in criteri basta? Tge fermadas crodan ord la selecziun sche ti pretendas omadus criteris? Tge lascha il model davent, e tge vegns ti a savair pir cun ina visita sin il lieu?",
+        "step_labels": {
+          "wegfehlt": "Minutas che mancan per cuntanscher ina deviaziun da 15 minutas",
+          "zahlfehlt": "Passagiers che mancan per cuntanscher 80 per di"
+        }
       },
       "thought": {
-        "shared": "Duas fermadas spetgan la transfurmaziun. En omaduas situaziuns èn il dumber da persunas che dovran il bus tar l'ospital e l'equipa da construcziun ils medems.",
+        "shared": "Imaginescha che la fermada tar l'ospital spetga la transfurmaziun. En la situaziun A ed en la situaziun B van tuttina bleras persunas cun il bus a l'ospital. En omaduas situaziuns cumenza la transfurmaziun il medem di.",
         "a": "Fin a la transfurmaziun datti tar l'ospital in bus substitutiv fidaivel che ti na stos betg empustar ordavant.",
         "b": "Il medem bus substitutiv sto vegnir empustà in di ordavant.",
         "question": "Tge libertad va a perder, sch'in viadi sto vegnir empustà in di ordavant?"
@@ -835,8 +868,8 @@
       "research": [
         {
           "label": "Tge indicaziuns gidan ad entrar?",
-          "task": "Guarda las caracteristicas da l'accessibladad senza barrieras. Tge duas indicaziuns dovras ti per in viadi en sutga cun rodas? Tge infurmaziun po mancar tar fermadas da bus?",
-          "first_step": "Tge indicaziun ta gida a savair, sche ti pos entrar cun ina sutga cun rodas?"
+          "task": "La survista tudestga numna datas davart ils lieus d'entrada («Haltekanten») e las colliaziuns («Verbindungen»). Tscherna duas entradas da la glista. Tge vulessas ti savair davart mintgina avant in viadi en sutga cun rodas? Tge stuessas ti anc controllar a la fermada?",
+          "first_step": "Tschertga «Haltekanten» en la glista tudestga. Quai èn ils lieus nua ch'ins entra en il bus. Tge vulessas ti savair avant d'entrar en il bus cun ina sutga cun rodas?"
         },
         {
           "label": "Tgi maina la lingia?",
@@ -844,7 +877,9 @@
           "first_step": "Tschertga il num d'in'interpresa da bus u da viafier da tes lieu."
         }
       ],
-      "law_simple": "Er persunas cun in impediment, per exempel persunas en ina sutga cun rodas, ston da princip pudair viagiar cun bus e tren. En cas excepziunals lubescha la lescha da laschar ina fermada sco ch'ella è. Lura sto l'interpresa da transport u l'autoritad responsabla porscher in'autra pussaivladad adattada da viagiar."
+      "law_simple": "Er persunas cun in impediment, per exempel persunas en ina sutga cun rodas, ston da princip pudair viagiar cun bus e tren. En cas excepziunals lubescha la lescha da laschar ina fermada sco ch'ella è. Lura sto l'interpresa da transport u l'autoritad responsabla porscher in'autra pussaivladad adattada da viagiar.",
+      "argument_fact": "Durant las lavurs tar ina fermada sto la glieud anc adina pudair entrar en il bus tar las autras duas.",
+      "look_closer": "Imagina in bus che sa ferma sper l'ur dal passape. Tge guardassas ti per savair, sche ina sutga cun rodas po rudlar dal passape en il bus?"
     },
     {
       "short": "Lavur da vacanzas",
@@ -859,8 +894,8 @@
       "slider_label": "Quantas uras duai Noa lavurar en in di?",
       "unit": " uras",
       "stories": [
-        "Noa ha 14 onns e gudogna daners en la butia da fritga durant las vacanzas da scola. Ils amis da Noa vulan ir al lai il suentermezdi. Quantas uras da lavur leva planisassas ti per in di?",
-        "Noa ha 14 onns e vul gudagnar daners en l'emprima mesadad da las vacanzas da scola. La butia da fritga porscha ina lavur leva. In turnus pli lung porta dapli paja e lascha main temp liber. Quantas uras planisassas ti per in turnus?",
+        "Noa ha 14 onns e zavra fritga en ina butia tschintg dis l'emna durant las vacanzas da scola. Mintga ura porta daners. Il suentermezdi vul Noa ir cun amis al lai. Quantas uras duai Noa lavurar en in di?",
+        "Noa ha 14 onns e vul gudagnar daners en l'emprima mesadad da las vacanzas da scola. La butia da fritga porscha ina lavur leva. In turnus pli lung porta dapli paja e lascha main temp liber. Quantas uras planisassas ti per in di da lavur?",
         "Noa ha 14 onns e va anc a scola. Ina butia da fritga porscha ina lavur leva per las vacanzas, tschintg dis l'emna. Dapli uras portan dapli paja e laschan main temp per sa recrear. Quantas uras al di tschernessas ti?",
         "Noa ha 14 onns e frequenta anc la scola obligatorica. En l'emprima mesadad da las vacanzas dovra la butia da fritga agid per zavrar fritga. Tscherna quant ditg ch'il di da lavur da Noa duai durar. Co mettessas ti en equiliber la paja, las pausas ed il temp liber durant l'emna?"
       ],
@@ -891,7 +926,7 @@
       "erwaegung": "L'Ordinaziun davart la protecziun dals giuvenils a la lavur (Jugendarbeitsschutzverordnung, ArGV 5) permetta a persunas da 13 onns u dapli che frequentan anc la scola obligatorica da far lavur leva. La lavur na dastga betg donnegiar lur sanadad, lur segirezza e lur svilup fisic e psichic, ni la frequentaziun da la scola u las prestaziuns da scola. Durant las vacanzas da scola dastgan ellas lavurar maximalmain durant la mesadad da la durada da las vacanzas. I valan maximalmain otg uras per di, quaranta per emna ed ina fanestra da temp da las 6 fin las 18. Tar dapli che tschintg uras è prescritta ina pausa d'almain ina mes'ura.",
       "public_label": "Dumonda a la classa",
       "public_title": "Cura è ina lavur leva?",
-      "public_text": "Zavrar mails e purtar chaschas grevas èn activitads differentas. Tge incumbensa observassas ti l'emprim en la butia?",
+      "public_text": "Zavrar mails e purtar chaschas grevas èn activitads differentas. Tge incumbensa examinassas ti pli exactamain avant che Noa la surpiglia, e pertge?",
       "politics_label": "Protecziun da la lavur",
       "politics": {
         "title": "Tge vala per in'emprima lavur?",
@@ -914,7 +949,7 @@
       ],
       "workshop": {
         "question": "Correspunda il plan da vacanzas a tia regla?",
-        "context": "Ti fixeschas la limita per in di da lavur. En il code è vorschlag il dumber d'uras che ti has tschernì. Multiplitgescha quel cun tschintg per survegnir la limita per in'emna en il gieu. Cun otg uras per di èn quai 40 uras per emna, il maximum legal. Il segn && munta che omaduas controllas ston esser ademplidas. Tes code examinescha mo las uras. Ti stos anc planisar las pausas, tegnair la lavur tranter las 6 e las 18 e controllar durant quantas emnas da vacanzas che Noa lavura.",
+        "context": "En il code è vorschlag la limita per di che ti has tschernì. La limita per emna en l'app è tschintg giadas uschè auta. Cun sis uras per di è ella pia 30 uras per emna. Il segn && munta che omaduas cundiziuns ston esser ademplidas. Tge autras reglas per la lavur durant las vacanzas stuessas ti anc controllar, avant che Noa possia surpigliar il turnus?",
         "fields": [
           {
             "label": "Uras per di da lavur"
@@ -942,7 +977,11 @@
             "name": "Sis dis cun tia durada per di"
           }
         ],
-        "reflection": "Sche ti utiliseschas mo la controlla dal di, tge chargia pudess restar invisibla en il test cun sis dis?"
+        "reflection": "Sche ti utiliseschas mo la controlla dal di, tge chargia pudess restar invisibla en il test cun sis dis?",
+        "step_labels": {
+          "wochenstunden": "Uras da lavur planisadas per questa emna",
+          "wochenlimit": "Limita emnila en uras per tschintg dis cun tia limita dal di"
+        }
       },
       "thought": {
         "shared": "Noa ha 14 onns e lavura en la butia da fritga durant las vacanzas. Parta en omaduas situaziuns dal medem turnus, da la medema lavur e da la medema paja per ura.",
@@ -966,7 +1005,9 @@
       "edge_questions": [
         "Co po Noa gudagnar daners cun turnus curts e tuttina salvar temp liber?",
         "Quant temp resta durant in lung di da lavur per pausas e recreaziun?"
-      ]
+      ],
+      "argument_fact": "Tschintg turnus da sis uras fan 30 uras da lavur. Noa dovra er pausas e temp liber.",
+      "look_closer": "Noa cumenza a lavurar a las otg la damaun e finescha a las duas e mesa suentermezdi, cun ina mes'ura pausa da mezdi. Quant ditg lavura Noa effectivamain?"
     },
     {
       "short": "Natiralisaziun",
@@ -1005,7 +1046,7 @@
       "prompts": [
         "Co protegias ti insatgi ch'il vitg pudess renconuscher, er sch'il num è vegnì laschà davent?",
         "Co pudessan auters renconuscher in tractament inegual cun tia regla?",
-        "Vi da tge exempel examinassas ti, sche tia regla è chapibla e discreta?"
+        "Imaginescha ch'ina vischina u in vischin legia quai che la vischnanca publitgescha tenor tia regla. Tge detagl pudess tradir tgi che la persuna è?"
       ],
       "keywords": [
         "avert|exempel|savair|public",
@@ -1013,8 +1054,8 @@
       ],
       "law_type": "Decisiun dal tribunal",
       "docket": "BGE 129 I 232, cons. 3.7",
-      "feynman": "Ina votaziun secreta mussa quants ch'han votà na. Ella na mussa betg tge motivs che han fatg refusar la dumonda a la maioritad. Il Tribunal federal ha perquai decidì ch'ina tala votaziun na po betg furnir ils motivs che la persuna ha il dretg da savair. Oz pretendan ils art. 16 e 17 da la Lescha federala davart il dretg da burgais (BüG) ina motivaziun per la refusa e la protecziun da la sfera privata da la persuna.",
-      "erwaegung": "Ina votaziun secreta mussa quants ch'han votà na. Ella na mussa betg tge motivs che han fatg refusar la dumonda a la maioritad. Il Tribunal federal ha perquai decidì ch'ina tala votaziun na po betg furnir ils motivs che la persuna ha il dretg da savair. Oz pretendan ils art. 16 e 17 da la Lescha federala davart il dretg da burgais (BüG) ina motivaziun per la refusa e la protecziun da la sfera privata da la persuna.",
+      "feynman": "Ina votaziun secreta davart la dumonda d'ina singula persuna mussa quantas persunas che han votà na. Ella na mussa betg tge motivs che han fatg refusar la dumonda a la maioritad. Il Tribunal federal ha perquai decidì l'onn 2003 ch'ina tala votaziun na po betg furnir ils motivs che la persuna ha il dretg da savair. Oz pretendan ils art. 16 e 17 da la Lescha federala davart il dretg da burgais (BüG) ina motivaziun per la refusa e la protecziun da la sfera privata da la persuna.",
+      "erwaegung": "Ina votaziun secreta davart la dumonda d'ina singula persuna mussa quantas persunas che han votà na. Ella na mussa betg tge motivs che han fatg refusar la dumonda a la maioritad. Il Tribunal federal ha perquai decidì l'onn 2003 ch'ina tala votaziun na po betg furnir ils motivs che la persuna ha il dretg da savair. Oz pretendan ils art. 16 e 17 da la Lescha federala davart il dretg da burgais (BüG) ina motivaziun per la refusa e la protecziun da la sfera privata da la persuna.",
       "public_label": "Dumonda a la classa",
       "public_title": "Tge explitgescha ina cifra?",
       "public_text": "Cumparegliai ina statistica annuala cun in exempel inventà. Tge dumondas restan avertas tar mintga furma d'infurmaziun?",
@@ -1045,13 +1086,13 @@
       ],
       "workshop": {
         "question": "Dastga quest rapport cumparair tenor tia regla?",
-        "context": "Controllescha in sboz tenor tia tscherna survart. Il code numna questa tscherna vorschlag (0 = nagut, 1 = cifras annualas, 2 = exempels). Sche ti has tschernì 0, di tia app na ad omadus formats? Sche ti has tschernì 2, duain las cifras annualas er passar?",
+        "context": "En il code è vorschlag 0 per nagina publicaziun, 1 per cifras annualas u 2 per exempels da cas. L'emprim model controllescha il format e sch'il sboz numna insatgi. La summa mussa quantas da las duas cundiziuns ch'il sboz n'ademplescha betg. Sche ti has tschernì 0, emprova omadus formats. Uschiglio emprova tes format cun in num e senza num.",
         "fields": [
           {
             "label": "Format dal sboz (1 = cifras, 2 = exempel)"
           },
           {
-            "label": "Nums da persunas menziunads"
+            "label": "Dumber da persunas numnadas en il sboz"
           }
         ],
         "seeds": [
@@ -1073,7 +1114,12 @@
             "name": "Exempel cun in num"
           }
         ],
-        "reflection": "L'app po controllar il format e dumbrar ils nums. Tge detagl pudess tuttina tradir tgi che la persuna è, era sch'il num manca? Tgi duess controllar il rapport avant la publicaziun?"
+        "reflection": "L'app po controllar il format e dumbrar ils nums. Tge detagl pudess tuttina tradir tgi che la persuna è, era sch'il num manca? Tgi duess controllar il rapport avant la publicaziun?",
+        "step_labels": {
+          "formatfehler": "Auter format che quel che ti has tschernì (1 = gea, 0 = na)",
+          "namenshinweis": "Almain in num en il sboz (1 = gea, 0 = na)",
+          "offenepunkte": "Dumber da las duas cundiziuns ch'il sboz n'ademplescha betg"
+        }
       },
       "thought": {
         "shared": "La vischnanca ha refusà ina dumonda ed ha tramess a la persuna ina brev privata cun ils motivs. Ussa vul ella descriver questa decisiun a la populaziun. Ella lascha davent il num da la persuna.",
@@ -1084,7 +1130,7 @@
       "research": [
         {
           "label": "Tge dumbra la statistica da natiralisaziun?",
-          "task": "Tscherna in chantun e dus onns. Cumpareglia il dumber da natiralisaziuns ordinarias (ordentliche Einbürgerungen). Po la tabella explitgar pertge ch'ina singula dumonda è vegnida refusada?",
+          "task": "Tscherna en la tabella in chantun, dus onns e la natiralisaziun ordinaria. Scriva si il dumber per mintga onn. Po ina da las duas cifras dir pertge ch'ina singula dumonda è vegnida refusada? Explitga.",
           "first_step": "Tschernai en la tabella voss chantun ed in onn. Tge pudais vus dumbrar? Tge vegnis vus a savair davart ina singula persuna?"
         },
         {
@@ -1097,7 +1143,9 @@
       "edge_questions": [
         "Co pudessan auters renconuscher in tractament inegual cun tia regla?",
         "Co protegias ti insatgi ch'il vitg pudess renconuscher, er sch'il num è vegnì laschà davent?"
-      ]
+      ],
+      "argument_fact": "Er senza il num pon detagls d'ina istorgia tradir a la glieud d'in vitg pitschen da tgi ch'i sa tracta.",
+      "look_closer": "En in vitg inventà datti mo ina persuna che reparescha uras. Tge detagls laschassas ti davent en in rapport davart questa persuna per ch'il vitg na possia betg engiavinar tgi ch'igl è?"
     },
     {
       "short": "Aua restanta",
@@ -1111,10 +1159,10 @@
       "image_alt": "In aual da muntogna sa parta avant ina pitschna ovra electrica.",
       "slider_label": "Dals 500 liters che arrivan mintga secunda, quants duain restar en l'aual?",
       "stories": [
-        "In aual porta mintga secunda 500 liters aua. En l'aual vivan peschs. Ina part da l'aua po passar tras ina maschina che fa electricitad. Quants liters laschas ti mintga secunda en l'aual?",
-        "In aual da muntogna dat aua ad ina pitschna ovra electrica. Mintga secunda arrivan 500 liters al lieu nua ch'ins po prender l'aua. L'aua che ti tramettas a la turbina fa electricitad. L'autra aua resta en l'aual. Quants liters per secunda laschas ti là?",
-        "Oz arrivan 500 liters per secunda a la captaziun, il lieu nua che l'ovra electrica prenda l'aua. Per l'aual datti er ina mesira per l'aua bassa, calculada sur blers onns. Ella sa numna Q347. En quest exempel simplifitgà munta ella a 160 liters per secunda. Quanta aua d'oz duai restar en l'aual per ils peschs e per autras creaturas?",
-        "In'ovra electrica dovra ina nova permissiun. Oz arrivan 500 liters per secunda. La cifra d'aua bassa, calculada sur blers onns, che la lescha dovra per il calcul è Q347, qua 160 liters per secunda. La valur la pli bassa che ti pos tscherner è il minimum legal per quest Q347. Tscherna l'aua restanta, quai è l'aua che resta en l'aual. Tge cumprovas localas pudessan giustifitgar da laschar dapli aua che quest minimum?"
+        "In aual porta mintga secunda 500 liters aua. En l'aual vivan peschs. Ina part da l'aua po passar tras ina maschina che fa electricitad. Ina regla di ch'almain 130 liters ston restar mintga secunda en l'aual. Quants liters laschas ti mintga secunda en l'aual?",
+        "In aual da muntogna dat aua ad ina pitschna ovra electrica. Mintga secunda arrivan 500 liters al lieu nua ch'ins po prender l'aua. L'aua che ti tramettas a la turbina fa electricitad. L'autra aua resta en l'aual. La lescha pretenda ch'almain 130 liters per secunda restian là. Quants liters per secunda laschas ti là?",
+        "Oz arrivan 500 liters per secunda a la captaziun, il lieu nua che l'ovra electrica prenda l'aua. Per l'aual datti er ina mesira per l'aua bassa, calculada sur blers onns. Ella sa numna Q347. En quest exempel simplifitgà munta ella a 160 liters per secunda. Per questa valur prescriva la tabella da la lescha ch'almain 130 liters per secunda restian en l'aual. Quanta aua d'oz duai restar en l'aual per ils peschs e per autras creaturas?",
+        "In'ovra electrica dovra ina nova permissiun. Oz arrivan 500 liters per secunda. La cifra d'aua bassa, calculada sur blers onns, che la lescha dovra per il calcul è Q347, qua 160 liters per secunda. La valur la pli bassa che ti pos tscherner, 130 liters per secunda, è il minimum che la tabella da la lescha fixescha per quest Q347. La permissiun po pretender dapli. Tscherna l'aua restanta, quai è l'aua che resta en l'aual. Tge cumprovas localas pudessan giustifitgar da laschar dapli aua che quest minimum?"
       ],
       "roles": [
         {
@@ -1205,6 +1253,10 @@
         "reflection": "T'imaginescha in'ovra electrica che la segunda regla, che guarda mo l'affluenza, approvass, schebain ch'i resta memia pauca aua en l'aual. Tge cifras avess ella?",
         "input_check": {
           "message": "A la turbina po currer maximalmain l'entira affluenza."
+        },
+        "step_labels": {
+          "rest": "Aua che resta en l'aual suenter la deviaziun (liters per secunda)",
+          "reserve": "Differenza envers la deflussiun che ti has tschernì (liters per secunda, ina cifra negativa munta damain aua)"
         }
       },
       "thought": {
@@ -1217,7 +1269,7 @@
         {
           "label": "Quanta aua curra oz tras Basilea?",
           "task": "Tschertga a la staziun Rheinhalle la deflussiun (tudestg: Abfluss), quai è la quantitad d'aua che curra speravi. Scriva si la cifra, l'ura e l'unitad. Convertescha quella valur en liters per secunda. Tge stuessas ti savair supplementarmain davart l'aual en noss cas?",
-          "first_step": "Tschertga a la staziun la deflussiun (Abfluss). Quanta aua curra speravi per secunda? Scriva er l'unitad. Sch'i stat m³/s, sas ti ch'in meter cubic correspunda a 1000 liters."
+          "first_step": "Tschertga a la staziun la deflussiun (Abfluss). Quanta aua curra speravi per secunda? Scriva er l'unitad. Sch'i stat m³/s, patratga ch'in meter cubic correspunda a 1000 liters."
         },
         {
           "label": "Davart tge han ins votà l'onn 1992?",
@@ -1225,7 +1277,9 @@
           "first_step": "Tschertga en il cudeschet da votaziun (Abstimmungsbüchlein) dal 1992 in argument per la lescha. Tge vuleva ella proteger?"
         }
       ],
-      "law_simple": "Oz arrivan 500 liters mintga secunda. La lescha na sa basa betg sin la quantitad d'oz. Ella guarda quanta pauca aua che quest aual ha en temps sitgs. Per quest aual ston restar almain 130 liters mintga secunda en l'aual. Peschs ed autras creaturas pon duvrar dapli aua."
+      "law_simple": "Oz arrivan 500 liters mintga secunda. La lescha na sa basa betg sin la quantitad d'oz. Ella guarda quanta pauca aua che quest aual ha en temps sitgs. Per quest aual ston restar almain 130 liters mintga secunda en l'aual. Peschs ed autras creaturas pon duvrar dapli aua.",
+      "argument_fact": "Oz arrivan 500 liters mintga secunda. Per mintga liter che va a la turbina resta in liter damain en quest toc da l'aual.",
+      "look_closer": "Imagina in lieu profund ed in lieu cun aua bassa e crappa sut il lieu nua che l'ovra prenda l'aua. Nua guardassas ti per savair, sch'ils peschs pon anc nudar tras?"
     },
     {
       "short": "Budget dal quartier",
@@ -1241,8 +1295,8 @@
       "stories": [
         "Tes quartier po pajar in lieu cun sumbriva per s'inscuntrar ed in'ufficina per reparar chaussas. Ti has 20 marcas. Mintga marca vala milli francs. Quantas marcas das ti al lieu d'inscunter? Las autras van a l'ufficina.",
         "I dat 20 000 francs da partir. Ina gruppa vul in lieu d'inscunter sut las plantas. In'autra vul ina stanza nua che vischins pon reparar chaussas ensemen. Quant das ti al lieu d'inscunter? L'ufficina survegn il rest.",
-        "En quest model partan duas gruppas in budget da 20 000 francs. Ina vul in lieu d'inscunter sut las plantas. L'autra vul in'ufficina da reparaturas. Mintga gruppa sto adattar ses plans a l'import ch'ella survegn. Quant duai ir a mintga project?",
-        "En quest model ha in quartier 20 000 francs per in lieu d'inscunter cun sumbriva e per in local da reparaturas. Decida co partir ils daners. Mintga project dovra avunda daners per avrir e per restar en funcziun. Tge custs stuessas ti controllar avant che decider definitivamain davart ils daners?"
+        "En quest model partan duas gruppas in budget da 20 000 francs. Ina vul in lieu d'inscunter sut las plantas. L'autra vul in'ufficina da reparaturas. Mintga gruppa sto adattar ses plans a l'import ch'ella survegn. Quant das ti al lieu d'inscunter? L'ufficina survegn il rest.",
+        "En quest model ha in quartier 20 000 francs per in lieu d'inscunter cun sumbriva e per in local da reparaturas. Decida co partir ils daners. Mintga project dovra avunda daners per avrir e per restar en funcziun. Tge custs stuessas ti controllar avant che ti decidas definitivamain davart ils daners?"
       ],
       "roles": [
         {
@@ -1272,7 +1326,7 @@
       "erwaegung": "La Constituziun federala protegia il dretg da las vischnancas da decider sezzas, ma il dretg chantunal fixescha ils cunfins (art. 50 BV). Perquai po in quartier decider mo quai ch'il dretg chantunal e las reglas communalas permettan. A Losanna examinescha la citad l'emprim, sche las ideas èn realisablas e lubidas. Suenter vota la populaziun residenta davart ils projects tschernids. Ils 20 000 francs èn inventads per il gieu.",
       "public_label": "Participaziun a Losanna",
       "public_title": "Tgi dastga participar a la decisiun?",
-      "public_text": "La citad da Losanna avra la votaziun davart ils projects da l'ediziun 2026/27 per sia populaziun residenta, independentamain da la vegliadetgna e da la naziunalitad. La procedura da participaziun ha atgnas reglas.",
+      "public_text": "La citad da Losanna avra la votaziun davart ils projects da l'ediziun 2026/27 per sia populaziun residenta, independentamain da la vegliadetgna e da la naziunalitad. Questa regla vala mo per quest budget participativ. Per votaziuns ed elecziuns communalas uffizialas valan atgnas reglas davart tgi che dastga votar.",
       "politics_label": "Pratica communala",
       "politics": {
         "title": "Da la proposta a la votaziun",
@@ -1285,7 +1339,7 @@
       "parl_con": "Ina partiziun po manar a quai che nagina da las duas propostas na survegn avunda daners.",
       "lit": {
         "author": "Citad da Losanna",
-        "question": "Tgi decida en tge fasa, sch'ina idea daventa in project?"
+        "question": "Ina idea vegn inoltrada e survegn pli tard vuschs. Tge decida la citad tranter quai? Tgi decida en la votaziun?"
       },
       "sources": [
         null,
@@ -1295,7 +1349,7 @@
       ],
       "workshop": {
         "question": "Correspunda la partiziun al budget dal quartier?",
-        "context": "Ti distribueschas l'entir import sin dus projects. En il code stat 1 per 1 000 francs, e vorschlag stat per tia proposta, pia per il dumber che ti has tschernì per il lieu d'inscunter. Ensemen ston ils dus dumbers esser exactamain 20. Testa, sch'il dumber per il lieu d'inscunter correspunda era a tes vorschlag.",
+        "context": "Ti distribueschas l'entir import sin dus projects. En il code stat 1 per 1 000 francs. Il pled vorschlag stat per il dumber che ti has tschernì per il lieu d'inscunter. Ils dumbers per treffpunkt e werkstatt ston dar ensemen exactamain 20. Testa era, sche treffpunkt è il medem sco tes vorschlag.",
         "fields": [
           {
             "label": "Milli francs per il lieu d'inscunter"
@@ -1323,13 +1377,17 @@
             "name": "Autra part, medem budget total"
           }
         ],
-        "reflection": "Cura dovra in plan exactamain l'entir budget e cuntradi tuttina a tia decisiun davart il lieu d'inscunter?"
+        "reflection": "Cura dovra in plan exactamain l'entir budget e cuntradi tuttina a tia decisiun davart il lieu d'inscunter?",
+        "step_labels": {
+          "verteilt": "Francs repartids sin ils dus projects ensemen",
+          "offen": "Francs che restan en il budget (ina cifra negativa munta che la summa surpassa il budget)"
+        }
       },
       "thought": {
         "shared": "Cumpareglia duas versiuns da la medema votaziun en il quartier. Il lieu d'inscunter survegn en A tuttina bleras vuschs sco en B. En omaduas situaziuns importa il budget 20 000 francs.",
         "a": "Las abitantas ed ils abitants da la chasa da tgira han pudì participar a la votaziun.",
         "b": "Pervia d'in sbagl n'han las abitantas ed ils abitants da la chasa da tgira survegnì nagin cedel da votar.",
-        "question": "Duai il resultat avair la medema paisa en A ed en B? A tgi duai la vischnanca explitgar sia decisiun?"
+        "question": "Duai il resultat avair la medema paisa en A ed en B? Co explitgassas ti tia decisiun a las abitantas ed als abitants da la chasa da tgira?"
       },
       "research": [
         {
@@ -1343,7 +1401,9 @@
           "first_step": "La pagina è per tudestg. Tschertgai ensemen cun ina persuna creschida in'expensa da las vischnancas, per exempel per scolas u parcs. Per tge dovra ina vischnanca quests daners?"
         }
       ],
-      "law_simple": "A Losanna controllescha la citad l'emprim tge ideas che sa laschan propi realisar. Suenter votan las persunas che abitan là. Ils 20 000 francs en il gieu èn daners da gieu. Cun els pos ti empruvar differentas decisiuns."
+      "law_simple": "A Losanna controllescha la citad l'emprim tge ideas che sa laschan propi realisar. Suenter votan las persunas che abitan là. Ils 20 000 francs èn inventads per il gieu. Uschia pos ti empruvar differentas decisiuns.",
+      "argument_fact": "Ils dus projects sa partan 20 000 francs. Sch'in survegn 15 000 francs, restan 5 000 francs per l'auter.",
+      "look_closer": "Imagina ina vischina che tschertga sumbriva in di da chalur ed in vischin cun in velo rut. Tge dumandassas ti ad els avant che reparter ils daners?"
     },
     {
       "short": "Qualitad da l'aua",
@@ -1360,7 +1420,7 @@
       "stories": [
         "Suenter la plievgia para l'aual dal vitg brin. La vischnanca di quai dalunga als specialists da l'aua. Els controllan l'aua mintga di. Intginas persunas vulan novitads dalunga. Autras vulan spetgar sin dapli controllas. Suenter quants dis da controllas duai la glieud dal vitg survegnir las emprimas novitads?",
         "Suenter ina plievgia ferma para l'aua tar la punt turbla. Ils specialists da l'aua mesiran gia mintga di. Intginas persunas dal vitg vulan udir novitads anc oz. Autras vulan l'emprim vesair co che l'aua sa mida. Suenter quants dis da mesiraziun duai la vischnanca publitgar sias emprimas infurmaziuns?",
-        "Suenter la plievgia mesiran ils specialists da l'aua mintga di l'aual tar la punt. En il gieu da simulaziun è l'emprima valur 30 NTU. NTU (unitads da turbidad) mesira quant turbla che l'aua è. Ina valur pli auta munta aua pli turbla. La valur na di anc nagut davart la causa, e quella n'è anc betg enconuschenta. Suenter quants dis da mesiraziun duai la vischnanca publitgar in emprim rapport intermediar?",
+        "Suenter la plievgia mesiran ils specialists da l'aua mintga di l'aual tar la punt. En il gieu da simulaziun è l'emprima valur 30 NTU. NTU è in'unitad per mesirar quant turbla che l'aua è. Ina valur pli auta munta aua pli turbla. La valur na di anc nagut davart la causa, e quella n'è anc betg enconuschenta. Suenter quants dis da mesiraziun duai la vischnanca publitgar in emprim rapport intermediar?",
         "Suenter la plievgia è l'aual tar la punt visiblamain turbel. Il post spezialisà mesira mintga di. En la simulaziun munta l'emprima valur da turbidad a 30 NTU. La turbidad è ina mesira per quant turbla che l'aua è. Ina valur pli auta munta aua pli turbla. Particlas finas en l'aua la pon augmentar. I na dat nagina valur d'avant la plievgia. Tscherna suenter quants dis da mesiraziun che la vischnanca duai publitgar ses emprim rapport. Explitgescha en tia motivaziun tge ch'ella pudess lura dir cun responsabladad davart la causa."
       ],
       "roles": [
@@ -1424,13 +1484,13 @@
       ],
       "workshop": {
         "question": "Èsi temp per in'emprima infurmaziun publica tenor tia regla?",
-        "context": "Il post spezialisà survegn immediat l'emprima annunzia. Tia proposta fixescha suenter quants dis da mesiraziun che la vischnanca rapporta publicamain. En il code è vorschlag il dumber da dis che ti tschernas e tage dumbra ils dis cun mesiraziuns. Cumpareglia duas reglas. Ina dumbra ils dis. L'autra pretenda ultra da quai ina mesiraziun survart la punt il medem di.",
+        "context": "Il post spezialisà survegn immediat l'emprima annunzia. Tia proposta fixescha suenter quants dis da mesiraziun che la vischnanca rapporta publicamain. En il code è vorschlag il dumber da dis che ti tschernas e tage dumbra ils dis cun mesiraziuns. Cumpareglia duas reglas. Ina dumbra ils dis. L'autra pretenda ultra da quai ina mesiraziun survart la punt il medem di sco ina mesiraziun tar la punt.",
         "fields": [
           {
             "label": "Dis cun mesiraziuns"
           },
           {
-            "label": "Mesiraziun da cumparegliaziun survart la punt il medem di (0 = na, 1 = gea)"
+            "label": "Mesiraziun da cumparegliaziun survart la punt il medem di sco ina mesiraziun tar la punt (0 = na, 1 = gea)"
           }
         ],
         "seeds": [
@@ -1455,18 +1515,22 @@
         "reflection": "Tge capita cun il rapport, sche la segunda regla pretenda ina cumparegliaziun e nagin na mesira survart? Tge pudess ins tuttina gia communitgar a la glieud?",
         "input_check": {
           "message": "Senza di da mesiraziun n'exista anc nagina mesiraziun da cumparegliaziun."
+        },
+        "step_labels": {
+          "wartetage": "Dis da mesiraziun che mancan anc per cuntanscher il termin che ti has tschernì per infurmar",
+          "messorte": "Lieus cun ina mesiraziun il di da la cumparegliaziun"
         }
       },
       "thought": {
-        "shared": "Suenter la medema plievgia vegn l'aual mesirà il medem mument en dus lieus, tar la punt e survart la punt. Tar la punt munta la turbidad (quant turbla che l'aua è) en omadus cas a 30 NTU. NTU è l'unitad per quai. Ina valur pli auta munta aua pli turbla. Las cifras èn inventadas per l'exercizi.",
+        "shared": "Suenter la medema plievgia mesira il post spezialisà l'aual il medem mument en dus lieus, tar la punt e survart la punt. Tant en il cas A sco en il cas B munta la turbidad tar la punt a 30 NTU. La turbidad inditgescha quant turbla che l'aua è, e NTU è sia unitad. Ina valur pli auta munta aua pli turbla. Las cifras èn inventadas per l'exercizi.",
         "a": "Survart la punt mesira il post spezialisà er 30 NTU.",
         "b": "Survart la punt mesira il post spezialisà il medem mument mo 5 NTU.",
-        "question": "Tge mida la segunda valur da mesiraziun en tes rapport? Tge constataziun davart la causa fiss vinavant ina supposiziun?"
+        "question": "Co sa distingua tes rapport al vitg en il cas A ed en il cas B? Tge constataziun davart la causa fiss en mintga cas vinavant ina supposiziun?"
       },
       "research": [
         {
           "label": "Nua mesira la Confederaziun la turbidad?",
-          "task": "Tscherna sin la charta ina staziun. Legia co l'UFAM (l'Uffizi federal d'ambient, per tudestg BAFU) cumpareglia valurs da turbidad cun la quantitad da particlas en suspensiun en provas d'aua. Pertge mesira l'UFAM tuttas duas chaussas?",
+          "task": "Tscherna sin la charta ina staziun. Legia co l'UFAM (l'Uffizi federal d'ambient, per tudestg BAFU) cumpareglia valurs da turbidad cun la quantitad da particlas en suspensiun en provas d'aua. Pertge pudess i esser nizzaivel da mesirar tuttas duas chaussas?",
           "first_step": "Tschertga ina staziun da mesiraziun sin la charta. Vi da tge flum sa chatta ella? Tge vegn mesirà là? La pagina è per tudestg. Trübung munta turbidad."
         },
         {
@@ -1475,7 +1539,9 @@
           "first_step": "Tschertga il Rain sin la charta. Là sa numna el Rhein. Mussa dus lieus nua che ti pudessas cumparegliar quant turbla che l'aua è."
         }
       ],
-      "law_simple": "Mo vi da la colur na vesas ti betg daco che l'aua è brina. Sche l'aua n'ademplescha betg las reglas davart sia qualitad, ston las autoritads sclerir tge ch'il problem è, quant grond ch'el è e da nua ch'el vegn. Ellas ston far il medem, sch'i n'è betg segir ch'ins possia duvrar l'aua per in intent previs. En il gieu han ils specialists gia survegnì l'annunzia. Ti decidas cura ch'il vitg survegn las emprimas infurmaziuns."
+      "law_simple": "Mo vi da la colur na vesas ti betg daco che l'aua è brina. Sche l'aua n'ademplescha betg las reglas davart sia qualitad, ston las autoritads sclerir tge ch'il problem è, quant grond ch'el è e da nua ch'el vegn. Ellas ston far il medem, sch'i n'è betg segir ch'ins possia duvrar l'aua per in intent previs. En il gieu han ils specialists gia survegnì l'annunzia. Ti decidas cura ch'il vitg survegn las emprimas infurmaziuns.",
+      "argument_fact": "Ina mesiraziun mussa quant turbla che l'aua è. Ella na mussa betg tge che ha fatg l'aua turbla.",
+      "look_closer": "Imagina ina foto d'in aual brin fatga giu d'ina punt. Nua faschessas ti ina segunda foto per vesair, sche l'aua era gia brina avant ch'ella arrivia tar la punt?"
     },
     {
       "short": "Filter da candidaturas",
@@ -1499,7 +1565,7 @@
         {
           "name": "Cun ina lavur d'emprova",
           "body": "Ti has reparà ina roda senza agid ed agiuntà in maletg. En il formular na deva i nagin champ per quai. Ti vuls savair tgi che guarda la lavur.",
-          "question": "Ti sas ch'in program legia il formular l'emprim. Tge duess ina persuna en la butia guardar anc ina giada sin tia dumonda? Pertge?"
+          "question": "Ti sas ch'in program legia il formular l'emprim. Tge duess la furmadra professiunala guardar, sche ti dumondas in'examinaziun? Pertge?"
         },
         {
           "name": "En l'ufficina da velos",
@@ -1554,7 +1620,7 @@
       ],
       "workshop": {
         "question": "Duai ina persuna examinar questa candidatura tenor tia regla?",
-        "context": "Las diesch candidaturas survegnan per casualitad ils numers da 1 fin 10. En il code è vorschlag tia tscherna. Sche ti tschernas 3, controllescha ina persuna ils numers 1, 2 e 3 avant che las brevs vegnan tramessas. En il gieu controllescha ina persuna er mintga candidatura, sche la candidata u il candidat dumonda in'examinaziun. En il code munta || «u». La butia da velos decida tgi che survegn la plazza d'emprendissadi.",
+        "context": "Las diesch candidaturas survegnan per casualitad ils numers da 1 fin 10. En il code fixescha vorschlag la grondezza da la tscherna. Sche ti tschernas 3, controllescha ina persuna ils numers 1, 2 e 3. En l'emprim model maina ina dumonda per il numer 8 ad ina controlla supplementara. Per il numer 2 na dovri nagina controlla supplementara, perquai che quel è gia en la tscherna. Cumpareglia il segund model. La butia decida tgi che survegn la plazza d'emprendissadi.",
         "fields": [
           {
             "label": "Numer da sort dal dossier"
@@ -1582,7 +1648,11 @@
             "name": "Ultima sort cun dumonda"
           }
         ],
-        "reflection": "Tar l'ultim numer da sort dumonda insatgi in'examinaziun. Cura ignorescha il segund code la dumonda? Tge sa mida, sche ti laschas guardar tut ils diesch dossiers?"
+        "reflection": "En il terz test dumonda la persuna cun l'ultim numer da sort in'examinaziun. Il segund code na guarda mai sin bitte. Tar tge tschernas di el tuttina na a la controlla? Tge sa mida, sche ti laschas guardar tut ils diesch dossiers?",
+        "step_labels": {
+          "ausserhalb": "Candidaturas ordaifer l'emprima tscherna (da 10)",
+          "zusatz": "Maina ina dumonda ad ina controlla supplementara per questa candidatura? (1 = gea, 0 = na)"
+        }
       },
       "thought": {
         "shared": "In dossier arriva tar la furmadra professiunala. Ella legia en omaduas situaziuns avant la spediziun ils medems documents. Ella scuvra ina buna lavur d'emprova e vuless envidar la persuna ad in discurs.",
@@ -1593,19 +1663,21 @@
       "research": [
         {
           "label": "Tge dastga pretender la persuna pertutgada?",
-          "task": "Legia ils alineas 1 e 2 da l'art. 21 LPD. Tge premissas ston esser ademplidas, per che la persuna haja quests dretgs? Cumpareglia las duas situaziuns da l'experiment mental cun la lescha.",
+          "task": "Legia ils alineas 1 e 2 da l'art. 21 LPD. Tge premissas ston esser ademplidas, per che la persuna haja quests dretgs? Guarda lura las duas situaziuns da l'experiment mental. En tge situaziun pudess la decisiun tuttina valair sco decisiun ch'il program ha prendì sulet?",
           "first_step": "Legia l'alinea 2 da l'art. 21 cun insatgi (il text è per tudestg). Tgi è la persuna pertutgada en nossa istorgia, e tge duas chaussas po ella dumandar?"
         },
         {
           "label": "Co examinescha ins ina software cun exempels?",
           "task": "Guarda in pensum da test da SwissLegalEvals. Concepescha tenor il medem model dus cas da test fictivs per tia app. Tge sbagl restass zuppà malgrà omadus tests?",
-          "first_step": "Dà il medem numer da sort a duas candidaturas inventadas. En l'ina dumonda la persuna in'examinaziun, en l'autra betg. Tge duas respostas spetgas ti? Testa tia app. Cura fa la dumonda d'examinaziun ina differenza?"
+          "first_step": "Fixescha tia cifra da controllas sin 3. Dà il numer da sort 8 a duas candidaturas inventadas. En l'ina dumonda la persuna in'examinaziun, en l'autra betg. Spetgas ti gea u na? Testa tia app. Fa la dumonda d'examinaziun anc ina differenza cun il numer da sort 2?"
         }
       ],
       "edge_questions": [
         "Co percorscha l'ufficina ina buna lavur d'emprova, sche nagin na guarda da sasez?",
         "Co planisescha l'ufficina ses temp, sch'ella examinescha sezza tut las diesch refusas?"
-      ]
+      ],
+      "argument_fact": "Ina persuna po examinar ina candidatura e tuttina decider da betg porscher la plazza d'emprendissadi a la candidata u al candidat.",
+      "look_closer": "In giuven sa reparar in pneu plat, ma il formular da candidatura dumonda mo las notas da scola. Tge pudess el mussar a la butia da velos che manca sin il formular?"
     }
   ],
   "collections": {
@@ -1678,13 +1750,13 @@
   "ai_research": [
     {
       "label": "Da tge emprenda Apertus?",
-      "task": "Avra la datoteca «Apertus dataset repository.tsv». Tscherna ina lingia cun «text» en la colonna «modalities» e suonda la colliaziun en «url». Da tgi derivan ils texts ed en tge linguas èn els scrits? Tge perspectiva pudess mancar en ils texts davart voss cas?",
-      "first_step": "Apertus è in model da lingua svizzer cun intelligenza artifiziala. Avri la tabella cun insatgi che legia englais. Suandai ina colliaziun ad ina collecziun da texts. Tgi ha scrit ils texts? Tge vusch vulessas vus anc udir?"
+      "task": "Avra la datoteca «Apertus dataset repository.tsv». Tscherna ina lingia cun «text» en la colonna «modalities» e suonda la colliaziun en «url». Da tgi derivan ils texts ed en tge linguas èn els scrits? Sch'ina IA emprendess da texts sco quels e respundess lura a dumondas davart voss cas, tge perspectiva pudess mancar?",
+      "first_step": "Apertus è in model da lingua svizzer cun intelligenza artifiziala. Avri la tabella cun insatgi che legia englais. Suandai ina colliaziun ad ina collecziun da texts. Tgi ha rimnà u mess a disposiziun quests texts? Tge vusch vulessas vus anc udir?"
     },
     {
       "label": "Vi da tge renconuscha ins ina buna resposta?",
       "task": "Guarda tar SwissLegalEvals in pensum e sia valitaziun. Elavurescha per tia atgna regla in test ch'ella pudess superar, schebain che ses resultat para malgist ad insatgi.",
-      "first_step": "Imaginai in test per vossa regla. Po la regla superar quel, schebain che ses resultat para malgist ad insatgi? Guardai suenter ensemen co ch'il project descriva ses tests. La pagina è en englais."
+      "first_step": "Imaginai in exempel per vossa regla. Spetgais vus che l'app respundia gea u na? Empruvai. Pudess l'app dar precis la resposta che vus spetgavas e tuttina tractar malgist insatgi? Guardai suenter ensemen co ch'il project descriva ses tests. La pagina è en englais."
     }
   ]
 }

@@ -29,6 +29,10 @@ def run(browser, tmp):
     assert page.locator('#collection-list a').evaluate_all('(links) => links.map(a => a.href)') == catalogs
     for index, case in enumerate(cases):
         choose(page, index)
+        assert page.locator('#law-card').is_visible() and not page.locator('#public-card').is_visible()
+        page.locator('#more-evidence > summary').click()
+        assert page.locator('#public-card').is_visible() and page.locator('#politics-card').is_visible()
+        page.locator('#more-evidence > summary').click()
         original = case['sources'][case['law_refs'][0]]['url']
         assert page.locator('#law-source a').first.get_attribute('href') == original
         primary_urls = [s['url'] for s in case['sources'] if 'kind' not in s]
@@ -41,8 +45,18 @@ def run(browser, tmp):
             assert row.locator('.research-credit a').last.get_attribute('href') == book['collections'][portal['catalog']]['url']
         assert page.locator('#research-list > li').count() == len(case['research']) == 2
         page.locator('#further summary').click()
+        own_question = ('Woran können wir erkennen, für wen die Regel im Alltag besonders wichtig ist? ' * 2)[:120]
+        assert not page.locator('#own-question').is_visible()
+        page.locator('#inquiry > summary').click()
+        page.locator('#own-question').fill(own_question)
+        page.locator('#inquiry > summary').click()
         page.locator('#role-button').click()
         argument = ('Unsere Regel berücksichtigt auch die Menschen im Quartier. ' * 8)[:360]
+        for invalid in ('', ' ?! '):
+            page.locator('#argument').fill(invalid)
+            page.locator('#argument-form button[type=submit]').click()
+            assert not page.locator('#reply').is_visible()
+            assert page.locator('#argument').evaluate("e => e === document.activeElement && e.validationMessage.includes('Grund')")
         page.locator('#argument').fill(argument)
         page.locator('#argument-form button[type=submit]').click()
         group_prompt = page.locator('#p-verdict').text_content()
@@ -50,12 +64,18 @@ def run(browser, tmp):
         assert page.locator('#variation').is_hidden()
         page.locator('#reveal').click()
         assert page.locator('#variation').is_hidden()
+        page.locator('#principle').fill('?')
+        page.locator('#reveal').click()
+        assert not page.locator('#variation').is_visible()
         page.locator('#principle').fill(('Unsere Regel soll für alle Beteiligten gelten. ' * 4)[:150])
         page.locator('#reveal').click()
         assert page.locator('#thought-b').inner_text() == case['thought']['b']
         page.locator('#counter').fill(('Ein berechtigter Einwand betrifft Menschen, die weniger Möglichkeiten haben. ' * 3)[:150])
         page.get_by_role('radio', name='Mir fehlt eine Tatsache').check()
         reason = ('Ich möchte zuerst wissen, wie die Betroffenen die Lage beschreiben. ' * 3)[:150]
+        page.locator('#reason').fill('?')
+        page.locator('#thought-form button[type=submit]').click()
+        assert page.locator('#reason').evaluate("e => e === document.activeElement && !!e.validationMessage")
         page.locator('#reason').fill(reason)
         page.locator('#thought-form button[type=submit]').click()
         assert page.locator('#p-verdict').text_content() == group_prompt
@@ -66,6 +86,7 @@ def run(browser, tmp):
         assert len(pages) == 1, (case['slug'], 'A4 pages',len(pages))
         output = pages[0].extract_text()
         assert 'Ein berechtigter Einwand' in output and page.locator('.print-foot').text_content().strip() in output
+        assert 'Woran können wir erkennen' in output and page.locator('#p-question').text_content().endswith(own_question)
         uris = {a.get_object().get('/A', {}).get('/URI') for a in pages[0].get('/Annots', [])}
         task = case['research'][0]
         assert {original, task.get('url', book['portals'][task['portal']]['url'])} <= uris
@@ -75,16 +96,28 @@ def run(browser, tmp):
         assert page.locator('#ai-research-list .research-credit a').first.get_attribute('href') == book['collections']['ai']['url']
         page.locator('#ai-sources summary').click()
         editor = page.locator('#work-code')
+        assert not editor.is_visible()
+        assert all(button.is_visible() for button in page.locator('#work-seeds button').all())
+        assert page.locator('#work-inputs input').first.is_visible() and page.locator('#start-trials').is_visible()
+        page.locator('#code-editor > summary').click()
         assert editor.input_value() == case['workshop']['seeds'][0]['code']
+        assert page.locator('#work-steps dd').count() >= 1
+        editor.fill('8 <= 100 / 0')
+        assert 'grösser als null' in page.locator('#work-error').inner_text()
+        editor.fill('8 <= 100 / 10')
+        assert page.locator('#work-answer').inner_text() == 'Ja'
+        editor.fill('8 * 10 <= 100')
+        assert page.locator('#work-answer').inner_text() == 'Ja'
         editor.fill('unbekannt > 3')
         assert page.locator('#export-app').is_disabled() and 'Unbekannter Name' in page.locator('#work-error').inner_text()
         editor.fill('1 + 2')
         assert page.locator('#test-view').is_disabled()
         page.locator('#work-seeds button').nth(1).click()
         assert page.locator('#export-app').is_enabled()
-        modified = editor.input_value() + ' && (2 * 3 === 6)'
+        modified = editor.input_value().rstrip().removesuffix(';') + ' && (2 * 3 === 6);'
         editor.fill(modified)
         assert page.locator('#work-error').text_content() == ''
+        assert page.locator('#export-app').inner_text() == 'Bearbeitete App herunterladen'
         initial = page.locator('#work-answer').inner_text()
         assert initial in ('Ja', 'Nein')
         page.locator('#start-trials').click()
@@ -107,13 +140,16 @@ def run(browser, tmp):
         assert app.locator('h1').inner_text() == case['workshop']['question']
         assert app.locator('#answer').inner_text() == initial
         assert 'function regel(' in app.locator('pre').text_content()
-        assert page.locator('#argument').input_value() not in file.read_text()
+        assert page.locator('#argument').input_value() not in file.read_text() and own_question not in file.read_text()
         app.locator('input').first.fill('')
         field = case['workshop']['fields'][0]
         assert app.locator('#answer').inner_text() == f"«{field['label']}» braucht eine ganze Zahl von {field['min']} bis {field['max']}."
         app.close()
         page.locator('#workshop [data-close]').click()
         page.reload()
+        page.locator('#inquiry > summary').click()
+        assert page.locator('#own-question').input_value() == own_question
+        page.locator('#inquiry > summary').click()
         page.locator('#work-open').click()
         assert page.locator('#work-code').input_value() == modified
         page.keyboard.press('Escape')
@@ -124,6 +160,7 @@ def run(browser, tmp):
     choose(page, 0)
     page.locator('#work-open').click()
     page.locator('#work-inputs input').fill('20')
+    page.locator('#code-editor > summary').click()
     page.locator('#work-code').fill('stunde < vorschlag')
     assert page.locator('#work-answer').inner_text() == 'Nein'
     page.locator('#work-code').fill('stunde <= vorschlag')

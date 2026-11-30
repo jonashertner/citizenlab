@@ -4,7 +4,7 @@
       "cycle": "Da 8 a 9 anni",
       "headline": "Dire la propria a casa",
       "norm": "art. 301 cpv. 2 CC",
-      "summary": "Nelle decisioni importanti che ti riguardano, i tuoi genitori devono tenere conto della tua opinione, per quanto possibile. Più sei in grado di decidere da te, più libertà devono lasciarti.Questo vale anche per i più piccoli."
+      "summary": "Nelle decisioni importanti che ti riguardano, i tuoi genitori devono tenere conto della tua opinione, per quanto possibile. Più sei in grado di decidere da te, più libertà devono lasciarti. Questo vale anche per i più piccoli."
     },
     {
       "cycle": "Da 10 a 12 anni",
@@ -68,7 +68,7 @@
       "title": "A chi appartiene la sera?",
       "caption": "L’ultimo canestro sul piazzale della scuola",
       "image_alt": "Un pallone da basket vola verso un canestro davanti alle finestre illuminate di alcuni appartamenti.",
-      "slider_label": "Fino a che ora si può giocare a pallone sul campo?",
+      "slider_label": "A che ora chiuderesti il cancello del campo?",
       "unit": " h",
       "stories": [
         "Dopo cena vuoi fare ancora qualche tiro a canestro. Nella casa accanto un bambino cerca di dormire e sente il pallone rimbalzare. A che ora chiuderesti il cancello del campo?",
@@ -140,7 +140,7 @@
       "public_label": "Domanda alla classe",
       "workshop": {
         "question": "La partita può ancora cominciare?",
-        "context": "La tua app controlla solo l’ora di chiusura. Prova entrambe le regole con una partita che comincia proprio a quell’ora. Quale risponde sì? Poi prova con le 3 del mattino. Quale altro orario ti serve per sapere se il campo è aperto così presto?",
+        "context": "Se una partita comincia alle 19 e il campo chiude alle 20, restano 60 minuti. Prova le due regole proprio all’ora di chiusura. Poi prova le 3 del mattino. Quale altro orario ti serve per sapere se il campo è aperto?",
         "fields": [
           {
             "label": "Ora di inizio (da 0 a 23)"
@@ -165,7 +165,11 @@
             "name": "Un’ora dopo"
           }
         ],
-        "reflection": "Il codice legge solo le ore intere. Immagina una partita che comincia poco prima della chiusura. Che cosa dovresti sapere ancora per decidere?"
+        "reflection": "Due partite cominciano un’ora prima della chiusura. Una dura mezz’ora, l’altra due ore. Quale finisce in tempo? Quale informazione manca alla tua app per distinguerle?",
+        "step_labels": {
+          "spielminuten": "Minuti di gioco fino alla chiusura (0 se il campo ha già chiuso)",
+          "zeitabstand": "Minuti tra l’inizio previsto e la chiusura (numero negativo se il campo ha già chiuso)"
+        }
       },
       "thought": {
         "shared": "All’orario di chiusura che hai scelto, sei bambini giocano sul piazzale della scuola. Il rumore, i compagni di gioco e il vicinato restano uguali.",
@@ -177,7 +181,7 @@
         {
           "label": "Dove si può giocare a Basilea?",
           "task": "Cerca due parchi giochi sulla mappa. Come capisci se la sera i bambini possono giocarci? Quale informazione ti manca?",
-          "first_step": "Sulla carta di Basilea trova due parchi giochi e scegli un punto da cui partire. Da quel punto, quale dei due raggiungeresti più facilmente a piedi?"
+          "first_step": "Apri i dati dei parchi giochi di Basilea, poi la mappa. Se i pulsanti sono in inglese, cerca «Explore data», poi «Map». Scegli una strada da cui partire. Cerca due parchi giochi. Quale ti sembra più vicino a piedi?"
         },
         {
           "label": "Come valutano il rumore i tribunali?",
@@ -189,7 +193,9 @@
       "display_title": [
         "A chi appartiene",
         "la sera?"
-      ]
+      ],
+      "argument_fact": "Nel caso del campo sportivo, il Tribunale federale ha chiesto di esaminare meglio il rumore. Non ha fissato un’ora di chiusura per tutti i piazzali scolastici.",
+      "look_closer": "Immagina un cartello sul cancello di un campo da gioco. Quali parole ti farebbero capire se puoi giocare lì la domenica pomeriggio?"
     },
     {
       "short": "Età di voto",
@@ -208,7 +214,7 @@
       "roles": [
         {
           "name": "Poco prima del compleanno",
-          "body": "Hai letto il materiale di voto con la tua famiglia. La domenica della votazione ti manca un solo giorno per poter votare.",
+          "body": "Hai letto il materiale di voto in famiglia. Si vota domenica. Raggiungerai l’età che hai proposto lunedì, il giorno dopo.",
           "question": "Come potrebbe la tua opinione contribuire comunque alla decisione?"
         },
         {
@@ -219,7 +225,7 @@
       ],
       "prompts": [
         "Come potrebbe far sentire la propria voce già oggi chi è appena sotto il tuo limite?",
-        "Quale esperienza dovrebbe rappresentare l’età che hai scelto?",
+        "All’età che proponi, che cosa dovrebbe saper fare una persona prima di votare? Per capirlo basta sapere quanti anni ha?",
         "Come spiegheresti il tuo limite a due persone nate a un giorno di distanza?"
       ],
       "norm_primary": "Art. 136 Cost.",
@@ -277,7 +283,7 @@
       "public_label": "Votazione popolare",
       "workshop": {
         "question": "Nella simulazione questa persona può votare?",
-        "context": "Queste persone soddisfano già tutte le altre condizioni per votare. Qui «alter» è l’età della persona e «vorschlag» è l’età minima che proponi. Prova le due regole proprio il giorno in cui la persona raggiunge quell’età. Quale delle due la fa votare?",
+        "context": "Tutte le altre condizioni per votare sono soddisfatte. Se scegli 16 anni, la prima regola permette di votare dal sedicesimo compleanno. Da quale compleanno la seconda regola risponde sì?",
         "fields": [
           {
             "label": "Età in anni compiuti"
@@ -302,7 +308,11 @@
             "name": "Un anno in più"
           }
         ],
-        "reflection": "Due persone sono nate a un giorno di distanza. Una può votare, l’altra deve aspettare. Che cosa puoi sapere dalla loro età? Che cosa dovresti chiedere direttamente a loro?"
+        "reflection": "Due persone sono nate a un giorno di distanza. Una può votare, l’altra deve aspettare. Che cosa puoi sapere dalla loro età? Che cosa dovresti chiedere direttamente a loro?",
+        "step_labels": {
+          "wartejahre": "Compleanni che mancano per raggiungere l’età scelta",
+          "naechstegrenze": "Età minima ammessa da questa regola (anni)"
+        }
       },
       "thought": {
         "shared": "Una ragazza svizzera di 16 anni vorrebbe partecipare a una votazione federale. Decidi se, secondo la tua regola, avrebbe diritto di voto.",
@@ -314,7 +324,7 @@
         {
           "label": "Chi era favorevole all’abbassamento nel 1991?",
           "task": "Apri le raccomandazioni di voto («Parolen» in tedesco) sull’oggetto 369. Confronta la posizione di un partito con il risultato di un Cantone. Che cosa scopri sui singoli votanti?",
-          "first_step": "Cercate il giorno in cui la Svizzera ha votato sull’età di voto. Trovate nel testo le due età. Da quale età si poteva votare prima? E dopo?"
+          "first_step": "Su Swissvotes scegli una lingua che sai leggere. Nel titolo trovi l’età di voto approvata. In quale data fu approvata? Nella lezione trovi l’età precedente. Di quanti anni è scesa?"
         },
         {
           "label": "Il tuo Comune esisteva già allora?",
@@ -326,7 +336,9 @@
       "display_title": [
         "A che età",
         "si dovrebbe votare?"
-      ]
+      ],
+      "argument_fact": "In una votazione federale, il risultato del Comune indica quanti hanno votato sì e quanti no. In quel risultato non compaiono i nomi delle persone che hanno votato.",
+      "look_closer": "Due amiche svizzere compiono 18 anni a un giorno di distanza. Una li compie la domenica di una votazione federale, l’altra il lunedì. Quale delle due ha l’età per votare quella domenica?"
     },
     {
       "short": "Pena pecuniaria",
@@ -334,7 +346,7 @@
       "title": "A quanto fissare la pena pecuniaria?",
       "caption": "Una pena pecuniaria pesa in modo diverso su due redditi.",
       "image_alt": "Due mani confrontano due mucchi di monete di grandezza diversa.",
-      "slider_label": "Nel gioco, quanti franchi dovrebbe pagare ciascuno su ogni 100 franchi di stipendio mensile? Se scegli il 10 %, vuol dire 10 franchi su 100.",
+      "slider_label": "Quanto faresti pagare ogni 100 franchi di stipendio mensile? Il 5 % vuol dire 5 franchi su 100. Se preferisci che entrambi paghino la stessa somma in franchi, spiega perché nella tua risposta scritta.",
       "stories": [
         "Due adulti hanno rovinato apposta una bici ciascuno. Le bici erano di altre persone. Il tribunale giudica ugualmente grave la loro colpa. Per punire questo reato li condanna a pagare del denaro allo Stato. Si chiama pena pecuniaria. Ogni mese uno guadagna quattro volte lo stipendio dell’altro. Nel gioco, quanto faresti pagare a ciascuno su ogni 100 franchi di stipendio?",
         "Due adulti hanno danneggiato di proposito due biciclette altrui, una ciascuno. Il tribunale li condanna a una pena pecuniaria per danneggiamento. La loro colpa è uguale. Uno guadagna 2 000 franchi al mese, l’altro 8 000. Nella simulazione, quale parte dello stipendio mensile dovrebbe pagare ciascuno?",
@@ -391,7 +403,7 @@
         }
       ],
       "lit": {
-        "question": "In che modo il denaro influenza il giudizio degli abitanti di Güllen?",
+        "question": "Nel dramma di Dürrenmatt una donna offre molto denaro alla città di Güllen a condizione che un uomo muoia. Come può questa offerta cambiare ciò che gli abitanti ritengono giusto?",
         "work": "La visita della vecchia signora"
       },
       "erwaegung": "Per fissare una pena pecuniaria, il tribunale determina il numero delle aliquote giornaliere in base alla gravità della colpa. L’importo di una singola aliquota dipende dalla situazione personale ed economica della persona condannata. La multa è un’altra forma di pena. La quota dello stipendio che scegli per l’intera pena è una semplificazione del modello.",
@@ -411,7 +423,7 @@
       "public_label": "Domanda alla classe",
       "workshop": {
         "question": "Nel gioco di simulazione, la pena pecuniaria rientra nel tuo limite?",
-        "context": "Qui usi la tua percentuale come limite massimo. Per esempio, 10 % significa 10 franchi su 100. Con uno stipendio di 2 000 franchi, l’app può allora accettare una pena fino a 200 franchi. Un vero tribunale calcola le aliquote giornaliere e tiene conto di altre circostanze.",
+        "context": "All’inizio del caso hai scelto quale parte dello stipendio far pagare. Qui quella parte serve da limite. Al 10 %, su 2 000 franchi il limite è di 200 franchi. L’altra regola fissa il limite a 300 franchi. Prova una pena di 250 franchi. Quanto resta dello stipendio prima delle altre spese?",
         "fields": [
           {
             "label": "Intera pena pecuniaria in franchi"
@@ -439,7 +451,11 @@
             "name": "Stesso importo, stipendio più alto"
           }
         ],
-        "reflection": "Per chi fa una differenza passare da una percentuale a un importo fisso? Quale spesa manca?"
+        "reflection": "Per chi fa una differenza passare da una percentuale a un importo fisso? Quale spesa manca?",
+        "step_labels": {
+          "grenze": "Pena più alta ammessa da questa regola (franchi)",
+          "nachstrafe": "Stipendio mensile meno la pena inserita, prima delle altre spese (franchi)"
+        }
       },
       "thought": {
         "shared": "In entrambe le situazioni la persona ha danneggiato apposta la stessa bici. La gravità della colpa e lo stipendio mensile rimangono uguali. Tu valuti l’importo della pena.",
@@ -451,12 +467,12 @@
         {
           "label": "A quanto ammontano aliquote giornaliere e multe?",
           "task": "Scegli un anno nella tabella dell’UST. Quali importi corrispondono a una singola aliquota giornaliera («Tagessatz») di una pena pecuniaria e quali a una multa («Busse»)? Spiega la differenza.",
-          "first_step": "Con qualcuno che legge il tedesco, cerca nella tabella «Tagessatz» (aliquota giornaliera) e «Busse» (multa). Scegli un importo per ciascuna voce e leggilo ad alta voce. In quale caso serve anche il numero di aliquote per sapere quanto dovrà pagare in tutto la persona condannata?"
+          "first_step": "Con qualcuno che legge il tedesco, apri la tabella con «Daten online einsehen». Leggi «Tagessatz, Median» nella riga «Unbedingte Geldstrafe» per trovare il valore di una sola aliquota giornaliera. Nella riga «Busse», leggi «Betrag, Median» per trovare l’importo dell’intera multa."
         },
         {
           "label": "Che cosa resta per vivere?",
           "task": "Trova una sentenza sulle aliquote giornaliere. Individua una spesa che il tribunale considera nel calcolo. Ne esclude un’altra? Annota che cosa dice la sentenza e mostra il passaggio su cui ti basi.",
-          "first_step": "Scegli una sentenza con un adulto. Cercate il punto in cui il tribunale parla delle spese della persona condannata. Che cosa deve pagare ogni mese?"
+          "first_step": "Con una persona adulta, apri una sentenza sulle aliquote giornaliere. Cercate un passaggio sulle spese della persona condannata. Quale spesa menziona il tribunale?"
         }
       ],
       "law_simple": "Per fissare una pena pecuniaria, il tribunale sceglie un numero di aliquote giornaliere secondo la gravità della colpa. Poi stabilisce il valore di una singola aliquota secondo i mezzi di cui dispone la persona. Moltiplicando i due numeri si ottiene la somma totale. La multa è un’altra pena. Il tribunale ne fissa l’importo senza usare questo calcolo per aliquote. Nel gioco scegli semplicemente una parte dello stipendio mensile.",
@@ -467,7 +483,9 @@
       "display_title": [
         "A quanto fissare",
         "la pena pecuniaria?"
-      ]
+      ],
+      "argument_fact": "Nel gioco, con 5 franchi ogni 100, chi guadagna 2 000 franchi ne paga 100. Chi ne guadagna 8 000 ne paga 400.",
+      "look_closer": "Immagina due borsellini, uno con 20 franchi e l’altro con 80. Se ciascuna persona paga 5 franchi, chi dà la parte più grande dei propri soldi?"
     },
     {
       "short": "Protesta",
@@ -475,7 +493,7 @@
       "title": "A chi va la piazza?",
       "caption": "Una manifestazione sulla piazza del mercato",
       "image_alt": "Dei giovani portano cartelloni rossi e blu tra le case di una piazza del mercato.",
-      "slider_label": "Quanto può durare la manifestazione sulla piazza?",
+      "slider_label": "Per quante ore al massimo lasceresti manifestare il gruppo in questa piazza del mercato?",
       "unit": " ore",
       "stories": [
         "Alcuni ragazzi vogliono mostrare i loro cartelli nella piazza del mercato. Chiedono una strada più sicura per andare a scuola. Quella mattina c’è anche chi vende la verdura in piazza. Per quanto tempo lasceresti manifestare i ragazzi?",
@@ -498,7 +516,7 @@
       "prompts": [
         "Con la tua regola, dove potrebbe il gruppo raggiungere il suo pubblico?",
         "Che cosa dovrebbe restare accessibile agli altri durante la manifestazione?",
-        "Quale regola potrebbe imporre il Comune per attenuare il conflitto sulla piazza?"
+        "Se la manifestazione resta in piazza, come disporresti le bancarelle e i passaggi perché entrambi i gruppi possano restare?"
       ],
       "norm_primary": "Art. 22 Cost.",
       "norm_second": "Art. 36 Cost.",
@@ -549,7 +567,7 @@
       "public_label": "Domanda alla classe",
       "workshop": {
         "question": "La manifestazione rispetta la durata consentita?",
-        "context": "Indica per quante ore il gruppo vorrebbe restare. L’app confronta questa durata con il massimo che hai scelto. Con un massimo di zero ore il gruppo non può manifestare su questa piazza del mercato. Il codice non sa nulla dei passaggi tra le bancarelle.",
+        "context": "Chiedere due ore significa chiedere 120 minuti sulla piazza. Confrontali con il tempo che proponi. Se scegli zero ore, il gruppo non ha tempo a disposizione su questa piazza. L’app non conosce i passaggi tra le bancarelle.",
         "fields": [
           {
             "label": "Durata in ore"
@@ -574,7 +592,11 @@
             "name": "Un’altra durata richiesta"
           }
         ],
-        "reflection": "Che cosa dice il tuo codice se la manifestazione dura esattamente quanto consentito? Quale conseguenza avrebbe per il gruppo un limite di zero ore?"
+        "reflection": "Che cosa dice il tuo codice se la manifestazione dura esattamente quanto consentito? Quale conseguenza avrebbe per il gruppo un limite di zero ore?",
+        "step_labels": {
+          "beantragt": "Tempo richiesto sulla piazza (minuti)",
+          "zeitfenster": "Tempo che proponi per la manifestazione (minuti)"
+        }
       },
       "thought": {
         "shared": "Un gruppo vuole manifestare pacificamente sabato in piazza del mercato. Nelle due situazioni il numero dei partecipanti e la durata richiesta sono uguali.",
@@ -598,7 +620,9 @@
       "display_title": [
         "A chi va",
         "la piazza?"
-      ]
+      ],
+      "argument_fact": "I giovani che manifestano e chi vende al mercato vogliono usare la stessa piazza la stessa mattina.",
+      "look_closer": "Immagina un banco di frutta a un’estremità della piazza e un gruppo con i cartelli all’altra. Dove lasceresti un passaggio per chi spinge un passeggino?"
     },
     {
       "short": "Foto di squadra",
@@ -606,7 +630,7 @@
       "title": "Chi può vedere la foto di squadra?",
       "caption": "La foto della squadra dopo il torneo",
       "image_alt": "Una macchina fotografica inquadra la squadra sul campo sportivo.",
-      "slider_label": "A chi vorresti mostrare la foto, se le persone nella foto sono d’accordo?",
+      "slider_label": "A chi proporresti di mostrare la foto della squadra?",
       "options": [
         "Solo la squadra",
         "Squadra e famiglie",
@@ -622,8 +646,8 @@
       "roles": [
         {
           "name": "Nella foto di squadra",
-          "body": "Vuoi partecipare alla serata di squadra. Però non vuoi ritrovare il tuo viso su Internet, dove tutti possono vederlo.",
-          "question": "Come puoi festeggiare con gli altri e decidere comunque tu sulla tua immagine?"
+          "body": "Hai giocato il torneo con la squadra. Vorresti tenere la foto per ricordo. Non vuoi però che tutti possano vedere il tuo viso su Internet.",
+          "question": "Che cosa chiederesti alla società sportiva prima di dirle dove può mostrare la foto?"
         },
         {
           "name": "Al giornalino della società",
@@ -679,8 +703,8 @@
         }
       ],
       "workshop": {
-        "question": "Con questa regola, l’app dice sì quando proponi di mostrare la foto a questo gruppo?",
-        "context": "Conta le persone nella foto che hanno detto sì proprio per il gruppo che hai scelto. Poi prova la regola della maggioranza. Osserva che cosa risponde l’app quando una persona dice di no. Anche se risponde sì, l’app non ti dà il diritto di pubblicare la foto.",
+        "question": "Con questa regola e questo numero di consensi, l’app dice sì per il gruppo che hai scelto?",
+        "context": "Su sei persone, cinque hanno detto sì per il pubblico e l’uso scelti. Manca quindi un consenso. Che cosa rispondono le due regole? Anche se l’app risponde sì, il club non ottiene per questo il diritto di pubblicare la foto.",
         "fields": [
           {
             "label": "Persone che hanno detto sì per questo gruppo (zusagen)"
@@ -694,7 +718,7 @@
             "label": "Tutti sono d’accordo"
           },
           {
-            "label": "Maggioranza come controprova"
+            "label": "Basta la maggioranza"
           }
         ],
         "trials": [
@@ -711,6 +735,9 @@
         "reflection": "Cinque persone su sei hanno detto di sì. Che cosa risponde la regola della maggioranza? Se tu fossi la persona che ha detto di no, che cosa succederebbe alla tua immagine?",
         "input_check": {
           "message": "Ci sono più consensi che persone. Controlla i due numeri."
+        },
+        "step_labels": {
+          "ohnezusage": "Persone che non hanno detto sì a questo uso della foto"
         }
       },
       "thought": {
@@ -731,7 +758,7 @@
           "first_step": "Cercate «Recht am eigenen Bild» (diritto alla propria immagine). Chi voleva mostrare una foto e chi si vedeva nella foto?"
         }
       ],
-      "law_simple": "Una giocatrice può dire sì alla chat della squadra e no al sito della società sportiva. Spiegale chi potrà vedere la foto e che uso se ne farà. Se non è ancora in grado di capire le conseguenze di questa scelta, devono decidere per lei gli adulti che la rappresentano.",
+      "law_simple": "Spiega a ogni persona nella foto dove la società sportiva vuole mostrarla, a chi e per quale motivo. Si può dire sì alla chat della squadra e no al sito. Se un bambino non è ancora in grado di capire le conseguenze di questo uso, devono decidere per lui gli adulti che lo rappresentano.",
       "edge_questions": [
         "Che cosa cambia per la squadra se qualcuno inoltra la foto fuori dalla cerchia prevista?",
         "Quale possibilità resta a un bambino che non vuole essere riconoscibile in questa cerchia?"
@@ -739,7 +766,9 @@
       "display_title": [
         "Chi può vedere",
         "la foto di squadra?"
-      ]
+      ],
+      "argument_fact": "Si può dire sì alla foto nella chat della squadra e no alla pubblicazione su un sito che tutti possono vedere.",
+      "look_closer": "Immagina una foto di squadra sul telefono di una giocatrice. Chi altro potrebbe vederla se la giocatrice la inoltrasse a un’altra chat di gruppo?"
     },
     {
       "short": "Fermata del bus",
@@ -817,7 +846,7 @@
       ],
       "workshop": {
         "question": "Secondo il codice, bisogna dare la precedenza a questa fermata?",
-        "context": "Prova tutte e tre le fermate. Per ognuna il codice usa i minuti di percorso in più («umweg») e il numero di passeggeri al giorno («fahrgaeste»). Le soglie di 15 minuti e 80 passeggeri sono inventate per il gioco. Una regola dice sì appena si raggiunge una soglia. L’altra richiede che si raggiungano entrambe.",
+        "context": "Prova una fermata con 25 minuti di tragitto in più e 30 passeggeri al giorno. Il tragitto in più supera i 15 minuti del gioco. Mancano 50 passeggeri per arrivare a 80. Quale regola dà la precedenza a questa fermata?",
         "fields": [
           {
             "label": "Percorso in più in minuti"
@@ -845,10 +874,14 @@
             "name": "Raggiunti entrambi i valori limite"
           }
         ],
-        "reflection": "Guarda le tre fermate che hai provato. Quali perdono la precedenza quando il codice richiede entrambe le condizioni? Che cosa vorresti verificare sul posto?"
+        "reflection": "Guarda le tre fermate che hai provato. Quali perdono la precedenza quando il codice richiede entrambe le condizioni? Che cosa vorresti verificare sul posto?",
+        "step_labels": {
+          "wegfehlt": "Minuti che mancano per raggiungere i 15 minuti di tragitto in più",
+          "zahlfehlt": "Passeggeri che mancano per raggiungere gli 80 al giorno"
+        }
       },
       "thought": {
-        "shared": "Due fermate sono in attesa dei lavori. Vicino all’ospedale il numero di passeggeri è uguale nelle due situazioni. Anche la squadra incaricata dei lavori è la stessa.",
+        "shared": "Immagina che alla fermata dell’ospedale i lavori debbano ancora iniziare. Nelle due situazioni ci sono altrettanti passeggeri e i lavori cominciano alla stessa data.",
         "a": "Fino ai lavori, all’ospedale c’è un bus sostitutivo affidabile senza prenotazione.",
         "b": "Lo stesso bus sostitutivo deve essere prenotato un giorno prima.",
         "question": "Se devi prenotare il giorno prima, quale viaggio potresti ancora fare? Quale diventerebbe difficile?"
@@ -862,14 +895,16 @@
         {
           "label": "Chi gestisce la linea?",
           "task": "Cerca un’impresa di trasporto della tua regione. Indica una concessione o una linea del registro. Quale domanda sull’accesso al mezzo resta aperta?",
-          "first_step": "Cerca il nome di un’impresa di bus o di treni del tuo luogo."
+          "first_step": "Cerca nel registro il nome dell’impresa che gestisce un bus o un treno vicino a casa tua. Dal solo nome puoi capire se si sale senza gradini?"
         }
       ],
       "law_simple": "Anche chi usa una sedia a rotelle deve poter prendere il bus. In casi eccezionali i lavori possono costare troppo rispetto al beneficio che portano. Se l’autorità o il tribunale ammette che si rinunci ai lavori, l’impresa di trasporto o l’ente pubblico responsabile deve offrire un altro modo adatto di compiere il tragitto.",
       "display_title": [
         "Quale fermata",
         "adeguare per prima?"
-      ]
+      ],
+      "argument_fact": "Mentre si fanno i lavori alla prima fermata, i passeggeri devono ancora poter prendere il bus alle altre due.",
+      "look_closer": "Immagina un bus che si ferma accanto al marciapiede. Che cosa guarderesti per capire se una persona in sedia a rotelle può passare dal marciapiede al bus?"
     },
     {
       "short": "Lavoro in vacanza",
@@ -914,7 +949,7 @@
       "erwaegung": "Di regola si può lavorare dai 15 anni. Dai 13 anni, chi frequenta ancora la scuola dell’obbligo può fare determinati lavori leggeri. Non devono mettere a rischio la salute, la sicurezza, lo sviluppo o la scuola. Durante le vacanze questi lavori sono permessi al massimo per metà delle vacanze, tra le 6 e le 18, fino a otto ore al giorno e 40 alla settimana. Se il lavoro prosegue oltre cinque ore, dopo cinque ore di lavoro è obbligatoria una pausa di almeno mezz’ora.",
       "public_label": "Domanda alla classe",
       "public_title": "Quando un lavoro è leggero?",
-      "public_text": "Selezionare mele e portare casse pesanti sono attività diverse. Quale compito osserveresti per primo nel negozio?",
+      "public_text": "In negozio Noa potrebbe selezionare mele o portare casse pesanti. Che cosa osserveresti per capire se il compito è adatto a una persona di 14 anni?",
       "politics_label": "Protezione dei lavoratori",
       "politics": {
         "title": "Che cosa vale per un primo lavoro?",
@@ -942,7 +977,7 @@
       ],
       "workshop": {
         "question": "Il piano delle vacanze rispetta la tua regola?",
-        "context": "Il tuo numero fissa il massimo per una giornata di lavoro. Nel gioco, il totale delle ore nella settimana non deve superare cinque volte quel numero. Con otto ore al giorno sono 40 ore alla settimana. Il codice non tiene conto delle pause, delle ore di inizio e di fine o del numero di settimane di vacanza.",
+        "context": "Quattro ore di lavoro al giorno per sei giorni fanno 24 ore. Se scegli un limite di quattro ore al giorno, la prima regola permette al massimo 20 ore alla settimana. L’altra controlla solo la giornata. Il codice non considera le pause o le settimane di vacanza.",
         "fields": [
           {
             "label": "Ore per giornata di lavoro"
@@ -970,7 +1005,11 @@
             "name": "Sei giorni con la tua durata giornaliera"
           }
         ],
-        "reflection": "Prova con sei giorni di lavoro invece di cinque, lasciando lo stesso numero di ore al giorno. Quale regola si accorge che la settimana si allunga?"
+        "reflection": "Prova con sei giorni di lavoro invece di cinque, lasciando lo stesso numero di ore al giorno. Quale regola si accorge che la settimana si allunga?",
+        "step_labels": {
+          "wochenstunden": "Ore di lavoro previste nella settimana",
+          "wochenlimit": "Ore di lavoro in cinque giorni al massimo che hai scelto per ogni giorno"
+        }
       },
       "thought": {
         "shared": "Noa ha 14 anni e lavora dal fruttivendolo durante le vacanze. Nelle due storie il negozio propone lo stesso compito, lo stesso numero di ore e la stessa paga oraria.",
@@ -998,7 +1037,9 @@
       "display_title": [
         "Quanto dura una",
         "giornata di lavoro?"
-      ]
+      ],
+      "argument_fact": "Cinque giorni di sei ore fanno 30 ore di lavoro. Bisogna prevedere anche le pause e il tempo libero.",
+      "look_closer": "Noa comincia alle 8 e finisce alle 14.30, con mezz’ora di pausa per il pranzo. Quanto tempo passa a lavorare?"
     },
     {
       "short": "Naturalizzazione",
@@ -1013,7 +1054,7 @@
         "Esempi senza nomi"
       ],
       "stories": [
-        "Una persona chiede di diventare svizzera. Il Comune le dice di no e deve spiegarle il perché in una lettera. Altri abitanti vorrebbero capire come decide il Comune. Che cosa potrebbe raccontare loro senza svelare fatti privati su quella persona?",
+        "Una persona chiede di diventare svizzera. Il Comune dice di no e deve spiegarle perché in una lettera personale. Gli altri abitanti vorrebbero capire come il Comune prende queste decisioni. Che cosa potresti spiegare loro tenendo per te i dettagli su quella persona?",
         "Una persona chiede di diventare svizzera. Si chiama domanda di naturalizzazione. Il Comune dice di no e le spiega i motivi in una lettera. Altre persone vorrebbero capire come si prendono queste decisioni. Pubblicheresti qualcosa per loro? Se sì, che cosa?",
         "Una persona ha ricevuto per lettera i motivi per cui la sua domanda di naturalizzazione è stata respinta. Il Comune vorrebbe spiegare come prende queste decisioni. In un piccolo paese si può riconoscere qualcuno anche se da un esempio è stato tolto il nome. Pubblicheresti qualcosa? Che cosa?",
         "Il Comune ha spiegato per lettera a una persona perché ha respinto la sua domanda di naturalizzazione. Ora si chiede come permettere alla popolazione di verificare la sua prassi. Pubblicheresti solo le cifre annuali, un esempio senza nomi o niente di più? Se scegli l’esempio, quali dettagli potrebbero rivelare l’identità della persona?"
@@ -1079,7 +1120,7 @@
       ],
       "workshop": {
         "question": "Secondo la tua regola, questo rapporto può essere pubblicato?",
-        "context": "Metti alla prova una proposta di pubblicazione. Nella casella «format», 1 indica le cifre dell’anno e 2 un esempio. Indica anche il numero di nomi che compaiono nel testo. Una proposta deve avere il formato che hai scelto. Se hai scelto di non pubblicare nulla, nessuno dei due formati va bene.",
+        "context": "Una bozza presenta i dati dell’anno (formato 1) o un esempio (formato 2). Scegli il formato della bozza e indica quanti nomi contiene. La prima regola verifica se il formato è quello che hai scelto e se nel testo non ci sono nomi. Conta le condizioni non rispettate. Anche senza nomi, un dettaglio può far riconoscere qualcuno.",
         "fields": [
           {
             "label": "Formato della bozza (1 = cifre, 2 = esempio)"
@@ -1107,7 +1148,12 @@
             "name": "Esempio con un nome"
           }
         ],
-        "reflection": "Anche senza il nome, quale dettaglio potrebbe far riconoscere qualcuno? Chi dovrebbe rileggere l’esempio prima di pubblicarlo?"
+        "reflection": "Anche senza il nome, quale dettaglio potrebbe far riconoscere qualcuno? Chi dovrebbe rileggere l’esempio prima di pubblicarlo?",
+        "step_labels": {
+          "formatfehler": "Formato diverso da quello che hai scelto (1 = sì, 0 = no)",
+          "namenshinweis": "Nel testo c’è almeno un nome di persona (1 = sì, 0 = no)",
+          "offenepunkte": "Condizioni di questa regola che il testo non rispetta, su due"
+        }
       },
       "thought": {
         "shared": "La persona ha già ricevuto una lettera che spiega il rifiuto. Il Comune vorrebbe raccontare il caso agli abitanti senza fare il suo nome.",
@@ -1135,7 +1181,9 @@
       "display_title": [
         "Chi può conoscere",
         "i motivi del rifiuto?"
-      ]
+      ],
+      "argument_fact": "In un piccolo paese, i dettagli di una storia possono far riconoscere una persona anche quando il suo nome non compare.",
+      "look_closer": "In un paese inventato, una sola persona ripara orologi. Quali dettagli lasceresti fuori da un rapporto su questa persona perché gli abitanti del paese non la riconoscano?"
     },
     {
       "short": "Deflussi residuali",
@@ -1159,7 +1207,7 @@
         {
           "name": "Nella centrale",
           "body": "Pianifichi la produzione di corrente per la valle. L’acqua che alla presa resta nel ruscello non passa da questa turbina.",
-          "question": "Se la centrale dovesse mandare meno acqua alla turbina, come spiegheresti agli abitanti della valle che cosa cambierebbe per la produzione di elettricità?"
+          "question": "Se lasciassi più acqua nel ruscello, che cosa accadrebbe alla quantità di elettricità che questa turbina potrebbe produrre?"
         }
       ],
       "prompts": [
@@ -1214,7 +1262,7 @@
       ],
       "workshop": {
         "question": "Resta abbastanza acqua nel ruscello?",
-        "context": "Parti dall’acqua che arriva («zufluss»). Togli quella che va alla turbina («turbine»). Confronta l’acqua che resta nel ruscello con il minimo che hai scelto («vorschlag»).",
+        "context": "Se ogni secondo arrivano 500 litri e 300 vanno alla turbina, nel ruscello ne restano 200. Confronta il risultato con il minimo che hai scelto. Che cosa risponde la regola che guarda solo l’acqua in arrivo?",
         "fields": [
           {
             "label": "Afflusso in litri al secondo"
@@ -1242,9 +1290,13 @@
             "name": "Arriva meno acqua, la quantità inviata alla turbina è sempre la stessa"
           }
         ],
-        "reflection": "In quali prove la seconda regola risponde sì anche se nel ruscello resta troppo poca acqua?",
+        "reflection": "Prova una situazione in cui una parte dell’acqua va alla turbina. Quale regola potrebbe dire sì anche se nel ruscello resta troppo poca acqua? Mostralo con i due numeri.",
         "input_check": {
           "message": "Alla turbina può andare al massimo tutto l’afflusso."
+        },
+        "step_labels": {
+          "rest": "Acqua che resta nel ruscello dopo la deviazione (litri al secondo)",
+          "reserve": "Acqua in più rispetto al minimo scelto (litri al secondo, valore negativo se ne manca)"
         }
       },
       "thought": {
@@ -1269,7 +1321,9 @@
       "display_title": [
         "Quanta acqua resta",
         "nel ruscello?"
-      ]
+      ],
+      "argument_fact": "In questo caso, oggi nel ruscello arrivano 500 litri d’acqua al secondo. Ogni litro che va alla turbina è un litro in meno in questo tratto del ruscello.",
+      "look_closer": "Immagina due punti del ruscello dopo una presa che devia parte dell’acqua. In uno l’acqua è profonda, nell’altro è bassa fra i sassi. Dove guarderesti per capire se i pesci riescono ancora a passare?"
     },
     {
       "short": "Budget di quartiere",
@@ -1313,7 +1367,7 @@
       "erwaegung": "Quanto un quartiere possa decidere da solo dipende dal diritto cantonale e dalle regole comunali. A Losanna la Città verifica la fattibilità prima che la popolazione residente voti sui progetti rimasti. I 20 000 franchi fanno parte del gioco di simulazione.",
       "public_label": "Partecipazione a Losanna",
       "public_title": "Chi può partecipare alla decisione?",
-      "public_text": "Per il bilancio partecipativo 2026/27 di Losanna possono votare sui progetti le persone che abitano in città. Anche i bambini. La nazionalità non conta. Questa regola riguarda il voto sul bilancio partecipativo di Losanna.",
+      "public_text": "Per il bilancio partecipativo 2026/27 di Losanna, tutti gli abitanti della città possono votare sui progetti, a qualsiasi età e qualunque sia la loro nazionalità.",
       "politics_label": "Prassi comunale",
       "politics": {
         "title": "Dalla proposta alla votazione",
@@ -1338,7 +1392,7 @@
       ],
       "workshop": {
         "question": "La ripartizione rientra nel budget di quartiere?",
-        "context": "Dividi tutto il denaro tra i due progetti. Nel codice, 1 vale 1 000 franchi. Sommando i due numeri devi ottenere 20. Controlla poi se al punto d’incontro va proprio la parte che avevi scelto.",
+        "context": "Nelle caselle, 1 vale 1 000 franchi. Prova 12 per il punto d’incontro e 8 per il laboratorio. In totale sono 20 000 franchi. La somma è giusta. Anche la ripartizione corrisponde alla tua scelta?",
         "fields": [
           {
             "label": "Migliaia di franchi per il punto d’incontro"
@@ -1366,7 +1420,11 @@
             "name": "Parte diversa, stesso budget totale"
           }
         ],
-        "reflection": "Quando un piano rispetta il budget totale ma contraddice comunque la vostra decisione sul punto d’incontro?"
+        "reflection": "Trova due numeri che insieme fanno 20 ma danno al posto all’ombra una parte diversa da quella che hai scelto. Quale regola si accorge della differenza?",
+        "step_labels": {
+          "verteilt": "Franchi assegnati in tutto ai due progetti",
+          "offen": "Franchi ancora disponibili (numero negativo se il budget è superato)"
+        }
       },
       "thought": {
         "shared": "Nelle due storie il posto all’ombra riceve esattamente lo stesso numero di voti. Il quartiere ha a disposizione 20 000 franchi in entrambi i casi.",
@@ -1390,7 +1448,9 @@
       "display_title": [
         "Per che cosa bastano",
         "i nostri soldi?"
-      ]
+      ],
+      "argument_fact": "I due progetti si dividono 20 000 franchi. Se uno ne riceve 15 000, per l’altro ne restano 5 000.",
+      "look_closer": "Immagina due persone del quartiere. Una cerca un posto all’ombra in una giornata calda, l’altra ha la bici rotta. Che cosa chiederesti a entrambe prima di dividere i soldi?"
     },
     {
       "short": "Qualità dell’acqua",
@@ -1468,7 +1528,7 @@
       ],
       "workshop": {
         "question": "Secondo la tua regola, è già ora di pubblicare il rapporto intermedio?",
-        "context": "Chi controlla la qualità dell’acqua è già stato avvisato e misura ogni giorno. Il tuo numero decide quando dare le prime notizie agli abitanti. Una regola conta solo i giorni. L’altra richiede anche una misura presa più in alto lungo il ruscello, prima che l’acqua arrivi al ponte.",
+        "context": "Il servizio specializzato è già stato avvisato. Se scegli 1, per la prima regola il primo giorno di misurazioni basta per dare notizie già oggi. L’altra aspetta anche una misura più in alto lungo il ruscello, presa lo stesso giorno di quella al ponte.",
         "fields": [
           {
             "label": "Giorni con misurazioni (tage)"
@@ -1499,13 +1559,17 @@
         "reflection": "Che cosa succede al rapporto se la seconda regola richiede un confronto e nessuno misura a monte? Che cosa potrebbe comunque già sapere la gente?",
         "input_check": {
           "message": "Senza un giorno di misurazione non c’è ancora nessuna misurazione di confronto."
+        },
+        "step_labels": {
+          "wartetage": "Giorni di misurazioni che mancano per arrivare alla data scelta per dare notizie",
+          "messorte": "Punti in cui si è misurata l’acqua nel giorno del confronto"
         }
       },
       "thought": {
         "shared": "Vicino al ponte si misura quanto è torbida l’acqua. L’unità si chiama NTU. Più alto è il numero, meno si vede attraverso l’acqua. Dopo la stessa pioggia al ponte si misurano 30 NTU in entrambe le storie. Nello stesso momento si misura l’acqua anche più in alto lungo il ruscello. I valori sono inventati per l’esercizio.",
         "a": "Più in alto, prima che l’acqua arrivi al ponte, si misurano anche lì 30 NTU.",
         "b": "Nello stesso punto più in alto lungo il ruscello si misurano solo 5 NTU.",
-        "question": "Come cambia il tuo rapporto quando conosci anche il secondo valore? Quale affermazione sulla causa resterebbe comunque un’ipotesi?"
+        "question": "Con 30 NTU al ponte, che cosa diresti agli abitanti nella situazione A? E nella situazione B? Che cosa non puoi ancora sapere da queste due misurazioni?"
       },
       "research": [
         {
@@ -1523,7 +1587,9 @@
       "display_title": [
         "Che cosa rivela",
         "il campione torbido?"
-      ]
+      ],
+      "argument_fact": "Una misurazione indica quanto è torbida l’acqua. Da sola non ci dice perché.",
+      "look_closer": "Immagina una foto scattata da un ponte. L’acqua del ruscello appare marrone. Da dove scatteresti una seconda foto per vedere se l’acqua era già marrone prima di arrivare al ponte?"
     },
     {
       "short": "Filtro delle candidature",
@@ -1564,8 +1630,8 @@
       "norm_primary": "Art. 21 LPD",
       "norm_second": "Art. 25 LPD",
       "docket": "Art. 21 cpv. 1-3 LPD",
-      "feynman": "Se una decisione si basa esclusivamente su un trattamento automatizzato di dati e ha per la persona effetti giuridici o la concerne in modo considerevole, si applica di principio l’art. 21 LPD. La persona interessata deve essere informata. Su richiesta può esprimere il proprio punto di vista e chiedere che la decisione sia verificata da una persona fisica. Il cpv. 3 prevede eccezioni.Il controllo preventivo di un campione di candidature fa parte del gioco.",
-      "erwaegung": "Se una decisione si basa esclusivamente su un trattamento automatizzato di dati e ha per la persona effetti giuridici o la concerne in modo considerevole, si applica di principio l’art. 21 LPD. La persona interessata deve essere informata. Su richiesta può esprimere il proprio punto di vista e chiedere che la decisione sia verificata da una persona fisica. Il cpv. 3 prevede eccezioni.Il controllo preventivo di un campione di candidature fa parte del gioco.",
+      "feynman": "Se una decisione si basa esclusivamente su un trattamento automatizzato di dati e ha per la persona effetti giuridici o la concerne in modo considerevole, si applica di principio l’art. 21 LPD. La persona interessata deve essere informata. Su richiesta può esprimere il proprio punto di vista e chiedere che la decisione sia verificata da una persona fisica. Il cpv. 3 prevede eccezioni. Il controllo preventivo di un campione di candidature fa parte del gioco.",
+      "erwaegung": "Se una decisione si basa esclusivamente su un trattamento automatizzato di dati e ha per la persona effetti giuridici o la concerne in modo considerevole, si applica di principio l’art. 21 LPD. La persona interessata deve essere informata. Su richiesta può esprimere il proprio punto di vista e chiedere che la decisione sia verificata da una persona fisica. Il cpv. 3 prevede eccezioni. Il controllo preventivo di un campione di candidature fa parte del gioco.",
       "law_simple": "Per alcune decisioni importanti prese da un programma da solo, l’azienda deve informare la persona. Di principio la persona può allora dire che cosa è stato trascurato e chiedere che un essere umano verifichi la decisione. Nel gioco una persona riesamina la decisione ogni volta che viene richiesto.",
       "public_label": "Domanda alla classe",
       "public_title": "Che cosa manca nel modulo?",
@@ -1602,7 +1668,7 @@
       ],
       "workshop": {
         "question": "Una persona dovrebbe verificare questo dossier?",
-        "context": "Ogni domanda riceve a caso un numero da 1 a 10. Il tuo numero indica fino a quale numero l’officina controlla le candidature di sua iniziativa. Nel gioco una persona dell’officina deve rileggere una domanda anche quando lo chiede la persona che l’ha presentata. La tua app dice quali domande vanno rilette. L’officina decide a chi offrire il posto.",
+        "context": "Le dieci candidature ricevono un numero a caso. Se scegli 3, l’officina rilegge di sua iniziativa i numeri da 1 a 3. Prova la candidatura numero 8 con e senza richiesta di rilettura. Quale regola aggiunge una lettura? L’officina decide poi a chi offrire il posto.",
         "fields": [
           {
             "label": "Numero estratto per questa candidatura (los)"
@@ -1630,7 +1696,11 @@
             "name": "Ultimo numero con richiesta"
           }
         ],
-        "reflection": "All’ultimo numero di sorteggio qualcuno chiede una verifica. Quando il secondo codice ignora la richiesta? Che cosa cambia se fai esaminare tutti e dieci i dossier?"
+        "reflection": "All’ultimo numero di sorteggio qualcuno chiede una verifica. Quando il secondo codice ignora la richiesta? Che cosa cambia se fai esaminare tutti e dieci i dossier?",
+        "step_labels": {
+          "ausserhalb": "Candidature che restano fuori dal campione, su dieci",
+          "zusatz": "Lettura in più aggiunta su richiesta per questa candidatura (1 = sì, 0 = no)"
+        }
       },
       "thought": {
         "shared": "La formatrice riceve una candidatura. In entrambe le situazioni legge gli stessi documenti prima che venga inviata la risposta. Nota un lavoro ben fatto, allegato alla candidatura, e vorrebbe invitare la persona a un colloquio.",
@@ -1647,7 +1717,7 @@
         {
           "label": "Come si verifica un software con degli esempi?",
           "task": "Guarda un compito di verifica di SwissLegalEvals. Seguendo lo stesso schema, inventa due casi di test fittizi per la tua app. Quale errore resterebbe nascosto nonostante entrambi i test?",
-          "first_step": "Scegli di far rileggere cinque candidature su dieci. Fai due prove con la candidatura estratta con il numero 8. La prima volta la persona non chiede nulla. La seconda volta chiede una nuova lettura. Prima di ogni prova, prevedi la risposta dell’app. Quale regola tiene conto della richiesta? Con una persona adulta, guarda come SwissLegalEvals descrive uno dei suoi test."
+          "first_step": "Scegli di far rileggere cinque candidature su dieci. Usa il numero 8 per entrambe le prove. Prima prevedi la risposta dell’app, poi prova la candidatura senza richiesta di verifica. Ripeti la prova con la richiesta. Quale regola cambia risposta? Con una persona adulta, confronta la tua prova con un esempio di SwissLegalEvals."
         }
       ],
       "edge_questions": [
@@ -1657,7 +1727,9 @@
       "display_title": [
         "Chi esamina",
         "le candidature?"
-      ]
+      ],
+      "argument_fact": "Una persona dell’officina può leggere la candidatura e decidere comunque di non offrire il posto di tirocinio.",
+      "look_closer": "Una ragazza sa riparare una gomma bucata, ma il modulo di candidatura chiede solo i voti scolastici. Che cosa potrebbe mostrare all’officina di biciclette per far vedere che cosa sa fare?"
     }
   ],
   "collections": {
@@ -1730,7 +1802,7 @@
   "ai_research": [
     {
       "label": "Da che cosa impara Apertus?",
-      "task": "Nella pagina GitHub di Apertus apri la tabella «Apertus dataset repository.tsv». Le versioni precedenti si trovano nella cartella «reports». Scegli una riga con «text» nella colonna «modalities». Apri il link nella colonna «url». Chi fornisce i testi? Quali lingue trovi? Quale punto di vista potrebbe mancare in un testo sul vostro caso?",
+      "task": "Nella pagina GitHub di Apertus apri la tabella «Apertus dataset repository.tsv». Le versioni precedenti si trovano nella cartella «reports». Scegli una riga con «text» nella colonna «modalities». Apri il link nella colonna «url». Chi fornisce i testi? Quali lingue trovi? Quale punto di vista sul caso che stai studiando potrebbe mancare in questa fonte?",
       "first_step": "Apertus è un modello svizzero di intelligenza artificiale che lavora con i testi. Con una persona adulta che legge l’inglese, cerca «Apertus dataset repository.tsv» nella pagina del progetto. Apri la tabella. Nella colonna «modalities» trova una riga con la parola «text». Su quella riga apri il link della colonna «url». Chi ha raccolto quei testi?"
     },
     {

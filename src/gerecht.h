@@ -3,7 +3,8 @@
 #include <stddef.h>
 #include <stdint.h>
 
-#define GERECHT_MAGIC UINT64_C(0x4745524348543037)
+#define GERECHT_MAGIC UINT64_C(0x4745524348543038)
+#define GERECHT_MAGIC_V7 UINT64_C(0x4745524348543037)
 #define MAX_MUNIS 2500
 #define MAX_BFS_ID 7000
 #define MAX_AGES 10
@@ -24,8 +25,15 @@ typedef struct {
 } age_milestone_t;
 typedef struct {
     char title[112];
-    char tier_json[TIERS][8192];
+    union {
+        char v7_tier_json[TIERS][8192];
+        struct {
+            char shared[12288];
+            char stories[TIERS][4096];
+        } lesson;
+    };
 } dossier_record_t;
+_Static_assert(sizeof(dossier_record_t) == 112 + TIERS * 8192, "Preserve v7 record offsets");
 typedef struct {
     uint64_t magic, fnv1a_hash;
     uint32_t muni_count, dossier_count;
