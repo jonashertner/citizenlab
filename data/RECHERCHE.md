@@ -67,9 +67,9 @@ Wann zählt deine Stimme?
 ### Selbst weiterforschen
 
 - **[Wer war 1991 für die Senkung?](https://swissvotes.ch/vote/369.00)** Suche bei Vorlage 369 die Empfehlung einer Partei und das Ergebnis eines Kantons. Kannst du daran erkennen, wie die einzelnen Parteimitglieder gestimmt haben? [Swissvotes](https://swissvotes.ch/page/dataset) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Einstieg bis 12 Jahre · Suche auf Swissvotes die Abstimmung vom 3. März 1991. Welches Stimmalter stand damals zur Wahl?
+  - Einstieg bis 12 Jahre · Suche auf Swissvotes die Abstimmung vom 3. März 1991. Über welches Stimmalter wurde damals abgestimmt?
 - **[Gab es deine Gemeinde damals schon?](https://www.agvchapp.bfs.admin.ch/de/home)** Vergleiche deine Gemeinde am 3. März 1991 mit heute. Was würde eine Fusion für den Vergleich der Stimmen bedeuten? Gemeindeverzeichnis des BFS · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Einstieg bis 12 Jahre · Suche deine Gemeinde im Verzeichnis. Gab es sie 1991 unter demselben Namen? Wenn ihr keinen Treffer findet, schaut gemeinsam bei den Änderungen nach.
+  - Einstieg bis 12 Jahre · Suche deine Gemeinde im Verzeichnis. Gab es sie 1991 unter demselben Namen? Findest du keinen Treffer, schau bei den Mutationen im Verzeichnis nach, etwa bei Fusionen oder Namensänderungen.
 
 ## Geldstrafe
 
@@ -106,7 +106,7 @@ Soll die Zeitung die Schnecke mit Frau Meiers Gesicht drucken?
 
 ### Selbst weiterforschen
 
-- **[Sich mit Bildern äussern](https://www.fedlex.admin.ch/eli/cc/1998/2055_2055_2055/de#art_13)** Vergleiche die Formen der Meinungsäusserung in Absatz 1 mit den Gründen in Absatz 2, aus denen das Recht eingeschränkt werden darf. [Fedlex](https://www.fedlex.admin.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
+- **[Sich mit Bildern äussern](https://www.fedlex.admin.ch/eli/cc/1998/2055_2055_2055/de#art_13)** Welche Formen der Meinungsäusserung nennt Absatz 1? Aus welchen Gründen darf dieses Recht laut Absatz 2 eingeschränkt werden? [Fedlex](https://www.fedlex.admin.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Einstieg bis 12 Jahre · Suche in Absatz 1 das Wort «Kunstwerke».
 - **[Welche Freiheit haben die Medien?](https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_17)** Lies Absatz 1 und 2. Was schützen sie? Welche Frage zur Richtigkeit der Zeichnung beantworten sie nicht? [Fedlex](https://www.fedlex.admin.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Einstieg bis 12 Jahre · Suche in Art. 17 das Wort «Zensur».
@@ -144,7 +144,8 @@ Wo beginnt der Zugang?
 
 ### Selbst weiterforschen
 
-- **[Kann man an beiden Haltekanten selbst einsteigen?](https://data.opentransportdata.swiss/de/dataset/bfr-rollstuhl)** Such im Datensatz deine Haltestelle. Vergleiche zwei Haltekanten. Steht dort, dass man ohne Hilfe einsteigen kann, Hilfe braucht oder die Angabe fehlt? [Open-Data-Plattform Mobilität Schweiz](https://opentransportdata.swiss/de/) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+- **[Kann man an beiden Haltekanten selbst einsteigen?](https://data.opentransportdata.swiss/de/dataset/bfr-rollstuhl)** Such im Datensatz deine Haltestelle. Vergleiche zwei Haltekanten. Ist dort angegeben, dass man ohne Hilfe einsteigen kann oder Hilfe braucht, oder fehlt die Angabe? [Open-Data-Plattform Mobilität Schweiz](https://opentransportdata.swiss/de/) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Einstieg bis 12 Jahre · Such im Datensatz deine Haltestelle. Vergleiche zwei Haltekanten. Steht dort, dass man ohne Hilfe einsteigen kann, Hilfe braucht oder die Angabe fehlt?
 - **[Wer betreibt die Linie?](https://www.bav.admin.ch/de/verzeichnis-der-transportunternehmen)** Suche ein Verkehrsunternehmen aus deiner Region. Nenne eine Konzession oder eine Linie aus dem Register. Welche Frage zum Einstieg bleibt offen? Unternehmensverzeichnis des BAV · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Einstieg bis 12 Jahre · Suche den Namen eines Bus- oder Bahnunternehmens aus deinem Ort.
 
@@ -162,8 +163,8 @@ Wie lang ist ein Arbeitstag?
 
 - **[Wie lange darf die Schicht dauern?](https://www.seco.admin.ch/de/wegleitung-argv-5)** Lies die Wegleitung zu Art. 11. Plane einen Ferientag für eine schulpflichtige Person von 14 Jahren mit Beginn, Pause und Ende. Zeige die Stelle, auf die du dich stützt. [Wegleitungen des SECO](https://www.seco.admin.ch/de/wegleitungen) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Einstieg bis 12 Jahre · Öffne mit jemandem die Wegleitung zu Art. 11. Wann kann Noas Arbeit beginnen und wann muss sie enden?
-- **[Für wen gilt ein Arbeitsvertrag der Branche?](https://www.seco.admin.ch/de/gesamtarbeitsvertraege)** Wähle einen allgemeinverbindlichen Gesamtarbeitsvertrag. Lies seinen Geltungsbereich. Woran würdest du erkennen, ob er eine Ferienaushilfe erfasst? Gesamtarbeitsverträge beim SECO · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
-  - Einstieg bis 12 Jahre · Wählt mit einer erwachsenen Person einen Gesamtarbeitsvertrag. Solche Verträge legen Arbeitsbedingungen für bestimmte Betriebe und Beschäftigte fest. Welchen Beruf findet ihr im Titel?
+- **[Für wen gilt ein Gesamtarbeitsvertrag?](https://www.seco.admin.ch/de/gesamtarbeitsvertraege)** Wähle einen allgemeinverbindlichen Gesamtarbeitsvertrag. Lies seinen Geltungsbereich. Woran würdest du erkennen, ob er eine Ferienaushilfe erfasst? Gesamtarbeitsverträge beim SECO · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
+  - Einstieg bis 12 Jahre · Wählt mit einer erwachsenen Person einen Gesamtarbeitsvertrag. Solche Verträge legen Arbeitsbedingungen für bestimmte Betriebe und Beschäftigte fest. Welche Branche nennt der Titel?
 
 ## Einbürgerung
 
@@ -321,7 +322,7 @@ Wer gewinnt, wenn eine Strasse für Autos gesperrt wird?
 - **[Was muss der Gemeinderat mit einer Petition tun?](https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_33)** Vergleiche: Der Gemeinderat muss die Petition zur Kenntnis nehmen. Die Kinder wünschen sich aber einen bestimmten Entscheid. [Fedlex](https://www.fedlex.admin.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Einstieg bis 12 Jahre · Finde die Wörter, die sagen, wer eine Petition schicken darf.
 - **[Wo würden die umgeleiteten Autos durchfahren?](https://map.geo.admin.ch/)** Zeichne eine mögliche Umleitung und markiere eine Stelle zum Überqueren. Was könntest du nur herausfinden, wenn du den Verkehr zählst oder Leute fragst, die dort unterwegs sind? [Geoportal des Bundes](https://www.geo.admin.ch/de/home.html) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Einstieg bis 12 Jahre · Suche das Quartier Mattenhof in Bern und fahre zwei Strassen nach, die sich treffen.
+  - Einstieg bis 12 Jahre · Suche das Quartier Mattenhof in Bern auf einer Karte und fahre mit dem Finger zwei Strassen nach, die sich kreuzen.
 
 ## Überfluteter Biberweg
 
@@ -366,10 +367,10 @@ Wem gehört das letzte Kapitel?
 ### Selbst weiterforschen
 
 - **[Was kann eine Bibliothek zählen?](https://data.tg.ch/explore/dataset/dek-kb-3/information/)** Wähle in der Thurgauer Tabelle eine Bibliothek und ein Jahr. Suche die Zahl der Ausleihen. Zeigt sie dir auch, wie lange ein Kind auf sein Lieblingsbuch wartet? [Open Data Thurgau](https://data.tg.ch/explore) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
-- **[Wie weit ist der Rückweg?](https://map.geo.admin.ch/)** Suche «Hofwiesenstrasse 379, Zürich», die Adresse der PBZ Oerlikon. Vergleiche den Weg vom Bahnhof mit dem aus einem weiter entfernten Quartier. Welche Hürde einer rechtzeitigen Rückgabe zeigt die Karte nicht? [Geoportal des Bundes](https://www.geo.admin.ch/de/home.html) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+- **[Wie weit ist der Rückweg?](https://map.geo.admin.ch/)** Suche «Hofwiesenstrasse 379, Zürich», die Adresse der PBZ Oerlikon. Vergleiche den Weg vom Bahnhof mit dem aus einem weiter entfernten Quartier. Was kann eine rechtzeitige Rückgabe erschweren, ohne dass es auf der Karte zu sehen ist? [Geoportal des Bundes](https://www.geo.admin.ch/de/home.html) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
   - Einstieg bis 12 Jahre · Suche «Zürich Oerlikon». Finde den Bahnhof auf der Karte.
 
-## Strittige Torlinie
+## Das umstrittene Tor
 
 Soll Schere, Stein, Papier entscheiden, ob das Tor zählt?
 
@@ -398,7 +399,7 @@ Wer kann sein Velo mitnehmen?
 
 - **[Was verrät der Fahrplan über Velos?](https://opentransportdata.swiss/de/cookbook/timetable-cookbook/)** Im Beispiel fährt der IC5 und Velos dürfen mit. Beweist das allein, dass für dein Velo noch ein Haken frei ist? Was würdest du vor der Fahrt prüfen? [Open-Data-Plattform Mobilität Schweiz](https://opentransportdata.swiss/de/) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
 - **[Welche Strecke fährt der Zug?](https://map.geo.admin.ch/)** Verfolge die Bahnstrecke von Thalwil Richtung Zürich. Wähle einen Halt, an dem eine Velofahrt beginnen könnte. Welche Auskunft über den Zug müsstest du woanders holen? [Geoportal des Bundes](https://www.geo.admin.ch/de/home.html) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Einstieg bis 12 Jahre · Suche «Thalwil» und finde den Bahnhof am Zürichsee.
+  - Einstieg bis 12 Jahre · Suche «Thalwil» auf der Karte. Der Bahnhof liegt am Zürichsee.
 
 ## Klassenausflug
 

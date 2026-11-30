@@ -158,8 +158,12 @@
   .short-door-actions:has(#door-next[hidden]) .short-door-forward { width:100%; justify-content:space-between; }
 }
 @media (prefers-reduced-motion:reduce) { .door-flap-paper { transition:none; } }
-#door-explore { padding:14px 0 4px; margin:12px 0 0; border-top:1px solid var(--door-rule); }
-#door-explore h2 { font:650 1.04rem/1.35 var(--sans); margin:0; }
+.door-source-trail { margin:4px 0 12px; padding:12px 16px; border-inline-start:3px solid #799681; background:#edf1e8; }
+.door-source-trail h2 { margin:0; font:650 1rem/1.4 var(--sans); }
+.door-source-trail p { margin:.45em 0 0; max-width:62ch; font:450 1rem/1.48 var(--sans); }
+#door-trail-question { font-weight:600; }
+#door-explore { padding:0 0 4px; margin:12px 0 0; border-top:1px solid var(--door-rule); }
+#door-explore summary { font:650 1.04rem/1.35 var(--sans); margin:0; }
 #door-explore-action { margin:.45em 0 .2em; font:450 1rem/1.5 var(--sans); }
 #door-explore a { display:inline-block; padding:.6em 0; }
 #door-explore .door-directory { margin:0; font:.87rem/1.4 var(--sans); }
@@ -167,28 +171,31 @@
   html[data-view=door] body > .print-sheet { display:none !important; }
   html[data-view=door] body > #door-visit:not([hidden]) { display:block !important; width:100%; margin:0; background:white; }
   .short-door-inner { padding:0; width:100%; }
+  #door-visit :is(.door-source-trail p,#door-reflection) { max-width:none; }
   .short-door-bar { display:block; min-height:0; padding-bottom:5pt; }
   .short-door-context { padding:0; border:0; font-size:10pt; }
   #door-opening-action, .short-door-bar :is(button,a), .short-door-progress, .short-door-actions, .door-flap-window { display:none !important; }
   #door-visit :is(#door-opening,#door-perspectives,#door-grounding)[hidden] { display:block !important; }
   #door-visit .short-door-opening { display:block; }
   #door-visit #door-image { display:none; }
-  #door-visit h1 { margin:10pt 0 4pt; font-size:21pt; line-height:1.05; }
+  #door-visit h1 { margin:6pt 0 3pt; font-size:19pt; line-height:1.05; }
   #door-visit :is(#door-story,#door-law,.short-door-intro,.short-door-discussion,#door-observation) { max-width:none; margin:3pt 0; font:10pt/1.3 var(--sans); }
-  .short-door-voices { margin:6pt 0; gap:6pt; }
+  .short-door-voices { margin:4pt 0; gap:5pt; }
   .short-door-voices li { padding:5pt; border-top:1pt solid #777; }
   .short-door-voices h2, .short-door-ruling h2,.short-door-sources summary { font:600 9pt/1.2 var(--sans); }
   .short-door-voices p { font:10pt/1.3 var(--serif); margin-top:3pt; }
   .short-door-grounding-grid { display:block; margin-top:4pt; }
-  .short-door-flap,.short-door-sources,.short-door-ruling { margin:6pt 0; padding:3pt; }
-  .short-door-flap summary,.short-door-sources summary { min-height:0; font:650 9pt/1.2 var(--sans); }
+  .short-door-flap,.short-door-sources,.short-door-ruling { margin:4pt 0; padding:2pt; }
+  .short-door-flap summary,.short-door-sources summary { min-height:0; padding:1pt 0; font:650 9pt/1.2 var(--sans); }
   .short-door-flap summary::after { display:none; }
   #door-ruling-summary, #door-ruling-link, .short-door-sources li a { font:9pt/1.25 var(--sans); padding:0; }
 }
 
 @media print {
+  .door-source-trail { background:none; margin:3pt 0; padding:2pt 6pt; }
+  .door-source-trail h2,.door-source-trail p { font:9pt/1.25 var(--sans); margin:1pt 0; }
   #door-explore { margin:4pt 0 0; padding:4pt 0 0; }
-  #door-explore h2, #door-explore-action, #door-explore-link, #door-explore .door-directory { margin:1pt 0; font:9pt/1.2 var(--sans); }
+  #door-explore summary, #door-explore-action, #door-explore-link, #door-explore .door-directory { margin:1pt 0; font:9pt/1.2 var(--sans); }
   #door-explore a { padding:0; }
 }
 
@@ -222,6 +229,6 @@
   #door-visit .door-art-frame #door-image.wide-painting { display:block; width:40mm; print-color-adjust:exact; }
   #door-perspectives { clear:both; }
   #door-reflection,#door-young-text,.short-door-young summary { font:9pt/1.23 var(--sans); margin:2pt 0; }
-  .short-door-young { margin:3pt 0; }
+  .short-door-young { margin:3pt 0; max-width:none; }
   .short-door-young summary { padding:0; min-height:0; }
 }

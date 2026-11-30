@@ -27,10 +27,11 @@ def door_editions(books):
     rulings = json.loads((DATA / 'advent-rulings.json').read_text())
     details = json.loads((DATA / 'advent-details.json').read_text())
     voices = json.loads((DATA / 'advent-voices.json').read_text())
+    trails = json.loads((DATA / 'advent-source-trails.json').read_text())
     for lang, book in books.items():
         cases = book['dossiers']
         slugs = {case['slug'] for case in cases}
-        if set(briefs[lang]) != slugs or set(voices[lang]) != slugs or set(DOOR_REFERENCES) != slugs:
+        if set(briefs[lang]) != slugs or set(voices[lang]) != slugs or set(trails[lang]) != slugs or set(DOOR_REFERENCES) != slugs:
             raise ValueError(f'Incomplete calendar in {lang}')
         for case in cases:
             slug = case['slug']
@@ -54,6 +55,13 @@ def door_editions(books):
                 case['door_ruling'] = dict(ruling, summary=rulings[slug][lang])
                 full_text = next(s for s in case['sources'] if urlsplit(s['url']).hostname == 'mcp.opencaselaw.ch')
                 case['door_sources'].append(full_text)
+            trail = trails[lang][slug]
+            target = trail['source']
+            has_source = ('door_ruling' in case if target == 'ruling' else
+                          type(target) is int and 0 <= target < len(case['door_sources']))
+            if not has_source or not all(isinstance(trail[k], str) and trail[k].strip() for k in ('detail', 'question')):
+                raise ValueError(f'Incomplete source exploration in {lang}/{slug}')
+            case['door_source_trail'] = trail
             exercise = case['research'][activity]
             portal = book['portals'][exercise['portal']]
             collection = book['collections'][portal['catalog']]

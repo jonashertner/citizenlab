@@ -70,7 +70,7 @@ function board(edition,fragment){
  for(const entry of edition.doors){
   const b=button('card','',()=>go(entry.day));const img=art(entry,entry.day<=4);
   const label=el('span','eyebrow',t('door')+' '+String(entry.day).padStart(2,'0'));const title=el('span','ct',entry.title);
-  b.setAttribute('aria-label',label.textContent+' · '+entry.title);b.append(img,label,title);grid.append(b);
+  b.dataset.day=String(entry.day);b.setAttribute('aria-label',label.textContent+' · '+entry.title);b.append(img,label,title);grid.append(b);
  }
  fragment.append(grid);
 }
@@ -80,9 +80,7 @@ function disclosure(label,content,cls=''){
 function story(edition,entry,fragment){
  const route=el('nav','route');route.setAttribute('aria-label',t('overview'));
  route.append(button('back','← '+t('all'),()=>go(0)));
- const picker=el('select');picker.setAttribute('aria-label',t('door'));
- for(const d of edition.doors){const o=el('option','',t('door')+' '+String(d.day).padStart(2,'0'));o.value=String(d.day);picker.append(o);}
- picker.value=String(day);picker.addEventListener('change',()=>go(Number(picker.value)));route.append(picker,el('span','counter',String(day).padStart(2,'0')+' / 24'));fragment.append(route);
+ route.append(el('span','counter',t('door')+' '+String(day).padStart(2,'0')+' / 24'));fragment.append(route);
  const opening=el('header','opening');const copy=el('div'),h=el('h1','',entry.title);h.tabIndex=-1;copy.append(h,el('p','scene',entry.scene));
  const enlarge=button('art','',()=>{
   if(mode!=='ready')return;
@@ -95,23 +93,54 @@ function story(edition,entry,fragment){
  if(entry.young)reading.append(disclosure(t('young'),el('p','',entry.young)));
  const refs=el('div','sources');refs.append(el('p','',entry.law));
  if(entry.ruling && entry.ruling!==entry.law)refs.append(el('p','',entry.ruling));
- const links=el('ul');for(const item of entry.sources){const li=el('li');li.append(link(item));links.append(li);}refs.append(links);
- if(entry.explore){const ex=entry.explore;refs.append(el('h3','',t('explore')),el('p','',ex.action));const li=el('ul');for(const item of [ex,ex.collection]){const listItem=el('li');listItem.append(link(item));li.append(listItem);}refs.append(li);}
- reading.append(disclosure(t('sources'),refs));const pager=el('nav','pager');pager.setAttribute('aria-label',t('door'));
- pager.append(button('navbtn','← '+(day>1?t('prev'):t('all')),()=>go(day>1?day-1:0)));
- pager.append(button('navbtn primary',(day<24?t('next'):t('all'))+' →',()=>go(day<24?day+1:0)));reading.append(pager);fragment.append(reading);
+ const used=new Set();
+ function uniqueLink(item) {
+  if(!item || used.has(item.url))return null;
+  used.add(item.url);return link(item);
+ }
+ if(entry.sourceTrail){
+  const trail=entry.sourceTrail,section=el('section','source-trail'),heading=el('h3');
+  heading.append(uniqueLink(trail.source));
+  section.append(heading,el('p','trail-detail',trail.detail),el('p','trail-question',trail.question));refs.append(section);
+ }
+ const originals=el('ul');
+ for(const item of entry.sources){const a=uniqueLink(item);if(a){const li=el('li');li.append(a);originals.append(li);}}
+ if(originals.children.length)refs.append(originals);
+ if(entry.explore){
+  const ex=entry.explore,activity=el('div');
+  activity.append(el('p','',ex.action));
+  for(const item of [{label:ex.publisher||ex.label,url:ex.url},ex.collection]){
+   const a=uniqueLink(item);if(a){const p=el('p');p.append(a);activity.append(p);}
+  }
+  refs.append(disclosure(ex.label,activity,'source-activity'));
+ }
+ reading.append(disclosure(t('sources'),refs,'source-panel'));
+ const footer=el('div','pager');footer.append(button('navbtn board-return','← '+t('all'),()=>go(0)));
+ reading.append(footer);fragment.append(reading);
 }
-function paint(focus=false){
+function paint(focus=false,returnDay=0){
  if(!data||document.hidden)return;
  if(performance.now()>=deadline){purge('expired');return;}
  mode='ready';texts();hideLightbox();const ed=data.editions[lang];const fragment=document.createDocumentFragment();
  if(day)story(ed,ed.doors[day-1],fragment);else board(ed,fragment);
  $('book').replaceChildren(fragment);$('book').hidden=false;$('gate').hidden=true;$('logout').hidden=false;
- if(focus){$('book').querySelector('h1').focus({preventScroll:true});window.scrollTo(0,0);}
+ if(focus){
+  const previous=!day&&returnDay&&$('book').querySelector('.card[data-day="'+returnDay+'"]');
+  if(previous){previous.focus();previous.scrollIntoView({block:'nearest'});}
+  else{$('book').querySelector('h1').focus({preventScroll:true});window.scrollTo(0,0);}
+ }
 }
 function go(next){
- if(!data||mode!=='ready')return;day=next;setURL(true);paint(true);
+ if(!data||mode!=='ready')return;
+ const prior=day;day=next;setURL(true);paint(true,prior);
 }
+let printDetails=[];
+window.addEventListener('beforeprint',()=>{
+ if(mode!=='ready'||!day||performance.now()>=deadline)return;
+ printDetails=[...$('book').querySelectorAll('details:not([open])')];
+ for(const item of printDetails)item.open=true;
+});
+window.addEventListener('afterprint',()=>{for(const item of printDetails)item.open=false;printDetails=[];});
 function valid(payload){
  return payload?.version===1 && Object.keys(all).every(l=>{
   const e=payload.editions?.[l];return e?.doors?.length===24 && e.doors.every((d,i)=>d.day===i+1&&typeof d.title==='string'&&d.art?.url&&Array.isArray(d.voices)&&d.voices.length===3&&d.sources?.length);
@@ -147,9 +176,9 @@ function signOut(){
 }
 $('logout').addEventListener('click',signOut);
 window.addEventListener('popstate',()=>{
- const u=new URL(location.href);const l=u.searchParams.get('lang');if(Object.hasOwn(all,l))lang=l;
+ const prior=day;const u=new URL(location.href);const l=u.searchParams.get('lang');if(Object.hasOwn(all,l))lang=l;
  const v=Number(u.searchParams.get('day'));day=Number.isInteger(v)&&v>=1&&v<=24?v:0;
- if(data&&mode==='ready')paint(true);else texts();
+ if(data&&mode==='ready')paint(true,prior);else texts();
 });
 document.addEventListener('visibilitychange',()=>{
  if(document.hidden){if(data){gate('checking');hideLightbox();$('book').replaceChildren();}}else if(data)fetchContent(true);

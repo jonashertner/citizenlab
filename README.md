@@ -51,9 +51,9 @@ Fedlex-Links öffnen die für den zitierten Erlass verfügbare Sprachfassung. Be
 | [17](https://citizenlab.ch/s/de/17/) | Überfluteter Biberweg | Der Biberteich reicht bis auf den Wanderweg. Wo gehen wir jetzt durch? |
 | [18](https://citizenlab.ch/s/de/18/) | Elektrosammlung | Soll der Sammelwagen schon für zwei Geräte losfahren? |
 | [19](https://citizenlab.ch/s/de/19/) | Bibliothekscomic | Wann soll Mila den Comic für Noa zurückbringen? |
-| [20](https://citizenlab.ch/s/de/20/) | Strittige Torlinie | Soll Schere, Stein, Papier entscheiden, ob das Tor zählt? |
+| [20](https://citizenlab.ch/s/de/20/) | Das umstrittene Tor | Soll Schere, Stein, Papier entscheiden, ob das Tor zählt? |
 | [21](https://citizenlab.ch/s/de/21/) | Veloplätze im Zug | Wie viele der sechs Veloplätze soll man vor der Zugfahrt buchen können? |
-| [22](https://citizenlab.ch/s/de/22/) | Klassenausflug | Wie lange soll die Klasse auf das Busgeld für den Besuch bei der Weberin warten? |
+| [22](https://citizenlab.ch/s/de/22/) | Klassenausflug | Wie lange soll die Klasse auf das Geld für die Fahrt zur Weberin warten? |
 | [23](https://citizenlab.ch/s/de/23/) | Strassenschild | Soll die neue Gasse an die Wiese oder an die Hebamme erinnern? |
 | [24](https://citizenlab.ch/s/de/24/) | Offener Tisch | Bietest du den beiden Gästen Plätze nebeneinander oder an zwei Tischen an? |
 

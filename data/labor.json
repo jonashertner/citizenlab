@@ -104,7 +104,7 @@
       "roles": [
         {
           "name": "Am Spielfeldrand",
-          "body": "Du kommst erst nach dem Abendessen aufs Feld. Eine Halle kostet Geld, und der nächste freie Korb liegt zwei Busstationen entfernt.",
+          "body": "Du kommst erst nach dem Abendessen aufs Feld. Eine Halle zu mieten kostet Geld, und der nächste freie Korb liegt zwei Busstationen entfernt.",
           "question": "Wann bleibt für dich noch Zeit für ein ganzes Spiel?"
         },
         {
@@ -119,7 +119,7 @@
         }
       ],
       "prompts": [
-        "Wer könnte bei deiner Spielzeit kaum noch mitspielen?",
+        "Wer könnte bei deiner Schliesszeit kaum noch mitspielen?",
         "Wie würdest du herausfinden, wie laut es bei offenem Schlafzimmerfenster ist?",
         "Welche andere Massnahme könnte den Abend für beide Seiten leichter machen?"
       ],
@@ -131,7 +131,7 @@
       "public_text": "Stellt euch vor, ihr hört das Spiel zuerst am Spielfeldrand und dann aus der Wohnung nebenan. Was würdet ihr jeweils hören? Was sollte die Gemeinde wissen, bevor sie eine Zeit festlegt?",
       "parl_title": "Spielzeit oder Ruhezeit?",
       "parl_pro": "Ein freier Platz am Abend lässt auch jene mitspielen, die tagsüber keine Zeit haben.",
-      "parl_con": "Eine klare Schlusszeit gibt Familien neben dem Platz einen verlässlichen ruhigen Abend.",
+      "parl_con": "Mit einer klaren Schliesszeit können Familien neben dem Platz mit ruhigen Abenden rechnen.",
       "sources": [
         {
           "label": "Bundesgericht · 1C_278/2010, E. 4.4.8 und 4.5",
@@ -191,7 +191,7 @@
       "public_label": "Frage an die Klasse",
       "workshop": {
         "question": "Erlaubt deine Zeitregel diesen Spielbeginn?",
-        "context": "Der Platz schliesst zum Beispiel um 20 Uhr. Beginnt ein Spiel um 19 Uhr, bleiben 60 Minuten. Teste jetzt einen Start um 20 Uhr. Was geschieht um 3 Uhr morgens, wenn die App nur die Schliesszeit kennt?",
+        "context": "Der Platz schliesst zum Beispiel um 20 Uhr. Beginnt ein Spiel um 19 Uhr, bleiben 60 Minuten. Teste jetzt einen Start um 20 Uhr. Was zeigt die App bei einem Start um 3 Uhr morgens, wenn sie nur die Schliesszeit kennt?",
         "fields": [
           {
             "name": "stunde",
@@ -208,7 +208,7 @@
             "previous_code": "stunde < vorschlag"
           },
           {
-            "label": "Schliesszeit einschliessen",
+            "label": "Bis und mit Schliesszeit",
             "code": "const zeitabstand = (vorschlag - stunde) * 60;\nreturn zeitabstand >= 0;",
             "previous_code": "stunde <= vorschlag"
           }
@@ -233,7 +233,7 @@
             ]
           }
         ],
-        "reflection": "Vergleiche die Antworten genau zur Schliesszeit. Was prüft dein Code? Was müsste er zusätzlich wissen, damit das Spiel rechtzeitig endet?",
+        "reflection": "Vergleiche die Antworten für einen Spielbeginn genau zur Schliesszeit. Was prüft dein Code? Was müsste er zusätzlich wissen, damit das Spiel rechtzeitig endet?",
         "step_labels": {
           "spielminuten": "Verbleibende Spielzeit ab der Startstunde (Minuten)",
           "zeitabstand": "Minuten bis zur Schliesszeit (negativ = bereits geschlossen)"
@@ -283,9 +283,9 @@
       "unit": " Jahre",
       "format": "age",
       "stories": [
-        "Bei einer Abstimmung kreuzt man Ja oder Nein an. Heute geht es um eine Entscheidung für die ganze Schweiz. Ab welchem Geburtstag sollen Schweizerinnen und Schweizer mitstimmen dürfen?",
+        "Bei einer Abstimmung gibt man seine Stimme mit Ja oder Nein ab. Heute geht es um eine Frage, über die die ganze Schweiz abstimmt. Ab welchem Geburtstag sollen Schweizerinnen und Schweizer mitstimmen dürfen?",
         "Eine 16-Jährige möchte bei einer Abstimmung für die ganze Schweiz mitentscheiden. Ihr älterer Bruder will das Stimmrecht ab 18. Welches Alter schlägst du vor?",
-        "Eine 16-jährige Lernende und ein 18-jähriger Erstwähler diskutieren über Abstimmungen des Bundes. Die Altersgrenze soll für beide gelten. Ab welchem Geburtstag sollte man mitstimmen dürfen? Begründe deine Wahl.",
+        "Eine 16-jährige Lernende und ein 18-Jähriger, der erstmals mitstimmen darf, sprechen über eidgenössische Abstimmungen. Für beide soll dieselbe Altersgrenze gelten. Ab welchem Geburtstag würdest du sie mitstimmen lassen? Begründe deine Wahl.",
         "Zwei Schweizer Jugendliche haben sich auf dieselbe Abstimmung vorbereitet. Eine Person hat am Abstimmungstag Geburtstag, die andere einen Tag später. Wähle ein Mindestalter. Wie erklärst du den beiden, ab welchem Tag ihre Stimme zählt?"
       ],
       "roles": [
@@ -301,7 +301,7 @@
         },
         {
           "name": "Am Tisch mit der Liste",
-          "body": "Du zeigst den Menschen im Abstimmungslokal, wo sie ihre Stimme abgeben können. Zwei Jugendliche mit einem Tag Altersunterschied kommen zusammen.",
+          "body": "Du zeigst den Menschen im Stimmlokal, wo sie ihre Stimme abgeben können. Zwei Jugendliche, deren Geburtstage einen Tag auseinanderliegen, kommen gemeinsam vorbei.",
           "question": "Wie erklärst du beiden, woher du weisst, wer an diesem Sonntag abstimmen darf?"
         }
       ],
@@ -386,7 +386,7 @@
       "public_label": "Volksabstimmung",
       "workshop": {
         "question": "Darf die Person im Planspiel abstimmen?",
-        "context": "Setze das Stimmalter zum Beispiel auf 16 Jahre. Wie viele Geburtstage fehlen einer 15-jährigen Person noch? Prüfe beide Vorlagen auch am 16. Geburtstag. Alle anderen Voraussetzungen sind im Spiel erfüllt.",
+        "context": "Setze das Stimmalter zum Beispiel auf 16 Jahre. Wie viele Geburtstage fehlen einer 15-jährigen Person noch? Prüfe beide Varianten («Ab dem Geburtstag» und «Erst ein Jahr später») auch für eine Person, die heute 16 wird. Alle anderen Voraussetzungen sind im Spiel erfüllt.",
         "fields": [
           {
             "name": "alter",
@@ -446,13 +446,13 @@
           "label": "Wer war 1991 für die Senkung?",
           "task": "Suche bei Vorlage 369 die Empfehlung einer Partei und das Ergebnis eines Kantons. Kannst du daran erkennen, wie die einzelnen Parteimitglieder gestimmt haben?",
           "url": "https://swissvotes.ch/vote/369.00",
-          "first_step": "Suche auf Swissvotes die Abstimmung vom 3. März 1991. Welches Stimmalter stand damals zur Wahl?"
+          "first_step": "Suche auf Swissvotes die Abstimmung vom 3. März 1991. Über welches Stimmalter wurde damals abgestimmt?"
         },
         {
           "portal": "gemeinden",
           "label": "Gab es deine Gemeinde damals schon?",
           "task": "Vergleiche deine Gemeinde am 3. März 1991 mit heute. Was würde eine Fusion für den Vergleich der Stimmen bedeuten?",
-          "first_step": "Suche deine Gemeinde im Verzeichnis. Gab es sie 1991 unter demselben Namen? Wenn ihr keinen Treffer findet, schaut gemeinsam bei den Änderungen nach."
+          "first_step": "Suche deine Gemeinde im Verzeichnis. Gab es sie 1991 unter demselben Namen? Findest du keinen Treffer, schau bei den Mutationen im Verzeichnis nach, etwa bei Fusionen oder Namensänderungen."
         }
       ],
       "law_refs": [
@@ -462,7 +462,7 @@
       "public_ref": 6,
       "law_simple": "Wenn die ganze Schweiz abstimmt, dürfen Schweizerinnen und Schweizer in der Regel ab 18 mitstimmen. Bei Abstimmungen des Kantons Glarus oder seiner Gemeinden dürfen dort wohnhafte Schweizerinnen und Schweizer in der Regel schon ab 16 mitstimmen.",
       "argument_fact": "Bei eidgenössischen Abstimmungen dürfen Schweizerinnen und Schweizer ab 18 mitstimmen. In Glarus gilt für kantonale und kommunale Abstimmungen ein Stimmrechtsalter von 16 Jahren.",
-      "look_closer": "Zwei Schweizer Jugendliche werden 18. Eine Person hat am Sonntag Geburtstag, an dem die ganze Schweiz abstimmt. Die andere hat am Montag Geburtstag. Wer ist an diesem Sonntag alt genug, um mitzustimmen?"
+      "look_closer": "Zwei Schweizer Jugendliche werden 18. Eine Person hat am Abstimmungssonntag Geburtstag, die andere am Montag danach. Wer ist an diesem Sonntag alt genug, um mitzustimmen?"
     },
     {
       "slug": "bussen",
@@ -478,10 +478,10 @@
       "unit": " %",
       "format": "percent",
       "stories": [
-        "Zwei Erwachsene haben je absichtlich ein fremdes Velo beschädigt. Das Gericht hält beide für gleich schuldig. Zur Strafe müssen sie Geld an den Staat zahlen. Eine Person verdient 2 000 Franken im Monat, die andere 8 000. Wie viel soll jede Person pro 100 Franken Lohn zahlen?",
+        "Zwei Erwachsene haben absichtlich je ein fremdes Velo beschädigt. Das Gericht hält beide für gleich schuldig. Zur Strafe müssen sie Geld an den Staat zahlen. Eine Person verdient 2 000 Franken im Monat, die andere 8 000. Wie viel soll jede Person pro 100 Franken Lohn zahlen?",
         "Zwei Erwachsene haben absichtlich je ein fremdes Velo beschädigt. Beide wollten einen grossen Schaden anrichten, und bei beiden ist das Velo jetzt schwer beschädigt. Das Gericht verurteilt beide wegen Sachbeschädigung zu einer Geldstrafe. Ihre Schuld ist gleich. Eine Person verdient 2 000 Franken im Monat, die andere 8 000. Im Spiel bestimmst du die Strafe pro 100 Franken Monatslohn.",
         "Zwei Erwachsene haben absichtlich je ein fremdes Velo beschädigt. Beide wollten einen grossen Schaden anrichten, und bei beiden ist das Velo jetzt schwer beschädigt. Das Gericht hält ihre Schuld für gleich und verhängt Geldstrafen. Eine Person verdient 2 000 Franken im Monat, die andere 8 000. Im Modell zahlen beide denselben Anteil am Monatslohn. Welchen Anteil würdest du wählen?",
-        "Zwei Erwachsene haben absichtlich je ein fremdes Velo beschädigt. Beide wollten einen grossen Schaden anrichten, und bei beiden ist das Velo jetzt schwer beschädigt. Das Gericht verurteilt beide zu einer Geldstrafe. Weil es ihre Schuld für gleich hält, setzt es gleich viele Tagessätze fest. Eine Person verdient monatlich 2 000 Franken, die andere 8 000. Im Modell wählst du für die ganze Strafe einen Anteil am Monatslohn. Was erfährst du aus diesem Anteil über die Belastung der beiden?"
+        "Zwei Erwachsene haben absichtlich je ein fremdes Velo beschädigt. Beide wollten einen grossen Schaden anrichten, und bei beiden ist das Velo jetzt schwer beschädigt. Das Gericht verurteilt beide zu einer Geldstrafe. Weil es ihre Schuld für gleich hält, setzt es gleich viele Tagessätze fest. Eine Person verdient monatlich 2 000 Franken, die andere 8 000. Im Modell wählst du für die ganze Strafe einen Anteil am Monatslohn. Was sagt dieser Anteil über die Belastung der beiden aus?"
       ],
       "roles": [
         {
@@ -492,7 +492,7 @@
         {
           "name": "Mit grösserem Budget",
           "body": "Du verdienst viermal so viel wie die andere Person und unterstützt Angehörige.",
-          "question": "Welche Kosten müsste jemand kennen, bevor er deine Lage beurteilt?"
+          "question": "Welche Kosten müsste man kennen, um deine Lage zu beurteilen?"
         },
         {
           "name": "Mit dem kaputten Velo",
@@ -577,7 +577,7 @@
       "public_label": "Frage an die Klasse",
       "workshop": {
         "question": "Liegt die Geldstrafe im Planspiel innerhalb deiner Grenze?",
-        "context": "Gib eine Strafe und einen Monatslohn ein. Bei 2 000 Franken Lohn erlaubt eine Grenze von 10 Prozent bis zu 200 Franken. Die andere Vorlage erlaubt bis zu 300 Franken. Probiere eine Strafe von 250 Franken. Wie viel Lohn bleibt danach?",
+        "context": "Gib eine Strafe und einen Monatslohn ein. Bei 2 000 Franken Lohn erlaubt eine Grenze von 10 Prozent bis zu 200 Franken. Die Vorlage «Fester Höchstbetrag» erlaubt bis zu 300 Franken. Probiere eine Strafe von 250 Franken. Wie viel Lohn bleibt danach?",
         "fields": [
           {
             "name": "betrag",
@@ -690,16 +690,16 @@
       "unit": "",
       "step": 1,
       "options": [
-        "So drucken, wie gezeichnet",
-        "Gesicht lassen, Antwort der Schulleiterin dazu",
+        "Die Zeichnung so drucken, wie sie ist",
+        "Frau Meiers Gesicht zeigen und ihre Antwort dazuschreiben",
         "Schnecke ohne Gesicht zeichnen"
       ],
-      "read_aloud": "Die Schaukel der Schule ist kaputt. Mira zeichnet eine langsame Schnecke mit dem Gesicht von Frau Meier, die die Schule leitet. Mira will zeigen, wie lange die Kinder schon warten. Werden die Leute denken, Frau Meier habe die Schaukel vergessen? Soll Mira das Gesicht behalten?",
+      "read_aloud": "Die Schaukel ist kaputt. Mira zeichnet eine Schnecke mit dem Gesicht von Frau Meier, der Schulleiterin. Mira will zeigen, wie lange die Kinder schon warten. Könnte man meinen, Frau Meier habe die Schaukel vergessen? Soll die Schnecke ihr Gesicht behalten?",
       "stories": [
         "Die Schaukel der Schule ist seit drei Wochen kaputt. Mira zeichnet eine Schnecke, die zur Schaukel kriecht. Die Schnecke hat das Gesicht von Frau Meier, der Schulleiterin. Luan lacht. Dann macht sich Luan Sorgen, dass die Leute Frau Meier die Schuld geben. Die Zeitung wird morgen gedruckt. Was soll Mira zeichnen?",
         "Seit drei Wochen steht die Schaukel hinter rot-weissem Absperrband. Mira zeichnet für die Schülerzeitung eine Schnecke, die ganz langsam darauf zukriecht. Die Schnecke hat das Gesicht von Frau Meier, der Schulleiterin. Frau Meier möchte zuerst gefragt werden, warum die Schaukel kaputt ist. Morgen wird gedruckt. Soll das Gesicht bleiben?",
         "Mira hat für die Schülerzeitung eine Zeichnung gemacht: Eine Schnecke mit dem Gesicht der Schulleiterin, Frau Meier, kriecht zu einer Schaukel, die seit drei Wochen kaputt ist. Luan hilft bei der Zeitung mit. Luan hat gelacht, warnt aber: Die Leute werden Frau Meier die Schuld geben. Frau Meier erklärt, dass sie das Ersatzteil schon am ersten Tag bestellt hat. Mira findet trotzdem, dass drei Wochen zu lang sind. Was soll die Zeitung drucken?",
-        "Mira hat die Schulleiterin, Frau Meier, als Schnecke gezeichnet. Die Schnecke kriecht zu einer Schaukel, die seit drei Wochen abgesperrt ist. Mira sagt, das Bild zeige, wie lange alle warten. Luan arbeitet in der Redaktion der Schülerzeitung. Luan befürchtet, die Leute verstehen das Bild so, als sei Frau Meier an der Verzögerung schuld. Frau Meier hat das Ersatzteil sofort bestellt, den Schülerinnen und Schülern das aber noch nicht gesagt. Ist die Zeichnung faire Kritik oder ein irreführender Vorwurf?"
+        "Mira hat die Schulleiterin, Frau Meier, als Schnecke gezeichnet. Die Schnecke kriecht zu einer Schaukel, die seit drei Wochen abgesperrt ist. Mira sagt, das Bild zeige, wie lange alle warten. Luan arbeitet in der Redaktion der Schülerzeitung. Luan befürchtet, die Leute könnten meinen, Frau Meier sei an der Verzögerung schuld. Frau Meier hat das Ersatzteil sofort bestellt, den Schülerinnen und Schülern das aber noch nicht gesagt. Ist die Zeichnung faire Kritik oder ein irreführender Vorwurf?"
       ],
       "adult_angle": "Angenommen, unter dem Bild steht, dass das Ersatzteil am ersten Tag bestellt wurde. Gibt die Schnecke Frau Meier dann immer noch persönlich die Schuld? Welche Rückmeldungen von Leserinnen und Lesern würden das zeigen?",
       "roles": [
@@ -732,8 +732,8 @@
       "norm_primary": "Schweizer Presserat · Fairer Journalismus, Frage 38",
       "norm_second": "Kinderrechtskonvention · Art. 13, sich auch durch Kunst äussern",
       "docket": "Presseethik und Kinderrechte",
-      "erwaegung": "Der Leitfaden des Schweizer Presserats unterscheidet in Frage 38 zwischen der Aussage hinter einer Karikatur und ihrer Übertreibung. Die Leserinnen und Leser sollen die Satire erkennen, und ihre Tatsachenaussage darf nicht offensichtlich falsch sein. Artikel 13 der UNO-Kinderrechtskonvention schützt die Meinungsäusserung durch Kunst und lässt gewisse gesetzliche Einschränkungen zum Schutz anderer zu.",
-      "feynman": "Der Leitfaden des Schweizer Presserats unterscheidet in Frage 38 zwischen der Aussage hinter einer Karikatur und ihrer Übertreibung. Die Leserinnen und Leser sollen die Satire erkennen, und ihre Tatsachenaussage darf nicht offensichtlich falsch sein. Artikel 13 der UNO-Kinderrechtskonvention schützt die Meinungsäusserung durch Kunst und lässt gewisse gesetzliche Einschränkungen zum Schutz anderer zu.",
+      "erwaegung": "Der Leitfaden des Schweizer Presserats unterscheidet in Frage 38 zwischen der Aussage hinter einer Karikatur und ihrer Übertreibung. Die Leserinnen und Leser sollen die Satire erkennen, und die Tatsachenaussage dahinter darf nicht offensichtlich falsch sein. Artikel 13 der UNO-Kinderrechtskonvention schützt die Meinungsäusserung durch Kunst und lässt gewisse gesetzliche Einschränkungen zum Schutz anderer zu.",
+      "feynman": "Der Leitfaden des Schweizer Presserats unterscheidet in Frage 38 zwischen der Aussage hinter einer Karikatur und ihrer Übertreibung. Die Leserinnen und Leser sollen die Satire erkennen, und die Tatsachenaussage dahinter darf nicht offensichtlich falsch sein. Artikel 13 der UNO-Kinderrechtskonvention schützt die Meinungsäusserung durch Kunst und lässt gewisse gesetzliche Einschränkungen zum Schutz anderer zu.",
       "law_simple": "Kinder haben das Recht, ihre Gedanken zu zeigen, auch mit Kunst. Ein Gesetz kann dieses Recht einschränken, zum Beispiel damit der gute Ruf anderer Menschen geschützt wird. Was in Miras Geschichte passieren soll, wird damit nicht entschieden.",
       "public_label": "Gemeinsam prüfen",
       "public_title": "Zwei Lesende, eine Zeichnung",
@@ -794,11 +794,11 @@
         ],
         "seeds": [
           {
-            "label": "Fragen und Text dazu",
+            "label": "Nachfragen und eine Bildlegende ergänzen",
             "code": "const bildtext = antwort + 5;\nconst zeichnung = antwort + 12;\nreturn bildtext <= frist;"
           },
           {
-            "label": "Fragen und neu zeichnen",
+            "label": "Nachfragen und neu zeichnen",
             "code": "const bildtext = antwort + 5;\nconst zeichnung = antwort + 12;\nreturn zeichnung <= frist;"
           }
         ],
@@ -843,7 +843,7 @@
           "url": "https://www.fedlex.admin.ch/eli/cc/1998/2055_2055_2055/de#art_13",
           "label": "Sich mit Bildern äussern",
           "first_step": "Suche in Absatz 1 das Wort «Kunstwerke».",
-          "task": "Vergleiche die Formen der Meinungsäusserung in Absatz 1 mit den Gründen in Absatz 2, aus denen das Recht eingeschränkt werden darf."
+          "task": "Welche Formen der Meinungsäusserung nennt Absatz 1? Aus welchen Gründen darf dieses Recht laut Absatz 2 eingeschränkt werden?"
         },
         {
           "portal": "fedlex",
@@ -875,28 +875,28 @@
       "unit": "",
       "step": 1,
       "options": [
-        "Die Möglichkeiten zum Abschliessen der Velos verbessern",
+        "Die Velos mit besseren Schlössern an den Bügeln sichern",
         "Eine Kamera prüfen, die nur die Veloständer filmt",
         "Die Velos besser sichern und eine Kamera nur für die Veloständer prüfen"
       ],
-      "read_aloud": "Juris Velo ist in der Schule verschwunden. Frau Beck kann Metallbügel montieren lassen, damit die Kinder ihre Velos daran anschliessen können. Eine Kamera könnte zeigen, wer ein Velo mitnimmt. Sie würde aber auch Sana jedes Mal filmen, wenn sie ihr Velo abstellt. Welche Idee würdest du ausprobieren?",
+      "read_aloud": "Juris Velo ist beim Schulhaus verschwunden. Frau Beck kann Metallbügel montieren lassen, damit die Kinder ihre Velos daran anschliessen können. Eine Kamera könnte zeigen, wer ein Velo mitnimmt. Sie würde aber auch Sana jedes Mal filmen, wenn sie ihr Velo abstellt. Welche Idee würdest du ausprobieren?",
       "stories": [
         "An Juris Schule sind zwei Velos verschwunden. Deshalb hat Frau Beck, die Hauswartin, Metallbügel eingebaut. Wochen später hat jemand ein Schloss aufgebrochen und noch ein Velo mitgenommen. Juri will eine Kamera. Sana geht jeden Tag dort vorbei und will nicht gefilmt werden. Was würdest du vorschlagen?",
         "An Juris Schule sind immer wieder Velos verschwunden. Deshalb hat Frau Beck, die Hauswartin, Metallbügel eingebaut. Vier Wochen später wurde ein Schloss durchtrennt, und wieder war ein Velo weg. Juri will eine Kamera, damit man den Dieb erwischt. Sana kommt zweimal am Tag vorbei und fragt, wer die Aufnahmen anschauen würde. Eure Klasse muss genau einen Vorschlag einreichen.",
         "Nachdem zwei Velos verschwunden waren, hat die Hauswartin, Frau Beck, Metallbügel eingebaut. Einen Monat später hat jemand ein Schloss aufgebrochen und noch ein Velo gestohlen. Juris Velo war eines der ersten beiden. Juri möchte Aufnahmen, die zeigen, wer es war. Sana kommt zweimal am Tag vorbei und möchte mitbestimmen, wer die Aufnahmen anschaut und wie lange. Euer Vorschlag muss auf beides eine Antwort geben.",
-        "Zwei Velos waren schon weg, als die Hauswartin, Frau Beck, Metallbügel einbaute. Vier Wochen später wurde ein Schloss aufgebrochen und ein drittes Velo gestohlen. Juri will eine Kamera, mit der man den Dieb erkennen könnte. Sana kommt zweimal am Tag vorbei, gibt zu bedenken, dass die Kamera auch Unschuldige filmen würde, und fragt, wer die Aufnahmen anschauen darf. Vielleicht schreckt eine Kamera Diebe gar nicht ab. Trotzdem muss eure Klasse etwas vorschlagen."
+        "Die Hauswartin, Frau Beck, hat nach zwei Velodiebstählen Metallbügel montiert. Vier Wochen später bricht jemand ein Schloss auf und stiehlt ein weiteres Velo. Juri hofft, dass man einen Diebstahl mit einer Kamera aufklären könnte. Sana kommt jeden Tag am Veloständer vorbei. Sie fragt, wer die Aufnahmen sehen dürfte. Was schlagt ihr der Schule vor?"
       ],
       "adult_angle": "Welche Belege würden dich überzeugen, dass eine Kamera Diebstähle besser verhindert als stabilere Bügel? Und wie könnte Sana diese Belege infrage stellen?",
       "roles": [
         {
           "name": "Juri",
           "body": "Mein Velo ist weg. Ich möchte herausfinden, wer es genommen hat.",
-          "question": "Was könnte dir sonst helfen, wenn die Kamera den Diebstahl verpasst?"
+          "question": "Was könnte dir sonst helfen, wenn die Kamera den Diebstahl nicht aufnimmt?"
         },
         {
           "name": "Sana",
           "body": "Ich komme zweimal am Tag hier vorbei. Ich möchte selbst entscheiden, wer mich dabei sehen kann.",
-          "question": "Wenn dein Velo dort steht, wer dürfte die Bilder deiner Meinung nach anschauen?"
+          "question": "Wer dürfte deiner Meinung nach die Bilder anschauen, auf denen du zu sehen bist?"
         },
         {
           "name": "Frau Beck, die Hauswartin",
@@ -922,7 +922,7 @@
       "law_simple": "Die Schule in Reussbühl bewahrt Kameraaufnahmen drei Wochen lang auf. Nur bestimmte Mitarbeitende dürfen sie anschauen, und zwar erst, wenn jemand einen Diebstahl oder eine Beschädigung meldet. Eine andere Schule muss ihre eigene Situation prüfen.",
       "public_label": "Gemeinsam prüfen",
       "public_title": "Zwei Sichtweisen, eine Zeichnung",
-      "public_text": "Zeichnet zu zweit den Veloständer und den Weg daneben auf ein Blatt. Ein Kind markiert rot, was Juri mit einer Kamera sehen möchte. Das andere markiert blau, was Sana weglassen möchte. Vergleicht die Farben und einigt euch, wo das Bild der Kamera aufhören könnte.",
+      "public_text": "Zeichnet zu zweit einen Veloständer und den Weg daneben. Markiert rot, was auf dem Bild zu sehen sein müsste, damit es Juri helfen kann. Markiert blau, was Sana ausserhalb des Bildes lassen möchte.",
       "politics_label": "Blick in die Quelle",
       "politics": {
         "title": "Welche Grenzen setzt Reussbühl?",
@@ -960,7 +960,7 @@
       ],
       "workshop": {
         "question": "Kann man jedes Velo an einem Metallbügel abschliessen?",
-        "context": "Probier eine Anordnung aus, bevor du nach einer Kamera fragst. In diesem Modell haben an einem Bügel zwei Velos Platz, auf jeder Seite eines. Vergleiche: Einmal ist auf beiden Seiten Platz frei, einmal versperrt eine Wand eine Seite des letzten Bügels.",
+        "context": "Teste zuerst, wie viele Velos Platz haben. In diesem Modell lässt sich auf jeder Seite eines Bügels ein Velo festmachen. Was ändert sich, wenn beim letzten Bügel auf einer Seite eine Wand im Weg ist?",
         "fields": [
           {
             "name": "buegel",
@@ -1066,15 +1066,15 @@
       ],
       "stories": [
         "An drei Haltestellen ist die Stufe zum Bus für Menschen im Rollstuhl zu hoch. Am Bahnhof steigen viele um. Beim Spital haben Menschen einen Termin. Im Wohnquartier ist der nächste Halt ohne Stufe weit weg. Es gibt nur ein Bauteam. Wo soll es zuerst anfangen?",
-        "Ein Bauteam soll drei Haltestellen so umbauen, dass Menschen mit Rollstuhl selbst in den Bus kommen. Am Bahnhof steigen viele um, beim Spital haben Menschen Termine und im Wohnquartier ist der Weg zum nächsten stufenfreien Halt weit. Welchen Halt soll das Team zuerst umbauen?",
+        "Ein Bauteam soll drei Haltestellen so umbauen, dass Menschen im Rollstuhl selbstständig in den Bus kommen. Am Bahnhof steigen viele um, beim Spital haben Menschen Termine und im Wohnquartier ist der Weg zum nächsten stufenfreien Halt weit. Welchen Halt soll das Team zuerst umbauen?",
         "An drei Haltestellen erschwert eine Stufe den Einstieg mit dem Rollstuhl. Am Bahnhof steigen viele Menschen um. Zum Spital fahren Menschen zur Behandlung. Im Quartier fehlt eine stufenfreie Alternative. Nur ein Bauteam steht bereit. Welchen der drei Orte wählst du für den ersten Umbau?",
-        "Am Bahnhof zählen die Anschlüsse, beim Spital die Behandlungen, im Quartier der lange Umweg zu einem stufenfreien Halt. Alle drei Haltestellen werden für den Einstieg mit dem Rollstuhl umgebaut. Vergib den ersten Termin. Welche Zwischenlösung wäre für die Fahrgäste an den beiden anderen Orten brauchbar?"
+        "Am Bahnhof zählen die Anschlüsse, beim Spital die Behandlungen, im Quartier der lange Umweg zu einem stufenfreien Halt. Alle drei Haltestellen werden für den Einstieg mit dem Rollstuhl umgebaut. Entscheide, wo zuerst gebaut wird. Welche Zwischenlösung wäre für die Fahrgäste an den beiden anderen Orten brauchbar?"
       ],
       "roles": [
         {
           "name": "Auf dem Weg zur Frühschicht",
           "body": "Am Bahnhof steigst du kurz vor sechs vom Zug in den Bus um. Wenn du mit dem Rollstuhl nicht stufenfrei einsteigen kannst, verpasst du den Anschluss zur Arbeit.",
-          "question": "Wie kommst du morgen zur Arbeit, wenn gerade niemand beim Einsteigen helfen kann?"
+          "question": "Wie kommst du morgen zur Arbeit, wenn niemand beim Einsteigen helfen kann?"
         },
         {
           "name": "Auf dem Weg zur Behandlung",
@@ -1150,7 +1150,7 @@
       "temporal_status": null,
       "workshop": {
         "question": "Erhält diese Haltestelle im Modell Vorrang?",
-        "context": "Ein Halt bedeutet 20 Minuten Umweg und hat 25 Fahrgäste am Tag. Für die App gelten Grenzen von 15 Minuten und 80 Fahrgästen. Probiere aus, ob ein Halt vorgeschlagen wird, wenn er nur eine Grenze erreicht.",
+        "context": "Von einer Haltestelle mit 25 Fahrgästen pro Tag dauert der Umweg zum nächsten stufenfreien Halt 20 Minuten. Die App prüft zwei Grenzen, 15 Minuten Umweg und 80 Fahrgäste. Welche der beiden Regeln schlägt den Halt für den Umbau vor, wenn nur eine Grenze erreicht ist?",
         "fields": [
           {
             "name": "umweg",
@@ -1218,7 +1218,7 @@
         {
           "portal": "mobil",
           "label": "Kann man an beiden Haltekanten selbst einsteigen?",
-          "task": "Such im Datensatz deine Haltestelle. Vergleiche zwei Haltekanten. Steht dort, dass man ohne Hilfe einsteigen kann, Hilfe braucht oder die Angabe fehlt?",
+          "task": "Such im Datensatz deine Haltestelle. Vergleiche zwei Haltekanten. Ist dort angegeben, dass man ohne Hilfe einsteigen kann oder Hilfe braucht, oder fehlt die Angabe?",
           "url": "https://data.opentransportdata.swiss/de/dataset/bfr-rollstuhl",
           "first_step": "Such im Datensatz deine Haltestelle. Vergleiche zwei Haltekanten. Steht dort, dass man ohne Hilfe einsteigen kann, Hilfe braucht oder die Angabe fehlt?"
         },
@@ -1246,7 +1246,7 @@
         "Wie lang ist",
         "ein Arbeitstag?"
       ],
-      "caption": "Die erste Schicht im Obstladen",
+      "caption": "Äpfel im Laden, Freunde am See",
       "image_alt": "Junge Leute pflücken Äpfel und legen sie in Holzkisten.",
       "slider_label": "Wie viele Stunden soll Noa an einem Tag arbeiten?",
       "format": "workhours",
@@ -1257,10 +1257,10 @@
       "step": 1,
       "options": null,
       "stories": [
-        "Noa ist 14 und sortiert in den Schulferien an fünf Tagen pro Woche Obst. Für jede Stunde bekommt Noa Lohn. Nach der Arbeit möchte Noa mit Freunden an den See. Wie viele Stunden soll ein Arbeitstag dauern?",
-        "Noa ist 14 und sortiert in der ersten Hälfte der Schulferien Obst. Der Laden bietet an fünf Tagen in der Woche leichte Arbeit an. Mit einer längeren Schicht verdient Noa mehr und hat weniger Zeit zum Spielen und Ausruhen. Wie viele Stunden soll ein Arbeitstag dauern?",
-        "Noa ist 14 und schulpflichtig. Ein Obstladen bietet an fünf Tagen pro Woche leichte Ferienarbeit an. Mehr Arbeitsstunden bringen mehr Lohn und lassen weniger Freizeit. Welche tägliche Arbeitszeit schlägst du für Noa vor?",
-        "Noa ist 14 und soll während der ersten Hälfte der Schulferien an fünf Tagen pro Woche Obst sortieren. Lege die tägliche Arbeitszeit fest. Wie sollen der Laden und Noa Verdienst, Pausen und Erholung im Wochenplan berücksichtigen?"
+        "Noa ist 14 und sortiert in den Schulferien an fünf Tagen pro Woche Früchte. Für jede Stunde bekommt Noa Lohn. Nach der Arbeit möchte Noa mit Freunden an den See. Wie viele Stunden soll ein Arbeitstag dauern?",
+        "Noa ist 14 und sortiert in der ersten Hälfte der Schulferien Früchte. Der Laden bietet an fünf Tagen pro Woche leichte Arbeit an. Mit einer längeren Schicht verdient Noa mehr, hat aber weniger Zeit zum Spielen und Ausruhen. Wie lange soll ein Arbeitstag dauern?",
+        "Noa ist 14 und schulpflichtig. Ein Früchteladen bietet an fünf Tagen pro Woche leichte Ferienarbeit an. Mehr Arbeitsstunden bringen mehr Lohn und lassen weniger Freizeit. Welche tägliche Arbeitszeit schlägst du für Noa vor?",
+        "Noa ist 14 und soll während der ersten Hälfte der Schulferien an fünf Tagen pro Woche Früchte sortieren. Wie viele Stunden am Tag schlägst du vor? Wie lassen sich Lohn, Pausen und Erholung im Wochenplan berücksichtigen?"
       ],
       "roles": [
         {
@@ -1269,8 +1269,8 @@
           "question": "Welche Zeit für dich möchtest du trotzdem fest einplanen?"
         },
         {
-          "name": "Am Ladentisch",
-          "body": "Du teilst die Arbeit im Obstladen ein. Noa ist 14. Am späten Nachmittag fällt es Noa schwer, sich zu konzentrieren.",
+          "name": "Du leitest den Laden",
+          "body": "Du teilst die Arbeit im Früchteladen ein. Noa ist 14. Am späten Nachmittag fällt es Noa schwer, sich zu konzentrieren.",
           "question": "Welche Arbeitszeiten würdest du Noa für den nächsten Tag vorschlagen?"
         },
         {
@@ -1333,7 +1333,7 @@
       "temporal_status": null,
       "workshop": {
         "question": "Passt der Ferienplan zu deiner Regel?",
-        "context": "Bei sechs Stunden Arbeit an fünf Tagen zeigt die App 30 Wochenstunden. Gib einen sechsten Arbeitstag ein. Welche der beiden Regeln bemerkt die längere Arbeitswoche? Pausen stehen nicht im Code.",
+        "context": "Bei sechs Stunden Arbeit an fünf Tagen zeigt die App 30 Wochenstunden. Gib einen sechsten Arbeitstag ein. Bei welcher der beiden Regeln fällt die längere Arbeitswoche auf? Pausen berücksichtigt der Code nicht.",
         "fields": [
           {
             "name": "stunden",
@@ -1392,7 +1392,7 @@
         }
       },
       "thought": {
-        "shared": "Noa ist 14 und arbeitet in den Ferien im Obstladen. Es geht beide Male um dieselbe Arbeit zum selben Lohn.",
+        "shared": "Noa ist 14 und arbeitet in den Ferien im Früchteladen. Es geht beide Male um dieselbe Arbeit zum selben Lohn.",
         "a": "Noa spart für ein eigenes Velo.",
         "b": "Noas Familie braucht das Geld, um Lebensmittel zu kaufen.",
         "question": "Sollte Noa in beiden Fällen gleich lange arbeiten dürfen? Warum?"
@@ -1407,9 +1407,9 @@
         },
         {
           "portal": "gav",
-          "label": "Für wen gilt ein Arbeitsvertrag der Branche?",
+          "label": "Für wen gilt ein Gesamtarbeitsvertrag?",
           "task": "Wähle einen allgemeinverbindlichen Gesamtarbeitsvertrag. Lies seinen Geltungsbereich. Woran würdest du erkennen, ob er eine Ferienaushilfe erfasst?",
-          "first_step": "Wählt mit einer erwachsenen Person einen Gesamtarbeitsvertrag. Solche Verträge legen Arbeitsbedingungen für bestimmte Betriebe und Beschäftigte fest. Welchen Beruf findet ihr im Titel?"
+          "first_step": "Wählt mit einer erwachsenen Person einen Gesamtarbeitsvertrag. Solche Verträge legen Arbeitsbedingungen für bestimmte Betriebe und Beschäftigte fest. Welche Branche nennt der Titel?"
         }
       ],
       "law_refs": [
@@ -1421,7 +1421,7 @@
         "Wie kann Noa bei kurzen Schichten Geld verdienen und Zeit für sich behalten?",
         "Wie viel Zeit bleibt an einem langen Arbeitstag für Pausen und Erholung?"
       ],
-      "argument_fact": "Fünf Schichten von je sechs Stunden ergeben 30 Stunden Arbeit. Für Noa zählen auch die Pausen und die freie Zeit.",
+      "argument_fact": "Fünf Schichten von je sechs Stunden ergeben 30 Stunden Arbeit. Für Noa sind auch die Pausen und die freie Zeit wichtig.",
       "look_closer": "Noa beginnt um 8 Uhr und hört um 14.30 Uhr auf. Über Mittag hat Noa eine halbe Stunde Pause. Wie lange arbeitet Noa an diesem Tag?"
     },
     {
@@ -1448,7 +1448,7 @@
         "Beispiele ohne Namen"
       ],
       "stories": [
-        "Eine Person möchte Schweizerin oder Schweizer werden. Die Gemeinde sagt Nein und schreibt der Person in einem Brief, warum. Andere Menschen im Dorf möchten die Entscheidung verstehen. Was sollen auch sie erfahren dürfen?",
+        "Eine Person möchte Schweizerin oder Schweizer werden. Die Gemeinde lehnt das Gesuch ab und erklärt der Person in einem Brief, warum. Andere im Dorf möchten den Entscheid verstehen. Was sollen sie erfahren dürfen?",
         "Die Gemeinde lehnt ein Gesuch um das Schweizer Bürgerrecht ab. Die Person bekommt einen Brief mit den Gründen. Andere im Dorf möchten verstehen, wie die Gemeinde entscheidet. Was soll die Gemeinde zusätzlich öffentlich machen?",
         "Eine Person erfährt im Brief, warum die Gemeinde ihr Gesuch um das Bürgerrecht abgelehnt hat. Auch andere sollen die Praxis verstehen können. In einem kleinen Dorf erkennt man jemanden manchmal an seiner Geschichte, selbst wenn sein Name fehlt. Was würdest du veröffentlichen?",
         "Die Gemeinde hat der betroffenen Person die Ablehnung begründet. Jetzt geht es um die öffentliche Kontrolle der Einbürgerungspraxis. Würdest du zusätzlich jährliche Gesamtzahlen oder anonymisierte Beispiele veröffentlichen oder beim persönlichen Brief bleiben? Welche Rückschlüsse auf Einzelne wären möglich?"
@@ -1456,12 +1456,12 @@
       "roles": [
         {
           "name": "Mit dem Entscheidbrief",
-          "body": "Die Gemeinde hat deinen Antrag abgelehnt, Schweizerin oder Schweizer zu werden. Im Brief an dich steht, warum. Einige Leute im Dorf kennen deine Geschichte.",
+          "body": "Du möchtest Schweizerin oder Schweizer werden, doch die Gemeinde hat dein Gesuch abgelehnt. Im Brief an dich steht, warum. Einige Leute im Dorf kennen deine Geschichte.",
           "question": "Was kann die Gemeinde dem Dorf über ihren Entscheid erklären, ohne zu verraten, dass es um dich geht?"
         },
         {
           "name": "Du möchtest Schweizerin oder Schweizer werden",
-          "body": "Du überlegst, selbst einen Antrag zu stellen. Du möchtest wissen, worauf die Gemeinde bei ihrem Entscheid achtet.",
+          "body": "Du überlegst, selbst ein Gesuch einzureichen. Du möchtest wissen, worauf die Gemeinde bei ihrem Entscheid achtet.",
           "question": "Wie könnte dir die Gemeinde ihre Regeln erklären, ohne aus dem Leben einer anderen Person zu erzählen?"
         },
         {
@@ -1471,8 +1471,8 @@
         }
       ],
       "prompts": [
-        "Wie schützt du jemanden, den das Dorf trotz weggelassenem Namen erkennen könnte?",
-        "Wie könnten andere unter deiner Regel eine ungleiche Behandlung erkennen?",
+        "Wie schützt du jemanden, den das Dorf auch ohne Namen erkennen könnte?",
+        "Wie könnten andere bei deiner Regel erkennen, ob jemand ungleich behandelt wird?",
         "Lies dein Beispiel wie jemand aus dem Dorf. Woran könnte man die Person erkennen?"
       ],
       "keywords": [
@@ -1617,10 +1617,10 @@
       "law_refs": [
         0
       ],
-      "law_simple": "Wenn das Gesuch abgelehnt wird, muss die Person erfahren, warum. Andere im Dorf erfahren dadurch nicht automatisch ihre persönlichen Angaben. Die Gemeinde muss ihre Privatsphäre schützen.",
+      "law_simple": "Wenn das Gesuch abgelehnt wird, muss die Person erfahren, warum. Andere im Dorf erfahren dadurch nicht automatisch persönliche Angaben über sie. Die Gemeinde muss die Privatsphäre dieser Person schützen.",
       "edge_questions": [
-        "Wie könnten andere unter deiner Regel eine ungleiche Behandlung erkennen?",
-        "Wie schützt du jemanden, den das Dorf trotz weggelassenem Namen erkennen könnte?"
+        "Wie könnten andere bei deiner Regel erkennen, ob jemand ungleich behandelt wird?",
+        "Wie schützt du jemanden, den das Dorf auch ohne Namen erkennen könnte?"
       ],
       "argument_fact": "In einem kleinen Dorf können Leute eine Person an Einzelheiten ihrer Geschichte erkennen, auch wenn ihr Name fehlt.",
       "look_closer": "In einem erfundenen Dorf repariert nur eine Person Uhren. Welche Angaben würdest du in einem Bericht über sie weglassen, damit die Leute im Dorf sie nicht erkennen?"
@@ -1645,10 +1645,10 @@
       "step": 10,
       "options": null,
       "stories": [
-        "In einem Bergbach kommen jede Sekunde 500 Liter Wasser an. Ein Teil kann ein Rad im Kraftwerk antreiben, das Strom erzeugt. Das übrige Wasser fliesst bei den Fischen im Bach weiter. Wie viele Liter sollen jede Sekunde im Bach bleiben?",
+        "In einem Bergbach fliessen jede Sekunde 500 Liter Wasser zur Abzweigung. Ein Teil des Wassers kann im Kraftwerk ein Rad antreiben und so Strom erzeugen. Der Rest fliesst im Bach weiter, in dem die Fische leben. Wie viele Liter sollen jede Sekunde im Bach bleiben?",
         "Heute kommen an der Abzweigung zum Kraftwerk jede Sekunde 500 Liter Wasser an. Ein Teil kann zur Turbine fliessen und Strom erzeugen. Wo der Bach flach ist, brauchen die Fische genug Wasser zum Schwimmen. Wie viele Liter pro Sekunde lässt du im Bach?",
         "Heute kommen an der Abzweigung zum Kraftwerk jede Sekunde 500 Liter Wasser an. Der Vergleichswert für trockene Zeiten liegt hier bei 160 Litern pro Sekunde. Für diesen Wert schreibt die gesetzliche Tabelle mindestens 130 Liter pro Sekunde im Bach vor. Wie viel würdest du im Bach lassen?",
-        "Heute fliessen 500 Liter pro Sekunde zur Abzweigung des Kraftwerks. Für das gesetzliche Minimum zählt auch, wie wenig Wasser der Bach über viele Jahre in trockenen Zeiten führt. Der dafür verwendete Wert Q347 liegt hier bei 160 Litern pro Sekunde. Dafür nennt die Tabelle ein Minimum von 130. Welche Menge würdest du heute im Bach lassen?"
+        "Heute fliessen 500 Liter pro Sekunde zur Abzweigung des Kraftwerks. Für das gesetzliche Minimum zählt auch, wie wenig Wasser der Bach über viele Jahre in trockenen Zeiten führt. Der dafür verwendete Wert Q347 liegt hier bei 160 Litern pro Sekunde. Für diesen Wert schreibt die gesetzliche Tabelle mindestens 130 Liter pro Sekunde vor. Welche Menge würdest du heute im Bach lassen?"
       ],
       "roles": [
         {
@@ -1803,7 +1803,7 @@
       },
       "thought": {
         "shared": "Ein Kraftwerk leitet Wasser aus einem Bach ab. Ihr besprecht, wie viel Wasser im Bach bleiben soll.",
-        "a": "Im Kies unterhalb der Stelle liegen keine Fischeier.",
+        "a": "Im Kies unterhalb der Fassung liegen keine Fischeier.",
         "b": "An derselben Stelle liegen Fischeier im Kies.",
         "question": "Was möchtest du über die Fischeier wissen, bevor du entscheidest?"
       },
@@ -1843,7 +1843,7 @@
       ],
       "caption": "Bäckereischild im Zirkus",
       "image_alt": "Zwei Kinder schauen zu, wie eine Frau ein Schild mit einem aufgemalten Brot vor ihren Sternenhimmel hält. Ein Kind hat den Pinsel in der Hand.",
-      "slider_label": "Wie soll die Klasse ihre Zirkusvorstellung durchführen, und welches Schild soll die Bäckerin bekommen, wenn überhaupt eines?",
+      "slider_label": "Wo soll der Schulzirkus stattfinden? Falls die Klasse das Zelt wählt, wo soll das Schild der Bäckerei hängen?",
       "format": "options",
       "slider_min": 0,
       "slider_max": 2,
@@ -1855,11 +1855,11 @@
         "Zelt mit grossem Schild über der Bühne",
         "Das Zelt mit einem kleinen Schild beim Eingang vorschlagen"
       ],
-      "read_aloud": "Der Schulzirkus findet in einer kleinen Turnhalle statt. Ari kann Mami oder einen Bruder einladen. Die Bäckerin würde ein grösseres Zelt bezahlen, aber sie möchte ein Schild über Kims gemalten Sternen. Sollen die Kinder um ein kleines Schild bei der Tür bitten oder die Turnhalle nehmen?",
+      "read_aloud": "Die Turnhalle ist klein. Zum Schulzirkus kann Ari nur Mami oder den Bruder einladen. Die Bäckerin würde ein grosses Zelt bezahlen. Dafür möchte sie ihr Schild dort aufhängen, wo Kim Sterne gemalt hat. Sollen die Kinder einen Platz beim Eingang vorschlagen oder lieber in der Turnhalle spielen?",
       "stories": [
         "Für den Zirkus in der Turnhalle darf jedes Kind einen Gast einladen. Die Bäckerin würde ein Zelt bezahlen, damit alle Familien Platz haben. Dafür will sie das Schild ihrer Bäckerei über der Bühne, dort, wo Kim Sterne gemalt hat. Dann könnten Aris Mutter und Bruder beide kommen. Was würdest du wählen?",
         "Aris Klasse probt für einen Zirkus. In der Turnhalle darf jedes Kind nur einen Gast einladen, darum muss Ari zwischen Mutter und Bruder wählen. In einem Zelt hätten alle Platz, und die Bäckerin bietet an, es zu bezahlen. Ihre Bedingung: ein grosses Schild der Bäckerei über der Bühne, über dem Himmel, den Kim gemalt hat. Ist das ein fairer Tausch?",
-        "Die Bäckerin bietet an, ein Zelt für den Schulzirkus zu bezahlen. Dann könnten alle Familien kommen und nicht nur ein Gast pro Kind. Dafür wünscht sie sich ein grosses Schild mit dem Namen ihrer Bäckerei über der Bühne, genau dort, wo Kim einen Sternenhimmel mitgemalt hat. Ari will das Zelt. Könnte die Klasse einen anderen Ort vorschlagen, um ihr zu danken, und wäre sie damit einverstanden?",
+        "Die Bäckerin würde das Zelt für den Schulzirkus bezahlen. Dann könnten alle Familien kommen. Dafür möchte sie den Namen ihrer Bäckerei über der Bühne zeigen, genau dort, wo Kim am Sternenhimmel mitgemalt hat. Ari freut sich aufs Zelt. Wo könnte die Klasse der Bäckerin sonst danken? Was würde sie wohl dazu sagen?",
         "Eine Bäckerin würde ein Zirkuszelt bezahlen, damit die Familien aller Kinder Platz haben und nicht nur je ein Gast wie in der Turnhalle. Dafür möchte sie den Namen ihrer Bäckerei in grossen Buchstaben über der Bühne, auf einem Hintergrund, an dem Kim tagelang gemalt hat. Aris Familie bekäme mehr Plätze. Ist der Name eines Sponsors ein Dank, Werbung oder etwas dazwischen?"
       ],
       "adult_angle": "Angenommen, die Klasse akzeptiert ein kleines Schild beim Eingang, das nur den Namen der Bäckerei zeigt: Woran würde man erkennen, dass das Publikum es als Dank und nicht als Werbung versteht? Und was würde jemand antworten, der das kritisch sieht?",
@@ -1882,7 +1882,7 @@
       ],
       "prompts": [
         "Warum wirkt ein grosses Schild der Bäckerei über der Zirkusbühne auf das Publikum vielleicht anders als ein kleines Schild beim Eingang?",
-        "Welche Hinweise könnte die Klasse sammeln, um zu zeigen, ob das Schild der Bäckerin dankt oder für ihr Brot wirbt?",
+        "Welche Hinweise könnte die Klasse sammeln, um zu zeigen, ob das Schild ein Dank an die Bäckerin ist oder Werbung für ihr Brot?",
         "Wenn die Klasse in der Turnhalle bleibt und jedes Kind nur einen Gast einladen darf: Wer verliert dabei? Und was würde jemand antworten, der das Zelt will?"
       ],
       "keywords": [
@@ -1964,8 +1964,8 @@
           }
         ],
         "step_labels": {
-          "einzeln": "Gästeplätze bei je einer Einladung",
-          "doppelt": "Gästeplätze bei je zwei Einladungen"
+          "einzeln": "Gästeplätze bei je einem Gast",
+          "doppelt": "Gästeplätze bei je zwei Gästen"
         },
         "trials": [
           {
@@ -2040,7 +2040,7 @@
         "Nach dem Regen ist der Dorfbach braun. Die Gemeinde ruft sofort die Fachleute. Heute messen sie zum ersten Mal, morgen messen sie wieder. Die Leute im Dorf möchten wissen, was los ist. An welchem Messtag soll die Gemeinde ihnen zum ersten Mal sagen, was sie weiss?",
         "Nach starkem Regen ist das Wasser an der Brücke trüb. Die Fachstelle misst ab heute jeden Tag. Einige im Dorf wollen sofort etwas erfahren. Andere möchten erst mehrere Messungen vergleichen. An welchem Messtag soll die Gemeinde zum ersten Mal berichten?",
         "Nach dem Regen messen Fachleute täglich, wie trüb der Bach an der Brücke ist. Sie geben die Trübung in NTU an. Je höher die Zahl, desto trüber das Wasser. Heute messen sie 30 NTU. Wodurch das Wasser trüb wurde, wissen sie noch nicht. Wann soll die Gemeinde zum ersten Mal berichten?",
-        "Nach dem Regen beträgt die Trübung an der Brücke im Modell 30 NTU. Feine Teilchen im Wasser können den Wert erhöhen. Eine Messung vor dem Regen fehlt. Die Fachstelle misst ab jetzt täglich. Wähle den Tag des ersten öffentlichen Berichts. Was kann die Gemeinde dann über die Ursache sagen?"
+        "Nach dem Regen beträgt die Trübung an der Brücke im Modell 30 NTU. Feine Teilchen im Wasser können den Wert erhöhen. Eine Messung vor dem Regen fehlt. Die Fachstelle misst ab jetzt täglich. Wähle, an welchem Tag die Gemeinde zum ersten Mal öffentlich berichtet. Was kann die Gemeinde dann über die Ursache sagen?"
       ],
       "roles": [
         {
@@ -2088,7 +2088,7 @@
       },
       "parl_title": "Was soll die Gemeinde sagen?",
       "parl_pro": "Ein früher Zwischenbericht hilft den Leuten, eine Beobachtung von einem Gerücht zu unterscheiden.",
-      "parl_con": "Vergleichswerte helfen, einen ungewöhnlichen Messwert richtig einzuordnen.",
+      "parl_con": "Wer auf Vergleichswerte wartet, kann einen ungewöhnlichen Messwert besser einordnen.",
       "lit": {
         "author": "BAFU",
         "work": "Trübung",
@@ -2122,7 +2122,7 @@
       ],
       "workshop": {
         "question": "Ist der Zwischenbericht nach deiner Regel fällig?",
-        "context": "Die Fachstelle misst bereits täglich. Die App prüft, ob die Gemeinde ihren ersten Bericht veröffentlichen soll. Gib zwei Messtage ein. Was ändert eine zweite Messstelle flussaufwärts, wenn du den zweiten Tag für den Bericht gewählt hast?",
+        "context": "Die Fachstelle misst bereits täglich. Die App prüft, ob die Gemeinde ihren ersten Bericht veröffentlichen soll. Gib bei «Tage mit Messungen» die Zahl 2 ein. Was ändert eine zweite Messstelle flussaufwärts, wenn du den zweiten Tag für den Bericht gewählt hast?",
         "fields": [
           {
             "name": "tage",
@@ -2213,7 +2213,7 @@
           "first_step": "Suche mit jemandem Diepoldsau am Rhein. Zeige zwei Stellen, an denen du das Wasser vergleichen möchtest."
         }
       ],
-      "law_simple": "Braunes Wasser allein erklärt die Ursache nicht. Die Behörde muss handeln, wenn das Wasser die verlangte Qualität verfehlt oder man es nicht mehr wie vorgesehen nutzen kann. Sie sucht die Ursache und prüft, was hilft. Im Spiel misst die Fachstelle bereits. Sie kennt die Ursache noch nicht. Du wählst den Zeitpunkt des Berichts an das Dorf.",
+      "law_simple": "Braunes Wasser allein verrät noch nicht, woher die Trübung kommt. Die Behörde muss handeln, wenn das Wasser die verlangte Qualität verfehlt oder man es nicht mehr wie vorgesehen nutzen kann. Sie sucht die Ursache und prüft, was hilft. Im Spiel misst die Fachstelle bereits. Sie kennt die Ursache noch nicht. Du entscheidest, wann die Gemeinde dem Dorf berichtet.",
       "argument_fact": "Eine Messung zeigt, wie trüb das Wasser ist. Sie verrät dir allein noch nicht, woher die Trübung kommt.",
       "look_closer": "Ein Foto von einer Brücke aus zeigt braunes Wasser. Wo würdest du ein zweites Foto machen, um zu sehen, ob der Bach schon vor der Brücke braun war?"
     },
@@ -2245,7 +2245,7 @@
       "roles": [
         {
           "name": "Mit einer Arbeitsprobe",
-          "body": "Du bewirbst dich um eine Lehrstelle. Bei deiner Bewerbung ist ein Foto von einem Velorad, das du selbst repariert hast. Das Programm liest nur das Formular und sieht das Foto nicht.",
+          "body": "Du bewirbst dich um eine Lehrstelle. Deiner Bewerbung liegt ein Foto eines Velorads bei, das du selbst repariert hast. Das Programm liest nur das Formular und sieht das Foto nicht.",
           "question": "Was würdest du der Werkstatt über das Foto sagen, wenn du um einen zweiten Blick auf deine Bewerbung bittest?"
         },
         {
@@ -2255,7 +2255,7 @@
         },
         {
           "name": "Beim Bauen des Formulars",
-          "body": "Du gestaltest das Formular für die Lehrstelle. Ein Foto von einer Reparatur liegt der Bewerbung bei. Das Programm kann nur die Felder im Formular lesen.",
+          "body": "Du gestaltest das Formular für die Lehrstelle. Manche Bewerbende legen ein Foto einer eigenen Reparatur bei. Das Programm kann nur die Felder im Formular lesen.",
           "question": "Was würdest du im Formular fragen, damit jemand eine selbst gemachte Reparatur beschreiben kann?"
         }
       ],
@@ -2281,7 +2281,7 @@
       "politics_label": "Datenschutz in der Praxis",
       "politics": {
         "title": "Wann entscheidet das Programm allein?",
-        "body": "Das Bundesamt für Justiz erklärt den Unterschied zwischen einem Programm, das eine Entscheidung vorbereitet, und einem Entscheid, den es selbst trifft. Es kommt darauf an, welche Rolle ein Mensch bei der Prüfung wirklich spielt.",
+        "body": "Das Bundesamt für Justiz erklärt den Unterschied zwischen einem Programm, das einen Entscheid nur vorbereitet, und einem Programm, das selbst entscheidet. Es kommt darauf an, welche Rolle ein Mensch bei der Prüfung wirklich spielt.",
         "source": {
           "label": "Bundesamt für Justiz · FAQ zum Datenschutzrecht, Ziff. 6.2.1 und 6.2.2 (PDF)",
           "url": "https://www.bj.admin.ch/dam/de/sd-web/c5C2op-xg4WY/faq-dsr.pdf#page=32"
@@ -2322,7 +2322,7 @@
       ],
       "workshop": {
         "question": "Soll ein Mensch dieses Dossier prüfen?",
-        "context": "Bei drei Prüfungen von zehn schaut die Werkstatt die Losnummern 1 bis 3 an. Bittet die Person mit Nummer 8 um eine Prüfung, kommt im ersten Programm eine Prüfung dazu. Probiere dieselbe Bitte für Nummer 2. Über die Lehrstelle entscheidet die Werkstatt.",
+        "context": "Prüft die Werkstatt drei von zehn Dossiers, schaut sie die Losnummern 1 bis 3 an. Bittet die Person mit Nummer 8 um eine Prüfung, kommt im Code «Bitte oder Stichprobe» eine Prüfung dazu. Probiere dieselbe Bitte für Nummer 2. Über die Lehrstelle entscheidet die Werkstatt.",
         "fields": [
           {
             "name": "los",
@@ -2374,7 +2374,7 @@
             ]
           }
         ],
-        "reflection": "Bei der letzten Losnummer bittet jemand um Prüfung. Wann übergeht der zweite Code die Bitte? Was ändert sich, wenn du alle zehn Dossiers anschauen lässt?",
+        "reflection": "Bei der letzten Losnummer bittet jemand um Prüfung. Wann übergeht der Code «Nur die Stichprobe» die Bitte? Was ändert sich, wenn du alle zehn Dossiers anschauen lässt?",
         "step_labels": {
           "ausserhalb": "Bewerbungen ausserhalb der ersten Stichprobe (von 10)",
           "zusatz": "Zusätzliche Prüfung für diese Bewerbung auf Wunsch (1 = ja, 0 = nein)"
@@ -2430,9 +2430,9 @@
       "options": null,
       "read_aloud": "Jemand findet einen Schlüsselbund mit einem bunten Anhänger. Am Schalter soll ein Zettel helfen, die Schlüssel zurückzugeben. Was schreibst du auf den Zettel? Wer die Schlüssel abholt, soll noch etwas beschreiben können.",
       "stories": [
-        "Jemand hat auf dem Fussweg Schlüssel gefunden. Das Fundbüro will sie auf einem Zettel beschreiben. Vier Dinge helfen beim Erkennen, zum Beispiel die Zahl der Schlüssel und die Farbe des Anhängers. Wer die Schlüssel abholt, soll etwas nennen, das nicht auf dem Zettel steht. Wie viele der vier Dinge schreibst du auf?",
+        "Jemand hat auf dem Fussweg Schlüssel gefunden. Das Fundbüro will sie auf einem Zettel beschreiben. An vier Dingen kann man die Schlüssel erkennen, zum Beispiel an der Zahl der Schlüssel und an der Farbe des Anhängers. Wer die Schlüssel abholt, soll etwas nennen, das nicht auf dem Zettel steht. Wie viele der vier Dinge schreibst du auf?",
         "Das Fundbüro kennt vier Merkmale eines Schlüsselbunds. Es nennt keine Adresse. Je mehr Merkmale auf dem Aushang stehen, desto leichter erkennt jemand die eigenen Schlüssel. Wie viele der vier Merkmale sollen auf den Aushang? Was kann das Fundbüro bei der Abholung noch fragen?",
-        "Ein Aushang mit wenigen Angaben erreicht vielleicht viele Menschen, die einen anderen Schlüsselbund suchen. Zu viele Angaben machen es leicht, den Fund einfach zu beschreiben. Wähle aus vier Merkmalen die Zahl für den öffentlichen Text. Begründe, was für die Prüfung übrig bleiben soll.",
+        "Bei einem Aushang mit wenigen Angaben melden sich vielleicht viele Menschen, die eigentlich einen anderen Schlüsselbund suchen. Stehen zu viele Angaben darauf, kann auch jemand den Fund beschreiben, dem er nicht gehört. Wähle aus vier Merkmalen die Zahl für den öffentlichen Text. Begründe, was für die Prüfung übrig bleiben soll.",
         "Das Fundbüro plant einen Aushang ohne Namen, Adresse oder Foto. Vier unterscheidbare Merkmale stehen zur Wahl. Wie würdest du den Informationsgewinn für Suchende gegen den Verlust unabhängiger Erkennungsmerkmale abwägen?"
       ],
       "adult_angle": "Entwirf ein Verfahren für Hinweis und Rückgabe als zwei getrennte Entscheidungen. Was würde zeigen, dass dein Aushang Fehlmeldungen senkt, ohne Menschen mit unsicherer Erinnerung auszuschliessen?",
@@ -2455,7 +2455,7 @@
       ],
       "prompts": [
         "Wer könnte die Schlüssel auf deinem Aushang wiedererkennen?",
-        "Was kann auch jemand wissen, dem der Bund nicht gehört?",
+        "Was kann auch jemand wissen, dem der Schlüsselbund nicht gehört?",
         "Was würdest du bei zwei glaubhaften Antworten tun?"
       ],
       "keywords": [
@@ -2508,7 +2508,7 @@
       ],
       "workshop": {
         "question": "Dürfen diese Angaben gemeinsam auf den Aushang?",
-        "context": "Am Schlüsselbund fallen vier Merkmale auf. Addiere die bereits genannten und die neuen Angaben. Eine Regel prüft deine gewählte Höchstzahl. Die andere lässt unabhängig davon mindestens zwei Merkmale für die Abholung übrig.",
+        "context": "Am Schlüsselbund fallen vier Merkmale auf. Addiere die bereits genannten und die neuen Angaben. Eine Regel prüft deine gewählte Höchstzahl. Die andere verlangt, dass unabhängig davon mindestens zwei Merkmale für die Abholung übrig bleiben.",
         "fields": [
           {
             "name": "schon",
@@ -2615,7 +2615,7 @@
         "An den Sträuchern sind genug Beeren reif, um acht Tassen zu füllen. Die erste Gruppe legt selbst fest, wie viel sie für Tiere und spätere Gruppen stehen lässt. Was spricht für eine feste Reserve, auch wenn ihr nicht wisst, wie viele nach euch kommen?",
         "Die Gruppe führt eine freiwillige Reserve für einen Sammelort ein. Sie kennt den heutigen Bestand, weiss aber wenig über weitere Gruppen und Tiere. Welche Beobachtung würde eine feste Zahl für den nächsten Besuch fragwürdig machen?"
       ],
-      "adult_angle": "Vergleiche eine feste Reserve mit einer Regel, die mit dem verfügbaren Bestand wächst. Wer trägt bei einer schlechten Ernte das Risiko beider Regeln, und wie könntest du die Interessen späterer Besucher und der Tiere berücksichtigen?",
+      "adult_angle": "Vergleiche eine feste Reserve mit einer Regel, die mit dem verfügbaren Bestand wächst. Wer trägt bei einer schlechten Ernte bei jeder der beiden Regeln das Risiko, und wie könntest du die Interessen später Kommender und der Tiere berücksichtigen?",
       "roles": [
         {
           "name": "Beim Zvieri",
@@ -2629,7 +2629,7 @@
         },
         {
           "name": "Mit dem Feldstecher",
-          "body": "Du kommst oft zum Strauch, um Vögel zu beobachten. Auch sie fressen reife Beeren. Wie viele morgen kommen, weisst du nicht.",
+          "body": "Du kommst oft zum Strauch, um Vögel zu beobachten. Auch sie fressen reife Beeren. Wie viele Vögel morgen kommen, weisst du nicht.",
           "question": "Was würdest du der Gruppe vor dem Pflücken zeigen?"
         }
       ],
@@ -2651,7 +2651,7 @@
       "law_simple": "Das Gesetz erlaubt das Sammeln wilder Beeren im Wald in dem Umfang, der am Ort üblich ist. Für bestimmte Orte können Einschränkungen gelten. Im Spiel gelten die Tassen nur als Vorschlag für eure eigene Gruppe.",
       "public_label": "Frage an die Gruppe",
       "public_title": "Wer kommt nach euch?",
-      "public_text": "Legt acht Spielsteine als Beerenportionen hin. Nehmt eure Portionen weg. Zeigt, welche später noch da sind.",
+      "public_text": "Legt acht Spielsteine als Beerenportionen hin. Nehmt so viele weg, wie ihr pflücken wollt. Zeigt, welche später noch da sind.",
       "politics_label": "Wald als Erholungsraum",
       "politics": {
         "title": "Wer darf im Wald sammeln?",
@@ -2767,7 +2767,7 @@
         }
       ],
       "argument_fact": "Mit allen reifen Beeren könntet ihr acht Tassen füllen. Pflückt ihr drei Tassen voll, reichen die übrigen Beeren noch für fünf.",
-      "look_closer": "Am Wegrand sind die Beeren auf der einen Seite reif, auf der anderen noch grün. Welche würdest du bei der heutigen Zählung mitrechnen?"
+      "look_closer": "Am Wegrand sind die Beeren auf der einen Seite des Strauchs reif, auf der anderen noch grün. Welche würdest du heute mitzählen?"
     },
     {
       "slug": "sankt-galler-globus",
@@ -2792,12 +2792,12 @@
         "Original in Zürich, Nachbau in St. Gallen",
         "Ausleihe: Beide Städte zeigen das Original"
       ],
-      "read_aloud": "Auf einer alten Kugel sind die Erde und die Sterne gemalt. Das ist ein Globus. Soldaten aus Zürich nahmen ihn vor langer Zeit in St. Gallen mit. Heute steht er in Zürich. Eine Frau kann einen zweiten bauen. Wo soll der alte Globus stehen?",
+      "read_aloud": "Auf einer alten Kugel sind die Erde und die Sterne gemalt. Das ist ein Globus. Soldaten aus Zürich nahmen ihn vor langer Zeit in St. Gallen mit. Heute steht er in Zürich. Eine Handwerkerin kann einen zweiten Globus bauen. Wo soll der alte Globus stehen?",
       "stories": [
-        "Vor langer Zeit haben Soldaten einen bemalten Globus aus St. Gallen mitgenommen. Er steht in einem Museum in Zürich. Ein Kind dort besucht ihn mit dem Grosi. Ein Kind in St. Gallen möchte den Globus zurück. Jemand bietet an, eine Kopie zu machen. Welche Stadt soll den alten Globus haben?",
+        "Vor langer Zeit haben Soldaten einen bemalten Globus aus St. Gallen mitgenommen. Er steht in einem Museum in Zürich. Ein Kind aus Zürich besucht ihn dort mit seiner Grossmutter. Ein Kind in St. Gallen möchte den Globus zurück. Jemand bietet an, eine Kopie zu machen. Welche Stadt soll den alten Globus haben?",
         "1712 haben Soldaten aus Zürich den Globus aus dem Kloster St. Gallen mitgenommen. Ein Kind sagt, St. Gallen solle genau den Gegenstand bekommen, der weggenommen wurde. Ein Kind in Zürich fragt, was die Besucherinnen und Besucher dort stattdessen sehen könnten. Wenn du einer Stadt eine funktionierende Kopie anbieten könntest, wo würde das Original hinkommen?",
         "Zürcher Truppen haben den Globus 1712 aus dem Kloster St. Gallen mitgenommen. Stell dir vor, die beiden Kantone sprechen Jahrhunderte später über seine Zukunft. Ein Kind möchte das Original zurück. Ein anderes möchte, dass Familien in Zürich ihn weiterhin besuchen können. Eine Handwerkerin kann eine funktionierende Kopie bauen. Was würdest du vorschlagen?",
-        "Zürich hat den Globus 1712 während eines Kriegs aus St. Gallen mitgenommen. Stell dir vor, du verhandelst Jahrhunderte später über seine Zukunft. Gibt man das Original zurück, könnte man damit anerkennen, wie es weggekommen ist. Bleibt es in Zürich, bleibt ein vertrautes Ausstellungsstück erhalten. Mit einer funktionierenden Kopie oder einer Ausleihe könnten die Menschen in beiden Städten einen Globus sehen. Was bliebe bei jeder dieser Lösungen offen?"
+        "Zürich hat den Globus 1712 während eines Kriegs aus St. Gallen mitgenommen. Stell dir vor, du verhandelst Jahrhunderte später über seine Zukunft. Gibt man das Original zurück, könnte man damit anerkennen, dass es im Krieg weggenommen wurde. Bleibt es in Zürich, bleibt ein vertrautes Ausstellungsstück erhalten. Mit einer funktionierenden Kopie oder einer Ausleihe könnten die Menschen in beiden Städten einen Globus sehen. Was bliebe bei jeder dieser Lösungen offen?"
       ],
       "adult_angle": "Angenommen, die drehbare Kopie eignet sich besser, um Kindern die Sternbilder zu zeigen. Wie wichtig ist das für die Frage, wer das 1712 weggenommene Original erhalten soll?",
       "roles": [
@@ -2818,7 +2818,7 @@
         }
       ],
       "prompts": [
-        "Warum könnte St. Gallen das Original immer noch wichtig sein, auch wenn der Nachbau genau gleich aussieht?",
+        "Warum könnte das Original für St. Gallen immer noch wichtig sein, auch wenn der Nachbau genau gleich aussieht?",
         "Welche Belege würdest du dir wünschen, bevor du vorschlägst, den originalen Globus zwischen Zürich und St. Gallen auszuleihen?",
         "Was könnte jemand aus Zürich dagegen sagen, das Original zurückzugeben, und was würdest du antworten?"
       ],
@@ -2830,8 +2830,8 @@
       "norm_primary": "Kanton Zürich · Der Bau des zweiten Globus",
       "norm_second": "Den Globus drehen und seine Bilder erkunden",
       "docket": "Vereinbarung zweier Kantone",
-      "erwaegung": "Die Medienmitteilung des Kantons Zürich vom Juli 2009 berichtet über den Nachbau des Globus für St. Gallen. Er gehört zu einer Einigung zwischen den beiden Kantonen. Das Original bleibt in Zürich. Die Mitteilung hält eine ausgehandelte Lösung fest. Sie stellt keine allgemeine Regel auf, ob Dinge zurückgegeben werden müssen, die im Krieg weggenommen wurden.",
-      "feynman": "Die Medienmitteilung des Kantons Zürich vom Juli 2009 berichtet über den Nachbau des Globus für St. Gallen. Er gehört zu einer Einigung zwischen den beiden Kantonen. Das Original bleibt in Zürich. Die Mitteilung hält eine ausgehandelte Lösung fest. Sie stellt keine allgemeine Regel auf, ob Dinge zurückgegeben werden müssen, die im Krieg weggenommen wurden.",
+      "erwaegung": "Die Medienmitteilung des Kantons Zürich vom Juli 2009 berichtet über den Nachbau des Globus für St. Gallen. Der Nachbau ist Teil einer Einigung zwischen den beiden Kantonen. Das Original bleibt in Zürich. Die Mitteilung hält eine ausgehandelte Lösung fest. Sie stellt keine allgemeine Regel auf, ob Dinge zurückgegeben werden müssen, die im Krieg weggenommen wurden.",
+      "feynman": "Die Medienmitteilung des Kantons Zürich vom Juli 2009 berichtet über den Nachbau des Globus für St. Gallen. Der Nachbau ist Teil einer Einigung zwischen den beiden Kantonen. Das Original bleibt in Zürich. Die Mitteilung hält eine ausgehandelte Lösung fest. Sie stellt keine allgemeine Regel auf, ob Dinge zurückgegeben werden müssen, die im Krieg weggenommen wurden.",
       "law_simple": "Zürich und St. Gallen haben sich über diesen einen Globus geeinigt. Zürich behielt das Original. St. Gallen erhielt 2009 einen Nachbau, der sich drehen lässt. Das ist keine Regel für jeden Fall.",
       "public_label": "Gemeinsam prüfen",
       "public_title": "Zwei Seiten am Tisch",
@@ -2872,7 +2872,7 @@
       ],
       "workshop": {
         "question": "Passen beide Ausstellungen des Originals in ein Jahr?",
-        "context": "Probier eine erfundene Ausleihe aus. Eine Fachperson für Restaurierung hat gesagt, dass der Globus sicher reisen kann. Rechne mit 52 Wochen. Jeder Umzug dauert zwei Wochen, mit Einpacken und Wiederaufstellen in der Ausstellung. Ein Plan endet in der zweiten Stadt. Beim anderen kommt der Globus vor Jahresende zurück.",
+        "context": "Spielt eine Leihgabe durch. Nehmt dafür an, eine Fachperson habe den Transport des alten Globus geprüft und für sicher befunden. Ihr habt 52 Wochen. Für das Einpacken, den Transport und das Aufstellen braucht es pro Weg zwei Wochen. Beim ersten Plan bleibt der Globus in der zweiten Stadt. Beim anderen muss er vor Jahresende zurück sein.",
         "fields": [
           {
             "name": "zuerich",
@@ -2975,16 +2975,16 @@
       "options": [
         "Strasse offen lassen, anderen Spielort suchen",
         "Spielstrasse testen, Pause für Herrn Roth",
-        "Spielstrasse testen, Pause und Hilfe beim Überqueren"
+        "Spielstrasse mit einer Pause und einer Hilfe für Kinder auf der Ausweichroute"
       ],
-      "read_aloud": "Ida möchte am Sonntag draussen skaten. Herr Roth kommt mit dem Auto nach Hause und kann nur ein paar Schritte bis zu seiner Tür gehen. Soll Ida heute woanders skaten, oder sollen die Kinder mit Spielen aufhören, während er vor seinem Haus aussteigt?",
+      "read_aloud": "Ida möchte am Sonntag draussen skaten. Herr Roth kommt mit dem Auto nach Hause und kann nur ein paar Schritte bis zu seiner Tür gehen. Soll Ida heute woanders skaten, oder sollen die Kinder das Spiel kurz unterbrechen, während er vor seinem Haus aussteigt?",
       "stories": [
-        "Ida möchte am Sonntag auf der flachen Strasse vor ihrem Haus skaten. Herr Roth wird mit dem Auto nach Hause gebracht. Er kann vom Auto bis zu seiner Tür nur ein paar Schritte gehen. Können die Kinder einen Platz zum Skaten einrichten und ihm trotzdem einen Weg nach Hause freilassen?",
+        "Ida möchte am Sonntag auf der flachen Strasse vor ihrem Haus Rollschuh fahren. Herr Roth wird mit dem Auto heimgebracht. Er kann nur ein paar Schritte gehen und muss vor seiner Haustür aussteigen. Wie könnten die Kinder dort spielen und ihm den Weg freihalten?",
         "Ida und ihre Freundinnen und Freunde bitten den Gemeinderat, ihre Strasse am Sonntag für Autos zu sperren, damit sie Rollschuh fahren können. Herr Roth kann nur wenige Schritte gehen und wird an diesem Tag mit dem Auto nach Hause gebracht. Elif wohnt in der Nachbarstrasse. Sie fürchtet, dass ihr Bruder wegen der umgeleiteten Autos kaum noch über die Strasse kommt. Was sollen die Kinder vorschlagen?",
         "Idas Gruppe möchte dem Gemeinderat eine Petition schicken. Sie wünscht sich einen autofreien Sonntagnachmittag in ihrer Strasse. Herr Roth schafft nur wenige Schritte. Er wird nach Hause gefahren und fragt, ob das Spiel kurz unterbrochen werden kann, damit er vor seiner Haustür aussteigen kann. Elif warnt: Die Umleitung führt an ihrem Haus vorbei, und dort geht ihr Bruder über die Strasse. Was würdest du vorschlagen?",
-        "Ida möchte, dass der Gemeinderat in ihrer Strasse einen autofreien Sonntagnachmittag ausprobiert. Herr Roth kann nicht von der Ecke aus nach Hause gehen. Man weiss, wann er ankommt, und er bittet darum, dass das Spiel genau dann stoppt. Elif aus der Nachbarstrasse sagt: Wegen der Umleitung würde der Verkehr genau dort vorbeifahren, wo ihr Bruder über die Strasse geht. Würdest du vorschlagen, die Strasse offen zu lassen, eine Pause zu machen oder eine Pause zu machen und zusätzlich eine Person hinzustellen, die beim Überqueren hilft?"
+        "Ida schlägt dem Gemeinderat einen autofreien Sonntagnachmittag vor. Herr Roth kann den Weg von der Strassenecke bis zu seiner Haustür nicht zu Fuss gehen. Er kennt seine Ankunftszeit und bittet die Kinder, ihr Spiel kurz zu unterbrechen. Elifs Bruder muss die Nachbarstrasse überqueren, über die dann die Autos fahren. Welche Lösung schlägst du den dreien vor?"
       ],
-      "adult_angle": "Woran würde man erkennen, dass eine Helferin oder ein Helfer beim Überqueren an der Umleitung Kinder wie Elifs Bruder wirklich schützt und die Gefahr nicht einfach an einen anderen Ort oder in eine andere Zeit verschiebt?",
+      "adult_angle": "Woran liesse sich erkennen, ob eine Begleitperson auf der Ausweichroute Elifs Bruder das Überqueren erleichtert? Wohin könnte sich die Gefahr verlagern?",
       "roles": [
         {
           "name": "Ida",
@@ -3003,7 +3003,7 @@
         }
       ],
       "prompts": [
-        "Warum ist Idas ebene Strasse zum Rollschuhfahrenlernen vielleicht besser als ein anderer Spielort, der weiter weg ist?",
+        "Warum kann Ida auf ihrer ebenen Strasse vielleicht besser Rollschuh fahren lernen als an einem Spielort, der weiter weg ist?",
         "Woran könnte der Gemeinderat erkennen, ob Kinder wie Elifs Bruder wegen der umgeleiteten Autos schlechter über die Nachbarstrasse kommen?",
         "Was könnte jemand dagegen sagen, dass das Spiel unterbrochen wird, wenn Herr Roth ankommt? Und was würdest du antworten?"
       ],
@@ -3032,7 +3032,7 @@
       },
       "parl_title": "Zwei Strassen auf dem Tisch",
       "parl_pro": "Wenn die Strasse gesperrt ist, haben Kinder nahe bei ihrem Zuhause einen ebenen, ruhigen Ort zum Spielen.",
-      "parl_con": "Wenn die Strasse offen bleibt, fährt nicht mehr Verkehr durch eine Strasse, wo andere Kinder hinübergehen.",
+      "parl_con": "Wenn die Strasse offen bleibt, wird kein zusätzlicher Verkehr durch eine Strasse geleitet, in der andere Kinder hinübergehen.",
       "lit": {
         "author": "Stadt Bern",
         "work": "Der Vorschlag des Kinderparlaments",
@@ -3057,8 +3057,8 @@
         0
       ],
       "workshop": {
-        "question": "Kann die Spielgruppe eine lange Runde am Stück fahren?",
-        "context": "Die Kinder rollen vor und nach der Pause für Herrn Roth. Während er aussteigt, ist die Strasse frei. Trag die Spielminuten vor und nach der Pause ein. Zählen für eine halbe Stunde alle Spielminuten zusammen, oder braucht es 30 Minuten am Stück?",
+        "question": "Haben die Kinder eine halbe Stunde zum Rollschuhfahren?",
+        "context": "Die Kinder rollen vor und nach der Pause für Herrn Roth. Während er aussteigt, ist die Strasse frei. Trag die Spielminuten vor und nach der Pause ein. Reicht es für eine halbe Stunde, alle Spielminuten zusammenzuzählen, oder braucht es 30 Minuten am Stück?",
         "fields": [
           {
             "name": "vorher",
@@ -3112,7 +3112,7 @@
             ]
           }
         ],
-        "reflection": "Verkürze die zweite Spielzeit. Was lässt sich so berechnen? Was müsstest du über Elifs Strasse noch erfahren?"
+        "reflection": "Verkürze die zweite Spielzeit. Was zeigen jetzt deine beiden Rechnungen? Was müsstest du über Elifs Strasse noch erfahren?"
       },
       "thought": {
         "shared": "Idas Strasse ist am Sonntag zum Rollschuhfahren gesperrt. Wenn Herr Roth ankommt, macht das Spiel Pause, damit er vor seiner Haustür aussteigen kann. Die Autos fahren durch die Nachbarstrasse.",
@@ -3132,7 +3132,7 @@
           "portal": "geo",
           "url": "https://map.geo.admin.ch/",
           "label": "Wo würden die umgeleiteten Autos durchfahren?",
-          "first_step": "Suche das Quartier Mattenhof in Bern und fahre zwei Strassen nach, die sich treffen.",
+          "first_step": "Suche das Quartier Mattenhof in Bern auf einer Karte und fahre mit dem Finger zwei Strassen nach, die sich kreuzen.",
           "task": "Zeichne eine mögliche Umleitung und markiere eine Stelle zum Überqueren. Was könntest du nur herausfinden, wenn du den Verkehr zählst oder Leute fragst, die dort unterwegs sind?"
         }
       ],
@@ -3165,11 +3165,11 @@
       "read_aloud": "Mia hat ein blaues Tuch. Das ist der Teich vom Biber. Ihre Spielfigur muss daran vorbei. Sie kann um den Teich herumgehen. Oder Mia legt ein Stück Karton darüber, als kleine Brücke. Bei welchem Weg hat der Biber noch einen ruhigen Platz?",
       "stories": [
         "Bei Castrisch hat ein Biber seinen Damm erhöht, und es hat stark geregnet. Ein Teil des Wegs wurde überflutet. Nela möchte über eine Holzbrücke gehen. Samir fragt sich, ob ein Kinderwagen auf den schmalen Weg um das Wasser herum passt. Welchen Weg würdest du ausprobieren?",
-        "Ein Biberdamm und starker Regen haben bei Castrisch einen Weg überflutet. Nela wünscht sich einen Holzsteg, um Biberspuren zu beobachten. Samir möchte genug Platz für einen Kinderwagen. Der Ranger möchte für die Tiere einen ruhigen Futterplatz. Wo würdest du nach einem Weg suchen?",
-        "Bei Castrisch wurde ein Teil des Wanderwegs überflutet. Stell dir vor, du planst zwei Abschnitte. Auf dem einen Abschnitt könnte ein Umweg die fressenden Biber meiden, auf dem anderen würde er die Leute direkt an ihnen vorbeiführen. Wie würdest du an jeder Stelle zwischen einem Umweg und einem Holzsteg entscheiden?",
-        "Bei Castrisch haben ein höherer Biberdamm und starker Regen ein Stück eines Wanderwegs unter Wasser gesetzt. Nela ist für einen Holzsteg. Er hält die Besucherinnen und Besucher auf einer festen Linie über dem nassen Boden. Samir sagt, den schmalen Umweg gibt es ja schon, aber ein Kinderwagen passt dort kaum durch. Welcher Vorschlag bringt Zugang, Kosten und die Ruhe der Biber am besten zusammen?"
+        "Ein Biberdamm und starker Regen haben bei Castrisch einen Weg überflutet. Nela möchte von einem Holzsteg aus nach Biberspuren suchen. Samir fragt, wo er mit dem Kinderwagen durchkommt. Die Rangerin möchte den Bibern einen ruhigen Fressplatz lassen. Wo würdest du den Weg anlegen?",
+        "Bei Castrisch stand ein Teil des Wanderwegs unter Wasser. Stell dir vor, du planst den Weg an zwei Stellen neu. An der ersten Stelle führt ein Umweg weit am Fressplatz der Biber vorbei. An der zweiten kämen die Leute den Tieren dabei ganz nahe. Wo würdest du den Weg verlegen, wo einen Holzsteg bauen?",
+        "Bei Castrisch haben ein höherer Biberdamm und starke Regenfälle einen Wanderweg überschwemmt. Nela schlägt einen Holzsteg vor. Er würde die Wandernden auf einem Weg über die nasse Stelle führen. Samir kennt den schmalen Pfad rundherum, kommt dort aber kaum mit dem Kinderwagen durch. Wie würdest du die Zugänglichkeit, die Baukosten und die Ruhe der Biber gewichten?"
       ],
-      "adult_angle": "Woran würde man erkennen, dass ein Holzsteg die Biber weniger stört als ein Umweg? Und was würde dagegen sprechen?",
+      "adult_angle": "Woran würde man erkennen, dass ein Holzsteg die Biber weniger stört als ein Umweg? Und welche Beobachtung würde dagegen sprechen?",
       "roles": [
         {
           "name": "Nela",
@@ -3189,7 +3189,7 @@
       ],
       "prompts": [
         "Warum braucht das Wegstück neben dem Fressplatz vom Biber vielleicht eine andere Lösung als ein Stück weiter weg?",
-        "Was könntest du am überfluteten Weg bei Castrisch beobachten, um zu zeigen, ob Wandernde die Biber stören?",
+        "Woran könntest du am überfluteten Weg bei Castrisch erkennen, ob Wandernde die Biber stören?",
         "Jemand sagt: Ein Holzsteg bringt mehr Leute nah an den Teich. Was würdest du antworten?"
       ],
       "keywords": [
@@ -3209,7 +3209,7 @@
       "politics_label": "Blick in die Quelle",
       "politics": {
         "title": "Was hat der Rangerdienst wirklich gemacht?",
-        "body": "Schau im Bericht des Rangerdienstes den Abschnitt 4.2 «Biber» und das Foto auf der gedruckten Seite 16 an. Dort findest du, was an jeder überfluteten Stelle gemacht wurde. Das ist ein festgehaltenes Ergebnis für diesen Ort. Was eure Klasse entscheidet, ist ein eigener, ausgedachter Vorschlag.",
+        "body": "Schau im Bericht des Rangerdienstes den Abschnitt 4.2 «Biber» und das Foto auf der gedruckten Seite 16 an. Dort findest du, was an jeder überfluteten Stelle gemacht wurde. So wurde es an diesem Ort tatsächlich umgesetzt. Was eure Klasse entscheidet, ist ein eigener, ausgedachter Vorschlag.",
         "source": {
           "label": "Rangerdienst Rheinschlucht · Bericht und Foto, S. 16",
           "url": "https://www.rheinschlucht.ch/wp-content/uploads/2024/04/Schlussbericht-Rheinschlucht-2023.pdf#page=17"
@@ -3243,7 +3243,7 @@
       ],
       "workshop": {
         "question": "Reicht der Platz an der engsten Stelle?",
-        "context": "Teste einen ausgedachten Weg mit einem Kinderwagen, der 70 Zentimeter breit ist. Gib die gemessene freie Breite an der engsten Stelle ein und den Abstand, den du auf jeder Seite möchtest. Das sind Zahlen zum Planen. Auch der Boden, die Steigung und Platz zum Kreuzen sind wichtig.",
+        "context": "Stell dir einen Weg und einen Kinderwagen vor, der 70 Zentimeter breit ist. Gib die Breite des Wegs an der engsten Stelle ein. Wie viel Abstand soll links und rechts bleiben? Auf einem echten Weg zählen auch die Steigung, der Untergrund und der Platz zum Kreuzen.",
         "fields": [
           {
             "name": "breite",
@@ -3266,7 +3266,7 @@
             "code": "const mitrand = 70 + rand * 2;\nconst platz = breite - 70;\nreturn platz >= 0;"
           },
           {
-            "label": "Gewählten Abstand auf beiden Seiten lassen",
+            "label": "Gewählten Abstand auf beiden Seiten einrechnen",
             "code": "const mitrand = 70 + rand * 2;\nconst platz = breite - 70;\nreturn breite >= mitrand;"
           }
         ],
@@ -3322,7 +3322,7 @@
         }
       ],
       "argument_fact": "Samir möchte wissen, ob ein Kinderwagen auf den neuen Weg passt. Um die nasse Stelle führt schon ein schmaler Pfad.",
-      "look_closer": "Wo auf dem Bild ist der Damm vom Biber, und woraus ist er gebaut?"
+      "look_closer": "Wo ist auf dem Bild der Biberdamm, und woraus ist er gebaut?"
     },
     {
       "slug": "elektrosammlung",
@@ -3343,18 +3343,18 @@
       "unit": " Geräte",
       "step": 1,
       "options": null,
-      "read_aloud": "Ein alter Toaster soll zur Sammelstelle. Ein Wagen kann ihn und andere Geräte abholen. Soll er schon mit wenigen Geräten fahren, damit niemand lange wartet, oder warten, bis mehr mitfahren?",
+      "read_aloud": "Ein alter Toaster soll zur Sammelstelle. Ein Wagen kann ihn und andere Geräte abholen. Soll der Wagen schon mit wenigen Geräten fahren, damit niemand lange wartet, oder warten, bis mehr Geräte angemeldet sind?",
       "stories": [
-        "Ein alter Toaster und ein kaputtes Radio gehören zur Rückgabe. Ein Quartier will zusätzlich Geräte mit einem Wagen abholen. Jede Fahrt kostet Zeit. Manche können ihre Geräte kaum selbst tragen. Wie viele Geräte sollen angemeldet sein, bevor der Wagen fährt?",
+        "Ein alter Toaster und ein kaputtes Radio sollen zur Sammelstelle. Im Quartier könnte ein Wagen solche Geräte abholen. Jede Fahrt kostet Zeit. Manche Leute können ihre Geräte kaum selbst tragen. Wie viele Geräte sollen angemeldet sein, bevor der Wagen fährt?",
         "Die gewöhnlichen Rückgabestellen bleiben offen. Neu könnte ein Sammelwagen kleine Geräte im Quartier abholen. Früh fahren verkürzt die Wartezeit. Länger sammeln kann Wege sparen. Wähle, ab wie vielen angemeldeten Geräten der Wagen losfährt.",
-        "Ein Quartier testet eine freiwillige Abholung. Pro Gerät zählt eine Anmeldung. Das Modell behandelt ein Radio wie einen Toaster. Ab welcher Zahl von Geräten soll die Fahrt stattfinden? Wen übersieht eine reine Mengenregel?",
+        "Ein Quartier testet eine freiwillige Abholung. Jedes Gerät wird einzeln angemeldet. Das Modell behandelt ein Radio wie einen Toaster. Ab welcher Zahl von Geräten soll die Fahrt stattfinden? Wen übersieht eine reine Mengenregel?",
         "Die Rückgabe über Handel und Sammelstellen bleibt möglich. Ein Quartier erwägt einen zusätzlichen Abholdienst mit einer Mindestzahl angemeldeter Geräte. Welche zweite Grösse wäre nötig, um die Regel für Menschen mit eingeschränkter Mobilität zu prüfen?"
       ],
       "adult_angle": "Entwirf eine Auswertung für einen befristeten Abholversuch. Vergleiche gebündelte Fahrten, vermiedene Einzelfahrten und die Wartezeit jener, die selbst keine Rückgabestelle erreichen können. Welche dieser Grössen fehlt in der einfachen Zählregel?",
       "roles": [
         {
           "name": "Mit dem alten Toaster",
-          "body": "Die Rückgabestelle liegt jenseits des Hügels. Zu Fuss ist dir der Weg mit dem Gerät zu beschwerlich.",
+          "body": "Die Rückgabestelle liegt auf der anderen Seite des Hügels. Zu Fuss ist dir der Weg mit dem Gerät zu beschwerlich.",
           "question": "Wie lange wäre es für dich vertretbar, auf die Abholung zu warten?"
         },
         {
@@ -3383,14 +3383,14 @@
       "docket": "Art. 5 und 6 VREG",
       "erwaegung": "Art. 5 VREG regelt die Rückgabe, Art. 6 die Rücknahme. Händler müssen Geräte der Art, die sie im Sortiment führen, unentgeltlich zurücknehmen. Die Rücknahme ist nicht an einen Neukauf gebunden. Die Schwelle für eine freiwillige Abholfahrt im Quartier ändert diese Rückgabewege nicht.",
       "feynman": "Art. 5 VREG regelt die Rückgabe, Art. 6 die Rücknahme. Händler müssen Geräte der Art, die sie im Sortiment führen, unentgeltlich zurücknehmen. Die Rücknahme ist nicht an einen Neukauf gebunden. Die Schwelle für eine freiwillige Abholfahrt im Quartier ändert diese Rückgabewege nicht.",
-      "law_simple": "Alte elektrische Geräte gehören zur Rückgabe. Ein Geschäft, das Geräte dieser Art verkauft, nimmt sie kostenlos zurück, auch ohne Neukauf. Die Abholung im Spiel ist ein zusätzliches Angebot.",
+      "law_simple": "Alte elektrische Geräte gibt man zurück. Sie gehören nicht in den Kehricht. Ein Geschäft, das Geräte dieser Art verkauft, nimmt sie kostenlos zurück, auch ohne Neukauf. Die Abholung im Spiel ist ein zusätzliches Angebot.",
       "public_label": "Frage an die Gruppe",
       "public_title": "Warten oder Wege sparen?",
       "public_text": "Legt fünf Karten als angemeldete Geräte hin. Ein Gerät wartet schon lange. Erklärt eurem Nachbarn, ob der Wagen heute fahren soll.",
       "politics_label": "Rückgabe in der Schweiz",
       "politics": {
         "title": "Wohin mit ausgedienten Elektrogeräten?",
-        "body": "Das BAFU erklärt, wie die getrennte Sammlung funktioniert. Elektrogeräte gehören weder in den Kehrichtsack noch zum Sperrgut. Auch wer kein neues Gerät kauft, kann ein altes Gerät im passenden Handel zurückgeben.",
+        "body": "Das BAFU erklärt, wie die getrennte Sammlung funktioniert. Elektrogeräte gehören weder in den Kehrichtsack noch zum Sperrgut. Auch wer kein neues Gerät kauft, kann ein altes Gerät in einem Geschäft zurückgeben, das solche Geräte verkauft.",
         "source": {
           "label": "BAFU · Elektrische und elektronische Geräte",
           "url": "https://www.bafu.admin.ch/de/elektrische-und-elektronische-geraete"
@@ -3423,7 +3423,7 @@
       ],
       "workshop": {
         "question": "Soll der Wagen heute losfahren?",
-        "context": "Die erste Regel fährt, sobald deine Mindestzahl erreicht ist. Die zweite lässt den Wagen auch früher fahren, wenn die älteste Anmeldung mindestens drei Wochen wartet. Ohne angemeldetes Gerät gibt es keine Fahrt.",
+        "context": "Nach der ersten Regel fährt der Wagen los, sobald genug Geräte angemeldet sind. Nach der zweiten fährt er auch mit weniger Geräten, wenn die älteste Anmeldung mindestens drei Wochen zurückliegt. Ohne Anmeldung fährt er bei beiden Regeln nicht.",
         "fields": [
           {
             "name": "geraete",
@@ -3480,7 +3480,7 @@
       },
       "thought": {
         "shared": "Vier Haushalte warten seit zwei Wochen darauf, dass ihre alten Geräte abgeholt werden. Alle Geräte passen in den Wagen.",
-        "a": "Die Haushalte könnten die Geräte auf ihrem üblichen Weg selbst abgeben.",
+        "a": "Die Haushalte könnten die Geräte selbst abgeben, wenn sie ohnehin unterwegs sind.",
         "b": "Keiner der Haushalte kann die Geräte selbst zur Sammelstelle bringen.",
         "question": "Wie bald soll der Wagen kommen? Was würdest du die Haushalte fragen?"
       },
@@ -3501,7 +3501,7 @@
         }
       ],
       "argument_fact": "Mit einer Grenze von sechs Geräten fehlen bei vier Anmeldungen noch zwei. Das sagt nichts darüber, wie lange die vier schon warten.",
-      "look_closer": "Auf dem Gehweg steht ein ausgeschalteter Toaster neben einem Kehrichtsack. Welche Stelle könnte erklären, wo er zurückgegeben werden kann?"
+      "look_closer": "Auf dem Trottoir steht ein alter Toaster neben einem Kehrichtsack. Wo könntest du herausfinden, wer ihn zurücknimmt?"
     },
     {
       "slug": "buecherfrist",
@@ -3526,14 +3526,14 @@
         "Bis zu drei zusätzliche Tage",
         "Bis zu sieben zusätzliche Tage"
       ],
-      "read_aloud": "Das Buch soll heute zurück. Das Kind mit dem Buch möchte noch das Ende sehen. Ein anderes Kind freut sich schon darauf. Gibst du das Buch heute weiter oder lässt du das erste Kind noch fertig lesen?",
+      "read_aloud": "Das Buch muss heute in die Bibliothek zurück. Ein Kind liest noch daran und möchte wissen, wie die Geschichte ausgeht. Ein anderes wartet schon auf das Buch. Würdest du es heute weitergeben oder dem ersten Kind noch Zeit lassen?",
       "stories": [
         "Mila ist beim letzten Kapitel. Heute soll sie den Comic zurückbringen. Noa wartet auf das einzige Exemplar. Die Bibliothek in unserer Geschichte überlegt, ob sie etwas mehr Lesezeit geben soll. Wie lange würdest du Noa warten lassen?",
-        "Mila braucht für das Ende noch drei Tage. Noa hat den Comic reserviert und will ihn am Wochenende lesen. Die Bibliothek soll eine Regel für alle machen. Welche Frist hilft auch Menschen, die anders lesen als du?",
+        "Mila braucht für das Ende noch drei Tage. Noa hat den Comic reserviert und will ihn am Wochenende lesen. Die Bibliothek soll eine Regel festlegen, die für alle gilt. Welche Frist hilft auch Menschen, die anders lesen als du?",
         "Die Bibliothek überlegt, bei vorbestellten Büchern eine kurze Nachfrist zu erlauben. Manche lesen langsam. Andere planen mit dem angekündigten Rückgabetag. Welche Zusage sollte die Bibliothek machen können?",
-        "Eine feste Rückgabe macht die Warteliste berechenbar. Eine Nachfrist erleichtert es, ein Buch zu beenden. Die Bibliothek hat keine verlässlichen Angaben zur Lesegeschwindigkeit. Würdest du eine allgemeine Nachfrist oder begründete Ausnahmen wählen?"
+        "Eine feste Rückgabe macht die Warteliste berechenbar. Eine Nachfrist erleichtert es, ein Buch zu beenden. Die Bibliothek weiss nicht verlässlich, wie schnell jemand liest. Würdest du eine allgemeine Nachfrist oder begründete Ausnahmen wählen?"
       ],
-      "adult_angle": "Welche Beobachtungen würden zeigen, ob eine Nachfrist den Zugang für langsam Lesende verbessert? Eine gestiegene Wartezeit kann auch an besonders gefragten Titeln liegen. Wie würdest du beides unterscheiden?",
+      "adult_angle": "Welche Beobachtungen würden zeigen, ob eine Nachfrist den Zugang für langsam Lesende verbessert? Eine längere Wartezeit kann auch daran liegen, dass ein Titel besonders gefragt ist. Wie würdest du die beiden Ursachen auseinanderhalten?",
       "roles": [
         {
           "name": "Mit dem Lesezeichen",
@@ -3542,7 +3542,7 @@
         },
         {
           "name": "Mit dem Abholzettel",
-          "body": "Du hast den Comic für den Zug reserviert. Deine Reise beginnt bald.",
+          "body": "Du hast den Comic reserviert, um ihn auf der Zugfahrt zu lesen. Deine Reise beginnt bald.",
           "question": "Welche Zusage brauchst du von der Bibliothek?"
         },
         {
@@ -3605,7 +3605,7 @@
       ],
       "workshop": {
         "question": "Kannst du den Comic so viele Tage länger behalten?",
-        "context": "Die erste Regel prüft die gewählte Nachfrist. Die zweite lässt mehr Zeit, wenn für die wartende Person sofort ein zweiter Comic bereitliegt.",
+        "context": "Die erste Regel prüft, ob die gewünschten Tage innerhalb der Nachfrist liegen. Die zweite lässt mehr Zeit, wenn für die wartende Person sofort ein zweites Exemplar bereitliegt.",
         "fields": [
           {
             "name": "wunsch",
@@ -3665,7 +3665,7 @@
         "shared": "Mila möchte ihren Comic noch drei Tage behalten. Noa hat denselben Comic in der Bibliothek reserviert.",
         "a": "Mila hat das einzige Exemplar.",
         "b": "In der Bibliothek liegt ein zweites Exemplar für Noa bereit.",
-        "question": "Würdest du Mila den Comic beide Male gleich lange lassen?"
+        "question": "Würdest du Mila den Comic in beiden Fällen gleich lange lassen?"
       },
       "research": [
         {
@@ -3680,16 +3680,16 @@
           "label": "Wie weit ist der Rückweg?",
           "url": "https://map.geo.admin.ch/",
           "first_step": "Suche «Zürich Oerlikon». Finde den Bahnhof auf der Karte.",
-          "task": "Suche «Hofwiesenstrasse 379, Zürich», die Adresse der PBZ Oerlikon. Vergleiche den Weg vom Bahnhof mit dem aus einem weiter entfernten Quartier. Welche Hürde einer rechtzeitigen Rückgabe zeigt die Karte nicht?"
+          "task": "Suche «Hofwiesenstrasse 379, Zürich», die Adresse der PBZ Oerlikon. Vergleiche den Weg vom Bahnhof mit dem aus einem weiter entfernten Quartier. Was kann eine rechtzeitige Rückgabe erschweren, ohne dass es auf der Karte zu sehen ist?"
         }
       ],
       "law_simple": "Bei der PBZ in Zürich kann man die Leihfrist vieler Bücher verlängern, solange niemand sie reserviert hat. Unsere Bibliothek erfindet ihre eigene Regel.",
-      "argument_fact": "Wenn sofort ein zweiter Comic bereitliegt, kann Noa anfangen, während Mila zu Ende liest.",
+      "argument_fact": "Wenn sofort ein zweites Exemplar bereitliegt, kann Noa schon anfangen, während Mila zu Ende liest.",
       "look_closer": "Auf einem Rückgabezettel steht ein Datum. Welche Information würde der nächsten Person helfen?"
     },
     {
       "slug": "torentscheid",
-      "short": "Strittige Torlinie",
+      "short": "Das umstrittene Tor",
       "category": "Fairplay-Regeln",
       "title": "Soll Schere, Stein, Papier entscheiden, ob das Tor zählt?",
       "display_title": [
@@ -3698,7 +3698,7 @@
       ],
       "caption": "Strittige Torlinie",
       "image_alt": "Der Ball ist nahe der weissen Torlinie in der Luft. Ein Kind vor dem Tor und eines mit Handschuhen im Tor schauen beide auf den Ball.",
-      "slider_label": "Was sollen die Kinder wegen des strittigen Balls tun, bevor das Spiel weitergeht?",
+      "slider_label": "Der Ball springt ins Feld zurück. Wie sollen die Kinder entscheiden, ob das Tor zählt?",
       "format": "options",
       "slider_min": 0,
       "slider_max": 2,
@@ -3707,17 +3707,17 @@
       "step": 1,
       "options": [
         "Zuerst andere fragen, die den Ball gesehen haben",
-        "Den ersten Sieg bei Schere, Stein, Papier entscheiden lassen",
-        "Sich darauf einigen, den Angriff noch einmal zu spielen"
+        "Mit Schere, Stein, Papier bis zum ersten Punkt entscheiden",
+        "Den Angriff im Einverständnis beider Teams wiederholen"
       ],
       "read_aloud": "Ava und Ivo spielen Fussball. Der Ball prallt am Pfosten ab und springt zurück. Ava sagt, er sei über der Linie gewesen. Ivo sagt, ein Teil sei auf der Linie geblieben. Niemand pfeift. Sollen sie Schere, Stein, Papier spielen oder den Angriff noch einmal spielen?",
       "stories": [
         "Ava stand beim Pfosten. Sie meint, der ganze Ball sei über der Linie gewesen. Ivo stand im Tor. Er meint, ein Teil des Balls sei noch auf der Linie gewesen. Es gibt keinen Schiedsrichter. Was sollen die Kinder tun, damit ihr Spiel weitergehen kann?",
-        "Der Ball trifft einen Pfosten und springt zurück. Ava ruft «Tor!». Ivo hat gesehen, dass ein Teil des Balls noch auf der Linie war. Lou schlägt Schere, Stein, Papier vor: Wer zuerst gewinnt, entscheidet den Streit. Wäre das fair, wenn niemand erkennen konnte, wo der Ball war?",
+        "Der Ball prallt am Pfosten ab und springt zurück. Ava ruft «Tor!». Für Ivo war noch ein Stück des Balls auf der Linie. Lou schlägt Schere, Stein, Papier vor. Wer den ersten Punkt macht, entscheidet. Findest du das fair, wenn sich die beiden nicht einig werden?",
         "Ava meint, der ganze Ball sei über der Linie gewesen. Ivo sieht das anders. Es gibt keinen Schiedsrichter und keine Kamera. Ein Kind aus Avas eigenem Team, das am anderen Pfosten steht, sagt, der Ball sei noch auf der Linie gewesen. Würdest du auf dieses Kind hören, Schere, Stein, Papier spielen oder dich darauf einigen, den Angriff noch einmal zu spielen?",
-        "Ein Tor zählt nur, wenn der ganze Ball über der Linie ist. Ava stand neben einem Pfosten und hat ein Tor gesehen. Ivo stand im Tor und sieht das anders. Ein Kind aus Avas Team, das beim anderen Pfosten stand, gibt Ivo recht. Lou schlägt vor, mit Schere, Stein, Papier zu entscheiden. Welches Vorgehen würdest du akzeptieren, wenn es gegen dein Team ausginge?"
+        "Ein Tor zählt nur, wenn der ganze Ball die Torlinie überquert hat. Ava stand neben dem Pfosten und ist überzeugt, dass es ein Tor war. Ivo stand im Tor und widerspricht. Ein Kind aus Avas Team hat vom anderen Pfosten aus dasselbe gesehen wie Ivo. Lou schlägt Schere, Stein, Papier vor. Welches Verfahren fändest du auch dann fair, wenn dein Team verliert?"
       ],
-      "adult_angle": "Jemand äussert sich gegen das Interesse des eigenen Teams. Warum lohnt es sich, diese Schilderung anzuhören, und was könnte ihre Genauigkeit trotzdem einschränken?",
+      "adult_angle": "Ein Kind sagt etwas, das gegen das eigene Team spricht. Wie viel Gewicht gibst du dieser Aussage? Was könnte das Kind von seinem Platz aus übersehen haben?",
       "roles": [
         {
           "name": "Ava",
@@ -3791,11 +3791,11 @@
       ],
       "workshop": {
         "question": "Ist der ganze Modellball über die Linie gegangen?",
-        "context": "Schau von oben senkrecht auf einen Modellball zwischen den Pfosten. Miss von der hinteren Kante der Torlinie in Richtung Netz. Gib ein, wie weit die Mitte des Balls über diese Kante hinaus ist, und gib den Radius des Balls ein. Null bedeutet, dass die Mitte genau über der Kante liegt. Vergleiche: nur die Mitte prüfen oder den ganzen Ball prüfen.",
+        "context": "Schau von oben auf einen Ball zwischen den Pfosten. Miss vom hinteren Rand der Torlinie Richtung Netz. Um wie viele Zentimeter ist die Ballmitte schon über diesen Rand hinaus? Bei null liegt sie genau darüber. Gib auch den Radius des Balls ein. Prüfe dann beide Regeln.",
         "fields": [
           {
             "name": "mitte",
-            "label": "Mitte hinter der hinteren Kante (cm)",
+            "label": "Abstand der Ballmitte zum hinteren Rand der Torlinie (cm)",
             "min": 0,
             "max": 40,
             "value": 8
@@ -3883,7 +3883,7 @@
       ],
       "caption": "Sechs Velohaken im Zug, ein Velo am Perron und eine Platzreservation.",
       "image_alt": "Ein Kind steht mit einem Velo an der offenen Zugtür. Im Wagen hängen bereits Velos.",
-      "slider_label": "Wie viele der sechs Veloplätze soll die Bahn im Spiel vorab vergeben?",
+      "slider_label": "Wie viele der sechs Veloplätze soll man im Voraus reservieren können?",
       "format": "options",
       "slider_min": 0,
       "slider_max": 2,
@@ -3891,16 +3891,16 @@
       "unit": "",
       "step": 1,
       "options": [
-        "Zwei vorab, vier am Perron",
-        "Drei vorab, drei am Perron",
-        "Vier vorab, zwei am Perron"
+        "Zwei im Voraus, vier erst am Perron",
+        "Drei im Voraus, drei erst am Perron",
+        "Vier im Voraus, zwei erst am Perron"
       ],
-      "read_aloud": "Im Zug kannst du sechs Velos aufhängen. Einige Leute möchten ihren Haken schon zu Hause buchen. Andere kommen mit ihrem Velo einfach zum Bahnhof. Für wen würdest du mehr Haken aufheben?",
+      "read_aloud": "Im Zug hat es sechs Haken für Velos. Einige Leute möchten ihren Platz schon von zu Hause aus reservieren. Andere kommen ohne Reservation mit dem Velo zum Perron. Für wen würdest du Plätze freihalten?",
       "stories": [
-        "Die kleine Bahn im Spiel hat sechs Velohaken. Wer schon von zu Hause bucht, weiss, ob das Velo mitkann. Wer erst am Bahnhof fragt, braucht einen freien Haken. Wie viele der sechs machst du vorher buchbar?",
-        "Eine Person muss mit ihrem Velo einen Anschluss erreichen. Eine andere entscheidet erst bei gutem Wetter, ob sie fahren kann. Sechs Velos passen in den Zug. Wie viele Plätze gibst du im Voraus frei?",
-        "Die Bahn probiert eine Platzaufteilung aus. Ein Teil der sechs Haken lässt sich vorab buchen, der Rest steht am Perron zur Verfügung. Eine volle Buchungsliste beweist noch nicht, dass am Perron niemand mehr kommt. Welche Aufteilung würdest du erproben?",
-        "Wie würdest du die sechs Haken aufteilen, wenn die Bahn nur erfolgreiche Buchungen zählt? Wer wegen fehlender Vorabplätze anders reist oder am Perron abgewiesen wird, fehlt möglicherweise in den Zahlen."
+        "Im Zug hat es sechs Velohaken. Wer zu Hause reserviert, weiss schon vor der Abfahrt, ob das Velo mitkann. Wer erst am Perron fragt, braucht einen freien Haken. Wie viele der sechs Plätze soll man im Voraus reservieren können?",
+        "Eine Person muss mit ihrem Velo einen Anschluss erreichen. Eine andere entscheidet erst am Reisetag je nach Wetter, ob sie fährt. Sechs Velos passen in den Zug. Wie viele Plätze gibst du im Voraus frei?",
+        "Die Bahn testet, wie sie die sechs Veloplätze aufteilen soll. Einen Teil kann man im Voraus reservieren. Die übrigen vergibt die Bahn erst am Perron. Auch wenn alle reservierbaren Plätze belegt sind, können noch Leute mit dem Velo am Perron warten. Wie würdest du die Plätze aufteilen?",
+        "Wie würdest du die sechs Veloplätze aufteilen, wenn die Bahn nur bestätigte Reservationen zählt? Wer mangels Platz mit einem anderen Zug fährt oder am Perron abgewiesen wird, fehlt möglicherweise in diesen Zahlen."
       ],
       "adult_angle": "Welche Daten würdest du an verschiedenen Wochentagen erheben, bevor du eine feste Quote einführst? Erkläre, wie du abgewiesene Anfragen und nicht genutzte Reservationen unterscheidest, ohne einzelne Personen über mehrere Reisen zu verfolgen.",
       "roles": [
@@ -3927,7 +3927,7 @@
       ],
       "keywords": [
         "buch|reserv|anschluss",
-        "spontan|bahnsteig|frei"
+        "spontan|perron|bahnsteig|frei"
       ],
       "law_type": "Bedingungen eines Transportunternehmens",
       "norm_primary": "SBB · Veloplatzreservation",
@@ -3937,7 +3937,7 @@
       "erwaegung": "Die SBB unterscheiden Verbindungen mit obligatorischer Veloplatzreservation von Zügen ohne Veloreservationssignet, für die keine solche Reservation gekauft werden kann. Für eine konkrete Reise zählt die Angabe zur gewählten Verbindung. Die vorgeschlagene Mischung aus reservierbaren und freien Plätzen gehört zur erfundenen Bahn.",
       "public_label": "Zur Diskussion",
       "public_title": "Welche Nachfrage bleibt unsichtbar?",
-      "public_text": "Lege sechs Münzen als Haken hin. Decke die vorab vergebenen Haken ab. Was kannst du den nächsten Personen am Perron versprechen?",
+      "public_text": "Lege sechs Münzen als Velohaken hin. Decke die bereits reservierten Plätze ab. Was kannst du den Leuten versprechen, die am Perron nach einem Platz fragen?",
       "politics_label": "Offene Fahrplandaten",
       "politics": {
         "title": "Was verrät eine Fahrplanzeile?",
@@ -3949,7 +3949,7 @@
       },
       "parl_title": "Welche Nachfrage bleibt unsichtbar?",
       "parl_pro": "Eine frühe Zusage hilft, eine Reise mit Anschluss zu planen.",
-      "parl_con": "Freie Haken am Perron lassen eine Reise auch ohne frühe Buchung zu.",
+      "parl_con": "Bleiben Haken frei, kann man auch ohne frühe Buchung mit dem Velo mitfahren.",
       "lit": {
         "author": "SBB",
         "work": "Velotransport im Zug",
@@ -3974,7 +3974,7 @@
       ],
       "workshop": {
         "question": "Gibt es nach dieser Buchungsregel für alle angefragten Velos einen Platz?",
-        "context": "Es gibt sechs Haken. Vergleiche deine Aufteilung mit einer Bahn, die alle noch freien Haken vorab vergibt. Bereits gebuchte Haken sind in beiden Fällen belegt.",
+        "context": "Der Zug hat sechs Velohaken. Vergleiche deine Aufteilung mit einer Regel, nach der alle freien Plätze im Voraus reserviert werden können. Bereits reservierte Plätze sind in beiden Fällen belegt.",
         "fields": [
           {
             "name": "gebucht",
@@ -3993,16 +3993,16 @@
         ],
         "seeds": [
           {
-            "label": "Einen Teil am Perron lassen",
+            "label": "Einige Plätze für Reisende ohne Reservation freihalten",
             "code": "const quote = vorschlag + 2;\nconst buchbar = Math.max(0, quote - gebucht);\nreturn velos <= buchbar;"
           },
           {
-            "label": "Alle freien Haken vorab anbieten",
+            "label": "Alle freien Plätze im Voraus anbieten",
             "code": "const quote = vorschlag + 2;\nconst buchbar = 6 - gebucht;\nreturn velos <= buchbar;"
           }
         ],
         "step_labels": {
-          "quote": "Höchstens vorab buchbare Plätze nach deiner Aufteilung",
+          "quote": "Höchstzahl der im Voraus reservierbaren Plätze",
           "buchbar": "Nach der gewählten Regel noch buchbare Plätze"
         },
         "trials": [
@@ -4028,13 +4028,13 @@
             ]
           }
         ],
-        "reflection": "Was versprichst du fünf Personen mit Velos, wenn erst eine von ihnen heute buchen kann?"
+        "reflection": "Was versprichst du fünf Personen mit Velo, wenn heute nur eine von ihnen buchen kann?"
       },
       "thought": {
         "shared": "Im Zug gibt es sechs Veloplätze. Vier Personen möchten vor der Fahrt je einen Platz reservieren.",
         "a": "Wer mit dem Velo keinen Platz bekommt, kann zehn Minuten später den nächsten Zug nehmen.",
         "b": "Der nächste Zug fährt erst in zwei Stunden.",
-        "question": "Wie viele Plätze würdest du für Menschen ohne Reservation frei halten? Warum?"
+        "question": "Wie viele Plätze würdest du für Reisende ohne Reservation freihalten? Warum?"
       },
       "research": [
         {
@@ -4048,7 +4048,7 @@
           "portal": "geo",
           "label": "Welche Strecke fährt der Zug?",
           "url": "https://map.geo.admin.ch/",
-          "first_step": "Suche «Thalwil» und finde den Bahnhof am Zürichsee.",
+          "first_step": "Suche «Thalwil» auf der Karte. Der Bahnhof liegt am Zürichsee.",
           "task": "Verfolge die Bahnstrecke von Thalwil Richtung Zürich. Wähle einen Halt, an dem eine Velofahrt beginnen könnte. Welche Auskunft über den Zug müsstest du woanders holen?"
         }
       ],
@@ -4065,9 +4065,9 @@
         "Heute buchen oder",
         "auf Geld warten?"
       ],
-      "caption": "Ein bestätigter Termin im Ortsmuseum und ein Brief über einen noch offenen Zuschuss.",
+      "caption": "Ein Stoff und das Bild eines Webstuhls",
       "image_alt": "Eine Gruppe betrachtet Fotos von Berglandschaften, Tieren und einem Wasserfall.",
-      "slider_label": "Wie lange soll die Klasse auf einen Zuschuss warten, bevor sie den bezahlten Ausflug in der Nähe fest bucht?",
+      "slider_label": "Wie lange soll die Klasse auf den Beitrag der Gemeinde warten, bevor sie den bereits bezahlten Besuch im Ortsmuseum bucht?",
       "format": "options",
       "slider_min": 0,
       "slider_max": 3,
@@ -4075,16 +4075,16 @@
       "unit": "",
       "step": 1,
       "options": [
-        "Den nahen Ausflug sofort buchen",
+        "Den Besuch im Ortsmuseum sofort buchen",
         "Bis zu einer Woche warten",
         "Bis zu zwei Wochen warten",
         "Bis zu drei Wochen warten"
       ],
-      "read_aloud": "Die Klasse kann ins Museum im Dorf gehen. Alle können mit. Weiter weg gibt es einen echten alten Webstuhl zum Anschauen. Für den Bus fehlt noch Geld. Buchst du den Ausflug im Dorf oder wartest du auf die Antwort wegen des Geldes?",
+      "read_aloud": "Die Klasse kann das Museum im Dorf besuchen. Alle können mit. Im Museum weiter weg könnten die Kinder einen alten Webstuhl in Betrieb sehen. Für die Busfahrt fehlt noch Geld. Würdest du den Besuch im Dorf buchen oder auf die Antwort der Gemeinde warten?",
       "stories": [
         "Im Ortsmuseum kann die Klasse Stoffe anschauen. Dieser Ausflug ist schon bezahlt. In einem Museum weiter weg zeigt eine Weberin, wie sie auf einem Webstuhl aus Fäden Stoff macht. Für die Fahrt fehlen 300 Franken. Die Gemeinde überlegt, ob sie das Geld gibt. Buchst du das Ortsmuseum gleich oder wartest du auf die Antwort der Gemeinde?",
-        "Im Ortsmuseum kann die Klasse Stoffe untersuchen. Im weiter entfernten Museum kann sie eine Weberin am Webstuhl beobachten. Der nahe Ausflug ist finanziert. Die Gemeinde prüft einen Zuschuss von 300 Franken für die längere Fahrt. Wann würdest du das Warten beenden?",
-        "Egal, welches Museum die Klasse wählt, der Besuch gehört zum obligatorischen Unterricht und alle gehen mit. Das Ortsmuseum kann gebucht werden. Der Besuch am arbeitenden Webstuhl kostet für die Fahrt 300 Franken mehr. Die Antwort auf den Zuschuss ist offen. Wie lange ist die zusätzliche Lernmöglichkeit das Warten wert?",
+        "Im Ortsmuseum kann die Klasse Stoffe untersuchen. Dieser Besuch ist schon bezahlt. Im Museum weiter weg kann sie einer Weberin bei der Arbeit zuschauen. Die Gemeinde prüft, ob sie 300 Franken an die Fahrt zahlt. Wie lange würdest du auf den Bescheid warten?",
+        "Beide Museumsbesuche gehören zum obligatorischen Unterricht. Die ganze Klasse geht in eines der beiden Museen. Den Besuch im Ortsmuseum könnte die Lehrperson sofort buchen. Will die Klasse der Weberin am Webstuhl zuschauen, kostet die Fahrt 300 Franken mehr. Wie lange würdest du auf den Bescheid der Gemeinde warten?",
         "Die Lehrperson kann den nahen Besuch sofort mit der Klasse vorbereiten. Eine spätere Buchung lässt für diese Vorbereitung weniger Zeit. Für den Besuch bei der Weberin fehlen noch 300 Franken aus öffentlichen Mitteln. Wann würdest du entscheiden und was müsstest du für beide Wege absichern?"
       ],
       "adult_angle": "Die beiden Besuche erfüllen das Lernziel auf unterschiedliche Weise. Welche Belege für den zusätzlichen Lerngewinn rechtfertigen das Warten? Prüfe auch, wer den Aufwand trägt, wenn die Schule erst kurz vor dem Termin verbindlich plant.",
@@ -4108,7 +4108,7 @@
       "prompts": [
         "Was gewinnt die Klasse durch frühes Buchen?",
         "Was kann sie nur am laufenden Webstuhl beobachten?",
-        "Wie würdest du bei einer bloss mündlich erhofften Zusage entscheiden?"
+        "Wie würdest du entscheiden, wenn die Gemeinde den Beitrag erst mündlich in Aussicht gestellt hat?"
       ],
       "keywords": [
         "lern|web|stoff",
@@ -4163,8 +4163,8 @@
         0
       ],
       "workshop": {
-        "question": "Soll die Klasse den nahen Ausflug jetzt fest buchen?",
-        "context": "Der nahe Besuch bleibt in beiden Regeln buchbar. Für den weiteren fehlen anfangs 300 Franken. Zähle nur verbindlich zugesagtes Geld. Vergleiche Warten bis zur Frist mit sofortiger Buchung des nahen Besuchs, solange Geld fehlt.",
+        "question": "Soll die Klasse den Besuch im Ortsmuseum jetzt buchen?",
+        "context": "Das Ortsmuseum kann die Klasse jederzeit buchen. Für die Fahrt zur Weberin fehlen anfangs 300 Franken. Zähle nur Geld, das die Gemeinde fest zugesagt hat. Vergleiche beide Regeln. Die eine wartet bis zum Stichtag, die andere bucht gleich das Ortsmuseum, wenn noch Geld fehlt.",
         "fields": [
           {
             "name": "wochen",
@@ -4175,7 +4175,7 @@
           },
           {
             "name": "zuschuss",
-            "label": "Verbindlich zugesagter Zuschuss (Franken)",
+            "label": "Zugesagter Beitrag der Gemeinde (Franken)",
             "min": 0,
             "max": 300,
             "value": 100
@@ -4187,7 +4187,7 @@
             "code": "const fehlt = 300 - zuschuss;\nconst restzeit = Math.max(0, vorschlag - wochen);\nreturn fehlt > 0 && restzeit === 0;"
           },
           {
-            "label": "Bei Geldlücke den nahen Besuch buchen",
+            "label": "Das Ortsmuseum buchen, wenn noch Geld fehlt",
             "code": "const fehlt = 300 - zuschuss;\nconst restzeit = Math.max(0, vorschlag - wochen);\nreturn fehlt > 0;"
           }
         ],
@@ -4218,7 +4218,7 @@
             ]
           }
         ],
-        "reflection": "Wenn der Zuschuss einen Tag nach der Buchung kommt, war die Entscheidung am Vortag deswegen falsch?"
+        "reflection": "Die Gemeinde sagt ihren Beitrag einen Tag nach der Buchung zu. Hätte die Klasse deshalb am Vortag anders entscheiden sollen?"
       },
       "thought": {
         "shared": "Die Klasse kann das Ortsmuseum jetzt buchen. Für das andere Museum fehlen 300 Franken. Das Ortsmuseum hält den Termin noch drei Wochen frei.",
@@ -4242,9 +4242,9 @@
           "task": "Lies Art. 19 BV. Welche Frage des Falls beantwortet der Artikel? Welche Frage muss die Schule weiterhin selbst entscheiden?"
         }
       ],
-      "law_simple": "Ein obligatorischer Ausflug der öffentlichen Grundschule muss für alle möglich sein. Die Schule darf den Familien die Reisekosten dafür nicht auferlegen.",
+      "law_simple": "Gehört ein Ausflug zum obligatorischen Unterricht an der öffentlichen Volksschule, müssen alle Kinder mitkommen können. Die Schule darf von den Familien kein Geld für die Fahrt verlangen.",
       "argument_fact": "Eine Hoffnung zahlt die Fahrt noch nicht. Sind erst 100 von 300 Franken zugesagt, fehlen noch 200 Franken.",
-      "look_closer": "Auf einem Ausflugsplan steht «angefragt». Welche Angabe würdest du suchen, bevor du den Termin allen als sicher nennst?"
+      "look_closer": "Welche Angabe würdest du suchen, bevor du der Klasse sagst, dass der Besuch gebucht ist?"
     },
     {
       "slug": "strassenname",
@@ -4268,18 +4268,18 @@
         "An die frühere Wiese",
         "An die frühere Dorfhebamme"
       ],
-      "read_aloud": "Eine neue Gasse braucht ein Schild. Hier war früher eine Wiese. Hier half vor langer Zeit eine Hebamme, wenn Babys zur Welt kamen. Auf das Schild passt ein Name. Woran soll es erinnern?",
+      "read_aloud": "Eine neue Gasse braucht ein Schild. Hier war früher eine Wiese. Hier half vor langer Zeit eine Hebamme, wenn Babys zur Welt kamen. Auf dem Schild hat nur ein Name Platz. Woran soll es erinnern?",
       "stories": [
         "Im erfundenen Dorf gibt es eine neue Gasse. Eine alte Karte zeigt, wie die Wiese dort hiess. Ein Brief erzählt von der Hebamme, die im Dorf Familien half. Beide Namen passen zum Ort. Welchen würdest du auf das Schild schreiben?",
         "Der alte Name der Wiese wird kaum noch gebraucht. Auch an die vor langer Zeit verstorbene Dorfhebamme erinnert noch kein Schild. Für beides gibt es Belege. Die neue Gasse kann nur einen amtlichen Namen bekommen. Was soll später noch sichtbar sein?",
-        "Eine Karte belegt den alten Flurnamen, ein Brief und das Gemeindearchiv die Arbeit der Hebamme. Beide Namen sind bisher frei. Welche Art von Ortsgeschichte soll der Gemeinderat im Alltag sichtbar machen?",
+        "Eine Karte belegt den alten Flurnamen, ein Brief und das Gemeindearchiv die Arbeit der Hebamme. Keiner der beiden Namen ist im Dorf schon vergeben. Welche Art von Ortsgeschichte soll der Gemeinderat im Alltag sichtbar machen?",
         "Die neue Gasse braucht eine eindeutige Adresse. Beide Vorschläge sind unterscheidbar und historisch belegt. Der eine bewahrt ein Wort aus der früheren Landschaft, der andere erinnert an bisher wenig sichtbare Arbeit. Was sollte bei gleich guter Quellenlage den Ausschlag geben?"
       ],
-      "adult_angle": "Wessen Geschichten landen in Karten und Amtsakten, wessen Arbeit eher in privaten Briefen? Wie verlangst du überprüfbare Belege, ohne die Lücken im Archiv mit fehlender Bedeutung zu verwechseln?",
+      "adult_angle": "Wessen Geschichten landen in Karten und Amtsakten, wessen Arbeit eher in privaten Briefen? Wie kannst du überprüfbare Belege verlangen, ohne aus Lücken im Archiv zu schliessen, etwas sei unbedeutend?",
       "roles": [
         {
           "name": "Im Ortsarchiv",
-          "body": "Auf deiner Karte steht der alte Wiesenname. Wenn ihn niemand mehr sagt, könnte seine Geschichte verloren gehen.",
+          "body": "Auf deiner Karte steht der alte Wiesenname. Wenn ihn niemand mehr verwendet, könnte seine Geschichte verloren gehen.",
           "question": "Wie kannst du seine Bedeutung für heutige Menschen zeigen?"
         },
         {
@@ -4314,7 +4314,7 @@
       "politics_label": "Amtliche Adressen",
       "politics": {
         "title": "Wo findet man bestehende Namen?",
-        "body": "swisstopo veröffentlicht das amtliche Verzeichnis der Strassen. Wer einen neuen Namen vorschlägt, kann nach bestehenden Strassen suchen. Ob eine Gemeinde damit lieber an eine Wiese oder eine Person erinnern möchte, steht nicht im Verzeichnis.",
+        "body": "swisstopo veröffentlicht das amtliche Verzeichnis der Strassen. Wer einen neuen Namen vorschlägt, kann nach bestehenden Strassen suchen. Ob eine Gemeinde mit einem neuen Namen lieber an eine Wiese oder an eine Person erinnern möchte, steht nicht im Verzeichnis.",
         "source": {
           "label": "swisstopo · Amtliches Verzeichnis der Strassen",
           "url": "https://www.swisstopo.admin.ch/de/amtliches-verzeichnis-der-strassen"
@@ -4347,7 +4347,7 @@
       ],
       "workshop": {
         "question": "Kommt dieser belegte Name auf die Auswahlliste?",
-        "context": "Beide Arten von Namen haben einen belegten Ortsbezug. Die erste Regel nimmt nur deine bevorzugte Art auf. Die zweite lässt beide zu. Beide legen einen Namen zurück, wenn eine Verwechslung droht.",
+        "context": "Beide Arten von Namen haben einen belegten Ortsbezug. Die erste Regel nimmt nur deine bevorzugte Art auf. Die zweite lässt beide zu. Beide stellen einen Namen zurück, wenn Verwechslungsgefahr besteht.",
         "fields": [
           {
             "name": "art",
@@ -4449,20 +4449,20 @@
       "step": 1,
       "options": [
         "Nebeneinander an einem Tisch",
-        "Je einen an beiden Tischen"
+        "An jedem Tisch einen Platz"
       ],
       "read_aloud": "Lino und Nora kommen zusammen zum Suppenessen. Lino möchte neben Nora sitzen. Nora möchte jemanden kennenlernen. An zwei Tischen ist je ein Stuhl frei. Was bietest du den beiden an?",
       "stories": [
         "Beim Essen im Gemeindehaus hält das Team zwei Stühle frei. Zwei neue Gäste kommen zusammen. Sitzen sie nebeneinander, ist eine vertraute Person dabei. An zwei Tischen könnten sie verschiedene Nachbarn kennenlernen. Wie würdest du ihnen die Stühle zuerst anbieten?",
-        "An zwei Tischen ist beim Suppenessen noch je ein Stuhl frei. Lino möchte neben Nora sitzen. Nora würde gern jemanden am anderen Tisch kennenlernen, wenn sie jemand vorstellt. Du kannst einen Stuhl verschieben. Wie bietest du beiden einen Platz an?",
+        "An zwei Tischen ist beim Suppenessen noch je ein Stuhl frei. Lino möchte neben Nora sitzen. Nora würde gern jemanden am anderen Tisch kennenlernen, wenn man sie dort vorstellt. Du kannst einen Stuhl verschieben. Wie bietest du beiden einen Platz an?",
         "Die Gemeinde richtet ein offenes Essen aus. Zusammen ankommen kann den Einstieg erleichtern. Ein Platz an jedem Tisch kann neue Gespräche ermöglichen. Es geht um das erste Angebot. Wer mag, darf um einen anderen Platz bitten. Was würdest du zum Grundsatz machen?",
         "Das Team möchte Begegnungen zwischen Nachbarn fördern. Zugleich soll ein vertrauter Mensch den ersten Besuch erleichtern können. Niemand soll einen persönlichen Grund für einen Sitzwunsch nennen müssen. Welche Platzaufteilung würdest du zuerst anbieten und woran würdest du merken, dass sie nicht passt?"
       ],
-      "adult_angle": "Ein voll besetzter Raum kann für eine gelungene Begegnung stehen oder für fehlende Alternativen. Wie würdest du feststellen, ob Gäste bei der Platzwahl tatsächlich mitreden, einschliesslich derer, die nach einer Einladung gar nicht erst kommen?",
+      "adult_angle": "Ein voll besetzter Raum kann für eine gelungene Begegnung stehen oder für fehlende Alternativen. Wie würdest du herausfinden, ob die Gäste bei der Platzwahl wirklich mitreden können, auch jene, die trotz Einladung gar nicht erst kommen?",
       "roles": [
         {
           "name": "Zum ersten Mal dabei",
-          "body": "Du kommst mit jemandem, den du kennst. Du würdest dich gern erst neben diese Person setzen.",
+          "body": "Du kommst mit jemandem, den du kennst. Du würdest dich gern zuerst neben diese Person setzen.",
           "question": "Welches Angebot würde dir den Einstieg erleichtern?"
         },
         {
@@ -4493,7 +4493,7 @@
       "erwaegung": "Art. 8 Abs. 1 BV verankert die Rechtsgleichheit. Wer staatliche Aufgaben wahrnimmt, ist nach Art. 35 Abs. 2 BV an die Grundrechte gebunden. Die Gemeinde im Fall organisiert das Essen selbst. Aus den Bestimmungen folgt keine feste Anordnung der Stühle. Ein öffentliches Angebot lässt sich darauf prüfen, wen die tatsächliche Platzwahl erreicht.",
       "public_label": "Zur Diskussion",
       "public_title": "Was heisst willkommen?",
-      "public_text": "Stell je eine Tasse an zwei Tische. Probiere einen Satz, mit dem du die neuen Gäste begrüsst und nach ihrem Sitzwunsch fragst.",
+      "public_text": "Stell je eine Tasse an zwei Tische. Überlege dir einen Satz, mit dem du die neuen Gäste begrüsst und fragst, wo sie sitzen möchten.",
       "politics_label": "Gemeinsames Essen in der Schweiz",
       "politics": {
         "title": "Wer gestaltet die Tischrunde?",
@@ -4554,7 +4554,7 @@
         ],
         "seeds": [
           {
-            "label": "Die Sitzweise berücksichtigen",
+            "label": "Die vorgeschlagene Sitzordnung prüfen",
             "code": "const gesamt = links + rechts;\nconst passend = vorschlag === 0 ? Math.max(links, rechts) : 2 * Math.min(1, Math.min(links, rechts));\nreturn passend >= 2;"
           },
           {
@@ -4613,9 +4613,9 @@
           "task": "Suche in der Tabelle die Haushalte mit einer Person. Was erfährst du aus der Zahl? Was kannst du nur erfahren, wenn du einen Gast selbst fragst?"
         }
       ],
-      "law_simple": "Eine Gemeinde muss die Menschen vor dem Gesetz gleich behandeln. Im Spiel entscheiden die Gäste mit, wo sie sitzen. Die Verfassung schreibt keinen Sitzplan für ein gemeinsames Essen vor.",
+      "law_simple": "Alle Menschen sind vor dem Gesetz gleich. Daran muss sich auch eine Gemeinde halten. Im Spiel entscheiden die Gäste mit, wo sie sitzen. Die Verfassung schreibt keinen Sitzplan für ein gemeinsames Essen vor.",
       "argument_fact": "Zwei freie Stühle bedeuten noch nicht, dass zwei Gäste nebeneinander sitzen können.",
-      "look_closer": "Stell zwei Stühle mit etwas Abstand auf. Wie könntest du jemanden einladen, ohne den Platz für diese Person zu bestimmen?"
+      "look_closer": "Stell zwei Stühle mit etwas Abstand auf. Wie könntest du jemanden einladen, ohne ihm den Platz vorzuschreiben?"
     }
   ],
   "collections": {

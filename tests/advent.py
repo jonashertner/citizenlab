@@ -52,6 +52,18 @@ def short_visits(browser, url, language, age):
                 expect(speakers.nth(n)).to_contain_text(person['line'])
             page.locator('#door-next').click()
             expect(page.locator('#door-law')).to_have_text(case['door_law'])
+            reading=case['door_source_trail']
+            ref=case['door_ruling'] if reading['source']=='ruling' else case['door_sources'][reading['source']]
+            expect(page.locator('#door-source-trail')).to_be_hidden()
+            page.locator('#door-sources > summary').click()
+            expect(page.locator('#door-trail-link a')).to_contain_text(ref['label'])
+            expect(page.locator('#door-trail-link a')).to_have_attribute('href',ref['url'])
+            expect(page.locator('#door-trail-detail')).to_have_text(reading['detail'])
+            expect(page.locator('#door-trail-question')).to_have_text(reading['question'])
+            expect(page.locator('#door-explore-action')).to_be_hidden()
+            page.locator('#door-explore > summary').click()
+            urls=page.locator('#door-grounding a').evaluate_all('as=>as.map(a=>a.href)')
+            assert len(urls)==len(set(urls))
             page.locator('#door-flap > summary').click()
             expect(page.locator('#door-observation')).to_have_text(case['door_detail'])
             if case.get('door_reflect'):
@@ -66,6 +78,7 @@ def short_visits(browser, url, language, age):
             page.locator('#door-complete').click()
             expect(page.locator('#door-lab')).to_be_focused()
             page.locator('#door-continue-calendar').click()
+            expect(page.locator(f'#calendar-doors [data-door="{i+1}"]')).to_be_focused()
             expect(page.locator(f'#calendar-doors [data-door="{i+1}"]')).to_have_class(re.compile('is-complete'))
 
 

@@ -33,9 +33,17 @@ function renderDoorVisit(index, step, focus = false) {
     $("door-ruling").hidden = !ruling;
     text("door-ruling-summary", ruling?.summary || "");
     $("door-ruling-summary").hidden = !ruling?.summary;
-    $("door-ruling-link").replaceChildren(...(ruling ? [link(ruling)] : []));
     const sources = d.door_sources || (d.law_refs || []).map(i => d.sources[i]);
-    const seen = new Set(ruling ? [ruling.url] : []);
+    const reading = d.door_source_trail;
+    const selected = reading?.source === "ruling" ? ruling : sources[reading?.source];
+    const hasReading = Boolean(reading?.detail && reading?.question && publicDoorSource(selected));
+    $("door-source-trail").hidden = !hasReading;
+    $("door-trail-link").replaceChildren(...(hasReading ? [link(selected)] : []));
+    text("door-trail-detail", hasReading ? reading.detail : "");
+    text("door-trail-question", hasReading ? reading.question : "");
+    const ruledLink = ruling && !(hasReading && selected.url === ruling.url);
+    $("door-ruling-link").replaceChildren(...(ruledLink ? [link(ruling)] : []));
+    const seen = new Set([ruling?.url, hasReading && selected.url]);
     const originals = sources.filter(source => {
       if (!publicDoorSource(source) || seen.has(source.url)) return false;
       seen.add(source.url);
@@ -45,13 +53,14 @@ function renderDoorVisit(index, step, focus = false) {
     const trail = d.door_explore;
     const canExplore = publicDoorSource(trail) && publicDoorSource(trail.collection);
     $("door-explore").hidden = !canExplore;
+    $("door-explore").open = false;
     if (canExplore) {
       text("door-explore-title", trail.label);
       text("door-explore-action", trail.action);
-      $("door-explore-link").replaceChildren(link({label:trail.publisher, url:trail.url}));
+      $("door-explore-link").replaceChildren(...(seen.has(trail.url) ? [] : [link({label:trail.publisher, url:trail.url})]));
       $("door-directory-link").replaceChildren(link(trail.collection));
     }
-    $("door-sources").hidden = !originals.length && !canExplore;
+    $("door-sources").hidden = !hasReading && !originals.length && !canExplore;
     $("door-sources").open = false;
     text("door-observation", d.door_detail || "");
     $("door-flap").hidden = !d.door_detail;
@@ -100,7 +109,7 @@ $("door-lab").addEventListener("click", () => openFullLab());
 let doorPrintState = null;
 window.addEventListener("beforeprint", () => {
   if ($("door-visit").hidden || doorPrintState) return;
-  doorPrintState = [$("door-sources"), $("door-flap"), $("door-young")].filter(detail => !detail.hidden && !detail.open);
+  doorPrintState = [$("door-sources"), $("door-explore"), $("door-flap"), $("door-young")].filter(detail => !detail.hidden && !detail.open);
   for (const detail of doorPrintState) detail.open = true;
 });
 window.addEventListener("afterprint", () => {

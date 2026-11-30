@@ -30,11 +30,11 @@
     ],
     "bussen": [
       {
-        "name": "Jo mit dem kleineren Lohn",
-        "line": "Ich verdiene weniger. Wenn ich hundert Franken abgebe, fehlt mir das Geld beim Einkaufen."
+        "name": "Jo verdient weniger",
+        "line": "Wenn ich hundert Franken zahlen muss, fehlt mir das Geld beim Einkaufen."
       },
       {
-        "name": "Toni mit dem grösseren Lohn",
+        "name": "Toni verdient mehr",
         "line": "Ich verdiene viermal so viel. Auch ich habe ein fremdes Velo kaputt gemacht."
       },
       {
@@ -100,7 +100,7 @@
     ],
     "einbuergerung": [
       {
-        "name": "Elia mit dem Entscheidbrief",
+        "name": "Elia hat den Brief der Gemeinde bekommen",
         "line": "Ich weiss jetzt, warum die Gemeinde Nein gesagt hat. Meine Nachbarn sollen meinen Brief nicht lesen."
       },
       {
@@ -108,7 +108,7 @@
         "line": "Ich möchte wissen, ob die Gemeinde bei allen Menschen dieselben Fragen stellt."
       },
       {
-        "name": "Rita im Gemeindebüro",
+        "name": "Rita von der Gemeindeverwaltung",
         "line": "Ich schreibe die Briefe. Selbst ohne Namen könnte im Dorf jemand eine Familie an ihrer Geschichte erkennen."
       }
     ],
@@ -161,7 +161,7 @@
       },
       {
         "name": "Reto aus der Velowerkstatt",
-        "line": "Ich suche jemanden zum Ausbilden. Ich brauche Zeit, wenn ich alle Briefe selbst lese."
+        "line": "Ich biete eine Lehrstelle an. Wenn ich alle Bewerbungen selbst lese, brauche ich dafür Zeit."
       },
       {
         "name": "Jess, die das Formular macht",
@@ -171,7 +171,7 @@
     "fundsache": [
       {
         "name": "Enya sucht ihre Schlüssel",
-        "line": "Ich suche meinen Schlüsselbund. Am Anhänger könnte ich meinen Bund wiedererkennen."
+        "line": "Ich suche meinen Schlüsselbund. An seinem Anhänger würde ich ihn erkennen."
       },
       {
         "name": "Fritz im Fundbüro",
@@ -203,7 +203,7 @@
       },
       {
         "name": "Ein Kind aus Zürich",
-        "line": "Meine Grossmutter und ich kennen ihn aus dem Museum. Wo können wir seine Geschichte sehen, wenn er wegzieht?"
+        "line": "Meine Grossmutter hat mir im Museum die Sterne auf dem Globus gezeigt. Ich möchte sie auch meinem kleinen Bruder zeigen."
       },
       {
         "name": "Eine Handwerkerin",
@@ -262,8 +262,8 @@
         "line": "Ich warte auf den Comic. Ich habe ihn ausgesucht, weil ich im Zug etwas lesen möchte."
       },
       {
-        "name": "Sara am Bücherschalter",
-        "line": "Ich verleihe die Bücher. Noa fragt mich, an welchem Tag der Comic wirklich da sein wird."
+        "name": "Sara von der Bibliothek",
+        "line": "Ich leihe die Bücher aus. Noa möchte von mir wissen, wann der Comic wieder da ist."
       }
     ],
     "torentscheid": [

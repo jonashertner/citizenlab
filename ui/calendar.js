@@ -306,8 +306,14 @@ function showCalendar(focus = false, push = false) {
   }
 }
 function visitCalendar() {
+  const returnDay = doorShowing ? pick.dossier + 1 : null;
   stopLessonActivity();
   requestedDoor = null;
   requestedTarget = "";
-  showCalendar(true, !calendarShowing);
+  showCalendar(returnDay === null, !calendarShowing);
+  if (returnDay !== null) {
+    const door = calendarDoors.querySelector('[data-door="' + returnDay + '"]');
+    door.focus({preventScroll:true});
+    door.scrollIntoView({block:"nearest"});
+  }
 }

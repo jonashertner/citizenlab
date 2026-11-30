@@ -4,7 +4,7 @@
       "door_question": "Wie lange darf Mia abends noch Basketball spielen?",
       "quick_opening": "Nach dem Abendessen kommt Mia zum Basketballplatz. Im Haus daneben liegt Leo schon im Bett. Durch sein offenes Fenster hört er, wie der Ball immer wieder auf den Boden prallt.",
       "door_law": "Beim Schulhaus Moosmatt in Luzern verlangte das Bundesgericht eine genauere Prüfung des Balllärms in den Wohnungen. Eine Schliesszeit für alle Plätze legte es nicht fest.",
-      "door_discussion": "Mia möchte das Spiel beenden, Leo möchte einschlafen. Was könnten die beiden für heute Abend vereinbaren?"
+      "door_discussion": "Mia möchte noch ein paar Körbe werfen. Leo möchte einschlafen. Was könnten sie für heute Abend abmachen?"
     },
     "stimmrecht16": {
       "door_question": "Soll Nina schon vor ihrem 18. Geburtstag mitstimmen dürfen?",
@@ -14,8 +14,8 @@
     },
     "bussen": {
       "door_question": "Sollen Jo und Toni die gleiche Geldstrafe zahlen?",
-      "quick_opening": "Jo und Toni haben absichtlich je ein fremdes Velo kaputt gemacht. Das Gericht hält die beiden Erwachsenen für gleich schuldig. Zur Strafe müssen sie Geld an den Staat zahlen. Jo verdient 2 000 Franken im Monat, Toni 8 000.",
-      "door_law": "Bei einer Geldstrafe bestimmt die Schuld die Zahl der Tagessätze. Wie viel ein einzelner Tagessatz kostet, hängt auch davon ab, wie viel Geld die Person zum Leben hat.",
+      "quick_opening": "Jo und Toni sind erwachsen. Beide haben absichtlich je ein fremdes Velo beschädigt. Das Gericht beurteilt ihre Schuld als gleich schwer. Beide bekommen eine Geldstrafe. Jo verdient im Monat 2 000 Franken, Toni 8 000.",
+      "door_law": "Das Gericht legt zuerst fest, aus wie vielen Tagessätzen die Geldstrafe besteht. Dabei zählt, wie schwer die Schuld wiegt. Beim Betrag für einen Tagessatz kommt es auch darauf an, wie viel Geld die Person zum Leben hat.",
       "door_discussion": "Leg vor Jo zwei Münzen und vor Toni acht. Nimm beiden eine weg. Was ist gleich? Was ist für Jo anders?"
     },
     "schulzeitung": {
@@ -39,7 +39,7 @@
     "velokamera": {
       "door_question": "Soll eine Kamera unseren Veloständer filmen?",
       "quick_opening": "Vor der Schule sind zwei Velos verschwunden. Bisher kann man hier sein Velo nur abschliessen. An einem Metallbügel könnte man auch den Rahmen festketten. Einige Familien wünschen sich stattdessen eine Kamera. Sie würde alle filmen, die ihr Velo abstellen.",
-      "door_law": "Die Kinder und der aufgebrochene Verschluss sind erfunden. Die Kantonsschule Reussbühl beschreibt ihre Kameras nach wiederholten Diebstählen. Die Datenschutzstelle der Stadt Zürich prüfte eine andere Velostation und sah die Voraussetzungen dort als nicht erfüllt an.",
+      "door_law": "Die Geschichte von Juri ist erfunden. Nach mehreren Diebstählen setzte die Kantonsschule Reussbühl Kameras ein. In einem anderen Fall prüfte die Datenschutzstelle der Stadt Zürich eine geplante Kameraüberwachung in einer Velostation. Dort waren die Voraussetzungen dafür aus ihrer Sicht nicht erfüllt.",
       "door_discussion": "Was spricht für die Kamera, was für einen anderen Veloständer?",
       "door_reflect": "Würdest du jetzt eine Kamera vorschlagen? Wenn ja, wann dürfte jemand die Bilder anschauen? Wenn nein, was würdest du Juri anbieten?",
       "door_young": "Bilde mit den Händen einen Rahmen. Stell dir ein Kind vor, das sein Velo parkiert. Wen würde die Kamera noch sehen?",
@@ -56,7 +56,7 @@
     },
     "haltestelle": {
       "door_question": "Wo soll man zuerst ohne Stufe in den Bus kommen?",
-      "quick_opening": "An drei Haltestellen ist die Stufe zum Bus zu hoch für einen Rollstuhl. Am Bahnhof steigen viele um. Beim Spital warten Menschen mit einem Termin. Im Wohnquartier ist der nächste Halt ohne Stufe weit weg. Es gibt nur ein Bauteam.",
+      "quick_opening": "An drei Haltestellen ist der Einstieg in den Bus für Menschen im Rollstuhl zu hoch. Am Bahnhof steigen viele Leute um. Beim Spital müssen Menschen rechtzeitig zu ihrem Termin kommen. Im Wohnquartier ist die nächste Haltestelle mit stufenlosem Einstieg weit weg. Die Gemeinde kann zuerst nur eine Haltestelle umbauen.",
       "door_law": "Menschen mit Behinderungen sollen Bus und Bahn benutzen können. Darf ein Umbau ausnahmsweise entfallen, muss das Verkehrsunternehmen oder die zuständige öffentliche Stelle eine geeignete andere Lösung anbieten.",
       "door_discussion": "Bis zur nächsten Haltestelle ohne Stufe ist es weit. Wem würdest du den Umweg zuerst ersparen? Warum?"
     },
@@ -70,11 +70,11 @@
       "door_question": "Elia möchte Schweizer werden. Was darf das Dorf erfahren?",
       "quick_opening": "Elia möchte Schweizer werden. Die Gemeinde sagt Nein und erklärt ihm in einem Brief, warum. Im Dorf möchten die Leute wissen, ob die Gemeinde alle gleich behandelt. Viele kennen einander.",
       "door_law": "Die Gemeinde muss der betroffenen Person erklären, warum sie Nein sagt. Zugleich muss sie die persönlichen Angaben dieser Person schützen.",
-      "door_discussion": "Ein Brief für Elia, ein Blatt für alle im Dorf. Was gehört auf welches Blatt? Könnte jemand Elia auch ohne Namen erkennen?"
+      "door_discussion": "Elia bekommt einen persönlichen Brief. Die Gemeinde möchte auch das Dorf über ihren Entscheid informieren. Was soll nur Elia erfahren? Woran könnten die Leute ihn erkennen, selbst wenn sein Name fehlt?"
     },
     "restwasser": {
       "door_question": "Wie viel Wasser soll für die Fische im Bach bleiben?",
-      "quick_opening": "An einer Stelle im Bergbach teilt sich das Wasser. Ein Teil treibt im Kraftwerk ein Rad an und macht Strom. Der Rest fliesst bei den Fischen weiter. Heute kommen jede Sekunde 500 Liter an.",
+      "quick_opening": "Von einem Bergbach wird Wasser zum Kraftwerk geleitet. Dort treibt es ein Rad an, mit dem Strom erzeugt wird. Das übrige Wasser fliesst im Bach weiter. Dort leben Fische. Heute fliessen vor der Abzweigung jede Sekunde 500 Liter vorbei.",
       "door_law": "Für diesen Bach schreibt das Gesetz vor, wie viel Wasser mindestens weiterfliessen muss. Dafür zählt auch, wie viel Wasser in trockenen Zeiten ankommt. Zum Schutz der Fische kann mehr nötig sein.",
       "door_discussion": "Stell dir vor, morgen regnet es und im Bach fliesst mehr Wasser. Würdest du das Wasser dann anders teilen?"
     },
@@ -100,7 +100,7 @@
     },
     "lehrstellenfilter": {
       "door_question": "Wie viele der zehn Briefe soll die Velowerkstatt noch einmal lesen?",
-      "quick_opening": "Mira möchte lernen, wie man in einer Velowerkstatt arbeitet. Für ihre Bewerbung hat sie ein selbst geflicktes Rad fotografiert. Ein Programm schlägt vor, zehn Bewerbungen abzulehnen, auch Miras. Es liest nur die Formulare und hat das Foto übersehen.",
+      "quick_opening": "Mira bewirbt sich um eine Lehrstelle in einer Velowerkstatt. Sie schickt ein Foto von einem Velorad mit, das sie selbst geflickt hat. Ein Programm liest nur die Bewerbungsformulare. Es schlägt vor, zehn Bewerbungen auszusortieren. Miras ist dabei. Ihr Foto hat noch niemand angeschaut.",
       "door_law": "Trifft ein Programm bestimmte wichtige Entscheide ganz allein, muss der Betrieb die Person grundsätzlich informieren. Sie kann dann in der Regel verlangen, dass ein Mensch den Entscheid prüft. Ein Vorschlag des Programms ist noch keine Absage.",
       "door_discussion": "Was zeigt das Foto, das im Formular fehlt? Wie könnte die Werkstatt merken, ob sie noch einen guten Brief übersehen hat?"
     },
@@ -122,7 +122,7 @@
       "door_law": "Der Streit und seine Lösung sind belegt. Die drei Stimmen sind erfunden. Am digitalen Globus kannst du die Sternbilder selbst suchen.",
       "door_discussion": "Was würdest du den beiden Kindern am Globus sagen?",
       "door_reflect": "Hättest du die beiden Globen auch so verteilt? Würdest du anders entscheiden, wenn die Soldaten den Globus erst gestern mitgenommen hätten?",
-      "door_young": "Denk an eine Zeichnung, die du gemacht hast. Wenn jemand sie mitnimmt und dir eine genaue Kopie zurückgibt, was fehlt dir dann noch?",
+      "door_young": "Du hast etwas gezeichnet. Jetzt liegen dein Bild und eine genaue Kopie nebeneinander. Welches Blatt möchtest du behalten? Was macht für dich den Unterschied?",
       "door_sources": [
         {
           "label": "Kanton Zürich · Der Bau des zweiten Globus",
@@ -140,7 +140,7 @@
       "door_law": "Die drei Nachbarn sind erfunden. In Bern organisierten Kinder 2026 einen autofreien Nachmittag. Danach trugen sie ihren Wunsch nach regelmässigen autofreien Sonntagen dem Gemeinderat vor.",
       "door_discussion": "Wer braucht die Strasse am Sonntag und wofür?",
       "door_reflect": "Was würdest du jetzt dem Gemeinderat vorschlagen? Hat dein Vorschlag auch eine Antwort für Elif?",
-      "door_young": "Lege zwei Strassen auf den Tisch. Zeige mit einer Figur, wo Ida rollen kann und wie Herr Roth bis zu seiner Tür kommt. Was geschieht auf der anderen Strasse?",
+      "door_young": "Lege mit zwei Schnüren zwei Strassen auf den Tisch. Zeige mit einer Figur, wo Ida Rollschuh fahren kann und wie Herr Roth zu seiner Haustür kommt. Wo fahren die Autos durch?",
       "door_sources": [
         {
           "label": "Stadt Bern · Der Vorschlag des Kinderparlaments",
@@ -184,7 +184,7 @@
     },
     "torentscheid": {
       "door_question": "Soll Schere, Stein, Papier entscheiden, ob das Tor zählt?",
-      "quick_opening": "Beim Fussball springt der Ball am Torpfosten auf und wieder ins Feld. Für ein Tor muss der ganze Ball über die Linie. Ava hat ihn dahinter gesehen, Ivo noch auf der Linie. Beide sind sich sicher. Auf dem Platz gibt es weder einen Schiedsrichter noch eine Kamera.",
+      "quick_opening": "Beim Fussball prallt der Ball am Torpfosten ab und springt zurück aufs Feld. Ein Tor zählt nur, wenn der ganze Ball die Torlinie überquert hat. Ava sagt: «Er war ganz dahinter.» Ivo sagt: «Ein Stück war noch auf der Linie.» Niemand hat das Spiel gepfiffen oder gefilmt.",
       "door_law": "Das Spiel von Ava und Ivo ist erfunden. Im Schweizer Kinderfussball der Kategorie F klären die Kinder strittige Situationen mit Schere, Stein, Papier. Ein gewonnener Punkt genügt. Bei gleichen Zeichen gibt es keinen Punkt.",
       "door_discussion": "Wie würdest du den beiden Mannschaften zuhören?",
       "door_reflect": "Würdest du jetzt anders entscheiden? Welche Regel möchtet ihr vor dem nächsten Spiel vereinbaren, auch wenn sie einmal gegen euer Team spricht?",
@@ -203,9 +203,9 @@
       "door_discussion": "Lege sechs Stifte als Veloplätze hin. Welche hältst du für Leute frei, die erst am Bahnhof entscheiden?"
     },
     "schulausflug": {
-      "door_question": "Wie lange soll die Klasse auf das Busgeld für den Besuch bei der Weberin warten?",
+      "door_question": "Wie lange soll die Klasse auf das Geld für die Fahrt zur Weberin warten?",
       "quick_opening": "Die Klasse kann im Ortsmuseum alte Stoffe untersuchen. Der Besuch ist bezahlt, der Termin bleibt noch drei Wochen frei. In einem anderen Museum könnten die Kinder einer Weberin am Webstuhl zusehen. Für den Bus fehlen 300 Franken. Die Gemeinde hat das Geld noch nicht zugesagt.",
-      "door_law": "Muss die ganze Klasse einer öffentlichen Grundschule am Ausflug teilnehmen, gehören die nötigen Reisekosten zum kostenlosen Unterricht. Die Schule darf sie nicht den Familien auferlegen.",
+      "door_law": "Müssen alle Kinder einer Klasse an einer öffentlichen Volksschule am Ausflug teilnehmen, gehört auch die Fahrt zum unentgeltlichen Unterricht. Die Schule darf den Eltern die nötigen Fahrtkosten nicht verrechnen.",
       "door_discussion": "Die Gemeinde hat noch nicht geantwortet. Was würdest du die Person im Ortsmuseum fragen, bevor die Klasse sich entscheidet?"
     },
     "strassenname": {

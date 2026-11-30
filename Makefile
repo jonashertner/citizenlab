@@ -6,7 +6,7 @@ LDFLAGS += -fuse-ld=lld
 endif
 PORT ?= 8080
 LOCALES := data/advent-audiences.json data/advent-illustrations.json tools/audiences.py $(wildcard ui/locales/*.json) data/fedlex-languages.json data/source-editions.json tools/editions.py tools/localize_ui.py
-DOORS := data/advent-rulings.json data/advent-details.json data/advent-briefs.json data/advent-voices.json tools/door_editions.py
+DOORS := data/advent-source-trails.json data/advent-rulings.json data/advent-details.json data/advent-briefs.json data/advent-voices.json tools/door_editions.py
 UI := $(wildcard public/illustrations/*.webp) $(LOCALES) $(DOORS) ui/bootstrap.js ui/brands.json ui/index.template.html ui/style.css ui/app.js ui/sharing.js ui/sharing.css ui/navigation.js ui/calendar.js ui/visit-navigation.js ui/door.js ui/door.css ui/family.js ui/advent-portrait.webp ui/advent-village.webp ui/advent-stories.webp ui/voice.js ui/sponsored-voice.js ui/rule-language.js ui/workshop.js ui/thought.js ui/workshop.css ui/student.css ui/advent-first.webp ui/fonts/hedvig-letters-serif.woff2 ui/fonts/dm-sans.woff2 $(wildcard ui/fonts/*-OFL.txt)
 SERVER := src/server.c src/reactor.c src/realtime.c
 .PHONY: all clean run test test-server macos-release

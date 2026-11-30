@@ -35,13 +35,13 @@
     }
   },
   "bussen": {
-    "de": "Vor zwei Erwachsenen liegt je ein Briefumschlag. Daneben liegen ein offenes Portemonnaie und eine Brieftasche mit Banknoten.",
+    "de": "Auf dem Tisch liegen zwei Couverts. In einem offenen Portemonnaie liegen Münzen. Im anderen stecken Banknoten.",
     "fr": "Deux adultes ont chacun une enveloppe devant eux. Sur la table, on voit un porte-monnaie ouvert et un portefeuille avec des billets.",
     "it": "Due adulti siedono davanti a una busta ciascuno. Sul tavolo ci sono un borsellino aperto e un portafoglio con delle banconote.",
     "rm": "Dus creschids sesan mintgin davant ina cuverta. Sin maisa èn ina bursa averta ed in portafegl cun bancnotas.",
     "en": "Two adults each have an envelope in front of them. An open coin purse and a wallet with banknotes sit on the table.",
     "caption": {
-      "de": "Zwei Briefe, zwei Portemonnaies",
+      "de": "Zwei Couverts, zwei Portemonnaies",
       "fr": "Deux lettres, deux portefeuilles",
       "it": "Due lettere, due portafogli",
       "rm": "Duas brevs, duas bursas",

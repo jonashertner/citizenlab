@@ -1,8 +1,8 @@
 {
   "de": {
     "pausenplatz": {
-      "read_aloud": "Mia will noch Ball spielen. Neben dem Platz hört Leo den Ball vom Bett aus. Soll Mia noch ein Spiel machen dürfen?",
-      "adult_angle": "Wer trägt die Kosten einer frühen Schliessung, wer jene einer späten? Entwirf eine befristete Regel und nenne eine Beobachtung, die ihren Widerruf rechtfertigt.",
+      "read_aloud": "Mia will noch Ball spielen. Leo wohnt neben dem Platz und hört den Ball vom Bett aus. Soll Mia noch eine Runde spielen dürfen?",
+      "adult_angle": "Wen trifft eine frühe Schliessung, wen eine späte? Schlage eine Regel auf Probe vor. Woran würdest du merken, dass sie geändert werden muss?",
       "early_choices": [
         "Noch ein Spiel erlauben",
         "Jetzt Ruhe geben"
@@ -33,8 +33,8 @@
       ]
     },
     "bussen": {
-      "read_aloud": "Zwei Erwachsene haben absichtlich je ein fremdes Velo kaputt gemacht. Das Gericht sagt, dass beide zur Strafe Geld zahlen müssen. Eine Person hat vier volle Geldbeutel, die andere nur einen. Soll jede gleich viele Münzen abgeben?",
-      "adult_angle": "Gleiche Schuld, ungleiche Mittel. Soll die gleiche Sanktion dasselbe Opfer verlangen? Prüfe deine Regel an gleichem Lohn, aber sehr verschiedenen Unterhaltspflichten.",
+      "read_aloud": "Zwei Erwachsene haben absichtlich je ein fremdes Velo kaputt gemacht. Das Gericht sagt, dass beide zur Strafe Geld zahlen müssen. Im einen Portemonnaie liegen viermal so viele Münzen wie im anderen. Sollen beide gleich viele Münzen zahlen?",
+      "adult_angle": "Beide tragen die gleiche Schuld. Soll die Geldstrafe für beide den gleichen Verzicht bedeuten? Prüfe deinen Vorschlag an zwei Personen mit gleichem Lohn und sehr unterschiedlichen Unterhaltspflichten.",
       "early_choices": [
         "Gleich viele Münzen geben",
         "Wer mehr hat, gibt mehr Münzen"
@@ -50,7 +50,7 @@
     },
     "haltestelle": {
       "read_aloud": "An zwei Haltestellen ist die Stufe zu hoch für einen Rollstuhl. Am Bahnhof warten viele Menschen. Beim Spital müssen Menschen zu ihrem Termin. Wo soll das Bauteam anfangen?",
-      "adult_angle": "Hohe Fahrgastzahlen messen heutige Nutzung. Wer fehlt in dieser Zahl gerade wegen der Stufe? Welche Erhebung könnte die Reihenfolge der Umbauten verändern?",
+      "adult_angle": "Fahrgastzahlen erfassen nur, wie viele Menschen einen Halt heute nutzen. Wer fehlt in dieser Zahl gerade wegen der Stufe? Welche Erhebung könnte die Reihenfolge der Umbauten verändern?",
       "early_choices": [
         "Zuerst am Bahnhof bauen",
         "Zuerst beim Spital bauen"
@@ -65,8 +65,8 @@
       ]
     },
     "ferienjob": {
-      "read_aloud": "Noa packt Äpfel in eine Kiste. Im Obstladen gibt es noch Arbeit. Noa möchte etwas mehr verdienen, ist aber müde. Noch eine Kiste packen oder für heute aufhören?",
-      "adult_angle": "Wie unterscheidest du eine freie Wahl von finanziell erzwungener Zustimmung? Prüfe zwei zulässige Arbeitspläne auch aus Sicht einer Person, die auf den Lohn angewiesen ist.",
+      "read_aloud": "Noa packt Äpfel in eine Kiste. Im Früchteladen gibt es noch Arbeit. Noa möchte etwas mehr verdienen, ist aber müde. Noch eine Kiste packen oder für heute aufhören?",
+      "adult_angle": "Wie unterscheidest du eine freie Wahl von einer Zustimmung aus finanziellem Zwang? Prüfe zwei zulässige Arbeitspläne auch aus Sicht einer Person, die auf den Lohn angewiesen ist.",
       "early_choices": [
         "Noch eine Kiste packen",
         "Jetzt Feierabend machen"
@@ -98,7 +98,7 @@
     },
     "restwasser": {
       "read_aloud": "Ein Bach teilt sich. Auf der einen Seite dreht das Wasser ein Rad. Auf der anderen Seite schwimmen Fische. Wie würdest du das Wasser aufteilen?",
-      "adult_angle": "Stromertrag und Lebensraum ändern sich unterschiedlich, wenn der Abfluss sinkt. Welches ökologische Minimum muss auch in einem trockenen Sommer jeder Verhandlung vorausgehen?",
+      "adult_angle": "Stromertrag und Lebensraum ändern sich unterschiedlich, wenn der Abfluss sinkt. Welche Mindestmenge muss auch in einem trockenen Sommer feststehen, bevor über den Rest verhandelt wird?",
       "early_choices": [
         "Mehr Wasser beim Fisch lassen",
         "Mehr Wasser zum Rad leiten"
@@ -130,7 +130,7 @@
     },
     "lehrstellenfilter": {
       "read_aloud": "Viele junge Leute möchten in einer Werkstatt lernen. Sie schreiben Briefe. Heute reicht die Zeit für zwei Briefe. Ein Computer wählt zwei aus. Liest du die beiden Briefe, die der Computer ausgesucht hat, oder tauschst du einen gegen einen anderen?",
-      "adult_angle": "Eine Rangliste kann frühere Auswahlfehler wiederholen. Wie würdest du übersehene Bewerbungen prüfen, wenn du den späteren Erfolg abgelehnter Personen kaum beobachten kannst?",
+      "adult_angle": "Eine Rangliste kann frühere Auswahlfehler wiederholen. Wie würdest du prüfen, ob gute Bewerbungen übersehen wurden, wenn du den späteren Erfolg abgelehnter Personen kaum beobachten kannst?",
       "early_choices": [
         "Die beiden vorgeschlagenen Briefe lesen",
         "Einen der beiden Briefe gegen einen anderen tauschen"
@@ -202,8 +202,8 @@
     },
     "veloplatz": {
       "early_choices": [
-        "Einen Platz vor der Reise reservieren lassen",
-        "Einen Platz für den Perron freihalten"
+        "Einen Platz für eine Reservation freigeben",
+        "Einen Platz für jemanden ohne Reservation freihalten"
       ],
       "door_titles": [
         "Wer bekommt einen Haken fürs Velo?",
@@ -309,7 +309,7 @@
         "Wer soll den originalen Globus bekommen?",
         "Zählt ein altes Unrecht nach dreihundert Jahren noch?",
         "Ist die Forderung von St. Gallen mit einer funktionierenden Kopie erfüllt?",
-        "Was kann ein Nachbau, der sich drehen lässt, wiederherstellen, und was kann er nie zurückgeben?"
+        "Kann ein drehbarer Nachbau das Original ersetzen?"
       ]
     },
     "spielstrasse": {

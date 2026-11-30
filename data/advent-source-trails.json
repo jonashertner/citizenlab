@@ -1,0 +1,612 @@
+{
+  "de": {
+    "pausenplatz": {
+      "detail": "In einer Antwort von 2020 beschreibt der Basler Regierungsrat die Tafeln auf den öffentlichen Pausenplätzen. Auf Seite 2 stehen eine Uhrzeit und eine eigene Regel für Sonn- und Feiertage.",
+      "question": "Mia steht einmal am Samstag und einmal am Sonntag um 17 Uhr vor dem Korb. Was sagt ihr die Tafel an den beiden Tagen?",
+      "source": 1
+    },
+    "stimmrecht16": {
+      "detail": "Nach Art. 56 der Glarner Verfassung dürfen Schweizerinnen und Schweizer, die im Kanton wohnen, ab 16 abstimmen. Art. 57 erklärt, dass man bei kantonalen Wahlen mit 16 jemanden wählen darf. Um selbst gewählt zu werden, muss man 18 sein.",
+      "question": "Stell dir vor, Nina und ihr Freund sind beide 16 und wohnen in Glarus. Kann sie ihn schon wählen, wenn er sich selbst zur Wahl stellen möchte?",
+      "source": 1
+    },
+    "bussen": {
+      "detail": "In Art. 34 des Strafgesetzbuchs steht, wie das Gericht den Betrag für einen Tagessatz bestimmt. Neben dem Einkommen zählt auch, ob jemand für andere sorgen muss, zum Beispiel für ein Kind.",
+      "question": "Stell dir vor, Jo und Toni würden gleich viel verdienen. Was müsste das Gericht über ihren Alltag wissen, bevor es einen Betrag festlegt?",
+      "source": 0
+    },
+    "schulzeitung": {
+      "detail": "Frage 38 im Ratgeber des Presserats zeigt, wie eine Karikatur funktioniert. Das Bild darf übertreiben. Was die Leute darin als Tatsache verstehen, darf aber nicht offensichtlich falsch sein.",
+      "question": "Alle sehen die Schnecke. Was könnten sie über Frau Meier glauben, und wie könnte die Redaktion das vor dem Druck prüfen?",
+      "source": 0
+    },
+    "velokamera": {
+      "detail": "Die Schule in Reussbühl bewahrt die Aufnahmen drei Wochen auf. Auf ihrer Website nennt sie drei Personen, die nach einer Diebstahl- oder Schadensmeldung die Bilder ansehen dürfen, darunter die Rektorin.",
+      "question": "Stell dir vor, am Montag ist Juris Velo weg. Was muss nach der Regel der Schule zuerst passieren, bevor jemand die Bilder vom Montag anschauen darf?",
+      "source": 0
+    },
+    "haltestelle": {
+      "detail": "In Wil im Aargau war wenig Platz. Abschnitt 3.1 des Urteils beschreibt eine Haltekante, an der man bei der zweiten Bustür ohne Stufe einsteigen kann. Auch die Sicht aus einer Ausfahrt zählte bei der Standortwahl.",
+      "question": "Zeichne den Bus, der an der Haltestelle steht, und die Ausfahrt daneben. Jemand fährt aus der Ausfahrt hinaus. Was muss diese Person trotz des Busses noch sehen können?",
+      "source": "ruling"
+    },
+    "ferienjob": {
+      "detail": "Ob eine Arbeit nach Art. 8 der Jugendarbeitsschutzverordnung als «leicht» gilt, hängt auch von der Gesundheit und der Schule ab. Zwei Aufgaben im gleichen Obstladen können ganz unterschiedlich anstrengend sein.",
+      "question": "Noa kann Äpfel einzeln sortieren oder volle Kisten heben. Was müsstest du über die Arbeit wissen, bevor du sie «leicht» nennst?",
+      "source": 0
+    },
+    "einbuergerung": {
+      "detail": "Art. 17 des Bürgerrechtsgesetzes unterscheidet zwischen Angaben, die die Stimmberechtigten für ihren Entscheid brauchen, und der ganzen persönlichen Geschichte. Als Beispiel für eine solche Angabe nennt das Gesetz, wie lange jemand schon hier wohnt.",
+      "question": "Wie könntest du sagen, wie lange Elia schon hier wohnt, ohne seine genaue Adresse zu verraten?",
+      "source": 1
+    },
+    "restwasser": {
+      "detail": "Im Dossier des Bundesamts für Umwelt siehst du das steinige Bett des Fildrichs bei Diemtigen und eine Seeforelle. Um ihre Eier abzulegen, wandern solche Fische den Bach hinauf. Schon ein zu flacher Abschnitt kann ihren Weg unterbrechen.",
+      "question": "Wenn du mit dem Finger den Weg eines Fisches nachzeichnest, welche Stelle am Bach würdest du zuerst anschauen?",
+      "source": 1
+    },
+    "schulzirkus": {
+      "detail": "Der Luzerner Leitfaden erklärt auf Seite 26, dass eine Schule einer Person für eine Spende danken darf. Auch ein Logo kann Platz haben, wenn die Nennung neutral bleibt. Direkte Werbung ist an der Schule nicht erlaubt.",
+      "question": "Stell dir zwei Schilder nebeneinander vor, eines mit «Danke an die Bäckerei» und eines mit «Kauft unser Brot!». Woran erkennst du beim Lesen den Unterschied?",
+      "source": 0
+    },
+    "wasserqualitaet": {
+      "detail": "Im Programm NAWA untersuchen Fachleute dieselben Flüsse über Jahre. Sie messen unter anderem Nährstoffe, die man im Wasser mit blossem Auge nicht sieht.",
+      "question": "Wo würdest du eine zweite Probe nehmen, um herauszufinden, ab welcher Stelle der Bach braun wird?",
+      "source": 1
+    },
+    "lehrstellenfilter": {
+      "detail": "Das Bundesamt für Justiz beschreibt in Abschnitt 6.2.1 einen Unterschied, den man leicht übersieht. Ein Mensch kann bloss mitteilen, was ein Programm entschieden hat. Oder er kann die Bewerbung selbst prüfen.",
+      "question": "Angenommen, die Werkstattleiterin unterschreibt eine Absage. Was würdest du sie fragen, um herauszufinden, wer die Bewerbung geprüft hat?",
+      "source": 1
+    },
+    "fundsache": {
+      "detail": "Auf der Website der Luzerner Polizei steht eine eigene Regel für den öffentlichen Verkehr. Wer im Zug Schlüssel auf einem Sitz findet, muss sie dem Transportunternehmen abgeben.",
+      "question": "Welches kleine Detail am Schlüsselbund könnte sich das Fundbüro von der Person beschreiben lassen, die ihn abholen möchte?",
+      "source": 1
+    },
+    "waldbeeren": {
+      "detail": "Art. 699 des Zivilgesetzbuchs nennt wilde Beeren und Pilze. Wie viel man mitnehmen darf, hängt davon ab, was am Ort üblich ist. Eine bestimmte Anzahl Becher steht nicht im Artikel.",
+      "question": "Stell dir vor, am Waldrand stehen zwei Körbe, ein kleiner und ein grosser. Was würdest du an diesem Ort herausfinden wollen, bevor du pflückst?",
+      "source": 0
+    },
+    "sankt-galler-globus": {
+      "detail": "Der Kanton Zürich erzählt, wie der zweite Globus entstand. Daran arbeiteten auch zwei Fachleute für Schönschrift. Nachdem die Kugel und ihr Gestell bemalt waren, zeichneten sie Beschriftungen und Umrisse von Hand nach.",
+      "question": "Welche Einzelheit würdest du gern auf beiden Globen nebeneinander anschauen, um die Arbeit an der Kopie zu verstehen?",
+      "source": 0
+    },
+    "spielstrasse": {
+      "detail": "In Bern probierte eine Gruppe des Kinderparlaments ihre Idee zuerst im Mattenhofquartier aus. Rund 200 Menschen kamen zum autofreien Nachmittag. Später baten die Kinder um regelmässige autofreie Sonntage.",
+      "question": "Wen würdest du nach diesem Versuch fragen, um auch die Meinung von jemandem zu hören, der an diesem Nachmittag nicht mitgespielt hat?",
+      "source": 0
+    },
+    "biberweg": {
+      "detail": "Auf dem Foto im Rangerbericht siehst du den Holzsteg bei Castrisch. Laut Abschnitt 4.2 blieb der Biberdamm stehen. Der Weg wurde mit einer Umleitung und einem Steg wieder begehbar.",
+      "question": "Was könntest du allein auf dem Foto über den Weg mit einem Kinderwagen erkennen, und was müsste jemand vor Ort ausprobieren?",
+      "source": 0
+    },
+    "elektrosammlung": {
+      "detail": "Das Bundesamt für Umwelt beschreibt, was nach der Sammlung geschieht. Manche Teile alter Geräte werden von Hand ausgebaut, zum Beispiel Batterien. Danach lassen sich Materialien wie Eisen oder Kupfer trennen.",
+      "question": "Stell dir einen alten Toaster auf der Werkbank vor. Welchen Teil würdest du dir zeigen lassen, um zu erfahren, was aus ihm wird?",
+      "source": 1
+    },
+    "buecherfrist": {
+      "detail": "Bei der Pestalozzi-Bibliothek Zürich beträgt die gewöhnliche Leihfrist vier Wochen. Viele Bücher können zweimal um je vier Wochen verlängert werden, solange niemand sie reserviert hat.",
+      "question": "Noa hat den Comic reserviert. Was passiert nach den Zürcher Regeln, wenn Mila ihn am Rückgabetag nochmals verlängern möchte?",
+      "source": 0
+    },
+    "torentscheid": {
+      "detail": "Auf Seite 18 der Kinderfussballregeln kommt «Schere, Stein, Papier» an zwei Stellen vor. Die Kinder entscheiden damit einen Streit im Spiel. Sie entscheiden damit auch, welche Mannschaft anspielen darf.",
+      "question": "Schere, Stein, Papier entscheidet, wer anfängt. Was weisst du nach demselben Spiel darüber, wo der Ball vorhin war?",
+      "source": 0
+    },
+    "veloplatz": {
+      "detail": "Die SBB unterscheiden im Fahrplan zwischen Zügen, die Velos mitnehmen, und Zügen, in denen du für dein Velo einen Platz reservieren musst. Für diese Reservationspflicht gibt es ein eigenes Zeichen.",
+      "question": "Du findest einen Zug, der Velos mitnimmt. Woran erkennst du bei dieser Verbindung, ob du vor der Fahrt einen Platz für dein Velo reservieren musst?",
+      "source": 0
+    },
+    "schulausflug": {
+      "detail": "Im Urteil zu den Kosten von Pflichtausflügen erklärt das Bundesgericht einen Unterschied. Wenn ein Kind im Klassenlager schläft, bezahlen die Eltern seine Unterkunft zu Hause weiterhin. Beim Essen können sie hingegen etwas sparen (Abschnitt 3.1.3).",
+      "question": "Vergleiche ein Mittagessen mit einer Busfahrt zur Weberin. Welche dieser Ausgaben hätte die Familie auch an einem gewöhnlichen Schultag?",
+      "source": "ruling"
+    },
+    "strassenname": {
+      "detail": "Die Stadt Zürich zeigt zwei Strassenschilder für denselben Weg. Bei neuen Namen prüft die Stadt auch, ob sie leicht mit einem anderen Namen zu verwechseln sind.",
+      "question": "Vergleiche die beiden blauen Schilder für den Tobeleggweg. Welchen Unterschied siehst du, den man am Telefon kaum hört?",
+      "source": 0
+    },
+    "offener-tisch": {
+      "detail": "Bei Tavolata kochen und essen Menschen gemeinsam. Die Gruppen organisieren ihre Treffen selbst, und die Gäste helfen so mit, wie es ihnen möglich ist. Wer neben wem sitzt, steht nicht in der Beschreibung.",
+      "question": "Ein Gast möchte mithelfen und dabei am Tisch sitzen bleiben. Welche Aufgabe könntest du ihm anbieten?",
+      "source": 1
+    }
+  },
+  "fr": {
+    "pausenplatz": {
+      "detail": "Dans sa réponse de 2020, le Conseil d’État de Bâle-Ville décrit les panneaux installés sur les préaux publics. À la page 2 figurent une heure et une règle à part pour les dimanches et les jours fériés.",
+      "question": "Mia est devant le panier à 17 h le samedi, puis à la même heure le dimanche. Que lui indique le panneau ces deux jours-là ?",
+      "source": 1
+    },
+    "stimmrecht16": {
+      "detail": "Selon l’art. 56 de la Constitution glaronaise, les Suissesses et les Suisses qui habitent le canton peuvent voter dès 16 ans. Pour les élections cantonales, l’art. 57 précise qu’à 16 ans on peut élire quelqu’un. Pour être élu soi-même, il faut avoir 18 ans.",
+      "question": "Imagine que Nina et son ami aient tous deux 16 ans et habitent à Glaris. Nina pourrait-elle déjà voter pour lui s’il voulait se faire élire ?",
+      "source": 1
+    },
+    "bussen": {
+      "detail": "L’art. 34 du Code pénal indique comment le tribunal fixe le montant d’un jour-amende. Outre le revenu, il compte aussi si une personne doit subvenir aux besoins d’autres personnes, par exemple d’un enfant.",
+      "question": "Imagine que Jo et Toni gagnent autant. Que faudrait-il encore savoir sur leur vie quotidienne pour fixer le montant ?",
+      "source": 0
+    },
+    "schulzeitung": {
+      "detail": "À la question 38, le guide du Conseil suisse de la presse montre comment fonctionne une caricature. Le dessin peut exagérer, mais ce que les lecteurs y comprennent comme un fait ne doit pas être manifestement faux.",
+      "question": "Tout le monde voit l’escargot. Que pourrait-on croire au sujet de Mme Meier, et comment la rédaction pourrait-elle le vérifier avant l’impression ?",
+      "source": 0
+    },
+    "velokamera": {
+      "detail": "L’école de Reussbühl conserve les images pendant trois semaines. Sur son site, elle indique qui peut les regarder après un signalement de vol ou de dégâts. La directrice fait partie des trois personnes désignées.",
+      "question": "Imagine que le vélo de Juri ait disparu lundi. Selon la règle de l’école, que doit-il se passer avant que quelqu’un puisse regarder les images de ce lundi ?",
+      "source": 0
+    },
+    "haltestelle": {
+      "detail": "À Wil, en Argovie, la place manquait. Au point 3.1, l’arrêt décrit une bordure qui permet de monter sans marche par la deuxième porte du bus. Dans le choix de l’emplacement, la visibilité depuis une sortie de véhicules comptait aussi.",
+      "question": "Dessine le bus à l’arrêt et la sortie. Que doit encore pouvoir voir une personne au volant ?",
+      "source": "ruling"
+    },
+    "ferienjob": {
+      "detail": "Pour parler de « travaux légers », l’art. 8 de l’ordonnance sur la protection des jeunes travailleurs regarde aussi la santé et l’école. Deux tâches dans le même magasin de fruits peuvent être d’une pénibilité très différente.",
+      "question": "Noa peut trier des pommes une à une ou soulever des caisses pleines. Que devrais-tu savoir sur ce travail avant de le qualifier de léger ?",
+      "source": 0
+    },
+    "einbuergerung": {
+      "detail": "L’art. 17 de la loi sur la nationalité distingue les informations dont les personnes ayant le droit de vote ont besoin pour décider et toute l’histoire personnelle. La loi cite par exemple la durée depuis laquelle une personne habite ici.",
+      "question": "Comment pourrais-tu indiquer depuis combien de temps Elia habite ici sans donner son adresse exacte ?",
+      "source": 1
+    },
+    "restwasser": {
+      "detail": "Dans le dossier de l’Office fédéral de l’environnement (OFEV), tu vois le lit caillouteux du Fildrich près de Diemtigen et une truite lacustre. Pour pondre, ces poissons remontent le ruisseau. Un seul tronçon trop peu profond peut déjà leur couper la route.",
+      "question": "Si tu suis du doigt le chemin d’un poisson, quel endroit du ruisseau regarderais-tu en premier ?",
+      "source": 1
+    },
+    "schulzirkus": {
+      "detail": "Le guide lucernois explique à la page 26 qu’une école peut remercier une personne pour un don. Même un logo peut y trouver sa place s’il est mentionné de manière neutre. La publicité directe n’est pas admise à l’école.",
+      "question": "Pose deux panneaux côte à côte, « Merci à la boulangerie » et « Achetez notre pain ! ». À quoi reconnais-tu la différence en les lisant ?",
+      "source": 0
+    },
+    "wasserqualitaet": {
+      "detail": "Dans le programme NAWA, des spécialistes étudient les mêmes cours d’eau pendant des années. Ils y mesurent entre autres des nutriments invisibles à l’œil nu.",
+      "question": "Où prendrais-tu un deuxième échantillon pour découvrir à quel endroit le ruisseau devient brun ?",
+      "source": 1
+    },
+    "lehrstellenfilter": {
+      "detail": "L’Office fédéral de la justice décrit à la section 6.2.1 une différence facile à manquer. Une personne peut simplement communiquer la décision d’un programme ou bien examiner elle-même la candidature.",
+      "question": "Imagine que la responsable de l’atelier signe une lettre de refus. Que lui demanderais-tu pour savoir qui a examiné la candidature ?",
+      "source": 1
+    },
+    "fundsache": {
+      "detail": "Sur le site de la police lucernoise, une règle particulière s’applique aux transports publics. Qui trouve les clés sur un siège dans le train doit les remettre à l’entreprise de transport.",
+      "question": "Quel petit détail du trousseau le bureau des objets trouvés pourrait-il faire décrire à la personne qui vient le chercher ?",
+      "source": 1
+    },
+    "waldbeeren": {
+      "detail": "L’art. 699 du Code civil mentionne les baies et les champignons sauvages. La quantité qu’on peut emporter dépend de ce qui est l’usage sur place. L’article ne donne aucun nombre de gobelets.",
+      "question": "Deux paniers attendent à l’orée de la forêt, un petit et un grand. Que voudrais-tu découvrir sur place avant de cueillir ?",
+      "source": 0
+    },
+    "sankt-galler-globus": {
+      "detail": "Deux calligraphes ont aussi travaillé sur le deuxième globe. Une fois la sphère et son support peints, ces spécialistes ont repassé à la main les inscriptions et les contours. Le canton de Zurich raconte comment le globe a été fabriqué.",
+      "question": "Quel détail voudrais-tu voir sur les deux globes côte à côte pour comprendre le travail réalisé sur la copie ?",
+      "source": 0
+    },
+    "spielstrasse": {
+      "detail": "À Berne, un groupe du Parlement des enfants a d’abord testé son idée dans le quartier du Mattenhof. Environ 200 personnes sont venues à cet après-midi sans voitures. Plus tard, les enfants ont demandé des dimanches sans voitures réguliers.",
+      "question": "Après cet essai, à qui poserais-tu la question pour entendre aussi quelqu’un qui n’a pas participé à cet après-midi ?",
+      "source": 0
+    },
+    "biberweg": {
+      "detail": "Sur la photo du rapport des rangers, tu vois la passerelle en bois près de Castrisch. La section 4.2 indique que le barrage du castor est resté en place et que le chemin est redevenu praticable grâce à une déviation et à une passerelle.",
+      "question": "Si tu n’avais que la photo, que pourrais-tu dire du chemin avec une poussette, et qu’est-ce que quelqu’un devrait essayer sur place ?",
+      "source": 0
+    },
+    "elektrosammlung": {
+      "detail": "L’Office fédéral de l’environnement (OFEV) décrit ce qui se passe après la collecte. Certaines pièces des vieux appareils sont démontées à la main, par exemple les batteries. Ensuite, on peut séparer des matériaux comme le fer ou le cuivre.",
+      "question": "Suis un vieux grille-pain jusqu’à son démontage. Quelle pièce demanderais-tu qu’on te montre pour savoir ce qu’elle devient ?",
+      "source": 1
+    },
+    "buecherfrist": {
+      "detail": "À la Pestalozzi-Bibliothek Zürich, la durée de prêt habituelle est de quatre semaines. Beaucoup de livres peuvent être prolongés deux fois, de quatre semaines chaque fois, tant que personne ne les a réservés.",
+      "question": "Noa a réservé la BD. D’après les règles de cette bibliothèque zurichoise, que se passe-t-il si Mila veut la prolonger à nouveau le jour où elle doit la rendre ?",
+      "source": 0
+    },
+    "torentscheid": {
+      "detail": "À la page 18 des règles du football des enfants, pierre, feuille, ciseaux apparaît à deux endroits. Les enfants s’en servent pour régler une dispute pendant le match et pour décider quelle équipe donne le coup d’envoi.",
+      "question": "Pierre, feuille, ciseaux permet de choisir qui commence. Après ce même jeu, que sais-tu de plus sur l’endroit où était le ballon ?",
+      "source": 0
+    },
+    "veloplatz": {
+      "detail": "Dans l’horaire, les CFF font la différence entre les trains qui acceptent les vélos et ceux pour lesquels tu dois réserver une place vélo. Un symbole particulier signale la réservation obligatoire.",
+      "question": "Tu trouves un train qui accepte les vélos. À quoi reconnais-tu, pour cette liaison, si tu dois réserver une place pour ton vélo avant le voyage ?",
+      "source": 0
+    },
+    "schulausflug": {
+      "detail": "Au point 3.1.3 de son arrêt sur les sorties scolaires obligatoires, le Tribunal fédéral fait une distinction. Quand un enfant dort au camp, sa famille continue de payer son logement à la maison. En revanche, elle peut économiser le prix d’un repas.",
+      "question": "Compare un repas de midi avec un trajet en bus jusque chez la tisserande. Quelle dépense la famille aurait-elle aussi un jour d’école ordinaire ?",
+      "source": "ruling"
+    },
+    "strassenname": {
+      "detail": "La Ville de Zurich montre deux plaques de rue pour un même chemin. Pour tout nouveau nom, elle vérifie aussi si on risque de le confondre avec un autre.",
+      "question": "Compare les deux plaques bleues du Tobeleggweg. Quelle différence vois-tu qu’on entendrait à peine au téléphone ?",
+      "source": 0
+    },
+    "offener-tisch": {
+      "detail": "Avec Tavolata, des personnes cuisinent et mangent ensemble. Les groupes organisent eux-mêmes leurs rencontres, et les personnes invitées aident comme elles le peuvent. La description ne dit pas qui s’assied à côté de qui.",
+      "question": "Une personne aimerait aider tout en restant assise à table. Quelle tâche pourrais-tu lui proposer ?",
+      "source": 1
+    }
+  },
+  "it": {
+    "pausenplatz": {
+      "detail": "Nella sua risposta del 2020, il Consiglio di Stato di Basilea Città descrive i cartelli nei cortili scolastici pubblici. A pagina 2 trovi un orario e una regola a parte per le domeniche e i giorni festivi.",
+      "question": "Mia si trova davanti al canestro alle cinque del pomeriggio, un sabato e poi una domenica. Che cosa le dice il cartello nei due giorni?",
+      "source": 1
+    },
+    "stimmrecht16": {
+      "detail": "Secondo l’art. 56 della Costituzione glaronese, le svizzere e gli svizzeri che abitano nel Cantone possono votare dai 16 anni. Per le elezioni cantonali, l’art. 57 precisa che a 16 anni si può eleggere qualcuno. Per essere eletti bisogna averne 18.",
+      "question": "Immagina che Nina e il suo amico abbiano entrambi 16 anni e abitino a Glarona. Potrebbe già votare per lui, se volesse farsi eleggere?",
+      "source": 1
+    },
+    "bussen": {
+      "detail": "L’art. 34 del Codice penale spiega come il tribunale stabilisce l’importo di un’aliquota giornaliera. Oltre al reddito conta anche se una persona deve provvedere ad altri, per esempio a un figlio.",
+      "question": "Immagina che Jo e Toni guadagnino la stessa cifra. Che cosa dovrebbe ancora sapere il tribunale sulla loro vita quotidiana per fissare l’importo?",
+      "source": 0
+    },
+    "schulzeitung": {
+      "detail": "Alla domanda 38, la guida del Consiglio svizzero della stampa spiega come funziona una caricatura. Il disegno può esagerare, ma ciò che chi legge prende per un fatto non deve essere palesemente falso.",
+      "question": "Tutti vedono la lumaca. Che cosa potrebbero pensare della signora Meier, e come potrebbe la redazione verificarlo prima della stampa?",
+      "source": 0
+    },
+    "velokamera": {
+      "detail": "La scuola di Reussbühl conserva le immagini per tre settimane. Sul suo sito indica tre persone che possono guardarle dopo la segnalazione di un furto o di un danno. Una è la direttrice.",
+      "question": "Immagina che lunedì la bici di Juri non ci sia più. Secondo la regola della scuola, che cosa deve succedere prima che qualcuno possa guardare le immagini di lunedì?",
+      "source": 0
+    },
+    "haltestelle": {
+      "detail": "A Wil, in Argovia, c’era poco spazio. Al punto 3.1 la sentenza descrive un marciapiede rialzato per salire senza gradino dalla seconda porta del bus. Nella scelta del posto contava anche la visuale di chi usciva in auto.",
+      "question": "Disegna il bus fermo e l’uscita. Che cosa deve ancora poter vedere chi è al volante?",
+      "source": "ruling"
+    },
+    "ferienjob": {
+      "detail": "Quando parla di «lavori leggeri», l’art. 8 dell’Ordinanza sulla protezione dei giovani lavoratori (OLL 5) considera anche la salute e la scuola. Due compiti nello stesso negozio di frutta possono essere molto diversi per fatica.",
+      "question": "Noa può smistare le mele una per una oppure sollevare cassette piene. Che cosa dovresti sapere su questo lavoro prima di chiamarlo leggero?",
+      "source": 0
+    },
+    "einbuergerung": {
+      "detail": "L’art. 17 della legge sulla cittadinanza (LCit) distingue tra le informazioni che servono agli aventi diritto di voto per decidere e l’intera storia personale. Nella legge figura per esempio da quanto tempo una persona abita qui.",
+      "question": "Come potresti dire da quanto tempo Elia abita qui, senza indicare il suo indirizzo esatto?",
+      "source": 1
+    },
+    "restwasser": {
+      "detail": "Nel dossier dell’Ufficio federale dell’ambiente (UFAM) vedi il letto sassoso del Fildrich vicino a Diemtigen e una trota lacustre. Per deporre le uova questi pesci risalgono il ruscello. Basta un solo tratto con l’acqua troppo bassa per interrompere il loro cammino.",
+      "question": "Se segui con il dito il percorso di un pesce, quale punto del ruscello guarderesti per primo?",
+      "source": 1
+    },
+    "schulzirkus": {
+      "detail": "La guida del Canton Lucerna spiega a pagina 26 che una scuola può ringraziare una persona per una donazione. Anche un logo può trovare posto, se viene citato in modo neutrale. La pubblicità diretta invece non è ammessa a scuola.",
+      "question": "Metti due cartelli uno accanto all’altro, «Grazie alla panetteria» e «Comprate il nostro pane!». Leggendoli, da che cosa riconosci la differenza?",
+      "source": 0
+    },
+    "wasserqualitaet": {
+      "detail": "Nel programma NAWA gli specialisti studiano gli stessi corsi d’acqua per anni. Misurano, fra l’altro, sostanze nutritive che nell’acqua non si vedono a occhio nudo.",
+      "question": "Dove prenderesti un secondo campione per scoprire in che punto il ruscello diventa marrone?",
+      "source": 1
+    },
+    "lehrstellenfilter": {
+      "detail": "L’Ufficio federale di giustizia descrive alla sezione 6.2.1 una differenza che sfugge facilmente. Una persona può limitarsi a comunicare la decisione presa da un programma oppure esaminare lei stessa la candidatura.",
+      "question": "Immagina che la responsabile dell’officina firmi una lettera di rifiuto. Che cosa le chiederesti per sapere chi ha esaminato la candidatura?",
+      "source": 1
+    },
+    "fundsache": {
+      "detail": "Sul sito della Polizia lucernese c’è una regola apposita per i trasporti pubblici. Chi trova delle chiavi su un sedile del treno deve consegnarle all’impresa di trasporto.",
+      "question": "Quale piccolo dettaglio del mazzo di chiavi potrebbe chiedere di descrivere l’ufficio oggetti smarriti alla persona che vuole ritirarlo?",
+      "source": 1
+    },
+    "waldbeeren": {
+      "detail": "L’art. 699 del Codice civile svizzero menziona le bacche selvatiche e i funghi. Quanto se ne può portare via dipende da ciò che è d’uso sul posto. Nell’articolo non c’è nessun numero di vasetti.",
+      "question": "Al margine del bosco ci sono due cesti, uno piccolo e uno grande. Che cosa vorresti scoprire sul posto prima di cominciare a raccogliere?",
+      "source": 0
+    },
+    "sankt-galler-globus": {
+      "detail": "Al secondo globo, la copia del globo di San Gallo, hanno lavorato anche due persone esperte di calligrafia. Quando la sfera e il suo supporto erano già dipinti, hanno ripassato a mano scritte e contorni. Il Canton Zurigo racconta come è nato questo globo.",
+      "question": "Quale dettaglio vorresti vedere sui due globi messi uno accanto all’altro per capire il lavoro fatto sulla copia?",
+      "source": 0
+    },
+    "spielstrasse": {
+      "detail": "A Berna un gruppo del Parlamento dei bambini ha provato la sua idea prima nel quartiere del Mattenhof. Al pomeriggio senza auto sono venute circa 200 persone. Più tardi i bambini hanno chiesto delle domeniche senza auto regolari.",
+      "question": "Dopo questa prova, a chi chiederesti un parere per sentire anche qualcuno che quel pomeriggio non ha partecipato ai giochi?",
+      "source": 0
+    },
+    "biberweg": {
+      "detail": "Nella foto del rapporto del ranger vedi la passerella di legno vicino a Castrisch. La sezione 4.2 riferisce che la diga del castoro è rimasta e che il sentiero è tornato percorribile grazie a una deviazione e a una passerella.",
+      "question": "Se avessi solo la foto, cosa potresti capire del sentiero se sei con un passeggino, e cosa dovrebbe invece provare qualcuno sul posto?",
+      "source": 0
+    },
+    "elektrosammlung": {
+      "detail": "L’Ufficio federale dell’ambiente (UFAM) descrive cosa succede dopo la raccolta. Alcune parti dei vecchi apparecchi, come le batterie, vengono smontate a mano. Poi si possono separare materiali come il ferro o il rame.",
+      "question": "Segui un vecchio tostapane fino al momento in cui viene smontato. Quale parte ti faresti mostrare per scoprire che fine fa?",
+      "source": 1
+    },
+    "buecherfrist": {
+      "detail": "Alla Biblioteca Pestalozzi di Zurigo il prestito normale dura quattro settimane. Molti libri si possono prolungare due volte, ogni volta di quattro settimane, purché nessuno li abbia prenotati.",
+      "question": "Noa ha prenotato il fumetto. Secondo le regole di questa biblioteca zurighese, che cosa succede se Mila, il giorno della restituzione, vuole rinnovare ancora una volta il prestito?",
+      "source": 0
+    },
+    "torentscheid": {
+      "detail": "A pagina 18 delle regole del calcio per bambini, sasso, carta, forbici compare in due punti. Così i bambini decidono sia una lite durante il gioco sia quale squadra batte il calcio d’inizio.",
+      "question": "Carta, forbice, sasso decide chi comincia. Dopo lo stesso gioco, che cosa sai in più su dove si trovava il pallone?",
+      "source": 0
+    },
+    "veloplatz": {
+      "detail": "Nell’orario le FFS distinguono tra i treni che trasportano le bici e quelli per cui devi prenotare un posto bici. Per l’obbligo di prenotazione c’è un simbolo apposito.",
+      "question": "Trovi un treno che trasporta le bici. Da cosa capisci, per questo collegamento, se devi prenotare un posto per la tua bici prima del viaggio?",
+      "source": 0
+    },
+    "schulausflug": {
+      "detail": "Al punto 3.1.3 della sentenza sulle gite scolastiche obbligatorie, il Tribunale federale fa una distinzione. Quando un bambino dorme al campo scuola, la famiglia continua a pagare l’alloggio di casa. Può però risparmiare sul costo di un pasto.",
+      "question": "Confronta un pranzo con un viaggio in bus dalla tessitrice. Quale spesa avrebbe la famiglia anche in un normale giorno di scuola?",
+      "source": "ruling"
+    },
+    "strassenname": {
+      "detail": "La Città di Zurigo mostra due targhe stradali dello stesso vicolo. Per ogni nuovo nome controlla anche se si rischia di confonderlo con un altro.",
+      "question": "Confronta le due targhe blu del Tobeleggweg. Quale differenza vedi che al telefono si sentirebbe appena?",
+      "source": 0
+    },
+    "offener-tisch": {
+      "detail": "Da Tavolata le persone cucinano e mangiano insieme. I gruppi organizzano da soli i loro incontri e gli ospiti danno una mano come possono. Chi siede accanto a chi non è scritto nella descrizione.",
+      "question": "Una persona vorrebbe dare una mano restando seduta a tavola. Che cosa potresti proporle di fare?",
+      "source": 1
+    }
+  },
+  "rm": {
+    "pausenplatz": {
+      "detail": "En sia resposta dal 2020 descriva la Regenza da Basilea-Citad las tavlas sin las plazzas da recreaziun publicas. Sin pagina 2 stattan in’ura ed ina atgna regla per las dumengias e per ils dis da festa.",
+      "question": "Mia stat la sonda a las tschintg suentermezdi davant la chanastra. La dumengia è ella puspè là a la medema ura. Tge di la tavla ad ella quels dus dis?",
+      "source": 1
+    },
+    "stimmrecht16": {
+      "detail": "Tenor l’art. 56 da la Constituziun glarunaisa dastgan las Svizras ed ils Svizzers che abitan en il chantun votar a partir da 16 onns. L’art. 57 precisescha che per elecziuns chantunalas pon ins eleger insatgi cun 16 onns. Per vegnir elegì u elegida ston ins avair 18 onns.",
+      "question": "Imagina che Nina e ses ami hajan omadus 16 onns ed abiteschian a Glaruna. Pudess Nina gia eleger el, sch’el vuless sa laschar eleger?",
+      "source": 1
+    },
+    "bussen": {
+      "detail": "En l’Art. 34 dal Cudesch penal svizzer stat co che la dretgira fixescha l’import d’ina tariffa giornaliera. Ultra da las entradas quinta er, sch’insatgi sto procurar per autras persunas, per exempel per in uffant.",
+      "question": "Imagina che Jo e Toni gudognian tuttina bler. Tge stuess il tribunal anc savair davart lur mintgadi per fixar l’import?",
+      "source": 0
+    },
+    "schulzeitung": {
+      "detail": "La dumonda 38 dal mussavia dal Cussegl svizzer da la pressa mussa co che funcziuna ina caricatura. Il dissegn po exagerar. Quai che la glieud chapescha sco fatg na dastga dentant betg esser evidentamain fauss.",
+      "question": "Tuts vesan la lindorna. Tge pudessan els crair davart dunna Meier, e co pudess la redacziun verifitgar quai avant la stampa?",
+      "source": 0
+    },
+    "velokamera": {
+      "detail": "La scola da Reussbühl conserva las registraziuns durant trais emnas. Sin sia pagina inditgescha ella trais persunas che dastgan guardar ils maletgs suenter l’annunzia dad in enguladitsch u dad in donn. Ina dad ellas è la rectura.",
+      "question": "Imaginescha che il velo da Juri manca il glindesdi. Tge sto capitar tenor la regla da la scola, avant che insatgi dastga guardar ils maletgs dal glindesdi?",
+      "source": 0
+    },
+    "haltestelle": {
+      "detail": "A Wil en l’Argovia devi pauc plaz. La secziun 3.1 da la sentenzia descriva in ur da fermada che permetta d’entrar senza stgalim tar il segund isch dal bus. Per tscherner il lieu ha er dumbrà la vista or d’ina sortida.",
+      "question": "Dissegna il bus fermà e la sortida. Tge sto ina persuna al volant anc pudair vesair?",
+      "source": "ruling"
+    },
+    "ferienjob": {
+      "detail": "L’Art. 8 da l’ordinaziun davart la protecziun dals giuvenils a la lavur dumonda tar «lavur levgia» er suenter la sanadad e la scola. Duas incumbensas en la medema butia da fritga pon esser fitg differentamain stentusas.",
+      "question": "Noa po zavrar ils mails in per in u auzar chaschas plainas. Tge stuessas ti savair davart la lavur, avant che ti la numnas levgia?",
+      "source": 0
+    },
+    "einbuergerung": {
+      "detail": "L’Art. 17 da la Lescha davart il dretg da burgais fa ina differenza tranter las indicaziuns che las persunas cun dretg da votar dovran per la decisiun e l’entira istorgia persunala. En la lescha vegn per exempel numnà quant ditg che insatgi abita gia qua.",
+      "question": "Co pudessas ti numnar la durada da domicil senza dar l’adressa exacta dad Elia?",
+      "source": 1
+    },
+    "restwasser": {
+      "detail": "En il dossier da l’Uffizi federal d’ambient vesas ti il letg crappus dal Fildrich datiers da Diemtigen ed ina litta da lai. Per metter lur ovs nodan tals peschs l’ual si. Gia in tschancun memia bass po interrumper lur via.",
+      "question": "Sche ti suondas cun il det la via d’in pesch, tge plazza da l’ual guardassas ti l’emprim?",
+      "source": 1
+    },
+    "schulzirkus": {
+      "detail": "Il manual lucernais explitgescha a la pagina 26 ch’ina scola dastga engraziar ad ina persuna per ina donaziun. Schizunt in logo po avair plaz, sch’el vegn numnà en moda neutrala. Reclama directa n’è betg permessa a scola.",
+      "question": "Metta la tavla «Grazia a la furnaria» sper la tavla «Cumprai noss paun!». Vi da tge renconuschas ti la differenza cura che ti legias?",
+      "source": 0
+    },
+    "wasserqualitaet": {
+      "detail": "En il program NAWA examineschan persunas spezialisadas ils medems flums durant onns. Ellas mesiran tranter auter substanzas nutritivas ch’ins na vesa betg en l’aua cun egls bluts.",
+      "question": "Nua prendessas ti ina segunda prova per chattar ora en tge lieu che l’ual daventa brin?",
+      "source": 1
+    },
+    "lehrstellenfilter": {
+      "detail": "L’Uffizi federal da giustia descriva en la secziun 6.2.1 ina differenza che vegn facilmain survesida. Ina persuna po be communitgar la decisiun d’in program u examinar sezza la candidatura.",
+      "question": "Imagina che la manadra dal lavuratori suttascrivia ina resposta negativa. Tge la dumandassas ti per vegnir a savair tgi che ha examinà l’annunzia?",
+      "source": 1
+    },
+    "fundsache": {
+      "detail": "Sin la pagina da la Polizia lucernaisa datti ina regla spezialа per il traffic public. Tgi che chatta las clavs sin in sez en il tren sto consegnar ellas a l’interpresa da transport.",
+      "question": "Tge pitschen detagl dal maz da clavs pudess il biro d’objects chattads laschar descriver a la persuna che vul vegnir a prender el?",
+      "source": 1
+    },
+    "waldbeeren": {
+      "detail": "L’art. 699 dal Cudesch civil svizzer menziunescha baccas e bulieus selvadis. Quant che ins dastga prender cun sai dependa da quai ch’è usità en il lieu. En l’artitgel na stat nagin dumber da bitschiers.",
+      "question": "Duas chanastras stattan a l’ur dal guaud, ina pitschna ed ina gronda. Tge vulessas ti savair al lieu avant che ti cumenzias a cleger?",
+      "source": 0
+    },
+    "sankt-galler-globus": {
+      "detail": "Vi dal segund globus han lavurà er dus specialists da calligrafia. Suenter che la culla ed il stativ eran pitturads, han els repassà a maun las inscripziuns ed ils contuors. Il chantun Turitg rapporta co ch’il globus è vegnì fatg.",
+      "question": "Tge detagl vulessas ti vesair sin omadus globus, in sper l’auter, per chapir la lavur vi da la copia?",
+      "source": 0
+    },
+    "spielstrasse": {
+      "detail": "A Berna ha ina gruppa dal parlament d’uffants empruvà ora sia idea l’emprim en il quartier Mattenhof. Var 200 persunas èn vegnidas al suentermezdi senza autos. Pli tard han ils uffants dumandà dumengias regularas senza autos.",
+      "question": "Tgi dumandassas ti suenter quest experiment per udir er l’opiniun d’insatgi che n’ha betg giugà quel suentermezdi?",
+      "source": 0
+    },
+    "biberweg": {
+      "detail": "Sin la foto en il rapport dal ranger vesas ti la passarella da lain sper Castrisch. La secziun 4.2 rapporta ch’il puz dal castur è restà e che la senda è puspè daventada praticabla cun ina deviaziun ed ina passarella.",
+      "question": "Sche ti avessas mo la foto, tge pudessas ti percorscher davart la senda cun in charrin d’uffants, e tge stuess insatgi empruvar sin il lieu?",
+      "source": 0
+    },
+    "elektrosammlung": {
+      "detail": "L’Uffizi federal d’ambient descriva tge che capita suenter la rimnada. Tschertas parts dals apparats vegls vegnan dismontadas a maun, per exempel las battarias. Silsuenter èsi pussaivel da separar materialias sco fier u arom.",
+      "question": "Suonda in vegl tostader fin ch’el vegn dismontà. Tge part laschassas ti mussar a tai per savair tge che daventa ord ella?",
+      "source": 1
+    },
+    "buecherfrist": {
+      "detail": "Tar la Pestalozzi-Bibliothek Zürich dura il termin d’emprest usità quatter emnas. Blers cudeschs pon vegnir prolungads duas giadas per mintgamai quatter emnas, uschè ditg che nagin n’als ha reservads.",
+      "question": "Noa ha reservà il comic. Tge succeda tenor las reglas da la biblioteca da Turitg, sche Mila vul prolungar anc ina giada il termin il di ch’ella stuess returnar il comic?",
+      "source": 0
+    },
+    "torentscheid": {
+      "detail": "Sin la pagina 18 da las reglas da ballape per uffants cumpara forsch, crap e palpiri en dus lieus. Cun quai decidan ils uffants tant in dispit durant il gieu sco er tge squadra dastga far il tir d’entschatta.",
+      "question": "Crap, palpiri, forsch decida tgi che cumenza. Tge sas ti dapli suenter il medem gieu davart il lieu nua che la balla era avant?",
+      "source": 0
+    },
+    "veloplatz": {
+      "detail": "Las FFS distinguan en l’urari tranter trens che transportan velos e trens per ils quals ti stos reservar in plaz per tes velo. Per l’obligaziun da reservar exista in agen segn.",
+      "question": "Ti chattas in tren che transporta velos. Co enconuschas ti tar questa colliaziun, sche ti stos reservar in plaz per tes velo avant il viadi?",
+      "source": 0
+    },
+    "schulausflug": {
+      "detail": "En la secziun 3.1.3 da la sentenzia davart excursiuns da scola obligatoricas fa il Tribunal federal ina differenza. Sche l’uffant dorma en il champ da scola, paja la famiglia vinavant l’abitaziun a chasa. Tar ina spaisa po ella percunter spargnar insatge.",
+      "question": "Cumpara in gentar cun in viadi cun bus tar la tessadra. Tge expensa avess la famiglia er en in di da scola normal?",
+      "source": "ruling"
+    },
+    "strassenname": {
+      "detail": "La citad da Turitg mussa duas tavlas da via per la medema via. Tar in num nov examinescha la citad er, sch’ins al pudess scumbigliar cun in auter.",
+      "question": "Cumpareglia las duas tavlas blauas dal Tobeleggweg. Tge differenza vesas ti ch’ins udiss strusch al telefon?",
+      "source": 0
+    },
+    "offener-tisch": {
+      "detail": "Tar Tavolata cuschinan e mangian persunas ensemen. Las gruppas organiseschan sezzas lur inscunters, ed ils giasts gidan sco ch’els pon. Tgi che sesa sper tgi na stat betg en la descripziun.",
+      "question": "In giast vul gidar e restar a seser a maisa. Tge incumbensa al pudessas ti proponer?",
+      "source": 1
+    }
+  },
+  "en": {
+    "pausenplatz": {
+      "detail": "In its 2020 reply, the government of Basel-Stadt describes the signs on public school playgrounds. Page 2 gives a time and a separate rule for Sundays and public holidays.",
+      "question": "Mia stands by the hoop at five in the afternoon on Saturday and again at the same time on Sunday. What does the sign tell her each day?",
+      "source": 1
+    },
+    "stimmrecht16": {
+      "detail": "Under art. 56 of the Glarus constitution, Swiss citizens living in the canton can vote from age 16. Art. 57 explains what that means for cantonal elections. At 16 you can vote for a candidate. To be elected yourself you must be 18.",
+      "question": "Imagine Nina and her friend are both 16 and live in Glarus. If he wants to stand for election, can she already vote for him?",
+      "source": 1
+    },
+    "bussen": {
+      "detail": "Art. 34 of the Swiss Criminal Code says how the court works out the amount for one daily penalty unit. Besides income, it also counts whether someone has to support others, a child for example.",
+      "question": "Imagine Jo and Toni earned the same amount. What else would the court need to know about their everyday lives to set the amount?",
+      "source": 0
+    },
+    "schulzeitung": {
+      "detail": "Question 38 in the Swiss Press Council’s guide explains how a cartoon works. The drawing can exaggerate, but what readers take as fact must not be plainly false.",
+      "question": "Everyone can see the snail. What might they believe about Ms Meier, and how could the editorial team check that before it goes to print?",
+      "source": 0
+    },
+    "velokamera": {
+      "detail": "The school in Reussbühl keeps the recordings for three weeks. Its website lists three people who may view them after someone reports a theft or damage. The headteacher is one of them.",
+      "question": "Imagine Juri’s bike is missing on Monday. Under the school’s rule, what has to happen before anyone is allowed to look at Monday’s footage?",
+      "source": 0
+    },
+    "haltestelle": {
+      "detail": "Space was tight in Wil, Aargau. Section 3.1 of the ruling describes a raised kerb for step-free boarding at the second bus door. The view from a driveway also mattered when choosing the site.",
+      "question": "Draw the bus waiting at the stop and the driveway. What does someone at the wheel still need to be able to see?",
+      "source": "ruling"
+    },
+    "ferienjob": {
+      "detail": "When it comes to ‘light work’, Art. 8 of the Ordinance on the Protection of Young Employees also asks about health and school. Two jobs in the same fruit shop can take very different amounts of effort.",
+      "question": "Noa could sort apples one by one or lift full crates. What would you need to know about the work before calling it light?",
+      "source": 0
+    },
+    "einbuergerung": {
+      "detail": "Art. 17 of the Swiss Citizenship Act draws a line between the information voters need to make their decision and someone’s whole personal story. The Act mentions, for example, how long someone has lived here.",
+      "question": "How could you say how long Elia has lived here without giving Elia’s exact address?",
+      "source": 1
+    },
+    "restwasser": {
+      "detail": "In the Federal Office for the Environment’s dossier, you can see the stony bed of the Fildrich near Diemtigen and a lake trout. Fish like this swim up the stream to lay their eggs. Even one stretch that’s too shallow can block their way.",
+      "question": "If you traced a fish’s route with your finger, which spot along the stream would you look at first?",
+      "source": 1
+    },
+    "schulzirkus": {
+      "detail": "The Lucerne guidelines explain on page 26 that a school may thank someone for a donation. Even a logo can have a place if it’s just a neutral mention. Direct advertising isn’t allowed at school.",
+      "question": "Put two signs side by side. One says ‘Thank you to the bakery’ and the other says ‘Buy our bread!’. When you read them, how can you tell the difference?",
+      "source": 0
+    },
+    "wasserqualitaet": {
+      "detail": "In the NAWA programme, researchers study the same rivers over many years. Among other things, they measure nutrients that you cannot see in the water with your own eyes.",
+      "question": "Where would you take a second sample to find out at which point the stream turns brown?",
+      "source": 1
+    },
+    "lehrstellenfilter": {
+      "detail": "The Federal Office of Justice describes a difference in section 6.2.1 that’s easy to miss. A person can simply pass on a decision made by a computer program, or they can check the application themselves.",
+      "question": "Imagine the workshop manager signs a rejection letter. What would you ask her to find out who reviewed the application?",
+      "source": 1
+    },
+    "fundsache": {
+      "detail": "On the Lucerne Police website, there’s a separate rule for public transport. If you find keys on a seat on a train, you have to hand them in to the transport company.",
+      "question": "Which small detail on the keyring could the lost property office ask the person collecting it to describe?",
+      "source": 1
+    },
+    "waldbeeren": {
+      "detail": "Art. 699 of the Swiss Civil Code mentions wild berries and mushrooms. How much you may take depends on what’s usual in that place. The article doesn’t give a number of cups.",
+      "question": "Two baskets stand at the edge of the wood, one small and one big. What would you want to find out on the spot before you start picking?",
+      "source": 0
+    },
+    "sankt-galler-globus": {
+      "detail": "Two calligraphy specialists also worked on the second globe. Once the globe and its stand had been painted, they traced the lettering and outlines by hand. The Canton of Zurich tells the story of how the globe was made.",
+      "question": "Which detail would you want to see on both globes side by side to understand the work that went into the copy?",
+      "source": 0
+    },
+    "spielstrasse": {
+      "detail": "In Bern, a group from the Children’s Parliament first tried out their idea in the Mattenhof neighbourhood. Around 200 people came to the car-free afternoon. Later, the children asked for regular car-free Sundays.",
+      "question": "After this trial, who would you ask so you also hear from someone who didn’t join in that afternoon?",
+      "source": 0
+    },
+    "biberweg": {
+      "detail": "The photo in the ranger report shows the wooden boardwalk near Castrisch. Section 4.2 reports that the beaver dam stayed and the path could be used again thanks to a detour and a boardwalk.",
+      "question": "If you only had the photo, what could you tell about using the path with a pushchair, and what would someone have to try out there in person?",
+      "source": 0
+    },
+    "elektrosammlung": {
+      "detail": "The Federal Office for the Environment describes what happens after collection. Some parts of old appliances, such as batteries, are taken out by hand. After that, materials like iron or copper can be separated.",
+      "question": "Follow an old toaster all the way to being taken apart. Which part would you ask to be shown to find out what happens to it?",
+      "source": 1
+    },
+    "buecherfrist": {
+      "detail": "At the Pestalozzi-Bibliothek Zürich, you normally borrow things for four weeks. Many books can be renewed twice, for another four weeks each time, as long as nobody has reserved them.",
+      "question": "Noa has reserved the comic. Under the Zurich library’s rules, what happens if Mila asks to renew it again on the day it is due back?",
+      "source": 0
+    },
+    "torentscheid": {
+      "detail": "On page 18 of the children’s football rules, rock, paper, scissors comes up in two places. The children use it both to settle a disagreement during the game and to decide which team kicks off.",
+      "question": "Rock, paper, scissors can tell you who kicks off. What can the same game tell you about where the ball was a moment ago?",
+      "source": 0
+    },
+    "veloplatz": {
+      "detail": "The SBB timetable shows which trains carry bikes. A special symbol marks the trains where you must reserve a bike space.",
+      "question": "You find a train that takes bikes. How can you tell for this connection whether you need to book a space for your bike before you travel?",
+      "source": 0
+    },
+    "schulausflug": {
+      "detail": "In section 3.1.3 of its ruling on compulsory school trips, the Federal Supreme Court makes a distinction. When a child stays at school camp their family still pays for their home, but they may save the cost of a meal.",
+      "question": "Compare a lunch with a bus ride to the weaver. Which cost would the family have on an ordinary school day too?",
+      "source": "ruling"
+    },
+    "strassenname": {
+      "detail": "The City of Zurich shows two street signs for the same path. When it considers a new name, it checks whether people could confuse it with another.",
+      "question": "Compare the two blue signs for Tobeleggweg. What difference can you see that someone on the phone could hardly hear?",
+      "source": 0
+    },
+    "offener-tisch": {
+      "detail": "At Tavolata, people cook and eat together. The groups organise their own get-togethers, and guests help out in whatever way they can. The description doesn’t say who sits next to whom.",
+      "question": "A guest would like to help while staying seated at the table. What could you offer them to do?",
+      "source": 1
+    }
+  }
+}

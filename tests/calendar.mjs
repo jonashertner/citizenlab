@@ -14,7 +14,7 @@ test("Zurich opening boundaries and perpetual availability", () => {
   }
   assert.equal(calendarStatus(Date.parse("2028-02-02")).openDoors,24);
 });
-const lightOnly = ["door_question", "quick_opening", "door_voices", "door_detail", "door_law", "door_ruling", "door_sources", "door_explore", "door_discussion"];
+const lightOnly = ["door_question", "quick_opening", "door_voices", "door_detail", "door_law", "door_ruling", "door_sources", "door_source_trail", "door_explore", "door_discussion"];
 test("the short calendar waits for its date while every in-depth lesson is publicly available", async () => {
   for (let i = 1; i <= 24; i++) for (const lang of ["de", "fr", "it", "rm", "en"]) {
     const calendar = new Request(root + "cases/" + i + "?lang=" + lang + "&now=9999999999999");
@@ -32,6 +32,10 @@ test("the short calendar waits for its date while every in-depth lesson is publi
     const illustrated = [4,5,10,15,16,17,20].includes(i);
     assert.equal(Boolean(door.landscape_art), illustrated);
     for (const field of ["door_young", "door_reflect"]) assert.equal(Boolean(door[field]), illustrated);
+    const trail = door.door_source_trail;
+    assert.ok(trail.detail.trim() && trail.question.trim());
+    const original = trail.source === "ruling" ? door.door_ruling : door.door_sources[trail.source];
+    assert.ok(original.label && original.url.startsWith("https://"));
     assert.ok(door.door_explore.action && door.door_explore.publisher);
     assert.ok(door.door_explore.url.startsWith("https://"));
     assert.ok(door.door_explore.collection.url.startsWith("https://"));
@@ -72,7 +76,7 @@ test("full worksheet packs wait for the last door; future paid voice routes reje
       const file = "arbeitsblaetter" + language + level + ".pdf";
       const download = calendarRequest(new Request(root + "worksheets/" + file),t+23*day);
       assert.equal(download.status,302);
-      assert.equal(download.headers.get("location"),"https://raw.githubusercontent.com/jonashertner/citizenlab/v2.2.0/public/" + file);
+      assert.equal(download.headers.get("location"),"https://raw.githubusercontent.com/jonashertner/citizenlab/v2.2.1/public/" + file);
     }
   }
   const voice=new Request("https://worker.example/api/realtime/session?age=17&dossier=23",{method:"POST",headers:{Origin:"https://citizenlab.ch","X-Gerecht-Voice":"1"}});
