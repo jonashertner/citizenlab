@@ -49,7 +49,7 @@ export function calendarRequest(request, now = Date.now()) {
       return reply({error:"pack_locked", opensAt:"2026-12-24T00:00:00+01:00"},423);
     }
     // The immutable release contains the reviewed PDFs. Resolve only the fixed, allowlisted file.
-    return new Response(null,{status:302,headers:{...h,Location:"https://raw.githubusercontent.com/jonashertner/citizenlab/v2.2.1/public/"+pdf[1]}});
+    return new Response(null,{status:302,headers:{...h,Location:"https://raw.githubusercontent.com/jonashertner/citizenlab/v2.2.2/public/"+pdf[1]}});
   }
   const found = /^\/api\/(calendar|lab)\/cases\/([1-9]|1\d|2[0-4])$/.exec(url.pathname);
   if (!found) return reply({error:"not_found"},404);

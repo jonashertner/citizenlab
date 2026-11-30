@@ -76,7 +76,7 @@ test("full worksheet packs wait for the last door; future paid voice routes reje
       const file = "arbeitsblaetter" + language + level + ".pdf";
       const download = calendarRequest(new Request(root + "worksheets/" + file),t+23*day);
       assert.equal(download.status,302);
-      assert.equal(download.headers.get("location"),"https://raw.githubusercontent.com/jonashertner/citizenlab/v2.2.1/public/" + file);
+      assert.equal(download.headers.get("location"),"https://raw.githubusercontent.com/jonashertner/citizenlab/v2.2.2/public/" + file);
     }
   }
   const voice=new Request("https://worker.example/api/realtime/session?age=17&dossier=23",{method:"POST",headers:{Origin:"https://citizenlab.ch","X-Gerecht-Voice":"1"}});
