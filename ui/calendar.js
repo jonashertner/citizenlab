@@ -117,6 +117,8 @@ function dateForDoor(day) {
     : day === 1 && editionLanguage === "it" ? formatted.replace(/^1\b/, "1°") : formatted).replace(/ /g, " ");
 }
 function renderCalendar() {
+  const previousFocus = document.activeElement;
+  const statusKnown = !releaseHosted || Number.isFinite(statusReceivedAt);
   document.documentElement.dataset.audience = pick.age < 8 ? "together" : pick.age === 19 ? "adult" : "school";
   text("calendar-profile-value", directory.get(pick.bfs)[1] + " · " + ageCaption(pick.age));
   const today = release.today, count = releasedDoors();
@@ -138,7 +140,7 @@ function renderCalendar() {
       link.href = "#tuer-" + day;
       link.textContent = uiText(`Vorgemerkt · ${label}`);
       $("calendar-request").replaceChildren(link);
-    } else text("calendar-request", uiText(`${label} · Öffnet am ${dateForDoor(day)}.`));
+    } else text("calendar-request", statusKnown ? uiText(`${label} · Öffnet am ${dateForDoor(day)}.`) : label);
   }
   $("calendar-today").hidden = !today;
   if (today) {
@@ -173,7 +175,7 @@ function renderCalendar() {
     const labels = [uiText(`Tür ${day} · ${title}`)];
     door.append(top, name);
     const flags = [];
-    if (!available) flags.push(uiText(`Öffnet am ${dateForDoor(day)}`));
+    if (!available && statusKnown) flags.push(uiText(`Öffnet am ${dateForDoor(day)}`));
     if (index === requestedDoor) { door.classList.add("is-requested"); flags.push(uiText("Vorgemerkt")); }
     if (day === today) { door.setAttribute("aria-current", "date"); flags.push(uiText("Heute")); }
     if (available && notes[index].visited) { door.classList.add("is-opened"); flags.push(uiText("Bereits geöffnet")); }
@@ -193,6 +195,9 @@ function renderCalendar() {
   if (focusedDay) $("calendar-doors").querySelector('[data-door="' + Number(focusedDay) + '"]')?.focus({preventScroll:true});
   $("calendar-resume").hidden = !welcomeAccepted || !note().visited || !canOpenDoor(pick.dossier);
   text("calendar-resume", uiText(`Weiter bei Tür ${pick.dossier + 1}`));
+  if (["calendar-retry", "calendar-today", "calendar-resume"].includes(previousFocus?.id) && previousFocus.hidden) {
+    ($("calendar-request").querySelector("a") || $("calendar-doors").querySelector("a") || $("calendar-title")).focus({preventScroll:true});
+  }
 }
 function showCalendar(focus = false, push = false) {
   ++opening;

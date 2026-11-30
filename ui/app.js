@@ -233,6 +233,7 @@ function sourceLanguage(href) {
   return "";
 }
 function showSourceLanguage(anchor) {
+  if (!anchor.getAttribute("href")) return;
   const lang = sourceLanguage(anchor.href);
   if (!lang) return;
   anchor.hreflang = lang;

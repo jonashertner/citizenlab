@@ -2,7 +2,7 @@
 <html lang="de-CH">
   <head>
     <meta charset="utf-8" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-kf8vsZ8mQUj0ze5vWIzUsfdghXb1S7en+c5UndKz5sI='; style-src 'sha256-ILX8WZiqzCwSoRqs0LZxImE/spa6FSNSPcZC0vBZAQI='; script-src-attr 'none'; style-src-attr 'none'; img-src 'self' data:; font-src data:; media-src blob: mediastream:; connect-src 'self' https://api.openai.com/v1/realtime/calls https://citizenlab-voice.jonashertner.workers.dev/api/realtime/session https://citizenlab-voice.jonashertner.workers.dev/api/sponsored/ https://citizenlab-voice.jonashertner.workers.dev/api/calendar/; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ZJM7msGXDH03zOKW8zXA1CihOWQGEDoiA01Z1E/XEGE='; style-src 'sha256-ILX8WZiqzCwSoRqs0LZxImE/spa6FSNSPcZC0vBZAQI='; script-src-attr 'none'; style-src-attr 'none'; img-src 'self' data:; font-src data:; media-src blob: mediastream:; connect-src 'self' https://api.openai.com/v1/realtime/calls https://citizenlab-voice.jonashertner.workers.dev/api/realtime/session https://citizenlab-voice.jonashertner.workers.dev/api/sponsored/ https://citizenlab-voice.jonashertner.workers.dev/api/calendar/; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="color-scheme" content="light" />
     <meta name="referrer" content="no-referrer" />
@@ -8732,6 +8732,7 @@ function sourceLanguage(href) {
   return "";
 }
 function showSourceLanguage(anchor) {
+  if (!anchor.getAttribute("href")) return;
   const lang = sourceLanguage(anchor.href);
   if (!lang) return;
   anchor.hreflang = lang;
@@ -10971,6 +10972,8 @@ function dateForDoor(day) {
     : day === 1 && editionLanguage === "it" ? formatted.replace(/^1\b/, "1°") : formatted).replace(/ /g, " ");
 }
 function renderCalendar() {
+  const previousFocus = document.activeElement;
+  const statusKnown = !releaseHosted || Number.isFinite(statusReceivedAt);
   document.documentElement.dataset.audience = pick.age < 8 ? "together" : pick.age === 19 ? "adult" : "school";
   text("calendar-profile-value", directory.get(pick.bfs)[1] + " · " + ageCaption(pick.age));
   const today = release.today, count = releasedDoors();
@@ -10992,7 +10995,7 @@ function renderCalendar() {
       link.href = "#tuer-" + day;
       link.textContent = editionText(228, label);
       $("calendar-request").replaceChildren(link);
-    } else text("calendar-request", editionText(229, label, dateForDoor(day)));
+    } else text("calendar-request", statusKnown ? editionText(229, label, dateForDoor(day)) : label);
   }
   $("calendar-today").hidden = !today;
   if (today) {
@@ -11027,7 +11030,7 @@ function renderCalendar() {
     const labels = [editionText(231, day, title)];
     door.append(top, name);
     const flags = [];
-    if (!available) flags.push(editionText(232, dateForDoor(day)));
+    if (!available && statusKnown) flags.push(editionText(232, dateForDoor(day)));
     if (index === requestedDoor) { door.classList.add("is-requested"); flags.push(editionText(233)); }
     if (day === today) { door.setAttribute("aria-current", "date"); flags.push(editionText(234)); }
     if (available && notes[index].visited) { door.classList.add("is-opened"); flags.push(editionText(235)); }
@@ -11047,6 +11050,9 @@ function renderCalendar() {
   if (focusedDay) $("calendar-doors").querySelector('[data-door="' + Number(focusedDay) + '"]')?.focus({preventScroll:true});
   $("calendar-resume").hidden = !welcomeAccepted || !note().visited || !canOpenDoor(pick.dossier);
   text("calendar-resume", editionText(236, pick.dossier + 1));
+  if (["calendar-retry", "calendar-today", "calendar-resume"].includes(previousFocus?.id) && previousFocus.hidden) {
+    ($("calendar-request").querySelector("a") || $("calendar-doors").querySelector("a") || $("calendar-title")).focus({preventScroll:true});
+  }
 }
 function showCalendar(focus = false, push = false) {
   ++opening;
