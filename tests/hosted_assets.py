@@ -34,6 +34,61 @@ def check_fonts(page):
     assert {'DM', 'Hedvig'} <= set(loaded), loaded
 
 
+def check_phone_calendar(browser, origin, case):
+    with browser.new_context(viewport={'width':390,'height':844}, is_mobile=True, has_touch=True) as context:
+        page = context.new_page()
+        state = {'day':0, 'error':False}
+        midnight = 1796079600000
+        def worker(route):
+            path = urlsplit(route.request.url).path
+            headers = {'Access-Control-Allow-Origin':origin}
+            if path == '/api/calendar/status':
+                if state['error']:
+                    return route.fulfill(status=503, headers=headers)
+                day = state['day']
+                return route.fulfill(headers=headers, json={
+                    'openDoors':day, 'today':day, 'phase':'advent' if day else 'preview', 'preview':not day,
+                    'now':midnight+(day-1)*86400000+43200000, 'nextUnlockAt':midnight+day*86400000})
+            if path == '/api/calendar/cases/1':
+                return route.fulfill(headers=headers, json=case['calendar'][0])
+            return route.abort()
+        context.route('https://citizenlab-voice.jonashertner.workers.dev/**', worker)
+        page.goto(origin+'/?lang=en')
+        expect(page.locator('#calendar-guide')).to_have_class('preview-status')
+        heading = page.locator('#doors-title')
+        expect(page.get_by_role('region', name=heading.text_content(), exact=True)).to_be_visible()
+        for width,height in [(390,844),(844,390)]:
+            page.set_viewport_size({'width':width, 'height':height})
+            expect(page.locator('#calendar-guide')).to_be_hidden()
+            expect(page.locator('#calendar-questions')).to_be_hidden()
+            expect(page.locator('.calendar-collection-head')).to_be_hidden()
+            expect(heading).to_be_hidden()
+            locked = page.locator('[data-door="1"]')
+            # A locked link cannot navigate, but tapping its painted square reveals the question.
+            locked.scroll_into_view_if_needed()
+            square = locked.bounding_box()
+            page.touchscreen.tap(square['x']+square['width']/2, square['y']+square['height']/2)
+            expect(locked.locator('.door-name')).to_have_text(case['calendar'][0]['door_question'])
+            expect(locked.locator('.door-status')).to_be_visible()
+            assert not page.locator('#door-visit').is_visible()
+            page.keyboard.press('Escape')
+            expect(locked.locator('.door-caption')).to_be_hidden()
+        state['error'] = True
+        page.evaluate('refreshCalendarPolicy()')
+        expect(page.locator('#calendar-guide')).to_be_visible()
+        expect(page.locator('#calendar-retry')).to_be_visible()
+        state.update(day=2, error=False)
+        page.locator('#calendar-retry').tap()
+        expect(page.locator('#calendar-guide')).to_be_visible()
+        expect(page.locator('#calendar-today')).to_have_attribute('href','#tuer-2')
+        page.locator('[data-door="1"]').tap()
+        expect(page.locator('#door-visit-title')).to_have_text(case['calendar'][0]['door_question'])
+        page.locator('#door-calendar-top').tap()
+        expect(page.locator('#calendar-resume')).to_be_visible()
+        page.locator('#calendar-resume').tap()
+        expect(page.locator('#door-visit-title')).to_be_visible()
+
+
 def exercise(browser, origin, width, height, case, scratch, screenshots):
     with browser.new_context(viewport={'width': width, 'height': height}, accept_downloads=True) as context:
         page = context.new_page()
@@ -113,6 +168,7 @@ def main():
     try:
         with sync_playwright() as api, TemporaryDirectory() as tmp:
             browser = api.chromium.launch(executable_path=os.environ.get('GERECHT_CHROMIUM') or None)
+            check_phone_calendar(browser, origin, lesson)
             for width, height in [(390, 844), (1440, 900)]:
                 initial, responses = exercise(browser, origin, width, height, lesson, Path(tmp), args.screenshots)
                 print(f'{width}×{height}: calendar {initial}; real 200 responses {responses}')

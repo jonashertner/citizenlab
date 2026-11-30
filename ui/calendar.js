@@ -123,6 +123,8 @@ function dateForDoor(day) {
     : day === 1 && editionLanguage === "it" ? formatted.replace(/^1\b/, "1°") : formatted).replace(/ /g, " ");
 }
 const questionControl = $("calendar-questions"), calendarDoors = $("calendar-doors");
+const phoneCalendar = matchMedia("(max-width: 599px), (pointer: coarse) and (max-width: 767px), (pointer: coarse) and (max-width: 1023px) and (max-height: 540px)");
+let questionListRequested = false;
 function inspectDoor(door) {
   calendarDoors.querySelector(".is-inspected")?.classList.remove("is-inspected");
   $("calendar-preview").hidden = !door;
@@ -133,10 +135,18 @@ function inspectDoor(door) {
   text("calendar-preview-meta", [uiText(`Tür ${day} von 24`), state].filter(Boolean).join(" · "));
   text("calendar-preview-title", door.querySelector(".door-name").textContent);
 }
-questionControl.addEventListener("click", () => {
-  const allVisible = $("calendar").classList.toggle("show-questions");
+function applyCalendarLayout() {
+  const allVisible = questionListRequested && !phoneCalendar.matches;
+  $("calendar").toggleAttribute("data-phone", phoneCalendar.matches);
+  $("calendar").classList.toggle("show-questions", allVisible);
   questionControl.setAttribute("aria-pressed", String(allVisible));
   inspectDoor(null);
+}
+applyCalendarLayout();
+phoneCalendar.addEventListener("change", applyCalendarLayout);
+questionControl.addEventListener("click", () => {
+  questionListRequested = !questionListRequested;
+  applyCalendarLayout();
 });
 calendarDoors.addEventListener("pointerover", event => {
   if (event.pointerType === "touch") return;
@@ -185,6 +195,7 @@ function renderCalendar() {
   const previousFocus = document.activeElement;
   const statusKnown = !releaseHosted || Number.isFinite(statusReceivedAt);
   const today = release.today, count = releasedDoors();
+  $("calendar-guide").classList.toggle("preview-status", !policyPending && !policyError && release.phase === "preview");
   text("calendar-guide", policyPending ? uiText("Der Kalender lädt.")
     : policyError ? uiText("Der Kalender konnte die offenen Türen nicht laden.")
     : count === 24 ? uiText("Alle 24 Türen bleiben offen. Wähle eine Tür.")
