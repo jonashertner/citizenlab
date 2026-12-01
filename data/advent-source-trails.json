@@ -1,7 +1,7 @@
 {
   "de": {
     "pausenplatz": {
-      "detail": "In einer Antwort von 2020 beschreibt der Basler Regierungsrat die Tafeln auf den öffentlichen Pausenplätzen. Auf Seite 2 stehen eine Uhrzeit und eine eigene Regel für Sonn- und Feiertage.",
+      "detail": "In einer Antwort von 2020 beschreibt der Regierungsrat von Basel-Stadt als Beispiel die Tafeln auf öffentlichen Pausenplätzen. Auf Seite 2 stehen eine Uhrzeit und eine eigene Regel für Sonn- und Feiertage.",
       "question": "Mia steht einmal am Samstag und einmal am Sonntag um 17 Uhr vor dem Korb. Was sagt ihr die Tafel an den beiden Tagen?",
       "source": 1
     },
@@ -123,7 +123,7 @@
   },
   "fr": {
     "pausenplatz": {
-      "detail": "Dans sa réponse de 2020, le Conseil d’État de Bâle-Ville décrit les panneaux installés sur les préaux publics. À la page 2 figurent une heure et une règle à part pour les dimanches et les jours fériés.",
+      "detail": "Dans sa réponse de 2020, le Conseil d’État de Bâle-Ville décrit à titre d’exemple les panneaux installés sur les préaux publics. À la page 2 figurent une heure et une règle à part pour les dimanches et les jours fériés.",
       "question": "Mia est devant le panier à 17 h le samedi, puis à la même heure le dimanche. Que lui indique le panneau ces deux jours-là ?",
       "source": 1
     },
@@ -245,7 +245,7 @@
   },
   "it": {
     "pausenplatz": {
-      "detail": "Nella sua risposta del 2020, il Consiglio di Stato di Basilea Città descrive i cartelli nei cortili scolastici pubblici. A pagina 2 trovi un orario e una regola a parte per le domeniche e i giorni festivi.",
+      "detail": "Nella sua risposta del 2020, il Consiglio di Stato di Basilea Città descrive come esempio i cartelli nei cortili scolastici pubblici. A pagina 2 trovi un orario e una regola a parte per le domeniche e i giorni festivi.",
       "question": "Mia si trova davanti al canestro alle cinque del pomeriggio, un sabato e poi una domenica. Che cosa le dice il cartello nei due giorni?",
       "source": 1
     },
@@ -367,7 +367,7 @@
   },
   "rm": {
     "pausenplatz": {
-      "detail": "En sia resposta dal 2020 descriva la Regenza da Basilea-Citad las tavlas sin las plazzas da recreaziun publicas. Sin pagina 2 stattan in’ura ed ina atgna regla per las dumengias e per ils dis da festa.",
+      "detail": "En sia resposta dal 2020 descriva la Regenza da Basilea-Citad sco exempel las tavlas sin las plazzas da recreaziun publicas. Sin pagina 2 stattan in’ura ed ina atgna regla per las dumengias e per ils dis da festa.",
       "question": "Mia stat la sonda a las tschintg suentermezdi davant la chanastra. La dumengia è ella puspè là a la medema ura. Tge di la tavla ad ella quels dus dis?",
       "source": 1
     },
@@ -489,7 +489,7 @@
   },
   "en": {
     "pausenplatz": {
-      "detail": "In its 2020 reply, the government of Basel-Stadt describes the signs on public school playgrounds. Page 2 gives a time and a separate rule for Sundays and public holidays.",
+      "detail": "As one example, the government of Basel-Stadt described in a 2020 reply the signs on public school playgrounds. Page 2 gives a time and a separate rule for Sundays and public holidays.",
       "question": "Mia stands by the hoop at five in the afternoon on Saturday and again at the same time on Sunday. What does the sign tell her each day?",
       "source": 1
     },

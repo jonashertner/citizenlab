@@ -133,7 +133,7 @@
       },
       "erwaegung": "Per la scuola Moosmatt di Lucerna mancava una valutazione affidabile del rumore dei palloni negli appartamenti vicini. Il Tribunale federale ha rinviato la causa per un nuovo esame. Non ha stabilito un orario di chiusura valido in generale.",
       "politics": {
-        "title": "Un’interrogazione scritta a Basilea",
+        "title": "Un esempio da Basilea Città",
         "body": "Nel 2020 il governo di Basilea Città ha spiegato al parlamento cantonale che cosa indicavano i cartelli nei piazzali delle scuole pubbliche. Fuori dall’orario scolastico, si poteva giocare fino alle 20. La domenica e nei giorni festivi era vietato giocare.",
         "source": {
           "label": "Consiglio di Stato di Basilea Città · Risposta 20.5237.02, p. 2 (in tedesco)"
@@ -187,9 +187,9 @@
       },
       "research": [
         {
-          "label": "Dove si può giocare a Basilea?",
-          "task": "Cerca due parchi giochi sulla mappa. Come capisci se la sera i bambini possono giocarci? Quale informazione ti manca?",
-          "first_step": "Apri i dati dei parchi giochi di Basilea, poi la mappa. Se i pulsanti sono in inglese, cerca «Explore data», poi «Map». Scegli una strada da cui partire. Cerca due parchi giochi. Quale ti sembra più vicino a piedi?"
+          "label": "Dove c’è spazio per giocare vicino a te?",
+          "task": "Cerca un cortile scolastico o un campetto di quartiere sulla vista aerea svizzera. Quanto sono vicine le abitazioni e dove ci sarebbe un’alternativa per la sera?",
+          "first_step": "Cerca la tua scuola o il tuo quartiere sulla vista aerea svizzera. Quanto sono vicine le case al campo o al parco giochi più vicino?"
         },
         {
           "label": "Come valutano il rumore i tribunali?",
@@ -2621,9 +2621,9 @@
           "task": "Confronta gli art. 5 e 6. Quali obblighi hanno la persona che consegna e il negozio?"
         },
         {
-          "label": "Dove si può consegnare davvero un apparecchio?",
-          "first_step": "Trova un punto di raccolta sulla carta di Basilea. Prima di partire con il vecchio tostapane, controlla cosa accetta.",
-          "task": "Trova un punto di raccolta sulla carta di Basilea. Prima di partire con il vecchio tostapane, controlla cosa accetta."
+          "label": "Dov’è il punto di raccolta più vicino a te?",
+          "first_step": "Cerca il tuo quartiere o il tuo comune sulla carta svizzera. Dove consegneresti un vecchio tostapane: in negozio o al centro di raccolta del tuo comune?",
+          "task": "Cerca sulla carta svizzera il percorso da casa al negozio o al centro di raccolta più vicino per gli apparecchi elettrici. Come verifichi quali apparecchi accettano?"
         }
       ],
       "argument_fact": "Con un limite di sei apparecchi, se le prenotazioni sono quattro ne mancano ancora due. Questo non dice nulla su da quanto tempo i quattro stanno aspettando.",

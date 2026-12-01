@@ -715,6 +715,32 @@ summary {
 .further {
   border-top: 0;
 }
+.local-research {
+  margin: 4px 0 18px;
+  padding: 14px 16px;
+  background: #f3f7f1;
+  border: 1px solid #c6d4c4;
+  border-inline-start: 3px solid var(--blue);
+  border-radius: 2px;
+}
+.local-research p {
+  font: 400 15px/1.5 var(--sans);
+  margin: 6px 0 10px;
+}
+.local-research-links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+.local-research-links a {
+  color: var(--blue);
+  font: 500 15px/1.45 var(--sans);
+  text-underline-offset: 0.16em;
+  overflow-wrap: anywhere;
+}
 .research-list,
 .collection-shelf ul {
   display: grid;

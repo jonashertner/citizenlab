@@ -89,6 +89,7 @@
           <div class="short-door-opening-copy">
             <h1 id="door-visit-title" tabindex="-1"></h1>
             <p id="door-story"></p>
+            <p id="door-young-hint" class="door-young-hint" hidden>Zum Vorlesen: Hör dir die Geschichte an und sag, was dir wichtig ist.</p>
             <div id="door-opening-action"></div>
           </div>
           <figure class="door-art-figure">
@@ -148,6 +149,10 @@
           <details id="door-young" class="short-door-young" hidden>
             <summary>Mit jüngeren Kindern</summary><p id="door-young-text"></p>
           </details>
+          <section id="door-adult-angle" class="door-adult-angle" aria-labelledby="door-adult-title" hidden>
+            <h2 id="door-adult-title">Weiterdenken für Erwachsene</h2>
+            <p id="door-adult-text"></p>
+          </section>
           <section id="door-profile" class="short-door-profile" aria-labelledby="door-profile-title">
             <div class="short-door-profile-head">
               <h2 id="door-profile-title">Alter und Gemeinde</h2>
@@ -164,6 +169,20 @@
               </div>
             </div>
             <p id="door-profile-status" class="short-door-profile-status" role="status" hidden></p>
+            <div id="door-profile-cards" class="short-door-profile-cards">
+              <div id="door-age-card" class="short-door-insight">
+                <p id="door-age-kicker" class="short-door-insight-kicker"></p>
+                <h3 id="door-age-headline"></h3>
+                <p id="door-age-summary"></p>
+                <div id="door-age-source" class="short-door-insight-source"></div>
+              </div>
+              <div id="door-local-card" class="short-door-insight is-local" hidden>
+                <p id="door-local-kicker" class="short-door-insight-kicker">Bei dir vor Ort</p>
+                <h3 id="door-local-title"></h3>
+                <p id="door-local-vote" hidden></p>
+                <ul id="door-local-links" class="short-door-local-links"></ul>
+              </div>
+            </div>
           </section>
           <section id="door-unlocked" class="short-door-unlocked" aria-labelledby="door-unlocked-title" hidden>
             <div class="short-door-unlocked-copy">
@@ -462,6 +481,11 @@
         </details>
         <details id="further" class="further">
           <summary>Selbst weiterforschen</summary>
+          <div id="local-research" class="local-research" hidden>
+            <h3 id="local-research-title" class="source-heading"></h3>
+            <p id="local-research-note"></p>
+            <ul id="local-research-links" class="local-research-links"></ul>
+          </div>
           <ul id="research-list" class="research-list"></ul>
           <div class="collection-shelf">
             <h3 class="source-heading">Die drei Quellensammlungen</h3>
@@ -808,7 +832,7 @@
             ×
           </button>
         </div>
-        <p class="hint">Das Alter bestimmt, welche Texte du siehst. Mit einer Gemeinde kannst du im Fall zum Stimmalter die Abstimmungszahlen vergleichen.</p>
+        <p class="hint">Das Alter bestimmt, welche Texte und Rechtshinweise du siehst. Mit einer Gemeinde findest du Karten, kantonale Gesetze, offene Daten und die Abstimmungszahlen von 1991 für deinen Ort.</p>
         <label for="age">Dein Alter</label><select id="age"></select>
         <label for="place">Gemeinde (freiwillig)</label>
         <input id="place" type="search" list="places" autocomplete="off" placeholder="z. B. Bern, Chur oder Lugano" />

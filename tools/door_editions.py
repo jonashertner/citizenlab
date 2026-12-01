@@ -67,7 +67,8 @@ def door_editions(books):
             collection = book['collections'][portal['catalog']]
             case['door_explore'] = {
                 'label': exercise['label'], 'url': exercise.get('url') or portal['url'],
-                'action': exercise['first_step'], 'publisher': portal['label'],
+                'action': exercise['first_step'], 'task': exercise['task'],
+                'publisher': portal['label'],
                 'collection': {'label': collection['short'], 'url': collection['url']},
             }
     return books

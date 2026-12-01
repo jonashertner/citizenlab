@@ -202,7 +202,10 @@ function setupNavigation() {
     pick.age = value;
     save();
     buildLibrary();
-    if (doorShowing) syncDoorProfile("", false);
+    if (doorShowing) {
+      applyDoorAge();
+      syncDoorProfile("", false);
+    }
     if (!welcomeShowing) change(false);
   };
   $("calendar-retry").onclick = async () => {

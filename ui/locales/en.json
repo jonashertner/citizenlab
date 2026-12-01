@@ -124,7 +124,7 @@
       },
       "erwaegung": "At the Moosmatt school in Lucerne, there was no reliable assessment of the noise from ball games in the nearby flats. The Federal Supreme Court sent the case back to be examined again. It did not set a general closing time.",
       "politics": {
-        "title": "A written parliamentary question in Basel",
+        "title": "One example from Basel-Stadt",
         "body": "In a 2020 reply to the cantonal parliament, the Basel-Stadt cantonal government described the signs on its public school playgrounds. The signs allowed play outside school hours until 8 p.m. They did not allow play on Sundays and public holidays.",
         "source": {
           "label": "Written question in Basel-Stadt · Cantonal government’s reply 20.5237.02, p. 2"
@@ -182,9 +182,9 @@
       },
       "research": [
         {
-          "label": "Where is there space to play in Basel?",
-          "task": "Find two playgrounds on the map. Does the map show whether children are allowed to play there in the evening? If not, what information is missing?",
-          "first_step": "Find two playgrounds on the Basel map. Pick a street between them. Which playground is easier to reach on foot from that street?"
+          "label": "Where is there space to play near you?",
+          "task": "Find a schoolyard or neighbourhood court on the Swiss aerial map. How close are homes to the court, and where could players move in the evening?",
+          "first_step": "Find your school or neighbourhood on the Swiss aerial map. How close are homes to the nearest playground or sports court?"
         },
         {
           "label": "How do courts judge noise?",
@@ -2570,9 +2570,9 @@
           "task": "Compare Art. 5 and 6. What duties do the person returning the appliance and the shop have?"
         },
         {
-          "label": "Where could you actually take an appliance?",
-          "first_step": "Find a collection point on the Basel map. Before setting off with the old toaster, check what the collection point accepts.",
-          "task": "Find a collection point on the Basel map. Before setting off with the old toaster, check what the collection point accepts."
+          "label": "Where is the nearest drop-off point near you?",
+          "first_step": "Find your neighbourhood or village on the Swiss map. Where would you hand in an old toaster: at a shop or at your municipality’s collection point?",
+          "task": "Trace the way on the Swiss map from home to the nearest shop or municipal collection point for electrical appliances. How can you check which devices they accept?"
         }
       ],
       "argument_fact": "With a threshold of six appliances, four registrations are still two short. That says nothing about how long the four have already been waiting.",

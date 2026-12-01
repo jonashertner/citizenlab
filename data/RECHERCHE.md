@@ -41,8 +41,8 @@ Wem gehört der Abend?
 
 ### Selbst weiterforschen
 
-- **[Wo gibt es in Basel Platz zum Spielen?](https://data.bs.ch/explore/assets/100462/)** Suche zwei Spielplätze auf der Karte. Woran erkennst du, ob Kinder am Abend dort spielen dürfen? Welche Information fehlt dir? [Datenportal Basel-Stadt](https://data.bs.ch/explore/) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Einstieg bis 12 Jahre · Öffnet «Explore data» und dann «Map». Wählt eine Strasse und sucht zwei Spielplätze in ihrer Nähe. Zu welchem Platz wäre der Fussweg kürzer?
+- **[Wo gibt es bei euch Platz zum Spielen?](https://map.geo.admin.ch/#/map?bgLayer=ch.swisstopo.swissimage)** Such auf dem Luftbild der Schweiz ein Schulhaus oder einen Quartierplatz. Wie nahe liegen Wohnungen am Spielfeld, und wo gäbe es Ausweichplätze? [Geoportal des Bundes](https://www.geo.admin.ch/de/home.html) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Einstieg bis 12 Jahre · Such auf dem Luftbild der Schweiz dein Schulhaus oder dein Quartier. Wie nahe stehen Wohnungen am nächsten Pausen- oder Sportplatz?
 - **[Wie beurteilen Gerichte den Lärm?](https://opencaselaw.ch/search/?q=Pausenplatz+L%C3%A4rm)** Wähle aus der Liste einen anderen Entscheid als den zum Schulhaus Moosmatt. Vergleiche die Nutzung, die Tageszeit und die Lage der Wohnungen. Was könnte die Beurteilung verändern? [OpenCaseLaw](https://opencaselaw.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Einstieg bis 12 Jahre · Öffnet zusammen ein Urteil aus der Liste. Sucht im Text nach «Lärm». Wer hört ihn?
 
@@ -353,7 +353,8 @@ Wann kommt der Sammelwagen?
 
 - **[Wer gibt zurück, wer nimmt zurück?](https://www.fedlex.admin.ch/eli/cc/2021/633/de#art_5)** Vergleiche Art. 5 und 6. Welche Pflichten haben die abgebende Person und das Geschäft? [Fedlex](https://www.fedlex.admin.ch/) · [Recht und Politik](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Einstieg bis 12 Jahre · Lies Art. 5 mit jemandem. Wo darf man ein altes Gerät abgeben?
-- **[Wo kann man ein Gerät wirklich abgeben?](https://data.bs.ch/explore/assets/100021/)** Such auf der Basler Karte eine Sammelstelle. Prüfe, was sie annimmt, bevor du mit dem alten Toaster losgehst. [Datenportal Basel-Stadt](https://data.bs.ch/explore/) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+- **[Wo liegt bei euch die nächste Sammelstelle?](https://map.geo.admin.ch/)** Such auf der Schweizer Karte den Weg von zu Hause zur nächsten Verkaufs- oder Sammelstelle für Elektrogeräte. Woran erkennst du, welche Geräte dort angenommen werden? [Geoportal des Bundes](https://www.geo.admin.ch/de/home.html) · [Offene Daten](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Einstieg bis 12 Jahre · Such auf der Schweizer Karte dein Quartier oder dein Dorf. Wo gibst du einen alten Toaster ab: im Laden oder bei der Sammelstelle deiner Gemeinde?
 
 ## Bibliothekscomic
 

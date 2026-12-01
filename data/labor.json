@@ -171,7 +171,7 @@
       "erwaegung": "Beim Luzerner Schulhaus Moosmatt fehlte eine verlässliche Beurteilung des Balllärms in den nahen Wohnungen. Das Bundesgericht wies die Sache zur neuen Prüfung zurück. Eine allgemeine Schlusszeit legte es nicht fest.",
       "temporal_status": null,
       "politics": {
-        "title": "Eine Anfrage in Basel",
+        "title": "Ein Beispiel aus Basel-Stadt",
         "body": "2020 erklärte die Regierung von Basel-Stadt dem Kantonsparlament, was auf den Tafeln an öffentlichen Pausenplätzen stand: Ausserhalb der Schulzeit durfte man dort bis 20 Uhr spielen. An Sonn- und Feiertagen war das Spielen untersagt.",
         "source": {
           "label": "Regierungsrat Basel-Stadt · Schriftliche Anfrage, Antwort 20.5237.02, S. 2",
@@ -247,11 +247,11 @@
       },
       "research": [
         {
-          "portal": "basel",
-          "label": "Wo gibt es in Basel Platz zum Spielen?",
-          "task": "Suche zwei Spielplätze auf der Karte. Woran erkennst du, ob Kinder am Abend dort spielen dürfen? Welche Information fehlt dir?",
-          "url": "https://data.bs.ch/explore/assets/100462/",
-          "first_step": "Öffnet «Explore data» und dann «Map». Wählt eine Strasse und sucht zwei Spielplätze in ihrer Nähe. Zu welchem Platz wäre der Fussweg kürzer?"
+          "portal": "geo",
+          "label": "Wo gibt es bei euch Platz zum Spielen?",
+          "task": "Such auf dem Luftbild der Schweiz ein Schulhaus oder einen Quartierplatz. Wie nahe liegen Wohnungen am Spielfeld, und wo gäbe es Ausweichplätze?",
+          "url": "https://map.geo.admin.ch/#/map?bgLayer=ch.swisstopo.swissimage",
+          "first_step": "Such auf dem Luftbild der Schweiz dein Schulhaus oder dein Quartier. Wie nahe stehen Wohnungen am nächsten Pausen- oder Sportplatz?"
         },
         {
           "portal": "caselaw",
@@ -3493,11 +3493,11 @@
           "task": "Vergleiche Art. 5 und 6. Welche Pflichten haben die abgebende Person und das Geschäft?"
         },
         {
-          "portal": "basel",
-          "label": "Wo kann man ein Gerät wirklich abgeben?",
-          "url": "https://data.bs.ch/explore/assets/100021/",
-          "first_step": "Such auf der Basler Karte eine Sammelstelle. Prüfe, was sie annimmt, bevor du mit dem alten Toaster losgehst.",
-          "task": "Such auf der Basler Karte eine Sammelstelle. Prüfe, was sie annimmt, bevor du mit dem alten Toaster losgehst."
+          "portal": "geo",
+          "label": "Wo liegt bei euch die nächste Sammelstelle?",
+          "url": "https://map.geo.admin.ch/",
+          "first_step": "Such auf der Schweizer Karte dein Quartier oder dein Dorf. Wo gibst du einen alten Toaster ab: im Laden oder bei der Sammelstelle deiner Gemeinde?",
+          "task": "Such auf der Schweizer Karte den Weg von zu Hause zur nächsten Verkaufs- oder Sammelstelle für Elektrogeräte. Woran erkennst du, welche Geräte dort angenommen werden?"
         }
       ],
       "argument_fact": "Mit einer Grenze von sechs Geräten fehlen bei vier Anmeldungen noch zwei. Das sagt nichts darüber, wie lange die vier schon warten.",

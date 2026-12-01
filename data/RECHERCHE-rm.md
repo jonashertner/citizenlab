@@ -41,8 +41,8 @@ Da tgi è la saira?
 
 ### Perscrutaziun per il cas
 
-- **[Nua datti a Basilea plaz per giugar?](https://data.bs.ch/explore/assets/100462/)** Tschertga duas plazzas da giugar sin la charta. Mussa la charta, sch'ils uffants dastgan giugar là la saira? Sche betg, tge infurmaziun ta manca? [Portal da datas Basilea-Citad](https://data.bs.ch/explore/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per cumenzar, fin a 12 onns · Tschertga duas plazzas da giugar sin la charta da Basilea. Tscherna ina via tranter las duas plazzas. Tge plazza è pli facila da cuntanscher a pe da quella via?
+- **[Nua datti en tes lieu plaz per giugar?](https://map.geo.admin.ch/#/map?bgLayer=ch.swisstopo.swissimage)** Tschertga ina plazza da scola u da quartier sin la fotografia ord l’aria da la Svizra. Quant datiers èn las abitaziuns, e nua fissi in auter lieu per la saira? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga tia chasa da scola u tes quartier sin la fotografia ord l’aria da la Svizra. Quant datiers èn las abitaziuns da la proxima plazza da giugar?
 - **[Co giuditgeschan ils tribunals la canera?](https://opencaselaw.ch/search/?q=Pausenplatz+L%C3%A4rm)** Tscherna ord la glista in'autra decisiun che quella davart la chasa da scola Moosmatt. Cumpareglia l'ura dal di e la posiziun da las abitaziuns cun nossa plazza da recreaziun. Tge differenzas pudessan midar la sentenzia? [OpenCaseLaw](https://opencaselaw.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per cumenzar, fin a 12 onns · Avra ina decisiun ord la glista, sche necessari cun agid d'ina persuna che legia bain tudestg. Tschertga en il text il pled «Lärm» (canera). Tgi ha udì la canera?
 
@@ -352,7 +352,8 @@ Cura vegn il char da rimnada?
 
 - **[Tgi restituescha, tgi prenda enavos?](https://www.fedlex.admin.ch/eli/cc/2021/633/de#art_5)** Cumpareglia ils art. 5 e 6. Tge obligaziuns han la persuna che consegna e la butia? [Fedlex](https://www.fedlex.admin.ch/) · [Dretg e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per cumenzar, fin a 12 onns · Legia l’art. 5 cun insatgi. Nua pon ins consegnar in apparat vegl?
-- **[Nua pon ins propi dar giu in apparat?](https://data.bs.ch/explore/assets/100021/)** Tschertga in post da rimnada sin la carta da Basilea. Controllescha tge ch’el prenda encunter avant che partir cun il toster vegl. [Portal da datas Basilea-Citad](https://data.bs.ch/explore/) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+- **[Nua è il proxim post da rimnada en tes lieu?](https://map.geo.admin.ch/)** Tschertga sin la charta svizra la via da chasa tar la proxima stizun u tar il post da rimnada per apparats electrics. Co verifitgeschas ti tge apparats che vegnan acceptads? [Geoportal da la Confederaziun](https://www.geo.admin.ch/de/home.html) · [Datas avertas](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per cumenzar, fin a 12 onns · Tschertga tes quartier u tes vitg sin la charta svizra. Nua dess ti giu in toster vegl: en la stizun u tar il post da rimnada da tia vischnanca?
 
 ## Comic da biblioteca
 

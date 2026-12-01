@@ -41,8 +41,8 @@ Il faut une connexion internet, une clé pour un projet API OpenAI autorisé et 
 
 ### Mène ta propre recherche
 
-- **[Où peut-on jouer à Bâle ?](https://data.bs.ch/explore/assets/100462/)** Cherche deux places de jeux sur la carte. Comment sais-tu si les enfants ont le droit d’y jouer le soir ? Quelle information te manque ? [Portail de données de Bâle-Ville (en allemand)](https://data.bs.ch/explore/) · [Données ouvertes](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Pour commencer, jusqu’à 12 ans · Ouvre les données des places de jeux de Bâle, puis la carte. Si les boutons sont en anglais, cherche « Explore data », puis « Map ». Choisis une rue. De là, laquelle de deux places de jeux te semble la plus proche à pied ?
+- **[Où y a-t-il de la place pour jouer près de chez toi ?](https://map.geo.admin.ch/#/map?bgLayer=ch.swisstopo.swissimage)** Trouve une cour d’école ou un terrain de quartier sur la vue aérienne suisse. À quelle distance se trouvent les logements, et où pourrait-on jouer ailleurs le soir ? [Géoportail de la Confédération](https://www.geo.admin.ch/de/home.html) · [Données ouvertes](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Pour commencer, jusqu’à 12 ans · Trouve ton école ou ton quartier sur la vue aérienne suisse. À quelle distance les logements se trouvent-ils du terrain le plus proche ?
 - **[Comment les tribunaux jugent-ils le bruit ?](https://opencaselaw.ch/search/?q=Pausenplatz+L%C3%A4rm)** Choisis une deuxième décision. Compare l’heure de la journée et le voisinage avec notre préau. Quelles différences pourraient changer le jugement ? [OpenCaseLaw](https://opencaselaw.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Pour commencer, jusqu’à 12 ans · Avec quelqu’un qui lit l’allemand, cherche « Lärm » dans un arrêt. Ce mot veut dire « bruit ». Trouve le passage qui dit d’où venait le bruit et qui l’entendait.
 
@@ -352,7 +352,8 @@ Quand passe la camionnette de collecte ?
 
 - **[Qui restitue, qui reprend ?](https://www.fedlex.admin.ch/eli/cc/2021/633/fr#art_5)** Compare les art. 5 et 6. Quelles obligations ont la personne qui remet l’appareil et le commerce ? [Fedlex](https://www.fedlex.admin.ch/) · [Droit et politique](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Pour commencer, jusqu’à 12 ans · Lis l’art. 5 avec quelqu’un. Où peut-on rapporter un vieil appareil ?
-- **[Où peut-on vraiment déposer un appareil ?](https://data.bs.ch/explore/assets/100021/)** Trouve un point de collecte sur la carte de Bâle. Avant de partir avec le vieux grille-pain, vérifie ce que ce point accepte. [Portail de données de Bâle-Ville (en allemand)](https://data.bs.ch/explore/) · [Données ouvertes](https://rnckp.github.io/awesome-ogd-switzerland/)
+- **[Où se trouve le point de collecte le plus proche ?](https://map.geo.admin.ch/)** Repère sur la carte suisse le trajet entre chez toi et le magasin ou le point de collecte le plus proche pour les appareils électriques. Comment vérifier ce qui est accepté ? [Géoportail de la Confédération](https://www.geo.admin.ch/de/home.html) · [Données ouvertes](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Pour commencer, jusqu’à 12 ans · Trouve ton quartier ou ton village sur la carte suisse. Où déposerais-tu un vieux grille-pain : dans un magasin ou au point de collecte de ta commune ?
 
 ## BD de bibliothèque
 

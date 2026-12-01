@@ -41,8 +41,8 @@ A chi appartiene la sera?
 
 ### Fai una ricerca
 
-- **[Dove si può giocare a Basilea?](https://data.bs.ch/explore/assets/100462/)** Cerca due parchi giochi sulla mappa. Come capisci se la sera i bambini possono giocarci? Quale informazione ti manca? [Portale dati di Basilea Città (in tedesco)](https://data.bs.ch/explore/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - Per iniziare, fino a 12 anni · Apri i dati dei parchi giochi di Basilea, poi la mappa. Se i pulsanti sono in inglese, cerca «Explore data», poi «Map». Scegli una strada da cui partire. Cerca due parchi giochi. Quale ti sembra più vicino a piedi?
+- **[Dove c’è spazio per giocare vicino a te?](https://map.geo.admin.ch/#/map?bgLayer=ch.swisstopo.swissimage)** Cerca un cortile scolastico o un campetto di quartiere sulla vista aerea svizzera. Quanto sono vicine le abitazioni e dove ci sarebbe un’alternativa per la sera? [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per iniziare, fino a 12 anni · Cerca la tua scuola o il tuo quartiere sulla vista aerea svizzera. Quanto sono vicine le case al campo o al parco giochi più vicino?
 - **[Come valutano il rumore i tribunali?](https://opencaselaw.ch/search/?q=Pausenplatz+L%C3%A4rm)** Scegli una seconda sentenza. Confronta l’ora del giorno e il vicinato con quelli del nostro piazzale. Quali differenze potrebbero cambiare la decisione? [OpenCaseLaw](https://opencaselaw.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per iniziare, fino a 12 anni · Con qualcuno che legge il tedesco, cerca «Lärm» in una sentenza. Vuol dire «rumore». Trova il punto in cui si dice da dove veniva il rumore e chi lo sentiva.
 
@@ -352,7 +352,8 @@ Quando passa il furgone della raccolta?
 
 - **[Chi restituisce, chi riprende?](https://www.fedlex.admin.ch/eli/cc/2021/633/it#art_5)** Confronta gli art. 5 e 6. Quali obblighi hanno la persona che consegna e il negozio? [Fedlex](https://www.fedlex.admin.ch/) · [Diritto e politica](https://github.com/rnckp/awesome-open-legal-switzerland)
   - Per iniziare, fino a 12 anni · Leggi l’art. 5 con qualcuno. Dove si può riconsegnare un vecchio apparecchio?
-- **[Dove si può consegnare davvero un apparecchio?](https://data.bs.ch/explore/assets/100021/)** Trova un punto di raccolta sulla carta di Basilea. Prima di partire con il vecchio tostapane, controlla cosa accetta. [Portale dati di Basilea Città (in tedesco)](https://data.bs.ch/explore/) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
+- **[Dov’è il punto di raccolta più vicino a te?](https://map.geo.admin.ch/)** Cerca sulla carta svizzera il percorso da casa al negozio o al centro di raccolta più vicino per gli apparecchi elettrici. Come verifichi quali apparecchi accettano? [Geoportale federale](https://www.geo.admin.ch/de/home.html) · [Dati aperti](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - Per iniziare, fino a 12 anni · Cerca il tuo quartiere o il tuo comune sulla carta svizzera. Dove consegneresti un vecchio tostapane: in negozio o al centro di raccolta del tuo comune?
 
 ## Fumetto della biblioteca
 

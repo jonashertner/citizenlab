@@ -6,6 +6,33 @@ function publicDoorSource(source) {
   try { return new URL(source.url).protocol === "https:"; } catch { return false; }
 }
 
+function applyDoorAge(index = shortDoorIndex) {
+  const d = corpus.dossiers[index];
+  if (!d) return;
+  const young = pick.age <= 7, adult = pick.age === 19;
+  $("door-young-hint").hidden = !young;
+  const youngBox = $("door-young");
+  if (!youngBox.hidden) {
+    youngBox.open = young;
+    youngBox.classList.toggle("is-active-age", young);
+  }
+  const hasAdult = adult && Boolean(d.adult_angle);
+  $("door-adult-angle").hidden = !hasAdult;
+  text("door-adult-text", hasAdult ? d.adult_angle : "");
+  const trail = d.door_explore;
+  if (!$("door-explore").hidden && trail) {
+    text("door-explore-action", pick.age <= 12 ? trail.action : (trail.task || trail.action));
+  }
+  text(
+    "door-unlocked-copy",
+    young
+      ? uiText("Hört die Geschichte gemeinsam, wählt zwischen zwei Ideen und druckt ein Vorlese-Arbeitsblatt.")
+      : adult
+        ? uiText("Teste eigene Regeln, prüfe Originalquellen, debattiere im KI-Coach und drucke das Dossier.")
+        : uiText("Probiere eigene Regeln aus, tausche Rollen, prüfe Originalquellen und drucke ein Arbeitsblatt zu dieser Frage."),
+  );
+}
+
 function renderDoorVisit(index, step, focus = false) {
   const d = corpus.dossiers[index];
   if (!d || !Number.isInteger(step) || step < 0 || step > 2) return;
@@ -95,6 +122,7 @@ function renderDoorVisit(index, step, focus = false) {
   $("door-finished").hidden = !final || !done;
   $("door-lab").hidden = !final || !done;
   $("door-unlocked").hidden = !final || !done;
+  applyDoorAge(index);
   if (final) syncDoorProfile("", true);
   if (focus) {
     window.scrollTo({top:0, behavior:"instant"});

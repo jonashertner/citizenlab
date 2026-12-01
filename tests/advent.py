@@ -62,17 +62,27 @@ def short_visits(browser, url, language, age):
             expect(page.locator('#door-trail-question')).to_have_text(reading['question'])
             expect(page.locator('#door-explore-action')).to_be_hidden()
             page.locator('#door-explore > summary').click()
+            expected_explore = case['door_explore']['action'] if age <= 12 else case['door_explore']['task']
+            expect(page.locator('#door-explore-action')).to_have_text(expected_explore)
             urls=page.locator('#door-grounding a').evaluate_all('as=>as.map(a=>a.href)')
             assert len(urls)==len(set(urls))
             page.locator('#door-flap > summary').click()
             expect(page.locator('#door-observation')).to_have_text(case['door_detail'])
             if case.get('door_reflect'):
                 expect(page.locator('#door-reflection')).to_have_text(case['door_reflect'])
-                page.locator('#door-young summary').click()
+                if age > 7:
+                    page.locator('#door-young summary').click()
+                expect(page.locator('#door-young-text')).to_be_visible()
                 expect(page.locator('#door-young-text')).to_have_text(case['door_young'])
             else:
                 expect(page.locator('#door-reflection')).to_be_hidden()
                 expect(page.locator('#door-young')).to_be_hidden()
+            if age == 19:
+                expect(page.locator('#door-adult-angle')).to_be_visible()
+                expect(page.locator('#door-adult-text')).to_have_text(case['adult_angle'])
+            else:
+                expect(page.locator('#door-adult-angle')).to_be_hidden()
+            expect(page.locator('#door-age-headline')).not_to_have_text('')
             expect(page.locator('#door-next')).to_be_hidden()
             expect(page.locator('#end-next')).to_be_hidden()
             expect(page.locator('#door-unlocked')).to_be_hidden()

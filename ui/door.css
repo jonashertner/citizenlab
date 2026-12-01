@@ -224,7 +224,7 @@
   #door-visit :is(.door-source-trail p,#door-reflection) { max-width:none; }
   .short-door-bar { display:block; min-height:0; padding-bottom:5pt; }
   .short-door-context { padding:0; border:0; font-size:10pt; }
-  #door-opening-action, .short-door-bar :is(button,a), .short-door-progress, .short-door-actions, .door-flap-window, .door-art-caption, .door-perspectives-art, .short-door-profile, .short-door-unlocked { display:none !important; }
+  #door-opening-action, .short-door-bar :is(button,a), .short-door-progress, .short-door-actions, .door-flap-window, .door-art-caption, .door-perspectives-art, .short-door-profile, .short-door-unlocked, .door-young-hint, .door-adult-angle { display:none !important; }
   #door-visit :is(#door-opening,#door-perspectives,#door-grounding)[hidden] { display:block !important; }
   #door-visit .short-door-opening { display:block; }
   #door-visit #door-image { display:none; }
@@ -262,9 +262,24 @@
   width:min(1100px, calc(100vw - 24px), calc((100dvh - 96px) * 1.5));
 }
 #door-reflection { margin:10px 4px 5px; font:600 1rem/1.5 var(--sans); }
+.door-young-hint {
+  margin:14px 0 0; max-width:54ch; padding:10px 14px;
+  font:500 .95rem/1.48 var(--sans); color:#2e433a;
+  background:#f5efe0; border-inline-start:3px solid #c99d4a; border-radius:2px;
+}
 .short-door-young { max-width:65ch; border-top:1px solid var(--door-rule); margin-top:1.5rem; }
+.short-door-young.is-active-age {
+  border:1px solid #d5c49d; border-inline-start:3px solid #c99d4a;
+  background:#fbf5e6; padding:6px 14px 10px; border-radius:2px;
+}
 .short-door-young summary { min-height:44px; padding-block:.65em; font:620 .95rem/1.45 var(--sans); cursor:pointer; }
 #door-young-text { margin:.15rem 0 .75rem; }
+.door-adult-angle {
+  max-width:65ch; margin-top:1.25rem; padding:14px 16px;
+  background:#eef2ec; border:1px solid #c4d0c2; border-inline-start:3px solid var(--door-pine); border-radius:2px;
+}
+.door-adult-angle h2 { margin:0; font:650 .95rem/1.35 var(--sans); color:var(--door-pine); }
+.door-adult-angle p { margin:6px 0 0; font:450 1rem/1.55 var(--sans); color:#273831; }
 .short-door-profile {
   margin-top:clamp(18px,2.4vw,28px); padding:clamp(16px,2vw,22px);
   background:#f6f2e8; border:1px solid var(--door-rule); border-radius:3px;
@@ -284,7 +299,36 @@
   border:1px solid #c7c1b3; border-radius:2px; box-sizing:border-box;
 }
 .short-door-field :is(select,input):focus-visible { outline:2px solid var(--door-pine); outline-offset:2px; }
-.short-door-profile-status { margin:10px 0 0; font:500 .92rem/1.45 var(--sans); color:var(--door-pine); }
+.short-door-profile-status { margin:10px 0 0; font:500 .92rem/1.45 var(--sans); color:#4a5b52; }
+.short-door-profile-cards {
+  margin-top:14px; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr)); gap:12px 16px;
+}
+.short-door-insight {
+  padding:13px 15px; background:#fffdf8; border:1px solid #d9d2c2; border-radius:2px; min-width:0;
+}
+.short-door-insight.is-local {
+  border-inline-start:3px solid var(--door-pine); background:#f3f7f1; border-color:#c6d4c4;
+}
+.short-door-insight-kicker {
+  margin:0; font:650 .78rem/1.3 var(--sans); letter-spacing:.04em; text-transform:uppercase; color:#5a6b60;
+}
+.short-door-insight h3 {
+  margin:4px 0 0; font:650 1rem/1.35 var(--sans); color:var(--door-pine);
+}
+.short-door-insight p {
+  margin:6px 0 0; font:450 .93rem/1.5 var(--sans); color:#2e3d36;
+}
+.short-door-insight-source {
+  margin-top:8px; font:500 .88rem/1.4 var(--sans); color:#3d5148;
+}
+.short-door-insight-source a, .short-door-local-links a {
+  color:#214f4b; text-underline-offset:.2em; overflow-wrap:anywhere;
+}
+.short-door-local-links {
+  margin:8px 0 0; padding:0; list-style:none; display:grid; gap:6px;
+}
+.short-door-local-links li { font:500 .92rem/1.4 var(--sans); }
+.short-door-local-links a { display:inline-block; padding:2px 0; }
 .profile-actions { display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px; }
 @media screen and (max-width:640px) {
   .short-door-profile-fields { grid-template-columns:minmax(0,1fr); }

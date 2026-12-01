@@ -3,10 +3,10 @@ import { calendarStatus } from "./calendar-clock.mjs";
 
 // Catalogue metadata is shared. Both the short door narrative and its
 // in-depth Democracy Lab case unlock together on the door's calendar date.
-const sharedFields = ["slug", "short", "category", "title", "door_titles", "image_alt", "caption", "look_closer", "landscape_art"];
+const sharedFields = ["slug", "short", "category", "title", "door_titles", "image_alt", "caption", "look_closer", "landscape_art", "adult_angle"];
 const calendarFields = [...sharedFields, "door_question", "quick_opening", "door_voices", "door_detail", "door_law", "door_ruling", "door_sources", "door_source_trail", "door_explore", "door_discussion", "door_reflect", "door_young"];
 const classroomFields = [...sharedFields,
-  "stories", "read_aloud", "adult_angle", "early_choices", "roles", "prompts", "thought", "workshop", "research",
+  "stories", "read_aloud", "early_choices", "roles", "prompts", "thought", "workshop", "research",
   "slider_label", "slider_min", "slider_max", "slider_default", "step", "unit", "format", "options",
   "sources", "public_ref", "law_refs", "law_simple", "docket", "norm_primary", "norm_second", "feynman",
   "public_title", "public_text", "parl_title", "parl_pro", "parl_con", "politics", "politics_label", "law_type",

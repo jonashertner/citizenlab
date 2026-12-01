@@ -41,8 +41,8 @@ When should the playground close?
 
 ### Investigate for yourself
 
-- **[Where is there space to play in Basel?](https://data.bs.ch/explore/assets/100462/)** Find two playgrounds on the map. Does the map show whether children are allowed to play there in the evening? If not, what information is missing? [Basel-Stadt data portal](https://data.bs.ch/explore/) · [Open data](https://rnckp.github.io/awesome-ogd-switzerland/)
-  - First steps for ages 12 and under · Find two playgrounds on the Basel map. Pick a street between them. Which playground is easier to reach on foot from that street?
+- **[Where is there space to play near you?](https://map.geo.admin.ch/#/map?bgLayer=ch.swisstopo.swissimage)** Find a schoolyard or neighbourhood court on the Swiss aerial map. How close are homes to the court, and where could players move in the evening? [Federal geoportal](https://www.geo.admin.ch/de/home.html) · [Open data](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - First steps for ages 12 and under · Find your school or neighbourhood on the Swiss aerial map. How close are homes to the nearest playground or sports court?
 - **[How do courts judge noise?](https://opencaselaw.ch/search/?q=Pausenplatz+L%C3%A4rm)** From the list, choose a ruling other than the Moosmatt school case. Compare the time of day and where the flats are with our school playground. Which differences could change the ruling? [OpenCaseLaw](https://opencaselaw.ch/) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
   - First steps for ages 12 and under · With someone who reads German, open one ruling from the list. Find the word «Lärm» (German for noise). Who heard the noise?
 
@@ -352,7 +352,8 @@ When will the collection van come?
 
 - **[Who returns, who takes back?](https://www.fedlex.admin.ch/eli/cc/2021/633/de#art_5)** Compare Art. 5 and 6. What duties do the person returning the appliance and the shop have? [Fedlex](https://www.fedlex.admin.ch/) · [Law and politics](https://github.com/rnckp/awesome-open-legal-switzerland)
   - First steps for ages 12 and under · Read Art. 5 with someone. Where can someone return an old appliance?
-- **[Where could you actually take an appliance?](https://data.bs.ch/explore/assets/100021/)** Find a collection point on the Basel map. Before setting off with the old toaster, check what the collection point accepts. [Basel-Stadt data portal](https://data.bs.ch/explore/) · [Open data](https://rnckp.github.io/awesome-ogd-switzerland/)
+- **[Where is the nearest drop-off point near you?](https://map.geo.admin.ch/)** Trace the way on the Swiss map from home to the nearest shop or municipal collection point for electrical appliances. How can you check which devices they accept? [Federal geoportal](https://www.geo.admin.ch/de/home.html) · [Open data](https://rnckp.github.io/awesome-ogd-switzerland/)
+  - First steps for ages 12 and under · Find your neighbourhood or village on the Swiss map. Where would you hand in an old toaster: at a shop or at your municipality’s collection point?
 
 ## Library comic
 

@@ -230,12 +230,72 @@ function unit(value, d = active.dossier) {
       return `${value}${d.unit}`;
   }
 }
+const CANTON_LEXFIND = {
+  AG: 1, AI: 2, AR: 3, BE: 4, BL: 5, BS: 6, FR: 7, GE: 8, GL: 9, GR: 10,
+  JU: 11, LU: 12, NE: 13, NW: 14, OW: 15, SG: 16, SH: 17, SO: 18, SZ: 19,
+  TG: 20, TI: 21, UR: 22, VD: 23, VS: 24, ZG: 25, ZH: 26,
+};
+const DOOR_MAP_MODE = {
+  pausenplatz: "aerial",
+  velokamera: "aerial",
+  spielstrasse: "aerial",
+  torentscheid: "aerial",
+  haltestelle: "transit",
+  veloplatz: "transit",
+  waldbeeren: "forest",
+  biberweg: "floodplain",
+};
+function localLinksFor(row, slug) {
+  if (!row) return [];
+  const name = row[1], canton = row[2];
+  const mode = DOOR_MAP_MODE[slug] || "map";
+  const params = new URLSearchParams({
+    lang: editionLanguage,
+    swisssearch: `${name} ${canton}`,
+    swisssearch_autoselect: "true",
+  });
+  if (mode === "aerial") params.set("bgLayer", "ch.swisstopo.swissimage");
+  if (mode === "transit") params.set("layers", "ch.bav.haltestellen-oev");
+  if (mode === "forest") params.set("layers", "ch.bafu.waldreservate");
+  if (mode === "floodplain") params.set("layers", "ch.bafu.bundesinventare-auen");
+  const mapLabel = mode === "aerial" ? uiText(`${name} im Luftbild (swisstopo)`)
+    : mode === "transit" ? uiText(`Haltestellen in ${name} (swisstopo)`)
+    : mode === "forest" ? uiText(`Waldreservate bei ${name} (swisstopo)`)
+    : mode === "floodplain" ? uiText(`Auen bei ${name} (swisstopo)`)
+    : uiText(`Karte von ${name} (swisstopo)`);
+  const portalLang = editionLanguage === "rm" ? "de" : editionLanguage;
+  const items = [{ label: mapLabel, url: `https://map.geo.admin.ch/#/map?${params.toString()}` }];
+  const entity = CANTON_LEXFIND[canton];
+  if (entity) {
+    items.push({
+      label: uiText(`Gesetze im Kanton ${canton} (LexFind)`),
+      url: `https://www.lexfind.ch/fe/${portalLang}/entities/${entity}`,
+    });
+  }
+  items.push({
+    label: uiText(`Offene Daten zu ${name} (opendata.swiss)`),
+    url: `https://opendata.swiss/${portalLang}/dataset?q=${encodeURIComponent(name)}`,
+  });
+  return items;
+}
 function sourceLanguage(href) {
   const url = new URL(href);
   const edition = url.hostname === "www.fedlex.admin.ch" && url.pathname.match(/\/(de|fr|it|rm|en)\/?$/);
   if (edition) return edition[1];
   const articleLanguage = url.hostname.endsWith(".admin.ch") && url.pathname.match(/^\/(de|fr|it|en|rm)(?:\/|$)/);
   if (articleLanguage) return articleLanguage[1];
+  if (url.hostname === "map.geo.admin.ch") {
+    const geoLang = (url.hash.match(/[?&]lang=(de|fr|it|rm|en)(?:&|$)/) || url.search.match(/[?&]lang=(de|fr|it|rm|en)(?:&|$)/))?.[1];
+    if (geoLang) return geoLang;
+  }
+  if (url.hostname === "www.lexfind.ch") {
+    const lexLang = url.pathname.match(/^\/fe\/(de|fr|it|en)(?:\/|$)/)?.[1];
+    if (lexLang) return lexLang;
+  }
+  if (url.hostname === "opendata.swiss") {
+    const odLang = url.pathname.match(/^\/(de|fr|it|en)(?:\/|$)/)?.[1];
+    if (odLang) return odLang;
+  }
   if (url.hostname.endsWith("lausanne.ch")) return "fr";
   if (["github.com", "rnckp.github.io"].includes(url.hostname)) return "en";
   if (["grosserrat.bs.ch", "gesetze.gl.ch", "search.bger.ch", "mcp.opencaselaw.ch",
@@ -691,7 +751,7 @@ function showWorksheetPack() {
     ? "https://citizenlab-voice.jonashertner.workers.dev/api/calendar/worksheets/" + filename
     : "https://citizenlab.ch/" + filename;
   text("pack-label", uiText(`24 Arbeitsblätter · ${band} (PDF)`));
-  text("pack-profile", uiText(`Beispielprofil · Basel · ${ageCaption(pack.sample)}`));
+  text("pack-profile", uiText(`Für die ganze Schweiz · ${ageCaption(pack.sample)}`));
 }
 function arrangeEvidence(dossier, young) {
   const primary = $("source-cards");
@@ -776,6 +836,16 @@ function render() {
   const context = d.sources.filter((s) => s.kind === "context");
   $("source-context").hidden = !context.length;
   $("context-list").replaceChildren(...sourceLinks(context));
+  const row = placeChosen ? directory.get(pick.bfs) : null;
+  const localBox = $("local-research");
+  localBox.hidden = !row;
+  if (row) {
+    text("local-research-title", uiText(`Bei dir vor Ort · ${placeName(row)}`));
+    text("local-research-note", uiText(`Karten, kantonale Gesetze und offene Daten für ${m.name} (${m.canton}):`));
+    $("local-research-links").replaceChildren(...sourceLinks(localLinksFor(row, d.slug)));
+  } else {
+    $("local-research-links").replaceChildren();
+  }
   $("research-list").replaceChildren(...researchItems(d.research));
   text("lit-work", `${d.lit.author}, ${d.lit.work}`);
   text("lit-question", d.lit.question);
@@ -887,15 +957,65 @@ function syncDoorProfile(notice = "", forcePlace = true) {
     $("door-place").value = row ? placeName(row) : "";
     $("door-place").setCustomValidity("");
   }
+  const existingUrls = new Set(
+    [...document.querySelectorAll("#door-grounding a[href]")]
+      .filter((a) => !$("door-profile").contains(a))
+      .map((a) => a.href),
+  );
+  const ageData = ageInfo(pick.age);
+  text("door-age-kicker", uiText(`Dein Alter · ${ageCaption(pick.age)}`));
+  text("door-age-headline", ageData.headline || "");
+  text("door-age-summary", ageData.summary || "");
+  const ageSource = $("door-age-source");
+  if (ageData.olc_url && ageData.norm) {
+    if (existingUrls.has(ageData.olc_url)) {
+      ageSource.replaceChildren(makeElement("span", ageData.norm));
+    } else {
+      existingUrls.add(ageData.olc_url);
+      ageSource.replaceChildren(link({ label: ageData.norm, url: ageData.olc_url }));
+    }
+    ageSource.hidden = false;
+  } else {
+    ageSource.replaceChildren();
+    ageSource.hidden = true;
+  }
+  const localCard = $("door-local-card");
+  const localVote = $("door-local-vote");
+  const localLinks = $("door-local-links");
+  if (row) {
+    localCard.hidden = false;
+    text("door-local-title", placeName(row));
+    const yes = shortDoorIndex === 1 ? pct(row[4], row[5]) : null;
+    const cantonYes = shortDoorIndex === 1 ? pct(row[6], row[7]) : null;
+    if (yes !== null && cantonYes !== null) {
+      localVote.textContent = uiText(`1991 stimmten ${percentFormat.format(yes)} % in ${row[1]} und ${percentFormat.format(cantonYes)} % im Kanton ${row[2]} für das Stimmrecht ab 18 (Schweiz: ${percentFormat.format(72.7)} %).`);
+      localVote.hidden = false;
+    } else if (cantonYes !== null) {
+      localVote.textContent = uiText(`1991 stimmten ${percentFormat.format(cantonYes)} % im Kanton ${row[2]} für das Stimmrecht ab 18 (Schweiz: ${percentFormat.format(72.7)} %).`);
+      localVote.hidden = false;
+    } else {
+      localVote.textContent = "";
+      localVote.hidden = true;
+    }
+    const slug = corpus.dossiers[shortDoorIndex]?.slug || "";
+    const links = localLinksFor(row, slug).filter((item) => {
+      if (existingUrls.has(item.url)) return false;
+      existingUrls.add(item.url);
+      return true;
+    });
+    localLinks.replaceChildren(...sourceLinks(links));
+  } else {
+    localCard.hidden = true;
+    localVote.textContent = "";
+    localVote.hidden = true;
+    localLinks.replaceChildren();
+  }
   const status = $("door-profile-status");
   if (notice) {
     status.textContent = notice;
     status.hidden = false;
-  } else if (row) {
-    const yes = shortDoorIndex === 1 ? pct(row[4], row[5]) : null;
-    status.textContent = yes !== null
-      ? uiText(`${placeName(row)} · 1991 stimmten ${percentFormat.format(yes)} % für das Stimmrecht ab 18 (Schweiz: ${percentFormat.format(72.7)} %).`)
-      : uiText(`Ausgewählt: ${placeName(row)} · ${ageCaption(pick.age)}`);
+  } else if (!row) {
+    status.textContent = uiText("Wähle eine Gemeinde, um Karten, kantonale Gesetze und offene Daten für deinen Ort zu sehen.");
     status.hidden = false;
   } else {
     status.textContent = "";
@@ -950,7 +1070,10 @@ function resetProfile() {
   $("door-place").setCustomValidity("");
   save();
   buildLibrary();
-  if (doorShowing) syncDoorProfile(uiText("Alter und Gemeinde zurückgesetzt."), true);
+  if (doorShowing) {
+    applyDoorAge();
+    syncDoorProfile(uiText("Alter und Gemeinde zurückgesetzt."), true);
+  }
   if ($("profile").open) agePreview();
   if (!welcomeShowing) change();
 }
@@ -962,7 +1085,10 @@ $("door-age").onchange = () => {
   $("age").value = String(pick.age);
   save();
   buildLibrary();
-  syncDoorProfile("", false);
+  if (doorShowing) {
+    applyDoorAge();
+    syncDoorProfile("", false);
+  }
 };
 $("door-place").addEventListener("input", () => commitDoorPlace(false));
 $("door-place").addEventListener("change", () => commitDoorPlace(true));
@@ -980,6 +1106,7 @@ $("profile-form").onsubmit = (e) => {
   placeChosen = profile.placeChosen;
   placeEdited = true;
   $("profile").close();
+  if (doorShowing) applyDoorAge();
   syncDoorProfile();
   change();
 };
