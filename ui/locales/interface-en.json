@@ -515,5 +515,14 @@
   "Auswahl zurücksetzen": "Reset selection",
   "Alter und Gemeinde zurückgesetzt.": "Age and municipality reset.",
   "{0} · 1991 stimmten {1} % für das Stimmrecht ab 18 (Schweiz: {2} %).": "{0} · In 1991, {1}% voted yes to lowering the voting age to 18 (Switzerland: {2}%).",
-  "Ausgewählt: {0} · {1}": "Selected: {0} · {1}"
+  "Ausgewählt: {0} · {1}": "Selected: {0} · {1}",
+  "Dein Alter": "Your age",
+  "z. B. Bern, Chur oder Lugano": "e.g. Bern, Chur or Lugano",
+  "Übernehmen": "Save",
+  "Auswahl schliessen": "Close selection",
+  "Offene Fälle schliessen": "Close available cases",
+  "Zwei Argumente für eure Diskussion": "Two arguments for your discussion",
+  "Gespräch mit KI-Coach": "Chat with AI coach",
+  "Hast du eine ganz andere Idee? Schreib sie hier auf. Sie erscheint als dein Vorschlag auf dem Arbeitsblatt.": "Have a completely different idea? Write it down here. It will appear as your proposal on the worksheet.",
+  "Nach deiner Regel beträgt die Geldstrafe bei 2 000 Franken Monatslohn {0} Franken. Bei 8 000 Franken Monatslohn sind es {1} Franken.": "Under your rule, someone earning 2,000 francs a month pays a monetary penalty of {0} francs. Someone earning 8,000 francs a month pays {1} francs."
 }

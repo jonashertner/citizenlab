@@ -556,7 +556,7 @@ function renderRule() {
   }
   let result = "";
   if (d.format === "percent")
-    result = uiText(`Im Planspiel beträgt die Geldstrafe bei 2 000 Franken Monatslohn ${francs.format(20 * n.value)} Franken. Bei 8 000 Franken Monatslohn sind es ${francs.format(80 * n.value)} Franken.`);
+    result = uiText(`Nach deiner Regel beträgt die Geldstrafe bei 2 000 Franken Monatslohn ${francs.format(20 * n.value)} Franken. Bei 8 000 Franken Monatslohn sind es ${francs.format(80 * n.value)} Franken.`);
   if (d.format === "budget")
     result = uiText(`Für die Werkstatt bleiben ${francs.format((20 - n.value) * 1000)} Franken.`);
   if (d.format === "water")

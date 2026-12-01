@@ -91,15 +91,25 @@
             <p id="door-story"></p>
             <div id="door-opening-action"></div>
           </div>
-          <div class="illustration-frame door-art-frame"><div id="door-image" class="short-door-art" role="img"></div>
-            <button id="door-enlarge" class="illustration-open" type="button" aria-label="Illustration vergrössern" title="Illustration vergrössern" aria-haspopup="dialog" aria-controls="illustration-viewer">
-              <span aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14 4h6v6M10 20H4v-6m16-10-7 7M4 20l7-7"/></svg></span>
-            </button>
-          </div>
+          <figure class="door-art-figure">
+            <div class="illustration-frame door-art-frame"><div id="door-image" class="short-door-art" role="img"></div>
+              <button id="door-enlarge" class="illustration-open" type="button" aria-label="Illustration vergrössern" title="Illustration vergrössern" aria-haspopup="dialog" aria-controls="illustration-viewer">
+                <span aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14 4h6v6M10 20H4v-6m16-10-7 7M4 20l7-7"/></svg></span>
+              </button>
+            </div>
+            <figcaption id="door-image-caption" class="door-art-caption"></figcaption>
+          </figure>
         </section>
         <section id="door-perspectives" class="short-door-perspectives" hidden>
-          <h1 id="door-voices-title" tabindex="-1">Drei verschiedene Sichtweisen</h1>
-          <p class="short-door-intro">Die drei Rollen sind erfunden.</p>
+          <div class="short-door-perspectives-head">
+            <div>
+              <h1 id="door-voices-title" tabindex="-1">Drei verschiedene Sichtweisen</h1>
+              <p class="short-door-intro">Die drei Rollen sind erfunden.</p>
+            </div>
+            <button type="button" id="door-voices-art-btn" class="door-perspectives-art" aria-label="Illustration vergrössern" title="Illustration vergrössern" aria-haspopup="dialog" aria-controls="illustration-viewer">
+              <span id="door-voices-art" class="short-door-art" aria-hidden="true"></span>
+            </button>
+          </div>
           <ul id="door-voices" class="short-door-voices"></ul>
           <p class="short-door-discussion" id="door-discussion"></p>
         </section>
@@ -145,12 +155,12 @@
             </div>
             <div class="short-door-profile-fields">
               <div class="short-door-field">
-                <label for="door-age">Alter im Planspiel</label>
+                <label for="door-age">Dein Alter</label>
                 <select id="door-age"></select>
               </div>
               <div class="short-door-field">
                 <label for="door-place">Gemeinde (freiwillig)</label>
-                <input id="door-place" type="search" list="places" autocomplete="off" placeholder="Gemeinde oder BFS-Nummer" />
+                <input id="door-place" type="search" list="places" autocomplete="off" placeholder="z. B. Bern, Chur oder Lugano" />
               </div>
             </div>
             <p id="door-profile-status" class="short-door-profile-status" role="status" hidden></p>
@@ -203,14 +213,14 @@
         <button
           class="context"
           id="profile-open"
-          title="Lernprofil"
+          title="Alter und Gemeinde"
           type="button"
           aria-haspopup="dialog"
         >
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M12 21s7-7.2 7-12a7 7 0 1 0-14 0c0 4.8 7 12 7 12z" />
             <circle cx="12" cy="9" r="2.2" /></svg
-          ><span class="profile-label">Lernprofil</span><span id="identity"></span
+          ><span class="profile-label">Alter und Gemeinde</span><span id="identity"></span
           ><span class="chevron" aria-hidden="true"></span>
         </button>
       </nav>
@@ -281,7 +291,7 @@
           <details id="alternative-rule"><summary>Ich habe einen anderen Vorschlag</summary>
             <label for="alternative">Mein eigener Vorschlag</label>
             <textarea id="alternative" rows="2" maxlength="240" aria-describedby="alternative-help"></textarea>
-            <p id="alternative-help">Wenn das Modell deine Idee nicht abbildet, schreib sie hier auf. Diese Idee erscheint als dein Vorschlag auf dem Arbeitsblatt.</p>
+            <p id="alternative-help">Hast du eine ganz andere Idee? Schreib sie hier auf. Sie erscheint als dein Vorschlag auf dem Arbeitsblatt.</p>
           </details>
         </div>
         <div class="family-panel" data-family-only hidden>
@@ -413,7 +423,7 @@
             <p id="politics"></p>
             <div id="politics-source" class="sourcelink"></div>
             <details class="arguments">
-              <summary>Zwei Argumente fürs Planspiel</summary>
+              <summary>Zwei Argumente für eure Diskussion</summary>
               <p id="side-a"></p>
               <p id="side-b"></p>
             </details>
@@ -577,12 +587,12 @@
         <div class="nav-tools">
           <a href="#kalender" id="welcome-open">Adventskalender</a>
           <button type="button" data-nav-tool="library-open" data-lab-entry hidden>
-            Fallbibliothek
+            Offene Fälle
           </button>
-          <button type="button" data-nav-tool="profile-open">Lernprofil</button>
+          <button type="button" data-nav-tool="profile-open">Alter und Gemeinde</button>
           <button type="button" id="menu-share" aria-haspopup="dialog" aria-controls="share-panel">Tür teilen</button>
           <button type="button" id="print-top">Arbeitsblatt drucken</button>
-          <button type="button" id="voice-top" data-nav-tool="voice-open" data-live-debate hidden>Sokratisches Streitgespräch</button>
+          <button type="button" id="voice-top" data-nav-tool="voice-open" data-live-debate hidden>Gespräch mit KI-Coach</button>
           <a
             id="worksheet-pack" hidden
             target="_blank"
@@ -765,18 +775,18 @@
     </dialog>
     <dialog id="library" aria-labelledby="library-title">
       <div class="dialog-head">
-        <h2 id="library-title">Fallbibliothek</h2>
+        <h2 id="library-title">Offene Fälle</h2>
         <button
           type="button"
           class="close"
           data-close="library"
-          aria-label="Fallbibliothek schliessen"
+          aria-label="Offene Fälle schliessen"
           autofocus
         >
           ×
         </button>
       </div>
-      <label class="lab-reading" for="lab-age"><span>Lesealter im Labor</span><select id="lab-age"></select></label>
+      <label class="lab-reading" for="lab-age"><span>Dein Alter</span><select id="lab-age"></select></label>
       <p id="library-guide" role="status"></p>
       <div
         id="case-list"
@@ -788,22 +798,22 @@
     <dialog id="profile" aria-labelledby="profile-title">
       <form id="profile-form" novalidate>
         <div class="dialog-head">
-          <h2 id="profile-title">Dein Lernprofil</h2>
+          <h2 id="profile-title">Alter und Gemeinde</h2>
           <button
             type="button"
             data-close="profile"
             class="close"
-            aria-label="Profil schliessen"
+            aria-label="Auswahl schliessen"
           >
             ×
           </button>
         </div>
         <p class="hint">Das Alter bestimmt, welche Texte du siehst. Mit einer Gemeinde kannst du im Fall zum Stimmalter die Abstimmungszahlen vergleichen.</p>
-        <label for="age">Alter im Planspiel</label><select id="age"></select>
+        <label for="age">Dein Alter</label><select id="age"></select>
         <label for="place">Gemeinde (freiwillig)</label>
-        <input id="place" type="search" list="places" autocomplete="off" placeholder="Gemeinde oder BFS-Nummer" />
+        <input id="place" type="search" list="places" autocomplete="off" placeholder="z. B. Bern, Chur oder Lugano" />
         <div class="profile-actions">
-          <button type="submit" class="action">Profil übernehmen</button>
+          <button type="submit" class="action">Übernehmen</button>
           <button type="button" id="profile-reset" class="door-secondary">Auswahl zurücksetzen</button>
         </div>
         <details class="age-note" id="age-note">
@@ -815,7 +825,7 @@
     </dialog>
     <dialog id="voice" aria-labelledby="voice-title">
       <div class="dialog-head">
-        <h2 id="voice-title">Sokratisches Streitgespräch</h2>
+        <h2 id="voice-title">Gespräch mit KI-Coach</h2>
         <button
           type="button"
           data-close="voice"

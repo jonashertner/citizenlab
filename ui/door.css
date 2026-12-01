@@ -43,8 +43,8 @@
   outline:3px solid #285869; outline-offset:4px;
 }
 .short-door-opening {
-  display:grid; grid-template-columns:minmax(0,1.21fr) minmax(0,.79fr); align-items:center;
-  gap:clamp(24px,5vw,76px); padding-block:5px clamp(10px,1.6vw,26px);
+  display:grid; grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr); align-items:center;
+  gap:clamp(24px,4.5vw,64px); padding-block:5px clamp(10px,1.6vw,26px);
 }
 .short-door-opening-copy { min-width:0; }
 .short-door h1:focus { outline:0; }
@@ -58,10 +58,43 @@
   display:block; aspect-ratio:1; background-image:var(--sheet), var(--board-sheet, none);
   background-size:var(--columns) var(--rows); background-position:var(--x) var(--y); background-repeat:no-repeat;
 }
-#door-image {
-  width:100%; max-width:26rem; justify-self:end; border:4px solid #fffdf7; border-radius:2px;
-  box-shadow:0 0 0 1px #c2beaa,0 12px 30px #18342a21,0 2px 6px #18342a0f;
+.door-art-figure {
+  position:relative; margin:0; justify-self:end; width:100%; max-width:34rem;
 }
+.door-art-figure::before {
+  content:""; position:absolute; inset:-18px; z-index:0; pointer-events:none; border-radius:16px;
+  background:radial-gradient(ellipse at center, #f1cf8852 0%, #f1cf8814 52%, transparent 74%);
+}
+.door-art-figure .door-art-frame { position:relative; z-index:1; width:100%; max-width:none; }
+.door-art-figure:has(.wide-painting) { max-width:42rem; }
+#door-image {
+  width:100%; max-width:none; justify-self:end; border:6px solid #fffdf6; border-radius:3px; cursor:zoom-in;
+  box-shadow:0 0 0 1px #c4bea6,0 20px 46px #1430262b,0 4px 12px #14302612;
+  transition:transform .28s ease, box-shadow .28s ease;
+}
+.door-art-frame:hover #door-image {
+  transform:translateY(-2px);
+  box-shadow:0 0 0 1px #b6ad8e,0 26px 54px #14302636,0 0 36px #e8c27245;
+}
+.door-art-caption {
+  position:relative; z-index:1; margin:10px 4px 0; text-align:center;
+  font:italic 400 .94rem/1.4 var(--serif); color:#4a5a50;
+}
+.short-door-perspectives-head {
+  display:flex; align-items:center; justify-content:space-between; gap:16px 28px;
+}
+.short-door-perspectives-head > div { min-width:0; }
+.door-perspectives-art {
+  flex:0 0 auto; width:clamp(72px,7.5vw,108px); padding:3px; background:#fffdf6;
+  border:1px solid #c4bea6; border-radius:3px; cursor:zoom-in;
+  box-shadow:0 6px 18px #1430261f,0 0 18px #e8c27233;
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.door-perspectives-art:hover {
+  transform:translateY(-2px) scale(1.03); box-shadow:0 10px 24px #1430262b,0 0 24px #e8c27252;
+}
+.door-perspectives-art .short-door-art { width:100%; border-radius:1px; }
+.door-perspectives-art .short-door-art.wide-painting { aspect-ratio:3 / 2; background-size:cover; }
 .short-door-intro { color:#4a5a50; margin:12px 0 0; font:450 1rem/1.45 var(--sans); max-width:60ch; }
 .short-door-voices {
   display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); align-items:stretch;
@@ -119,8 +152,10 @@
 }
 .short-door-flap[open] summary::after { transform:rotate(225deg); }
 .door-flap-window {
-  position:relative; display:block; flex:0 0 auto; width:clamp(52px,5vw,72px); aspect-ratio:1;
-  overflow:hidden; background:#d9d3bd; border:1px solid #9a9781;
+  position:relative; display:block; flex:0 0 auto; width:clamp(60px,5.8vw,82px); aspect-ratio:1;
+  overflow:hidden; background:#d9d3bd; border:2px solid #fffdf6; border-radius:2px;
+  box-shadow:0 0 0 1px #9a9781,0 4px 12px #35493a1f;
+  transition:width .28s ease;
 }
 #door-flap-art { width:138%; position:absolute; left:-19%; top:-19%; }
 .door-flap-paper {
@@ -129,8 +164,8 @@
   transform-origin:left; transition:transform .38s ease; backface-visibility:hidden;
 }
 .door-flap-paper::after { content:""; position:absolute; inset:3px; border:1px dashed #9c9272; }
-.short-door-flap[open] .door-flap-window { width:clamp(76px,7vw,100px); }
-.short-door-flap[open] .door-flap-paper { transform:perspective(230px) rotateY(-105deg); }
+.short-door-flap[open] .door-flap-window { width:clamp(98px,9.5vw,140px); }
+.short-door-flap[open] .door-flap-paper { transform:perspective(230px) rotateY(-112deg); }
 #door-observation { margin:11px 4px 3px; font:500 1rem/1.48 var(--sans); overflow-wrap:break-word; text-wrap:pretty; }
 .short-door-actions {
   display:flex; align-items:center; justify-content:space-between; gap:8px 18px; flex-wrap:wrap;
@@ -189,7 +224,7 @@
   #door-visit :is(.door-source-trail p,#door-reflection) { max-width:none; }
   .short-door-bar { display:block; min-height:0; padding-bottom:5pt; }
   .short-door-context { padding:0; border:0; font-size:10pt; }
-  #door-opening-action, .short-door-bar :is(button,a), .short-door-progress, .short-door-actions, .door-flap-window, .short-door-profile, .short-door-unlocked { display:none !important; }
+  #door-opening-action, .short-door-bar :is(button,a), .short-door-progress, .short-door-actions, .door-flap-window, .door-art-caption, .door-perspectives-art, .short-door-profile, .short-door-unlocked { display:none !important; }
   #door-visit :is(#door-opening,#door-perspectives,#door-grounding)[hidden] { display:block !important; }
   #door-visit .short-door-opening { display:block; }
   #door-visit #door-image { display:none; }
@@ -216,9 +251,8 @@
 }
 
 /* The closed calendar keeps its square paper windows. In a story the whole painting is visible. */
-.door-art-frame { justify-self:end; width:100%; max-width:26rem; }
+.door-art-frame { justify-self:end; width:100%; }
 #door-image { max-width:none; }
-.door-art-frame:has(.wide-painting) { max-width:38rem; }
 :is(#door-image,#illustration-square).wide-painting, #scene.wide-painting .plate {
   aspect-ratio:3 / 2; background-image:var(--whole-painting); background-size:contain;
   background-position:center; background-repeat:no-repeat;
@@ -268,25 +302,35 @@
 .short-door-unlocked-actions { display:flex; flex-wrap:wrap; gap:10px; flex-shrink:0; }
 #door-deep-case::after { content:""; display:block; flex:0 0 7px; width:7px; height:7px; border:solid currentColor; border-width:1.5px 1.5px 0 0; transform:rotate(45deg); }
 @keyframes door-unlocked-in { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:none; } }
+@keyframes door-art-bloom { from { opacity:0; transform:scale(.97); } to { opacity:1; transform:none; } }
 @media (prefers-reduced-motion: no-preference) {
+  #door-opening:not([hidden]) .door-art-figure { animation:door-art-bloom .42s cubic-bezier(.22,1,.36,1) both; }
   .short-door-unlocked:not([hidden]) { animation:door-unlocked-in .28s ease-out both; }
   #door-perspectives:not([hidden]) .short-door-voices li { animation:door-unlocked-in .32s ease-out both; }
   #door-perspectives:not([hidden]) .short-door-voices li:nth-child(2) { animation-delay:.06s; }
   #door-perspectives:not([hidden]) .short-door-voices li:nth-child(3) { animation-delay:.12s; }
   .short-door-flap[open] :is(#door-observation, #door-reflection) { animation:door-unlocked-in .28s ease-out both; }
 }
+@media (prefers-reduced-motion: reduce) {
+  #door-image, .door-perspectives-art, .door-flap-window { transition:none; }
+  .door-art-frame:hover #door-image, .door-perspectives-art:hover { transform:none; }
+}
 @media screen and (max-width:700px) {
-  .door-art-frame { width:min(60%,15.5rem); justify-self:center; }
+  .door-art-figure { order:-1; width:100%; max-width:24rem; justify-self:center; }
+  .door-art-figure::before { inset:-10px; }
+  .door-art-frame { width:100%; justify-self:center; }
   .door-art-frame:has(.wide-painting) { width:100%; }
-  #door-image { width:100%; }
+  #door-image { width:100%; border-width:4px; }
+  .door-perspectives-art { width:68px; }
 }
 @media print {
-  #door-visit .door-art-frame { display:none; }
-  #door-visit:has(#door-reflection:not([hidden])) .door-art-frame {
-    display:block; float:right; width:40mm; margin:0 0 3mm 4mm;
+  #door-visit .door-art-figure { display:none; }
+  #door-visit .door-art-figure::before { display:none; }
+  #door-visit:has(#door-reflection:not([hidden])) .door-art-figure {
+    display:block; float:right; width:40mm; max-width:40mm; margin:0 0 3mm 4mm;
   }
   #door-visit .door-art-frame button { display:none; }
-  #door-visit .door-art-frame #door-image.wide-painting { display:block; width:40mm; print-color-adjust:exact; }
+  #door-visit .door-art-frame #door-image.wide-painting { display:block; width:40mm; border:0; box-shadow:none; print-color-adjust:exact; }
   #door-perspectives { clear:both; }
   #door-reflection,#door-young-text,.short-door-young summary { font:9pt/1.23 var(--sans); margin:2pt 0; }
   .short-door-young { margin:3pt 0; max-width:none; }

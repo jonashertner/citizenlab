@@ -515,5 +515,14 @@
   "Auswahl zurücksetzen": "Réinitialiser",
   "Alter und Gemeinde zurückgesetzt.": "Âge et commune réinitialisés.",
   "{0} · 1991 stimmten {1} % für das Stimmrecht ab 18 (Schweiz: {2} %).": "{0} · En 1991, {1} % ont voté oui au droit de vote dès 18 ans (Suisse : {2} %).",
-  "Ausgewählt: {0} · {1}": "Sélection : {0} · {1}"
+  "Ausgewählt: {0} · {1}": "Sélection : {0} · {1}",
+  "Dein Alter": "Ton âge",
+  "z. B. Bern, Chur oder Lugano": "p. ex. Lausanne, Fribourg ou Genève",
+  "Übernehmen": "Enregistrer",
+  "Auswahl schliessen": "Fermer le choix",
+  "Offene Fälle schliessen": "Fermer les cas ouverts",
+  "Zwei Argumente für eure Diskussion": "Deux arguments pour votre discussion",
+  "Gespräch mit KI-Coach": "Discussion avec le coach IA",
+  "Hast du eine ganz andere Idee? Schreib sie hier auf. Sie erscheint als dein Vorschlag auf dem Arbeitsblatt.": "Tu as une tout autre idée ? Écris-la ici. Elle figurera sur ta fiche comme ta proposition.",
+  "Nach deiner Regel beträgt die Geldstrafe bei 2 000 Franken Monatslohn {0} Franken. Bei 8 000 Franken Monatslohn sind es {1} Franken.": "Selon ta règle, pour un salaire mensuel de 2 000 francs, la peine pécuniaire s’élève à {0} francs. Pour un salaire de 8 000 francs, elle s’élève à {1} francs."
 }

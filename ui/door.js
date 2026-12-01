@@ -20,6 +20,9 @@ function renderDoorVisit(index, step, focus = false) {
     text("door-subject", d.short);
     artwork($("door-image"), index);
     $("door-image").setAttribute("aria-label", d.image_alt);
+    text("door-image-caption", d.caption || "");
+    $("door-image-caption").hidden = !d.caption;
+    artwork($("door-voices-art"), index);
     artwork($("door-flap-art"), index);
     const voices = d.door_voices || [];
     $("door-voices").replaceChildren(...voices.map(speaker => {
@@ -99,6 +102,9 @@ function renderDoorVisit(index, step, focus = false) {
   }
 }
 $("door-enlarge").addEventListener("click", event => {
+  openIllustration(shortDoorIndex, event.currentTarget, corpus.dossiers[shortDoorIndex].door_question);
+});
+$("door-voices-art-btn").addEventListener("click", event => {
   openIllustration(shortDoorIndex, event.currentTarget, corpus.dossiers[shortDoorIndex].door_question);
 });
 $("door-prev").addEventListener("click", () => { goDoorStep(shortDoorStep - 1); });

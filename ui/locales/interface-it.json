@@ -515,5 +515,14 @@
   "Auswahl zurücksetzen": "Ripristina scelta",
   "Alter und Gemeinde zurückgesetzt.": "Età e Comune ripristinati.",
   "{0} · 1991 stimmten {1} % für das Stimmrecht ab 18 (Schweiz: {2} %).": "{0} · Nel 1991 il {1} % ha votato sì al diritto di voto a 18 anni (Svizzera: {2} %).",
-  "Ausgewählt: {0} · {1}": "Selezionato: {0} · {1}"
+  "Ausgewählt: {0} · {1}": "Selezionato: {0} · {1}",
+  "Dein Alter": "La tua età",
+  "z. B. Bern, Chur oder Lugano": "es. Lugano, Bellinzona o Locarno",
+  "Übernehmen": "Salva",
+  "Auswahl schliessen": "Chiudi scelta",
+  "Offene Fälle schliessen": "Chiudi i casi aperti",
+  "Zwei Argumente für eure Diskussion": "Due argomenti per la vostra discussione",
+  "Gespräch mit KI-Coach": "Dialogo con il coach IA",
+  "Hast du eine ganz andere Idee? Schreib sie hier auf. Sie erscheint als dein Vorschlag auf dem Arbeitsblatt.": "Hai un’idea del tutto diversa? Scrivila qui. Apparirà come tua proposta sulla scheda.",
+  "Nach deiner Regel beträgt die Geldstrafe bei 2 000 Franken Monatslohn {0} Franken. Bei 8 000 Franken Monatslohn sind es {1} Franken.": "Secondo la tua regola, la pena pecuniaria è di {0} franchi per chi guadagna 2 000 franchi al mese e di {1} franchi per chi ne guadagna 8 000."
 }
